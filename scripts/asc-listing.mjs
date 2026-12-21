@@ -174,6 +174,8 @@ const KNOWN_LEVEL = new Set([
 const KNOWN_BOOL = new Set([
   'gambling', 'unrestrictedWebAccess', 'lootBox', 'messagingAndChat', 'parentalControls',
   'ageAssurance', 'userGeneratedContent', 'healthOrWellnessTopics', 'advertising',
+  // Added by Apple in late 2026; the app has no social feed, dating, or location sharing.
+  'socialMedia', 'socialMediaAgeRestricted', 'datingAndRelationships', 'sharedLocation',
 ]);
 
 /// For an ageRatingDeclaration's attributes (as read), the PATCH that makes every content
