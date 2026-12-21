@@ -1,0 +1,98 @@
+name: Guided preview
+
+# Plays a first guided set on a simulator and commits small screenshots of every step to
+# docs/previews/guided on the same branch, for visual review. Trigger: change the PREVIEW file.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: [PREVIEW]
+
+concurrency:
+  group: preview-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  preview:
+    name: Walk through a guided set
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          # Newest Xcode 26 on the image, as in ios.yml.
+          XCODE=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1)
+          if [ -z "$XCODE" ]; then echo "::error::No Xcode 26 on this runner image"; ls -d /Applications/Xcode*.app; exit 1; fi
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+
+      - name: Pick and prepare the simulator
+        run: |
+          xcrun simctl list devices available | grep -A12 '^-- iOS' || true
+          # The newest iOS runtime's iPhone Pro Max (1320×2868 on the 16 and 17 Pro Max), by UDID.
+          SIM_ID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, os, sys
+          devs = json.load(sys.stdin)["devices"]
+          wanted = ["iPhone 17 Pro","iPhone 16 Pro"]
+          family = "Pro"
+          def version(key):
+              return [int(x) for x in key.split("iOS-")[-1].split("-") if x.isdigit()]
+          for runtime in sorted((k for k in devs if "iOS" in k), key=version, reverse=True):
+              names = {d["name"]: d["udid"] for d in devs[runtime] if d.get("isAvailable", True)}
+              for w in wanted:
+                  if w in names:
+                      print(names[w]); sys.exit(0)
+              matches = sorted(n for n in names if family in n)
+              if matches:
+                  print(names[matches[-1]]); sys.exit(0)
+          sys.exit("no matching simulator on this image: " + ", ".join(wanted))')
+          echo "Using simulator $SIM_ID"
+          echo "SIM_ID=$SIM_ID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$SIM_ID" || true
+          xcrun simctl bootstatus "$SIM_ID" -b
+          xcrun simctl ui "$SIM_ID" appearance light
+
+      - name: Walk through
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          TEST_RUNNER_GUIDED_PREVIEW=1 xcodebuild test \
+            -project VocabLoop.xcodeproj \
+            -scheme VocabLoop \
+            -configuration Debug \
+            -destination "platform=iOS Simulator,id=$SIM_ID" \
+            -only-testing:VocabLoopUITests/GuidedWalkthroughTests \
+            -resultBundlePath "$RUNNER_TEMP/Preview.xcresult" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            2>&1 | tee "$RUNNER_TEMP/preview.log" | grep -E "error:|Test Case|t = .*(Tap|Find)" | tail -150
+
+      - name: Export and commit
+        run: |
+          OUT="$RUNNER_TEMP/attachments"
+          mkdir -p "$OUT"
+          xcrun xcresulttool export attachments --path "$RUNNER_TEMP/Preview.xcresult" --output-path "$OUT"
+          rm -rf docs/previews/guided && mkdir -p docs/previews/guided
+          python3 - "$OUT" docs/previews/guided <<'PY'
+          import json, os, shutil, sys
+          src, dst = sys.argv[1], sys.argv[2]
+          for test in json.load(open(os.path.join(src, "manifest.json"))):
+              for attachment in test.get("attachments", []):
+                  human = attachment.get("suggestedHumanReadableName", "")
+                  if human.startswith("g") and human[1:3].isdigit():
+                      name = human.split("_")[0].removesuffix(".png")
+                      shutil.copyfile(os.path.join(src, attachment["exportedFileName"]), os.path.join(dst, name + ".png"))
+                      print(name)
+          PY
+          for f in docs/previews/guided/*.png; do sips -Z 900 "$f" >/dev/null; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/previews/guided
+          git commit -m "Guided preview screenshots [skip ci]" || exit 0
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
