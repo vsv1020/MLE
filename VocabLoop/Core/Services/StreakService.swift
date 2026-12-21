@@ -17,13 +17,14 @@ public enum StreakService {
         public static let none = Streak(current: 0, longest: 0, isAtRiskToday: false)
     }
 
-    /// A day counts toward a streak when *any* review happened, not when the goal was
-    /// met.
+    /// A day counts toward a streak when the learner showed up — any review outside a guided
+    /// set, or one finished guided set — not when the review goal was met. See
+    /// ``StudyDay/countsForStreak``.
     ///
     /// Deliberate: requiring the goal turns a busy day into a broken streak and
     /// punishes exactly the users who are trying. The goal ring rewards hitting the
     /// target; the streak rewards showing up.
-    static func counts(_ day: StudyDay) -> Bool { day.reviewsCompleted > 0 }
+    static func counts(_ day: StudyDay) -> Bool { day.countsForStreak }
 
     /// Current and longest streak.
     ///

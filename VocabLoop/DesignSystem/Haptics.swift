@@ -28,9 +28,9 @@ public enum Haptics {
         UINotificationFeedbackGenerator().notificationOccurred(.success)
     }
 
-    /// A failed action — never for rating a card `Again`. Getting a word wrong is part of
-    /// learning, and buzzing at the user for it is exactly the punitive design this app
-    /// avoids.
+    /// A failed action — never for rating a flip card `Again` in classic style. Guided sets
+    /// (1.1) use it for a wrong answer, as docs/STUDY-LOOP-1.1.md §4 asks: an adult learner wants
+    /// to feel the miss, and the word panel that follows does the teaching.
     public static func error() {
         guard isEnabled else { return }
         UINotificationFeedbackGenerator().notificationOccurred(.error)

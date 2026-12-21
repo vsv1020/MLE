@@ -151,27 +151,4 @@ final class CollectionServiceTests: XCTestCase {
         let album = Album(languageCode: "en", level: .a1, family: .nouns, page: 1, entryStableIDs: [])
         XCTAssertFalse(AlbumProgress(album: album, states: []).isComplete)
     }
-
-    // MARK: - Plus tag
-
-    func testPlusTagOnlyForPagesMadeOfPlusOnlyWords() throws {
-        let words = try makeNouns(3)
-        let premium = Deck(slug: "en_core_b1_b2", name: "Core B1–B2", languageCode: "en")
-        let free = Deck(slug: "en_core_a1_a2", name: "Core A1–A2", languageCode: "en")
-        context.insert(premium)
-        context.insert(free)
-        premium.entries = [words[0], words[1], words[2]]
-        free.entries = [words[2]]
-        try context.save()
-
-        let plusOnly = try service.plusOnlyEntryIDs(languageCode: "en")
-        XCTAssertEqual(plusOnly, [words[0].stableID, words[1].stableID], "a word in a free deck is free")
-
-        let mixed = Album(languageCode: "en", level: .a1, family: .nouns, page: 1,
-                          entryStableIDs: words.map(\.stableID))
-        let allPlus = Album(languageCode: "en", level: .a1, family: .nouns, page: 2,
-                            entryStableIDs: [words[0].stableID, words[1].stableID])
-        XCTAssertFalse(CollectionService.isPlusAlbum(mixed, plusOnlyEntryIDs: plusOnly))
-        XCTAssertTrue(CollectionService.isPlusAlbum(allPlus, plusOnlyEntryIDs: plusOnly))
-    }
 }

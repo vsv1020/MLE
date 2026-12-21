@@ -17,6 +17,8 @@ final class StudyViewModelRestingTests: XCTestCase {
         dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         preferences.dailyGoal = 2
         pinToUTC(preferences)

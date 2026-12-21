@@ -13,14 +13,85 @@ public enum QuestionKind: String, Codable, CaseIterable, Sendable {
     case listenChoose
     /// Sentence with a blank → pick the headword among four.
     case clozeChoose
-    /// Definition (and translation) shown → type the word. Production and cloze cards only.
+    /// Definition (and translation) shown → type the word. Production and cloze cards only in
+    /// classic style; any review card in guided style, with progressive hints (``TypedHint``).
     case typed
+    /// Guided only (1.1). The example sentence with the headword emphasised → pick its meaning
+    /// among four. A word's first appearance.
+    case contextGuess
+    /// Guided only (1.1). The example's Chinese translation → rebuild the sentence from word
+    /// tiles. English and French only.
+    case sentenceBuild
 
     /// `true` when the app grades the answer instead of the learner — see ``AutoGrader``.
     public var isAutoGraded: Bool {
         switch self {
         case .flip: return false
-        case .multipleChoice, .listenChoose, .clozeChoose, .typed: return true
+        case .multipleChoice, .listenChoose, .clozeChoose, .typed, .contextGuess, .sentenceBuild: return true
+        }
+    }
+
+    /// `true` for the kinds answered by tapping one of ``Question/options``.
+    public var isChoice: Bool {
+        switch self {
+        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess: return true
+        case .flip, .typed, .sentenceBuild: return false
+        }
+    }
+}
+
+/// One word tile of a `sentenceBuild` question.
+public struct SentenceTile: Identifiable, Hashable, Sendable {
+    /// The token's position in the original sentence. Unique within a question, so two tiles
+    /// with the same text ("the … the") are still two tiles.
+    public let id: Int
+    public let text: String
+
+    public init(id: Int, text: String) {
+        self.id = id
+        self.text = text
+    }
+}
+
+/// What a guided question can be built as for one card — the inputs to
+/// ``QuestionGenerator/guidedKind(phase:intervalDays:seed:previous:availability:)``.
+public struct FormatAvailability: Hashable, Sendable {
+    /// Valid distractors found (choice formats need three).
+    public var distractorCount: Int
+    /// A voice exists for the language.
+    public var hasSpeech: Bool
+    /// One of the word's examples contains the headword in a locatable form.
+    public var hasLocatableExample: Bool
+    /// One of the word's examples splits into 4–9 tiles and has a Chinese translation, in a
+    /// language written with spaces between words.
+    public var canBuildSentence: Bool
+    /// Typing the word is a fair question in this language.
+    public var canType: Bool
+
+    public init(
+        distractorCount: Int,
+        hasSpeech: Bool,
+        hasLocatableExample: Bool,
+        canBuildSentence: Bool,
+        canType: Bool
+    ) {
+        self.distractorCount = distractorCount
+        self.hasSpeech = hasSpeech
+        self.hasLocatableExample = hasLocatableExample
+        self.canBuildSentence = canBuildSentence
+        self.canType = canType
+    }
+
+    /// `true` when `kind` can be built for this card.
+    public func allows(_ kind: QuestionKind) -> Bool {
+        let hasDistractors = distractorCount >= 3
+        switch kind {
+        case .flip: return true
+        case .multipleChoice: return hasDistractors
+        case .listenChoose: return hasDistractors && hasSpeech
+        case .clozeChoose, .contextGuess: return hasDistractors && hasLocatableExample
+        case .typed: return canType
+        case .sentenceBuild: return canBuildSentence
         }
     }
 }
@@ -92,6 +163,20 @@ public struct Question: Equatable, Sendable {
     public var clozePrompt: ClozePrompt?
     public var seed: UInt64
 
+    // MARK: Guided (1.1)
+
+    /// `contextGuess`: the example split around the headword. Render ``ClozePrompt/answer``
+    /// emphasised between ``ClozePrompt/before`` and ``ClozePrompt/after`` — nothing is blanked.
+    public var contextPrompt: ClozePrompt?
+    /// `sentenceBuild`: the sentence's words, shuffled. ``answerText`` is the sentence.
+    public var tiles: [SentenceTile]
+    /// Chinese text the question is asked from: the example's translation for `sentenceBuild`,
+    /// the word's meaning for a guided `typed` question. `nil` otherwise.
+    public var prompt: String?
+    /// Index into the sense's examples of the sentence this question used, so the feedback panel
+    /// can show the same one. `nil` when no example was used.
+    public var exampleIndex: Int?
+
     public init(
         kind: QuestionKind,
         cardID: String,
@@ -99,7 +184,11 @@ public struct Question: Equatable, Sendable {
         correctIndex: Int,
         answerText: String,
         clozePrompt: ClozePrompt?,
-        seed: UInt64
+        seed: UInt64,
+        contextPrompt: ClozePrompt? = nil,
+        tiles: [SentenceTile] = [],
+        prompt: String? = nil,
+        exampleIndex: Int? = nil
     ) {
         self.kind = kind
         self.cardID = cardID
@@ -108,6 +197,10 @@ public struct Question: Equatable, Sendable {
         self.answerText = answerText
         self.clozePrompt = clozePrompt
         self.seed = seed
+        self.contextPrompt = contextPrompt
+        self.tiles = tiles
+        self.prompt = prompt
+        self.exampleIndex = exampleIndex
     }
 }
 
@@ -156,9 +249,11 @@ public struct DistractorCandidate: Hashable, Sendable {
 @MainActor
 public final class QuestionGenerator {
     private let context: ModelContext
-    private var pool: [DistractorCandidate] = []
-    private var byStableID: [String: DistractorCandidate] = [:]
-    private var nativeCodes: [String] = []
+    // `private(set)` rather than `private` so the guided builder in QuestionGenerator+Guided.swift
+    // can read them.
+    private(set) var pool: [DistractorCandidate] = []
+    private(set) var byStableID: [String: DistractorCandidate] = [:]
+    private(set) var nativeCodes: [String] = []
 
     /// Longest `multipleChoice` option, in characters. Four short options a child can scan;
     /// four long definitions are a reading test.
@@ -309,6 +404,9 @@ public final class QuestionGenerator {
                 answerText: isCloze ? (cloze?.answer ?? entry.headword) : entry.headword,
                 clozePrompt: isCloze ? cloze : nil, seed: seed
             )
+        case .contextGuess, .sentenceBuild:
+            // Guided-only kinds: `kind(for:...)` never picks them, so classic style is unchanged.
+            return flip
         }
     }
 
@@ -391,7 +489,7 @@ public final class QuestionGenerator {
 
     // MARK: - Helpers
 
-    private static func candidate(from entry: Entry, nativeCodes: [String], isEnrolled: Bool) -> DistractorCandidate? {
+    static func candidate(from entry: Entry, nativeCodes: [String], isEnrolled: Bool) -> DistractorCandidate? {
         guard let sense = entry.primarySense else { return nil }
         let text = optionText(for: sense, nativeCodes: nativeCodes)
         guard !text.isEmpty else { return nil }

@@ -22,6 +22,8 @@ public enum PersistenceController {
         StudyDay.self,
         SyncOutboxItem.self,
         EngagementProfile.self,
+        LanguageProfile.self,
+        ProgressSnapshot.self,
     ])
 
     /// The on-disk container used by the app.

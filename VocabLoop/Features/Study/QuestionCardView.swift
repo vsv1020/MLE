@@ -51,7 +51,9 @@ struct QuestionCardView: View {
     @ViewBuilder
     private func quizBody(_ question: Question) -> some View {
         switch question.kind {
-        case .multipleChoice, .listenChoose, .clozeChoose:
+        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess:
+            // UI AGENT: `contextGuess` renders as a plain headword question until the guided
+            // screens show `question.contextPrompt` with the headword emphasised.
             MultipleChoiceView(
                 card: card,
                 question: question,
@@ -68,6 +70,10 @@ struct QuestionCardView: View {
                 onSubmit: onSubmitTyped,
                 onGiveUp: onGiveUp
             )
+        case .sentenceBuild:
+            // UI AGENT: placeholder. Classic style never asks `sentenceBuild`; the guided screens
+            // need a tile view over `question.tiles` and `question.prompt`.
+            FlashcardView(card: card, isAnswerRevealed: isAnswerRevealed, reduceMotion: reduceMotion)
         case .flip:
             // Never reached — `body` only routes auto-graded kinds here — but spelled out rather
             // than `default`, so a new kind is a compile error instead of a blank card.

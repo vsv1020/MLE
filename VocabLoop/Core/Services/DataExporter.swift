@@ -26,6 +26,30 @@ public struct DataExporter {
         var reviews: [ReviewLogSyncPayload]
         var userEntries: [EntrySyncPayload]
         var studyDays: [StudyDayExport]
+        var languageProfiles: [LanguageProfileExport]
+        var progressSnapshots: [ProgressSnapshotExport]
+    }
+
+    struct LanguageProfileExport: Encodable {
+        var languageCode: String
+        var placedAt: Date?
+        var measuredBand: String?
+        var bandShares: [String: Double]
+        var knownBelowBand: String?
+        var knownWords: [String]
+        var speedBest: Int
+        var firstSetDayKey: String
+    }
+
+    struct ProgressSnapshotExport: Encodable {
+        var dayKey: String
+        var languageCode: String
+        var vocabularyEstimate: Int
+        var learnedCount: Int
+        var formatAnswered: [String: Int]
+        var formatCorrect: [String: Int]
+        var speedBest: Int
+        var setsCompleted: Int
     }
 
     struct AccountExport: Encodable {
@@ -42,6 +66,7 @@ public struct DataExporter {
         var correctCount: Int
         var studySeconds: Int
         var goalMet: Bool
+        var setsCompleted: Int
     }
 
     /// Write the export to a temporary file and return its URL, ready for `ShareLink`.
@@ -81,7 +106,39 @@ public struct DataExporter {
                     newCardsIntroduced: $0.newCardsIntroduced,
                     correctCount: $0.correctCount,
                     studySeconds: $0.studySeconds,
-                    goalMet: $0.goalMet
+                    goalMet: $0.goalMet,
+                    setsCompleted: $0.setsCompleted
+                )
+            },
+            languageProfiles: try context.fetch(
+                FetchDescriptor<LanguageProfile>(predicate: #Predicate { $0.userID == userID })
+            ).map {
+                LanguageProfileExport(
+                    languageCode: $0.languageCode,
+                    placedAt: $0.placedAt,
+                    measuredBand: $0.measuredBandRaw,
+                    bandShares: $0.bandSharesRaw,
+                    knownBelowBand: $0.knownBelowBandRaw,
+                    knownWords: $0.knownEntryStableIDs,
+                    speedBest: $0.speedBest,
+                    firstSetDayKey: $0.firstSetDayKey
+                )
+            },
+            progressSnapshots: try context.fetch(
+                FetchDescriptor<ProgressSnapshot>(
+                    predicate: #Predicate { $0.userID == userID },
+                    sortBy: [SortDescriptor(\.dayStart)]
+                )
+            ).map {
+                ProgressSnapshotExport(
+                    dayKey: $0.dayKey,
+                    languageCode: $0.languageCode,
+                    vocabularyEstimate: $0.vocabularyEstimate,
+                    learnedCount: $0.learnedCount,
+                    formatAnswered: $0.formatAnswered,
+                    formatCorrect: $0.formatCorrect,
+                    speedBest: $0.speedBest,
+                    setsCompleted: $0.setsCompleted
                 )
             }
         )

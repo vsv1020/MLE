@@ -116,9 +116,6 @@ struct DeckListView: View {
 struct DeckRow: View {
     let deck: Deck
 
-    @Environment(\.appDependencies) private var dependencies
-    private var isLocked: Bool { deck.requiresPlus && !dependencies.entitlements.isPlus }
-
     var body: some View {
         HStack(spacing: Spacing.sm) {
             Image(systemName: deck.symbolName)
@@ -137,9 +134,7 @@ struct DeckRow: View {
                     .tint(Color(hexString: deck.colorHex) ?? Palette.brandPrimary)
             }
 
-            if isLocked {
-                PlusBadge()
-            } else if !deck.isActiveForNewWords {
+            if !deck.isActiveForNewWords {
                 Chip("已暂停", color: Palette.warning)
             }
         }
@@ -147,7 +142,7 @@ struct DeckRow: View {
         .accessibilityElement(children: .combine)
         .accessibilityLabel(
             "\(deck.name)。\(deck.entryCount) 个单词中已开始学 \(deck.enrolledCount) 个。"
-                + (isLocked ? "需要麻薯 Plus。" : deck.isActiveForNewWords ? "" : "已暂停。")
+                + (deck.isActiveForNewWords ? "" : "已暂停。")
         )
     }
 }
@@ -180,9 +175,6 @@ struct DeckDetailView: View {
 
     @Environment(\.appDependencies) private var dependencies
     @State private var isStudying = false
-    @State private var isShowingPlus = false
-
-    private var isLocked: Bool { deck.requiresPlus && !dependencies.entitlements.isPlus }
 
     private var sortedEntries: [Entry] {
         deck.entries.sorted {
@@ -213,23 +205,16 @@ struct DeckDetailView: View {
                     PrimaryButton("学习这个词库", isEnabled: deck.enrolledCount > 0) {
                         isStudying = true
                     }
-                    if isLocked {
-                        // Browsing the words stays open — it is how anyone decides the pack is
-                        // worth it. Only *introducing* them waits for Plus.
-                        PrimaryButton("解锁麻薯 Plus，学习这个词库", systemImage: "sparkles", role: .secondary) {
-                            isShowingPlus = true
+                    // Every pack is free since 1.1; Plus sells depth (``PlusFeature``), not words.
+                    Toggle("从这个词库推荐新词", isOn: Binding(
+                        get: { deck.isActiveForNewWords },
+                        set: { newValue in
+                            deck.isActiveForNewWords = newValue
+                            deck.updatedAt = Date()
+                            try? dependencies.context.save()
                         }
-                    } else {
-                        Toggle("从这个词库推荐新词", isOn: Binding(
-                            get: { deck.isActiveForNewWords },
-                            set: { newValue in
-                                deck.isActiveForNewWords = newValue
-                                deck.updatedAt = Date()
-                                try? dependencies.context.save()
-                            }
-                        ))
-                        .font(Typography.body)
-                    }
+                    ))
+                    .font(Typography.body)
                 }
                 .padding(.vertical, Spacing.xxs)
             }
@@ -244,7 +229,6 @@ struct DeckDetailView: View {
                 }
             }
         }
-        .sheet(isPresented: $isShowingPlus) { NavigationStack { PlusView() } }
         .navigationTitle(deck.name)
         .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(isPresented: $isStudying) {
