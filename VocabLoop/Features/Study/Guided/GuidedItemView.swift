@@ -1,0 +1,635 @@
+import SwiftUI
+
+/// One item of a guided set: the question in its format, then the feedback.
+///
+/// Right answers turn green and move on by themselves after
+/// ``GuidedSetSession/autoAdvanceDelay``; a tap during that moment holds the item so it can be
+/// read, and "继续" moves on. Wrong answers show the word panel and wait for "继续". The engine
+/// grades and plays the haptic the moment an answer is given; nothing here grades.
+///
+/// Identity is keyed on the item by the caller (`.id`), so the typed text, the hold and the
+/// flip's reveal start fresh on every item.
+struct GuidedItemView: View {
+    let session: GuidedSetSession
+    let card: Card
+    let question: Question
+
+    @Environment(\.appDependencies) private var dependencies
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    /// Right answer, tapped during the auto-advance moment: stay and show "继续".
+    @State private var isHolding = false
+    /// `flip` fallback: the answer side is showing.
+    @State private var isFlipRevealed = false
+    /// `typed`: the text field.
+    @State private var typedText = ""
+    @FocusState private var isFieldFocused: Bool
+
+    private var entry: Entry? { card.entry }
+    private var feedback: GuidedFeedback? { session.feedback }
+    private var isAnswered: Bool { feedback != nil }
+
+    private var language: LearningLanguage {
+        entry?.language ?? dependencies.preferences?.activeLanguage ?? .english
+    }
+
+    private var showPhonetics: Bool {
+        dependencies.preferences?.showPhonetics ?? true
+    }
+
+    /// The right answer is on screen and the set is about to move on.
+    private var isAutoAdvancing: Bool {
+        (feedback?.autoAdvances ?? false) && !isHolding
+    }
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: Spacing.lg) {
+                    metaRow
+                    formatBody
+                    if let feedback {
+                        resultLine(feedback)
+                        if !feedback.isCorrect {
+                            GuidedWordPanel(card: card, question: question, language: language)
+                                .transition(.opacity)
+                        }
+                    }
+                }
+                .padding(.horizontal, Spacing.md)
+                .padding(.vertical, Spacing.md)
+                .readableWidth()
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            // Only while the right answer is showing: a tap holds the item. Added after the
+            // answer, so the tap that answered can never land on it.
+            .overlay {
+                if isAutoAdvancing {
+                    Color.clear
+                        .contentShape(Rectangle())
+                        .onTapGesture { isHolding = true }
+                        .accessibilityHidden(true)
+                }
+            }
+
+            bottomBar
+        }
+        .animation(Motion.reveal(reduceMotion), value: isAnswered)
+        .task(id: isAnswered) {
+            await autoAdvanceIfRight()
+        }
+    }
+
+    // MARK: - Header
+
+    /// "新词 · n. · B2" — quiet, beside the part of speech.
+    private var metaRow: some View {
+        HStack(spacing: Spacing.xs) {
+            if session.isNewWord {
+                Text("新词")
+                    .font(Typography.chip)
+                    .foregroundStyle(Palette.brandPrimary)
+                    .padding(.horizontal, Spacing.xs)
+                    .padding(.vertical, 2)
+                    .overlay(Capsule().strokeBorder(Palette.brandPrimary.opacity(0.5), lineWidth: 1))
+            }
+            if let meta = metaText {
+                Text(meta)
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.textTertiary)
+            }
+            Spacer(minLength: 0)
+        }
+        .accessibilityElement(children: .combine)
+    }
+
+    private var metaText: String? {
+        var parts: [String] = []
+        // The part of speech would give the answer away in nothing here, but in `listenChoose`
+        // the word is not on screen, so its metadata is left out.
+        if question.kind != .listenChoose {
+            if let pos = entry?.primarySense?.partOfSpeech { parts.append(pos.displayName) }
+        }
+        if let band = entry?.cefr { parts.append(band.rawValue) }
+        return parts.isEmpty ? nil : parts.joined(separator: " · ")
+    }
+
+    // MARK: - Formats
+
+    @ViewBuilder
+    private var formatBody: some View {
+        switch question.kind {
+        case .contextGuess:
+            contextGuess
+        case .multipleChoice:
+            multipleChoice
+        case .listenChoose:
+            listenChoose
+        case .clozeChoose:
+            clozeChoose
+        case .typed:
+            typed
+        case .sentenceBuild:
+            sentenceBuild
+        case .flip:
+            flip
+        }
+    }
+
+    private var contextGuess: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            if let context = question.contextPrompt {
+                emphasisedSentence(context)
+                HStack(spacing: Spacing.xxs) {
+                    Text(entry?.headword ?? "")
+                        .font(Typography.bodyEmphasis)
+                        .foregroundStyle(Palette.textSecondary)
+                    SpeakerButton(text: entry?.headword ?? "", language: language, size: .body)
+                }
+            } else {
+                headwordBlock
+            }
+            instruction("这个词在这里的意思是")
+            options
+            HStack {
+                QuietButton("不知道") { session.giveUp() }
+                    .opacity(isAnswered ? 0 : 1)
+                    .disabled(isAnswered)
+                    .accessibilityIdentifier("guided.dontKnow")
+                Spacer()
+                if session.canMarkKnown {
+                    QuietButton("我认识") { session.markKnown() }
+                        .accessibilityHint("跳过这个词，计入已认识，换下一个新词")
+                        .accessibilityIdentifier("guided.markKnown")
+                }
+            }
+        }
+    }
+
+    private var multipleChoice: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            headwordBlock
+            instruction("这个词是什么意思")
+            options
+            dontKnowRow
+        }
+    }
+
+    private var listenChoose: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            instruction("听音，选出这个词")
+            Button {
+                speak(question.answerText)
+            } label: {
+                Image(systemName: "speaker.wave.2")
+                    .font(.system(.title, weight: .medium))
+                    .foregroundStyle(Palette.brandPrimary)
+                    .frame(width: 88, height: 88)
+                    .background(Palette.brandPrimary.opacity(0.1), in: Circle())
+                    .contentShape(Circle())
+            }
+            .pressable(scale: 0.95)
+            .frame(maxWidth: .infinity)
+            .accessibilityLabel("再听一遍")
+            .accessibilityIdentifier("guided.listen")
+            .task(id: question.cardID) { speak(question.answerText) }
+            options
+            dontKnowRow
+        }
+    }
+
+    private var clozeChoose: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            instruction("选出空缺的词")
+            if let cloze = question.clozePrompt {
+                Text(isAnswered ? cloze.revealed : cloze.masked)
+                    .font(sentenceFont)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityLabel(isAnswered ? cloze.revealed : cloze.accessibleMasked)
+            }
+            options
+            dontKnowRow
+        }
+    }
+
+    private var typed: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            instruction("写出这个词")
+            if let cloze = question.clozePrompt {
+                Text(isAnswered ? cloze.revealed : cloze.masked)
+                    .font(sentenceFont)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityLabel(isAnswered ? cloze.revealed : cloze.accessibleMasked)
+                Text(question.prompt ?? entry?.primarySense?.meaning ?? "")
+                    .font(Typography.body)
+                    .foregroundStyle(Palette.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Text(question.prompt ?? entry?.primarySense?.meaning ?? "—")
+                    .font(Typography.wordTitle)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+
+            if !session.hintText.isEmpty {
+                Text(session.hintText)
+                    .font(.system(.title3, design: .monospaced))
+                    .foregroundStyle(Palette.textSecondary)
+                    .accessibilityLabel("提示：\(session.hintText)")
+                    .accessibilityIdentifier("guided.hintText")
+            }
+
+            if !isAnswered {
+                TextField("输入单词", text: $typedText)
+                    .font(Typography.wordTitle)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                    .submitLabel(.done)
+                    .focused($isFieldFocused)
+                    .onSubmit { submitTyped() }
+                    .padding(.horizontal, Spacing.md)
+                    .padding(.vertical, Spacing.sm)
+                    .frame(minHeight: LayoutMetrics.minimumTapTarget + 6)
+                    .background(Palette.surface, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 14, style: .continuous)
+                            .strokeBorder(Palette.separator.opacity(0.35), lineWidth: 1)
+                    )
+                    .accessibilityLabel("你的答案")
+                    .accessibilityIdentifier("guided.typedField")
+                    .task {
+                        try? await Task.sleep(for: .milliseconds(350))
+                        if !isAnswered { isFieldFocused = true }
+                    }
+
+                HStack(spacing: Spacing.sm) {
+                    if session.canRequestHint {
+                        QuietButton("提示") { session.requestHint() }
+                            .accessibilityHint("每用一次提示，这一题的评分降一档")
+                            .accessibilityIdentifier("guided.hint")
+                    }
+                    QuietButton("不知道") {
+                        isFieldFocused = false
+                        session.giveUp()
+                    }
+                    .accessibilityIdentifier("guided.dontKnow")
+                    Spacer()
+                    PrimaryButton("确定", isEnabled: !trimmedTyped.isEmpty) { submitTyped() }
+                        .frame(maxWidth: 140)
+                        .accessibilityIdentifier("guided.submit")
+                }
+            }
+        }
+    }
+
+    private var trimmedTyped: String {
+        typedText.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    private func submitTyped() {
+        guard !trimmedTyped.isEmpty else { return }
+        isFieldFocused = false
+        session.submitTyped(trimmedTyped)
+    }
+
+    private var sentenceBuild: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            instruction("把这句话拼出来")
+            Text(question.prompt ?? "")
+                .font(Typography.wordTitle)
+                .foregroundStyle(Palette.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+
+            // The answer row: placed tiles in order. Tap one to take it back.
+            FlowLayout(spacing: Spacing.xs) {
+                ForEach(session.placedTiles) { tile in
+                    tileButton(tile, isPlaced: true) { session.removeTile(id: tile.id) }
+                }
+            }
+            .frame(maxWidth: .infinity, minHeight: 52, alignment: .topLeading)
+            .padding(Spacing.sm)
+            .background(Palette.surfaceRaised, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: 14, style: .continuous)
+                    .strokeBorder(answerRowEdge, lineWidth: isAnswered ? 2 : 1)
+            )
+            .accessibilityElement(children: .contain)
+            .accessibilityLabel("你的句子")
+
+            if !isAnswered {
+                FlowLayout(spacing: Spacing.xs) {
+                    ForEach(session.remainingTiles) { tile in
+                        tileButton(tile, isPlaced: false) { session.placeTile(id: tile.id) }
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                dontKnowRow
+            }
+        }
+    }
+
+    private var answerRowEdge: Color {
+        guard let feedback else { return Palette.separator.opacity(0.35) }
+        return feedback.isCorrect ? Palette.success : Palette.danger
+    }
+
+    private func tileButton(_ tile: SentenceTile, isPlaced: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(tile.text)
+                .font(Typography.body)
+                .foregroundStyle(Palette.textPrimary)
+                .padding(.horizontal, Spacing.sm)
+                .padding(.vertical, Spacing.xs)
+                .frame(minHeight: 40)
+                .background(Palette.surface, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .overlay(
+                    RoundedRectangle(cornerRadius: 10, style: .continuous)
+                        .strokeBorder(Palette.separator.opacity(isPlaced ? 0.5 : 0.3), lineWidth: 1)
+                )
+        }
+        .pressable(scale: 0.96)
+        .disabled(isAnswered)
+        .accessibilityLabel(tile.text)
+        .accessibilityHint(isPlaced ? "点按移回" : "点按放进句子")
+        .accessibilityIdentifier("guided.tile.\(tile.id)")
+    }
+
+    /// The last resort for a word with nothing else to ask: look, recall, say honestly.
+    private var flip: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            headwordBlock
+            if isFlipRevealed || isAnswered {
+                Text(entry?.primarySense?.meaning ?? "")
+                    .font(Typography.wordTitle)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                instruction("先想一想它的意思")
+            }
+        }
+    }
+
+    // MARK: - Shared pieces
+
+    private var headwordBlock: some View {
+        VStack(alignment: .leading, spacing: Spacing.xxs) {
+            HStack(alignment: .firstTextBaseline, spacing: Spacing.xs) {
+                Text(entry?.headword ?? "—")
+                    .font(Typography.wordDisplay)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+                SpeakerButton(text: entry?.headword ?? "", language: language, size: .title3)
+            }
+            if showPhonetics, let phonetic = entry?.phonetic, !phonetic.isEmpty {
+                Text(phonetic)
+                    .font(Typography.phonetic)
+                    .foregroundStyle(Palette.textSecondary)
+            }
+        }
+    }
+
+    /// The example with the word in bold and in the brand colour. Nothing is blanked.
+    private func emphasisedSentence(_ prompt: ClozePrompt) -> some View {
+        (Text(prompt.before)
+            + Text(prompt.answer).bold().foregroundColor(Palette.brandPrimary)
+            + Text(prompt.after))
+            .font(sentenceFont)
+            .foregroundStyle(Palette.textPrimary)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityLabel(prompt.revealed)
+    }
+
+    private var sentenceFont: Font {
+        .system(.title3, design: .serif)
+    }
+
+    private func instruction(_ text: String) -> some View {
+        Text(text)
+            .font(Typography.caption)
+            .foregroundStyle(Palette.textTertiary)
+    }
+
+    private var options: some View {
+        VStack(spacing: Spacing.xs) {
+            ForEach(Array(question.options.enumerated()), id: \.element.id) { index, option in
+                GuidedOptionButton(text: option.text, state: optionState(index)) {
+                    session.choose(optionIndex: index)
+                }
+                .disabled(isAnswered)
+                .accessibilityLabel("选项 \(index + 1)：\(option.text)")
+                .accessibilityIdentifier("guided.option.\(index)")
+                .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: [])
+            }
+        }
+    }
+
+    private func optionState(_ index: Int) -> GuidedOptionButton.State {
+        guard let feedback else { return .idle }
+        if index == question.correctIndex { return .correct }
+        if index == feedback.chosenIndex { return .wrongPick }
+        return .dimmed
+    }
+
+    @ViewBuilder
+    private var dontKnowRow: some View {
+        if !isAnswered {
+            HStack {
+                QuietButton("不知道") { session.giveUp() }
+                    .accessibilityIdentifier("guided.dontKnow")
+                Spacer()
+            }
+        }
+    }
+
+    /// One line under the question once it is answered, in words as well as colour.
+    @ViewBuilder
+    private func resultLine(_ feedback: GuidedFeedback) -> some View {
+        if feedback.isCorrect {
+            HStack(spacing: Spacing.xs) {
+                Image(systemName: "checkmark.circle.fill")
+                    .foregroundStyle(Palette.success)
+                    .accessibilityHidden(true)
+                Text(correctText(feedback))
+                    .font(Typography.bodyEmphasis)
+                    .foregroundStyle(Palette.success)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityIdentifier("guided.result.correct")
+        } else if let wrong = wrongAnswerText(feedback) {
+            HStack(alignment: .firstTextBaseline, spacing: Spacing.xs) {
+                Image(systemName: "xmark.circle.fill")
+                    .foregroundStyle(Palette.danger)
+                    .accessibilityHidden(true)
+                Text(wrong)
+                    .font(Typography.body)
+                    .foregroundStyle(Palette.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityIdentifier("guided.result.wrong")
+        }
+    }
+
+    private func correctText(_ feedback: GuidedFeedback) -> String {
+        if feedback.wasNearMiss {
+            return "拼写接近，正确拼写是 \(question.answerText)"
+        }
+        if question.kind == .typed {
+            return "正确：\(question.answerText)"
+        }
+        return "正确"
+    }
+
+    /// What the learner answered, so a wrong answer is seen against the right one.
+    private func wrongAnswerText(_ feedback: GuidedFeedback) -> String? {
+        if let index = feedback.chosenIndex, question.options.indices.contains(index) {
+            return "你选的是：\(question.options[index].text)"
+        }
+        if let typed = feedback.typedAnswer, !typed.isEmpty {
+            return "你写的是：\(typed)"
+        }
+        if question.kind == .sentenceBuild, !session.placedTiles.isEmpty,
+           session.placedTiles.count == question.tiles.count {
+            return "你的句子：\(session.placedTiles.map(\.text).joined(separator: " "))"
+        }
+        if question.kind == .flip {
+            return "没想起来"
+        }
+        return "不知道"
+    }
+
+    // MARK: - Bottom bar
+
+    @ViewBuilder
+    private var bottomBar: some View {
+        if let feedback {
+            if !feedback.isCorrect || isHolding {
+                controlBar {
+                    PrimaryButton("继续") { session.advance() }
+                        .keyboardShortcut(.defaultAction)
+                        .accessibilityIdentifier("guided.continue")
+                }
+            }
+        } else if question.kind == .flip {
+            controlBar {
+                if isFlipRevealed {
+                    HStack(spacing: Spacing.sm) {
+                        PrimaryButton("没想起来", role: .secondary) { session.selfGrade(remembered: false) }
+                            .accessibilityIdentifier("guided.flip.forgot")
+                        PrimaryButton("想起来了") { session.selfGrade(remembered: true) }
+                            .accessibilityIdentifier("guided.flip.remembered")
+                    }
+                } else {
+                    PrimaryButton("看答案") { isFlipRevealed = true }
+                        .accessibilityIdentifier("guided.flip.reveal")
+                }
+            }
+        }
+    }
+
+    private func controlBar<Content: View>(@ViewBuilder _ content: () -> Content) -> some View {
+        VStack(spacing: Spacing.sm) {
+            content()
+        }
+        .padding(Spacing.md)
+        .readableWidth()
+        .background(Palette.canvas)
+    }
+
+    // MARK: - Actions
+
+    private func speak(_ text: String) {
+        guard !text.isEmpty else { return }
+        dependencies.speech.speak(text, language: language)
+    }
+
+    /// Wait out the engine's delay, then move on — unless the learner held the item, or it has
+    /// already moved on some other way.
+    private func autoAdvanceIfRight() async {
+        guard let feedback = session.feedback, feedback.autoAdvances else { return }
+        let nanoseconds = UInt64(GuidedSetSession.autoAdvanceDelay * 1_000_000_000)
+        try? await Task.sleep(nanoseconds: nanoseconds)
+        guard !Task.isCancelled, !isHolding, session.feedback != nil else { return }
+        session.advance()
+    }
+}
+
+/// The compact word panel after a wrong answer: the word, its reading, the Chinese meaning, the
+/// example the question used and a speak button (docs/STUDY-LOOP-1.1.md §4).
+struct GuidedWordPanel: View {
+    let card: Card
+    let question: Question
+    let language: LearningLanguage
+
+    @Environment(\.appDependencies) private var dependencies
+
+    private var entry: Entry? { card.entry }
+
+    /// The sentence the question used, or the word's first example.
+    private var example: ExampleSentence? {
+        guard let entry else { return nil }
+        let examples = QuestionGenerator.guidedExamples(for: entry)
+        if let index = question.exampleIndex, examples.indices.contains(index) {
+            return examples[index]
+        }
+        return examples.first
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: Spacing.sm) {
+            HStack(alignment: .firstTextBaseline, spacing: Spacing.xs) {
+                Text(entry?.headword ?? "")
+                    .font(Typography.wordTitle)
+                    .foregroundStyle(Palette.textPrimary)
+                SpeakerButton(text: entry?.headword ?? "", language: language, size: .body)
+                Spacer(minLength: 0)
+                if let meta = metaText {
+                    Text(meta)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textTertiary)
+                }
+            }
+            if let phonetic = entry?.phonetic, !phonetic.isEmpty {
+                Text(phonetic)
+                    .font(Typography.phonetic)
+                    .foregroundStyle(Palette.textSecondary)
+            }
+            Text(entry?.primarySense?.meaning ?? "")
+                .font(Typography.bodyEmphasis)
+                .foregroundStyle(Palette.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+            if let example {
+                Divider()
+                Text(example.text)
+                    .font(Typography.example)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+                if let translation = example.translation(preferring: ["zh"]), !translation.isEmpty {
+                    Text(translation)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+        }
+        .padding(Spacing.md)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Palette.surface, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        .overlay(
+            RoundedRectangle(cornerRadius: 16, style: .continuous)
+                .strokeBorder(Palette.separator.opacity(0.3), lineWidth: 1)
+        )
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("guided.wordPanel")
+    }
+
+    private var metaText: String? {
+        var parts: [String] = []
+        if let pos = entry?.primarySense?.partOfSpeech { parts.append(pos.displayName) }
+        if let band = entry?.cefr { parts.append(band.rawValue) }
+        return parts.isEmpty ? nil : parts.joined(separator: " · ")
+    }
+}
