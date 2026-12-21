@@ -402,7 +402,7 @@ struct HomeView: View {
         guard let preferences = dependencies.preferences else { return }
         let code = preferences.activeLanguageCode
         isGuided = dependencies.studyStyle(for: preferences) == .guided
-        showsPlacementInvite = dependencies.placement.shouldInviteToPlacement(languageCode: code)
+        showsPlacementInvite = isGuided && dependencies.placement.shouldInviteToPlacement(languageCode: code)
         guard isGuided else { return }
         // `try?` flattens to `StudyDay?`; opening Today is not activity, so nothing is created.
         setsToday = (try? dependencies.review.studyDay(
