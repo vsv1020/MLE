@@ -16,10 +16,32 @@ struct StatsView: View {
     @State private var look: MochiLook = .default
     @State private var level = 1
 
+    // MARK: Proof of progress (1.1)
+
+    @State private var estimate: VocabularyEstimate?
+    @State private var changeToday = 0
+    @State private var hasPlacement = false
+    @State private var reports: [ProgressReport] = []
+    @State private var daysUntilFirstReport: Int?
+    @State private var isPlacing = false
+
     var body: some View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: Spacing.lg) {
+                    if !isLoading, let estimate {
+                        VocabularyEstimateCard(
+                            estimate: estimate,
+                            changeToday: changeToday,
+                            hasPlacement: hasPlacement,
+                            onPlacement: { isPlacing = true }
+                        )
+                        ProgressReportsCard(
+                            reports: reports,
+                            hasAccess: dependencies.entitlements.has(.progressReports),
+                            daysUntilFirstReport: daysUntilFirstReport
+                        )
+                    }
                     if isLoading {
                         ProgressView().frame(maxWidth: .infinity)
                     } else if statistics.totalEnrolled == 0 {
@@ -45,7 +67,13 @@ struct StatsView: View {
             .screenBackground()
             .navigationTitle("进度")
             .refreshable { reload() }
-            .task { reload() }
+            // On appear rather than `.task`: it also runs when a report or the Plus page is popped,
+            // and the report list and the lock may have changed there.
+            // Back from a report or the Plus page: the report list and the lock may have changed.
+            .onAppear { reload() }
+            .fullScreenCover(isPresented: $isPlacing, onDismiss: reload) {
+                PlacementView { _ in isPlacing = false }
+            }
         }
     }
 
@@ -311,7 +339,39 @@ struct StatsView: View {
         if let profile = try? engagement.profile() {
             level = profile.level
         }
+        loadProgress(preferences: preferences)
         isLoading = false
+    }
+
+    /// The estimate, today's change and the reports for the active language.
+    private func loadProgress(preferences: StudyPreferences, now: Date = Date()) {
+        let code = preferences.activeLanguageCode
+        let progress = dependencies.progress
+        estimate = try? progress.vocabularyEstimate(languageCode: code, preferences: preferences)
+        let calendar = StudyCalendar(preferences: preferences)
+        let todayKey = calendar.dayKey(for: now)
+        let snapshots = (try? progress.snapshots(languageCode: code)) ?? []
+        let today = snapshots.first { $0.dayKey == todayKey }
+        changeToday = GuidedDisplay.changeToday(
+            estimate: estimate?.total ?? 0, estimateAtDayStart: today?.estimateAtDayStart
+        )
+        reports = (try? progress.reports(languageCode: code, preferences: preferences, now: now)) ?? []
+
+        var profile: LanguageProfile?
+        if let account = try? dependencies.context.activeAccount() {
+            profile = try? dependencies.context.languageProfile(
+                userID: account.userID, languageCode: code, create: false
+            )
+        }
+        hasPlacement = profile?.hasPlacement ?? false
+        if let firstKey = profile?.firstSetDayKey, !firstKey.isEmpty,
+           let first = snapshots.first(where: { $0.dayKey == firstKey }) {
+            let elapsed = calendar.dayDifference(from: first.dayStart, to: now)
+            let firstReportDay = ProgressService.reportDays.first ?? 7
+            daysUntilFirstReport = max(firstReportDay - 1 - elapsed, 0)
+        } else {
+            daysUntilFirstReport = nil
+        }
     }
 }
 
