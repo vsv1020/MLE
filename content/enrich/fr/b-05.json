@@ -1,0 +1,2162 @@
+{
+ "entries": [
+  {
+   "headword": "inquiétude",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La hausse des taux suscite l'inquiétude des futurs acheteurs.",
+     "zh": "利率上调引起了准购房者的担忧。",
+     "cloze": "La hausse des taux suscite l'{{inquiétude}} des futurs acheteurs."
+    }
+   ]
+  },
+  {
+   "headword": "invention",
+   "tags": [
+    "science-nature",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le lave-vaisselle reste, pour moi, la plus belle invention du siècle.",
+     "zh": "对我来说，洗碗机仍是本世纪最棒的发明。",
+     "cloze": "Le lave-vaisselle reste, pour moi, la plus belle {{invention}} du siècle."
+    }
+   ]
+  },
+  {
+   "headword": "mineur",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les patients mineurs doivent être accompagnés d'un adulte.",
+     "zh": "未成年患者须由成人陪同。",
+     "cloze": "Les patients {{mineurs}} doivent être accompagnés d'un adulte."
+    }
+   ]
+  },
+  {
+   "headword": "modeste",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle reste modeste malgré ses trois étoiles au Michelin.",
+     "zh": "尽管拥有米其林三星，她依然很谦虚。",
+     "cloze": "Elle reste {{modeste}} malgré ses trois étoiles au Michelin."
+    }
+   ]
+  },
+  {
+   "headword": "muscle",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après une journée de randonnée, j'avais mal à tous les muscles.",
+     "zh": "徒步一天之后，我全身肌肉都酸痛。",
+     "cloze": "Après une journée de randonnée, j'avais mal à tous les {{muscles}}."
+    }
+   ]
+  },
+  {
+   "headword": "opérer",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chirurgien qui l'a opéré est le meilleur de l'hôpital.",
+     "zh": "给他做手术的外科医生是医院里最好的。",
+     "cloze": "Le chirurgien qui l'a {{opéré}} est le meilleur de l'hôpital."
+    }
+   ]
+  },
+  {
+   "headword": "regret",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a quitté Paris sans le moindre regret.",
+     "zh": "他毫无留恋地离开了巴黎。",
+     "cloze": "Il a quitté Paris sans le moindre {{regret}}."
+    }
+   ]
+  },
+  {
+   "headword": "rural",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les médecins manquent dans les zones rurales.",
+     "zh": "农村地区缺少医生。",
+     "cloze": "Les médecins manquent dans les zones {{rurales}}."
+    }
+   ]
+  },
+  {
+   "headword": "tempête",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La tempête a privé d'électricité des milliers de foyers.",
+     "zh": "暴风雨导致数千户家庭断电。",
+     "cloze": "La {{tempête}} a privé d'électricité des milliers de foyers."
+    }
+   ]
+  },
+  {
+   "headword": "terrasse",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Dès les premiers rayons de soleil, les terrasses sont pleines.",
+     "zh": "太阳一出来，露天座位就坐满了人。",
+     "cloze": "Dès les premiers rayons de soleil, les {{terrasses}} sont pleines."
+    }
+   ]
+  },
+  {
+   "headword": "tourisme",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le tourisme de masse menace l'équilibre de certaines îles grecques.",
+     "zh": "大众旅游威胁着一些希腊岛屿的生态平衡。",
+     "cloze": "Le {{tourisme}} de masse menace l'équilibre de certaines îles grecques."
+    }
+   ]
+  },
+  {
+   "headword": "trahir",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son accent l'a trahi : il n'était pas parisien.",
+     "zh": "他的口音出卖了他：他不是巴黎人。",
+     "cloze": "Son accent l'a {{trahi}} : il n'était pas parisien."
+    }
+   ]
+  },
+  {
+   "headword": "tristesse",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La fermeture du vieux cinéma a été accueillie avec tristesse.",
+     "zh": "老电影院的关闭让人们感到悲伤。",
+     "cloze": "La fermeture du vieux cinéma a été accueillie avec {{tristesse}}."
+    }
+   ]
+  },
+  {
+   "headword": "télécharger",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vous pouvez télécharger votre facture depuis votre espace client.",
+     "zh": "您可以从客户专区下载发票。",
+     "cloze": "Vous pouvez {{télécharger}} votre facture depuis votre espace client."
+    },
+    {
+     "sense": 1,
+     "replace": "Tu peux télécharger l'application gratuitement.",
+     "text": "J'ai téléchargé plusieurs films avant le vol pour Tokyo.",
+     "zh": "飞往东京前，我下载了好几部电影。",
+     "cloze": "J'ai {{téléchargé}} plusieurs films avant le vol pour Tokyo."
+    }
+   ]
+  },
+  {
+   "headword": "vieillir",
+   "tags": [
+    "health",
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce vin peut vieillir encore dix ans en cave.",
+     "zh": "这瓶酒还能在酒窖里陈放十年。",
+     "cloze": "Ce vin peut {{vieillir}} encore dix ans en cave."
+    }
+   ]
+  },
+  {
+   "headword": "élégant",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant a une salle élégante, décorée avec goût.",
+     "zh": "这家餐厅的厅堂优雅，装饰很有品味。",
+     "cloze": "Le restaurant a une salle {{élégante}}, décorée avec goût."
+    }
+   ]
+  },
+  {
+   "headword": "épargne",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les Français ont accumulé une épargne record pendant la crise.",
+     "zh": "危机期间，法国人积攒了创纪录的储蓄。",
+     "cloze": "Les Français ont accumulé une {{épargne}} record pendant la crise."
+    }
+   ]
+  },
+  {
+   "headword": "épouser",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a épousé un viticulteur et s'est installée en Bourgogne.",
+     "zh": "她嫁给了一位葡萄种植者，定居在勃艮第。",
+     "cloze": "Elle a {{épousé}} un viticulteur et s'est installée en Bourgogne."
+    }
+   ]
+  },
+  {
+   "headword": "abonnement",
+   "tags": [
+    "tech",
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon abonnement téléphonique comprend l'internet illimité en Europe.",
+     "zh": "我的手机套餐包含欧洲境内无限流量。",
+     "cloze": "Mon {{abonnement}} téléphonique comprend l'internet illimité en Europe."
+    }
+   ]
+  },
+  {
+   "headword": "licencier",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a été licenciée après vingt ans dans la même banque.",
+     "zh": "她在同一家银行工作了二十年后被解雇了。",
+     "cloze": "Elle a été {{licenciée}} après vingt ans dans la même banque."
+    }
+   ]
+  },
+  {
+   "headword": "polluer",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les bateaux de croisière polluent énormément l'air de Venise.",
+     "zh": "游轮严重污染了威尼斯的空气。",
+     "cloze": "Les bateaux de croisière {{polluent}} énormément l'air de Venise."
+    }
+   ]
+  },
+  {
+   "headword": "réviser",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai fait réviser la voiture avant de partir en vacances.",
+     "zh": "去度假之前，我把车送去检修了一下。",
+     "cloze": "J'ai fait {{réviser}} la voiture avant de partir en vacances."
+    },
+    {
+     "sense": 1,
+     "replace": "Je dois réviser pour l'examen de demain.",
+     "text": "Elle révise ses notes avant chaque réunion importante.",
+     "zh": "每次重要会议之前，她都会把笔记温习一遍。",
+     "cloze": "Elle {{révise}} ses notes avant chaque réunion importante."
+    }
+   ]
+  },
+  {
+   "headword": "livrer",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant livre à domicile jusqu'à vingt-trois heures.",
+     "zh": "这家餐厅晚上十一点之前都可以送餐上门。",
+     "cloze": "Le restaurant {{livre}} à domicile jusqu'à vingt-trois heures."
+    }
+   ]
+  },
+  {
+   "headword": "baccalauréat",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a quitté l'école juste après le baccalauréat pour travailler.",
+     "zh": "他刚通过高中会考就离开学校去工作了。",
+     "cloze": "Il a quitté l'école juste après le {{baccalauréat}} pour travailler."
+    }
+   ]
+  },
+  {
+   "headword": "certificat",
+   "tags": [
+    "health",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un certificat de vaccination est exigé pour entrer dans le pays.",
+     "zh": "入境该国需要出示疫苗接种证明。",
+     "cloze": "Un {{certificat}} de vaccination est exigé pour entrer dans le pays."
+    }
+   ]
+  },
+  {
+   "headword": "conte",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce château de Bavière ressemble à un décor de conte de fées.",
+     "zh": "这座巴伐利亚城堡就像童话里的场景。",
+     "cloze": "Ce château de Bavière ressemble à un décor de {{conte}} de fées."
+    },
+    {
+     "sense": 1,
+     "replace": "Ma mère me lisait un conte chaque soir.",
+     "text": "Les contes de Perrault ont souvent une morale assez cruelle.",
+     "zh": "佩罗的童话往往有一个相当残酷的寓意。",
+     "cloze": "Les {{contes}} de Perrault ont souvent une morale assez cruelle."
+    }
+   ]
+  },
+  {
+   "headword": "continent",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils ont fait le tour du continent africain en moto.",
+     "zh": "他们骑摩托环游了非洲大陆。",
+     "cloze": "Ils ont fait le tour du {{continent}} africain en moto."
+    }
+   ]
+  },
+  {
+   "headword": "doctorat",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec un doctorat en biologie, elle travaille aujourd'hui pour un grand laboratoire.",
+     "zh": "她有生物学博士学位，如今在一家大型实验室工作。",
+     "cloze": "Avec un {{doctorat}} en biologie, elle travaille aujourd'hui pour un grand laboratoire."
+    }
+   ]
+  },
+  {
+   "headword": "fondre",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les glaciers des Alpes fondent de plus en plus vite.",
+     "zh": "阿尔卑斯山的冰川融化得越来越快。",
+     "cloze": "Les glaciers des Alpes {{fondent}} de plus en plus vite."
+    }
+   ]
+  },
+  {
+   "headword": "galerie",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une petite galerie du Marais expose ses peintures jusqu'en mars.",
+     "zh": "玛黑区的一家小画廊将展出他的画作，直到三月。",
+     "cloze": "Une petite {{galerie}} du Marais expose ses peintures jusqu'en mars."
+    }
+   ]
+  },
+  {
+   "headword": "innovation",
+   "tags": [
+    "tech",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le salon présente les dernières innovations de la voiture électrique.",
+     "zh": "展会展出了电动汽车的最新创新成果。",
+     "cloze": "Le salon présente les dernières {{innovations}} de la voiture électrique."
+    }
+   ]
+  },
+  {
+   "headword": "mélanger",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il ne faut pas mélanger vie privée et vie professionnelle.",
+     "zh": "不要把私人生活和工作混在一起。",
+     "cloze": "Il ne faut pas {{mélanger}} vie privée et vie professionnelle."
+    }
+   ]
+  },
+  {
+   "headword": "orchestre",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un petit orchestre de jazz anime le restaurant le samedi soir.",
+     "zh": "每周六晚上，一支小型爵士乐队在餐厅里演奏助兴。",
+     "cloze": "Un petit {{orchestre}} de jazz anime le restaurant le samedi soir."
+    }
+   ]
+  },
+  {
+   "headword": "patrimoine",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La gastronomie française est inscrite au patrimoine mondial de l'Unesco.",
+     "zh": "法国美食被列入联合国教科文组织世界遗产名录。",
+     "cloze": "La gastronomie française est inscrite au {{patrimoine}} mondial de l'Unesco."
+    }
+   ]
+  },
+  {
+   "headword": "recruter",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôpital peine à recruter des infirmières de nuit.",
+     "zh": "医院很难招到夜班护士。",
+     "cloze": "L'hôpital peine à {{recruter}} des infirmières de nuit."
+    }
+   ]
+  },
+  {
+   "headword": "studio",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le loyer d'un studio à Paris dépasse souvent huit cents euros.",
+     "zh": "巴黎一间单间公寓的租金常常超过八百欧元。",
+     "cloze": "Le loyer d'un {{studio}} à Paris dépasse souvent huit cents euros."
+    }
+   ]
+  },
+  {
+   "headword": "écologique",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le train de nuit est une solution plus écologique que l'avion.",
+     "zh": "坐夜车比坐飞机更环保。",
+     "cloze": "Le train de nuit est une solution plus {{écologique}} que l'avion."
+    }
+   ]
+  },
+  {
+   "headword": "semestre",
+   "tags": [
+    "education",
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les ventes ont progressé au premier semestre.",
+     "zh": "上半年销售额有所增长。",
+     "cloze": "Les ventes ont progressé au premier {{semestre}}."
+    },
+    {
+     "sense": 1,
+     "replace": "Les examens ont lieu à la fin du semestre.",
+     "text": "Elle a passé un semestre d'échange à l'université de Montréal.",
+     "zh": "她在蒙特利尔大学做了一个学期的交换生。",
+     "cloze": "Elle a passé un {{semestre}} d'échange à l'université de Montréal."
+    }
+   ]
+  },
+  {
+   "headword": "aimable",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chauffeur de taxi a été très aimable et nous a aidés avec les valises.",
+     "zh": "出租车司机非常客气，还帮我们搬了行李。",
+     "cloze": "Le chauffeur de taxi a été très {{aimable}} et nous a aidés avec les valises."
+    }
+   ]
+  },
+  {
+   "headword": "aîné",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son fils aîné a repris l'entreprise familiale.",
+     "zh": "他的大儿子接手了家族企业。",
+     "cloze": "Son fils {{aîné}} a repris l'entreprise familiale."
+    }
+   ]
+  },
+  {
+   "headword": "bio",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les vins bio représentent aujourd'hui dix pour cent des ventes.",
+     "zh": "有机葡萄酒目前占销量的百分之十。",
+     "cloze": "Les vins {{bio}} représentent aujourd'hui dix pour cent des ventes."
+    }
+   ]
+  },
+  {
+   "headword": "chagrin",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La mort de son chien lui a causé un grand chagrin.",
+     "zh": "狗死了，让他非常伤心。",
+     "cloze": "La mort de son chien lui a causé un grand {{chagrin}}."
+    }
+   ]
+  },
+  {
+   "headword": "créatif",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le directeur cherche un profil créatif pour l'agence de publicité.",
+     "zh": "经理在为广告公司寻找一个有创意的人选。",
+     "cloze": "Le directeur cherche un profil {{créatif}} pour l'agence de publicité."
+    }
+   ]
+  },
+  {
+   "headword": "cuire",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le pain cuit au feu de bois a un goût incomparable.",
+     "zh": "柴火烤的面包味道无与伦比。",
+     "cloze": "Le pain {{cuit}} au feu de bois a un goût incomparable."
+    }
+   ]
+  },
+  {
+   "headword": "dispute",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une dispute a éclaté entre deux clients au comptoir.",
+     "zh": "两位顾客在吧台前吵了起来。",
+     "cloze": "Une {{dispute}} a éclaté entre deux clients au comptoir."
+    }
+   ]
+  },
+  {
+   "headword": "divorce",
+   "tags": [
+    "people-relationships",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le divorce a été prononcé après deux ans de procédure.",
+     "zh": "经过两年的诉讼程序，法院判决离婚。",
+     "cloze": "Le {{divorce}} a été prononcé après deux ans de procédure."
+    },
+    {
+     "sense": 1,
+     "replace": "Ses parents ont demandé le divorce.",
+     "text": "Après leur divorce, ils ont gardé de bonnes relations.",
+     "zh": "离婚后，他们仍保持着良好的关系。",
+     "cloze": "Après leur {{divorce}}, ils ont gardé de bonnes relations."
+    }
+   ]
+  },
+  {
+   "headword": "décevoir",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le nouveau menu a beaucoup déçu les habitués.",
+     "zh": "新菜单让老顾客们大失所望。",
+     "cloze": "Le nouveau menu a beaucoup {{déçu}} les habitués."
+    },
+    {
+     "sense": 1,
+     "replace": "Je ne veux pas décevoir mes parents.",
+     "text": "Je ne voulais pas décevoir l'équipe qui m'avait fait confiance.",
+     "zh": "我不想让信任我的团队失望。",
+     "cloze": "Je ne voulais pas {{décevoir}} l'équipe qui m'avait fait confiance."
+    }
+   ]
+  },
+  {
+   "headword": "décès",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En cas de décès, l'assurance verse un capital à la famille.",
+     "zh": "如遇身故，保险公司会向家属支付一笔保险金。",
+     "cloze": "En cas de {{décès}}, l'assurance verse un capital à la famille."
+    }
+   ]
+  },
+  {
+   "headword": "démissionner",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le ministre a démissionné après la publication de l'enquête.",
+     "zh": "调查公布后，部长辞职了。",
+     "cloze": "Le ministre a {{démissionné}} après la publication de l'enquête."
+    }
+   ]
+  },
+  {
+   "headword": "enceinte",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les femmes enceintes ne doivent pas boire d'alcool.",
+     "zh": "孕妇不应饮酒。",
+     "cloze": "Les femmes {{enceintes}} ne doivent pas boire d'alcool."
+    }
+   ]
+  },
+  {
+   "headword": "environs",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il y a de très bonnes caves dans les environs de Beaune.",
+     "zh": "博讷附近有很多很好的酒窖。",
+     "cloze": "Il y a de très bonnes caves dans les {{environs}} de Beaune."
+    }
+   ]
+  },
+  {
+   "headword": "exigeant",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef est très exigeant avec son équipe en cuisine.",
+     "zh": "主厨对厨房团队要求很高。",
+     "cloze": "Le chef est très {{exigeant}} avec son équipe en cuisine."
+    },
+    {
+     "sense": 1,
+     "replace": "Notre prof est exigeant mais juste.",
+     "text": "Notre directeur est exigeant mais juste.",
+     "zh": "我们主任要求严格，但处事公正。",
+     "cloze": "Notre directeur est {{exigeant}} mais juste."
+    }
+   ]
+  },
+  {
+   "headword": "exposé",
+   "tags": [
+    "business",
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le guide nous a fait un exposé passionnant sur l'histoire du château.",
+     "zh": "导游给我们做了一个关于城堡历史的精彩讲解。",
+     "cloze": "Le guide nous a fait un {{exposé}} passionnant sur l'histoire du château."
+    },
+    {
+     "sense": 1,
+     "replace": "Je dois faire un exposé sur la Révolution française.",
+     "text": "Je dois faire un exposé sur le marché chinois devant la direction.",
+     "zh": "我得在管理层面前做一个关于中国市场的报告。",
+     "cloze": "Je dois faire un {{exposé}} sur le marché chinois devant la direction."
+    }
+   ]
+  },
+  {
+   "headword": "fierté",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le champagne est la fierté de toute la région.",
+     "zh": "香槟是整个地区的骄傲。",
+     "cloze": "Le champagne est la {{fierté}} de toute la région."
+    }
+   ]
+  },
+  {
+   "headword": "furieux",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les passagers étaient furieux après six heures d'attente.",
+     "zh": "等了六个小时，乘客们怒不可遏。",
+     "cloze": "Les passagers étaient {{furieux}} après six heures d'attente."
+    },
+    {
+     "sense": 1,
+     "replace": "Mon père était furieux contre moi.",
+     "text": "Mon patron était furieux que le client soit parti sans signer.",
+     "zh": "客户没签约就走了，我老板气坏了。",
+     "cloze": "Mon patron était {{furieux}} que le client soit parti sans signer."
+    }
+   ]
+  },
+  {
+   "headword": "handicap",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les bâtiments publics doivent être accessibles aux personnes en situation de handicap.",
+     "zh": "公共建筑必须方便残障人士进出。",
+     "cloze": "Les bâtiments publics doivent être accessibles aux personnes en situation de {{handicap}}."
+    },
+    {
+     "sense": 1,
+     "replace": "Cette école accueille des enfants en situation de handicap.",
+     "text": "Ne pas parler anglais est un vrai handicap dans ce métier.",
+     "zh": "在这一行，不会说英语是个很大的障碍。",
+     "cloze": "Ne pas parler anglais est un vrai {{handicap}} dans ce métier."
+    }
+   ]
+  },
+  {
+   "headword": "indifférent",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le gouvernement semble indifférent aux difficultés des agriculteurs.",
+     "zh": "政府似乎对农民的困难漠不关心。",
+     "cloze": "Le gouvernement semble {{indifférent}} aux difficultés des agriculteurs."
+    }
+   ]
+  },
+  {
+   "headword": "infection",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une infection pulmonaire l'a obligé à annuler sa tournée.",
+     "zh": "一场肺部感染迫使他取消了巡演。",
+     "cloze": "Une {{infection}} pulmonaire l'a obligé à annuler sa tournée."
+    }
+   ]
+  },
+  {
+   "headword": "maigre",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chat de la voisine est devenu tout maigre.",
+     "zh": "邻居家的猫变得瘦骨嶙峋。",
+     "cloze": "Le chat de la voisine est devenu tout {{maigre}}."
+    }
+   ]
+  },
+  {
+   "headword": "malin",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le commerçant a été malin : il a ouvert sa boutique juste en face de la gare.",
+     "zh": "这个商人很精明：他把店开在了火车站正对面。",
+     "cloze": "Le commerçant a été {{malin}} : il a ouvert sa boutique juste en face de la gare."
+    },
+    {
+     "sense": 1,
+     "replace": "Ce gamin est malin comme un singe.",
+     "text": "C'est un négociateur malin, il obtient toujours ce qu'il veut.",
+     "zh": "他是个精明的谈判者，总能得到他想要的。",
+     "cloze": "C'est un négociateur {{malin}}, il obtient toujours ce qu'il veut."
+    }
+   ]
+  },
+  {
+   "headword": "moral",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les mauvais résultats ont fait baisser le moral des troupes.",
+     "zh": "糟糕的结果让大家的士气低落。",
+     "cloze": "Les mauvais résultats ont fait baisser le {{moral}} des troupes."
+    }
+   ]
+  },
+  {
+   "headword": "mépris",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur nous a traités avec un certain mépris.",
+     "zh": "服务员对我们带着几分轻蔑。",
+     "cloze": "Le serveur nous a traités avec un certain {{mépris}}."
+    }
+   ]
+  },
+  {
+   "headword": "neveu",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon neveu vient de trouver un stage dans une banque à Londres.",
+     "zh": "我侄子刚在伦敦的一家银行找到实习。",
+     "cloze": "Mon {{neveu}} vient de trouver un stage dans une banque à Londres."
+    }
+   ]
+  },
+  {
+   "headword": "panique",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'alarme a semé la panique dans le centre commercial.",
+     "zh": "警报让购物中心里一片恐慌。",
+     "cloze": "L'alarme a semé la {{panique}} dans le centre commercial."
+    }
+   ]
+  },
+  {
+   "headword": "petit ami",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son petit ami travaille comme chef dans un restaurant étoilé.",
+     "zh": "她男朋友在一家星级餐厅当厨师。",
+     "cloze": "Son {{petit ami}} travaille comme chef dans un restaurant étoilé."
+    }
+   ]
+  },
+  {
+   "headword": "plaine",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La plaine d'Alsace est couverte de vignes.",
+     "zh": "阿尔萨斯平原上遍布葡萄园。",
+     "cloze": "La {{plaine}} d'Alsace est couverte de vignes."
+    }
+   ]
+  },
+  {
+   "headword": "poumon",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Fumer abîme les poumons de façon durable.",
+     "zh": "吸烟会对肺造成长期损害。",
+     "cloze": "Fumer abîme les {{poumons}} de façon durable."
+    }
+   ]
+  },
+  {
+   "headword": "préfecture",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les délais pour obtenir un rendez-vous à la préfecture sont très longs.",
+     "zh": "在省政府预约要等很久。",
+     "cloze": "Les délais pour obtenir un rendez-vous à la {{préfecture}} sont très longs."
+    }
+   ]
+  },
+  {
+   "headword": "retraité",
+   "homograph": 2,
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les retraités représentent une grande partie des clients des croisières.",
+     "zh": "退休人员占游轮乘客的很大一部分。",
+     "cloze": "Les {{retraités}} représentent une grande partie des clients des croisières."
+    }
+   ]
+  },
+  {
+   "headword": "réseau social",
+   "tags": [
+    "tech",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce petit restaurant est devenu célèbre grâce aux réseaux sociaux.",
+     "zh": "这家小餐厅靠社交网络出了名。",
+     "cloze": "Ce petit restaurant est devenu célèbre grâce aux {{réseaux sociaux}}."
+    }
+   ]
+  },
+  {
+   "headword": "se connecter",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le wifi de l'hôtel ne marche pas, impossible de se connecter.",
+     "zh": "酒店的无线网坏了，根本连不上。",
+     "cloze": "Le wifi de l'hôtel ne marche pas, impossible de {{se connecter}}."
+    }
+   ]
+  },
+  {
+   "headword": "se moquer",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les collègues se moquent de son accent du Sud.",
+     "zh": "同事们取笑他的南方口音。",
+     "cloze": "Les collègues {{se moquent}} de son accent du Sud."
+    },
+    {
+     "sense": 1,
+     "replace": "Arrête de te moquer de ton frère !",
+     "text": "Arrête de te moquer de moi, je fais de mon mieux !",
+     "zh": "别取笑我了，我已经尽力了！",
+     "cloze": "Arrête de {{te moquer}} de moi, je fais de mon mieux !"
+    }
+   ]
+  },
+  {
+   "headword": "se séparer",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les deux associés se sont séparés après quinze ans de collaboration.",
+     "zh": "两位合伙人合作了十五年后分道扬镳。",
+     "cloze": "Les deux associés {{se sont séparés}} après quinze ans de collaboration."
+    },
+    {
+     "sense": 1,
+     "replace": "Ses parents se sont séparés l'année dernière.",
+     "text": "Ils se sont séparés après dix ans de vie commune.",
+     "zh": "他们同居十年后分手了。",
+     "cloze": "Ils {{se sont séparés}} après dix ans de vie commune."
+    }
+   ]
+  },
+  {
+   "headword": "silhouette",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On distinguait la silhouette de la cathédrale dans le brouillard.",
+     "zh": "雾中可以看出大教堂的轮廓。",
+     "cloze": "On distinguait la {{silhouette}} de la cathédrale dans le brouillard."
+    }
+   ]
+  },
+  {
+   "headword": "soulagement",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La fin de la grève a été un soulagement pour les voyageurs.",
+     "zh": "罢工结束让旅客们松了一口气。",
+     "cloze": "La fin de la grève a été un {{soulagement}} pour les voyageurs."
+    }
+   ]
+  },
+  {
+   "headword": "symptôme",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La perte de goût était un symptôme fréquent du virus.",
+     "zh": "味觉丧失是该病毒的常见症状。",
+     "cloze": "La perte de goût était un {{symptôme}} fréquent du virus."
+    }
+   ]
+  },
+  {
+   "headword": "vieillesse",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a économisé toute sa vie pour sa vieillesse.",
+     "zh": "他一辈子都在为晚年攒钱。",
+     "cloze": "Il a économisé toute sa vie pour sa {{vieillesse}}."
+    }
+   ]
+  },
+  {
+   "headword": "ému",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef était très ému en recevant son prix.",
+     "zh": "主厨领奖时非常激动。",
+     "cloze": "Le chef était très {{ému}} en recevant son prix."
+    }
+   ]
+  },
+  {
+   "headword": "réclamation",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La compagnie a trente jours pour répondre à votre réclamation.",
+     "zh": "航空公司有三十天时间答复您的投诉。",
+     "cloze": "La compagnie a trente jours pour répondre à votre {{réclamation}}."
+    }
+   ]
+  },
+  {
+   "headword": "amer",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette bière a un goût amer assez prononcé.",
+     "zh": "这款啤酒的苦味相当明显。",
+     "cloze": "Cette bière a un goût {{amer}} assez prononcé."
+    }
+   ]
+  },
+  {
+   "headword": "attestation",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Votre employeur doit vous remettre une attestation de travail.",
+     "zh": "您的雇主必须给您开一份工作证明。",
+     "cloze": "Votre employeur doit vous remettre une {{attestation}} de travail."
+    }
+   ]
+  },
+  {
+   "headword": "carte d'identité",
+   "tags": [
+    "law-politics",
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec une carte d'identité, vous pouvez voyager dans toute l'Union européenne.",
+     "zh": "持身份证即可在整个欧盟境内旅行。",
+     "cloze": "Avec une {{carte d'identité}}, vous pouvez voyager dans toute l'Union européenne."
+    }
+   ]
+  },
+  {
+   "headword": "cliquer",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il suffit de cliquer sur le lien pour confirmer votre réservation.",
+     "zh": "只需点击链接即可确认预订。",
+     "cloze": "Il suffit de {{cliquer}} sur le lien pour confirmer votre réservation."
+    }
+   ]
+  },
+  {
+   "headword": "courriel",
+   "tags": [
+    "tech",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai reçu un courriel suspect qui me demandait mon mot de passe.",
+     "zh": "我收到一封可疑的电子邮件，要我提供密码。",
+     "cloze": "J'ai reçu un {{courriel}} suspect qui me demandait mon mot de passe."
+    }
+   ]
+  },
+  {
+   "headword": "ingrédient",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le secret de ce plat, c'est la qualité des ingrédients.",
+     "zh": "这道菜的秘诀在于食材的品质。",
+     "cloze": "Le secret de ce plat, c'est la qualité des {{ingrédients}}."
+    }
+   ]
+  },
+  {
+   "headword": "portion",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les portions sont énormes dans ce restaurant américain.",
+     "zh": "这家美式餐厅的分量特别大。",
+     "cloze": "Les {{portions}} sont énormes dans ce restaurant américain."
+    }
+   ]
+  },
+  {
+   "headword": "pâte",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La pâte à pizza doit lever pendant vingt-quatre heures.",
+     "zh": "披萨面团要发酵二十四个小时。",
+     "cloze": "La {{pâte}} à pizza doit lever pendant vingt-quatre heures."
+    }
+   ]
+  },
+  {
+   "headword": "rocher",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le phare est construit sur un rocher au milieu de la mer.",
+     "zh": "灯塔建在海中央的一块礁石上。",
+     "cloze": "Le phare est construit sur un {{rocher}} au milieu de la mer."
+    },
+    {
+     "sense": 1,
+     "replace": "Les enfants grimpent sur le rocher.",
+     "text": "Un rocher est tombé sur la route après les fortes pluies.",
+     "zh": "大雨过后，一块岩石落在了路上。",
+     "cloze": "Un {{rocher}} est tombé sur la route après les fortes pluies."
+    }
+   ]
+  },
+  {
+   "headword": "trier",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le recruteur a trié plus de cent CV en une matinée.",
+     "zh": "招聘人员一上午就筛选了一百多份简历。",
+     "cloze": "Le recruteur a {{trié}} plus de cent CV en une matinée."
+    }
+   ]
+  },
+  {
+   "headword": "virement",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le virement de mon salaire arrive le dernier jour du mois.",
+     "zh": "我的工资在每月最后一天到账。",
+     "cloze": "Le {{virement}} de mon salaire arrive le dernier jour du mois."
+    }
+   ]
+  },
+  {
+   "headword": "adolescence",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a passé son adolescence entre Hong Kong et Paris.",
+     "zh": "他的青春期是在香港和巴黎之间度过的。",
+     "cloze": "Il a passé son {{adolescence}} entre Hong Kong et Paris."
+    }
+   ]
+  },
+  {
+   "headword": "applaudir",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les passagers ont applaudi le pilote après l'atterrissage.",
+     "zh": "飞机落地后，乘客们为机长鼓掌。",
+     "cloze": "Les passagers ont {{applaudi}} le pilote après l'atterrissage."
+    }
+   ]
+  },
+  {
+   "headword": "beau-père",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon beau-père est vigneron dans le Beaujolais.",
+     "zh": "我岳父在博若莱种葡萄。",
+     "cloze": "Mon {{beau-père}} est vigneron dans le Beaujolais."
+    }
+   ]
+  },
+  {
+   "headword": "belle-mère",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ma belle-mère m'a appris à faire le bœuf bourguignon.",
+     "zh": "我婆婆教会了我做勃艮第红酒炖牛肉。",
+     "cloze": "Ma {{belle-mère}} m'a appris à faire le bœuf bourguignon."
+    }
+   ]
+  },
+  {
+   "headword": "blog",
+   "tags": [
+    "tech",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son blog de cuisine a plus de cent mille lecteurs.",
+     "zh": "她的美食博客有十多万读者。",
+     "cloze": "Son {{blog}} de cuisine a plus de cent mille lecteurs."
+    }
+   ]
+  },
+  {
+   "headword": "cadet",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son frère cadet est parti travailler à Singapour.",
+     "zh": "他弟弟去新加坡工作了。",
+     "cloze": "Son frère {{cadet}} est parti travailler à Singapour."
+    }
+   ]
+  },
+  {
+   "headword": "cauchemar",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Trouver une place de parking à Paris est un vrai cauchemar.",
+     "zh": "在巴黎找停车位简直是一场噩梦。",
+     "cloze": "Trouver une place de parking à Paris est un vrai {{cauchemar}}."
+    }
+   ]
+  },
+  {
+   "headword": "chaleureux",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'ambiance de ce petit bistrot est très chaleureuse.",
+     "zh": "这家小酒馆的氛围非常温馨。",
+     "cloze": "L'ambiance de ce petit bistrot est très {{chaleureuse}}."
+    }
+   ]
+  },
+  {
+   "headword": "chef-d'œuvre",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce vin de 1990 est un véritable chef-d'œuvre.",
+     "zh": "这瓶1990年的酒是真正的杰作。",
+     "cloze": "Ce vin de 1990 est un véritable {{chef-d'œuvre}}."
+    }
+   ]
+  },
+  {
+   "headword": "chirurgien",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chirurgien a réussi à sauver la jambe du motard.",
+     "zh": "外科医生成功保住了那位摩托车手的腿。",
+     "cloze": "Le {{chirurgien}} a réussi à sauver la jambe du motard."
+    }
+   ]
+  },
+  {
+   "headword": "coiffure",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a changé de coiffure pour son nouvel emploi.",
+     "zh": "为了新工作，她换了个发型。",
+     "cloze": "Elle a changé de {{coiffure}} pour son nouvel emploi."
+    }
+   ]
+  },
+  {
+   "headword": "coude",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il s'est fait mal au coude en jouant au tennis.",
+     "zh": "他打网球时伤了胳膊肘。",
+     "cloze": "Il s'est fait mal au {{coude}} en jouant au tennis."
+    },
+    {
+     "sense": 1,
+     "replace": "Ne mets pas les coudes sur la table.",
+     "text": "Mon voisin de siège m'a donné des coups de coude pendant tout le vol.",
+     "zh": "邻座的乘客整个航程都在用胳膊肘碰我。",
+     "cloze": "Mon voisin de siège m'a donné des coups de {{coude}} pendant tout le vol."
+    }
+   ]
+  },
+  {
+   "headword": "deuil",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le pays a décrété trois jours de deuil national.",
+     "zh": "国家宣布全国哀悼三天。",
+     "cloze": "Le pays a décrété trois jours de {{deuil}} national."
+    }
+   ]
+  },
+  {
+   "headword": "entourage",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le ministre a été trahi par quelqu'un de son entourage.",
+     "zh": "部长被身边的人出卖了。",
+     "cloze": "Le ministre a été trahi par quelqu'un de son {{entourage}}."
+    }
+   ]
+  },
+  {
+   "headword": "fiancé",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son fiancé lui a fait sa demande au sommet de la tour Eiffel.",
+     "zh": "她的未婚夫在埃菲尔铁塔顶上向她求婚。",
+     "cloze": "Son {{fiancé}} lui a fait sa demande au sommet de la tour Eiffel."
+    }
+   ]
+  },
+  {
+   "headword": "foie",
+   "tags": [
+    "food-drink",
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le foie gras est servi avec une confiture de figues.",
+     "zh": "鹅肝配无花果酱上桌。",
+     "cloze": "Le {{foie}} gras est servi avec une confiture de figues."
+    }
+   ]
+  },
+  {
+   "headword": "grossesse",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a continué à travailler jusqu'à la fin de sa grossesse.",
+     "zh": "她一直工作到孕期结束。",
+     "cloze": "Elle a continué à travailler jusqu'à la fin de sa {{grossesse}}."
+    }
+   ]
+  },
+  {
+   "headword": "haïr",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il hait les réunions qui commencent en retard.",
+     "zh": "他痛恨不准时开始的会议。",
+     "cloze": "Il {{hait}} les réunions qui commencent en retard."
+    }
+   ]
+  },
+  {
+   "headword": "impatient",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les clients impatients commencent à se plaindre de l'attente.",
+     "zh": "不耐烦的顾客开始抱怨等得太久。",
+     "cloze": "Les clients {{impatients}} commencent à se plaindre de l'attente."
+    }
+   ]
+  },
+  {
+   "headword": "mettre à jour",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le site de l'hôtel n'a pas été mis à jour depuis deux ans.",
+     "zh": "酒店的网站已经两年没更新了。",
+     "cloze": "Le site de l'hôtel n'a pas été {{mis à jour}} depuis deux ans."
+    },
+    {
+     "sense": 1,
+     "replace": "Il faut mettre à jour l'application.",
+     "text": "Pensez à mettre à jour votre CV avant de postuler.",
+     "zh": "申请之前记得更新一下简历。",
+     "cloze": "Pensez à {{mettre à jour}} votre CV avant de postuler."
+    }
+   ]
+  },
+  {
+   "headword": "moche",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel était bien situé, mais la chambre était vraiment moche.",
+     "zh": "酒店位置不错，但房间真的很难看。",
+     "cloze": "L'hôtel était bien situé, mais la chambre était vraiment {{moche}}."
+    }
+   ]
+  },
+  {
+   "headword": "mètre carré",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le prix du mètre carré a doublé en dix ans à Bordeaux.",
+     "zh": "十年间，波尔多每平方米的房价翻了一番。",
+     "cloze": "Le prix du {{mètre carré}} a doublé en dix ans à Bordeaux."
+    }
+   ]
+  },
+  {
+   "headword": "optimiste",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les économistes sont plutôt optimistes pour l'année prochaine.",
+     "zh": "经济学家们对明年比较乐观。",
+     "cloze": "Les économistes sont plutôt {{optimistes}} pour l'année prochaine."
+    }
+   ]
+  },
+  {
+   "headword": "passionné",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce caviste passionné connaît chaque producteur personnellement.",
+     "zh": "这位热忱的酒窖老板认识每一位酒农。",
+     "cloze": "Ce caviste {{passionné}} connaît chaque producteur personnellement."
+    }
+   ]
+  },
+  {
+   "headword": "petit-fils",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a transmis son restaurant à son petit-fils.",
+     "zh": "他把餐厅传给了孙子。",
+     "cloze": "Il a transmis son restaurant à son {{petit-fils}}."
+    }
+   ]
+  },
+  {
+   "headword": "poignet",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il porte une montre de luxe au poignet.",
+     "zh": "他手腕上戴着一块名表。",
+     "cloze": "Il porte une montre de luxe au {{poignet}}."
+    }
+   ]
+  },
+  {
+   "headword": "pouvoir d'achat",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La hausse du prix de l'énergie pèse sur le pouvoir d'achat des retraités.",
+     "zh": "能源价格上涨影响了退休人员的购买力。",
+     "cloze": "La hausse du prix de l'énergie pèse sur le {{pouvoir d'achat}} des retraités."
+    }
+   ]
+  },
+  {
+   "headword": "psychologue",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'entreprise met un psychologue à la disposition des salariés.",
+     "zh": "公司为员工配备了一名心理咨询师。",
+     "cloze": "L'entreprise met un {{psychologue}} à la disposition des salariés."
+    }
+   ]
+  },
+  {
+   "headword": "reconnaissant",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les patients sont très reconnaissants envers le personnel de l'hôpital.",
+     "zh": "病人们非常感激医院的工作人员。",
+     "cloze": "Les patients sont très {{reconnaissants}} envers le personnel de l'hôpital."
+    }
+   ]
+  },
+  {
+   "headword": "recycler",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette usine recycle les vieux pneus en sols pour terrains de sport.",
+     "zh": "这家工厂把旧轮胎回收再造成运动场地面。",
+     "cloze": "Cette usine {{recycle}} les vieux pneus en sols pour terrains de sport."
+    }
+   ]
+  },
+  {
+   "headword": "respiration",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le yoga apprend à contrôler sa respiration.",
+     "zh": "瑜伽教人控制呼吸。",
+     "cloze": "Le yoga apprend à contrôler sa {{respiration}}."
+    }
+   ]
+  },
+  {
+   "headword": "robot",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Dans cette usine, les robots font le travail de cent ouvriers.",
+     "zh": "在这家工厂里，机器人干着一百个工人的活。",
+     "cloze": "Dans cette usine, les {{robots}} font le travail de cent ouvriers."
+    }
+   ]
+  },
+  {
+   "headword": "saveur",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les tomates du jardin ont une saveur incomparable.",
+     "zh": "自家园子里的西红柿味道无与伦比。",
+     "cloze": "Les tomates du jardin ont une {{saveur}} incomparable."
+    }
+   ]
+  },
+  {
+   "headword": "sculpture",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le jardin du musée est rempli de sculptures contemporaines.",
+     "zh": "博物馆的花园里摆满了当代雕塑。",
+     "cloze": "Le jardin du musée est rempli de {{sculptures}} contemporaines."
+    }
+   ]
+  },
+  {
+   "headword": "stagiaire",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La stagiaire a été embauchée à la fin de son stage.",
+     "zh": "那位女实习生实习结束后被正式录用了。",
+     "cloze": "La {{stagiaire}} a été embauchée à la fin de son stage."
+    }
+   ]
+  },
+  {
+   "headword": "tempérament",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a le tempérament d'un entrepreneur : il n'a peur de rien.",
+     "zh": "他有创业者的气质：天不怕地不怕。",
+     "cloze": "Il a le {{tempérament}} d'un entrepreneur : il n'a peur de rien."
+    }
+   ]
+  },
+  {
+   "headword": "tendresse",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il parle de sa grand-mère avec beaucoup de tendresse.",
+     "zh": "他说起祖母时满怀柔情。",
+     "cloze": "Il parle de sa grand-mère avec beaucoup de {{tendresse}}."
+    }
+   ]
+  },
+  {
+   "headword": "touristique",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Évitez les restaurants trop touristiques autour de la cathédrale.",
+     "zh": "避开大教堂周围那些游客太多的餐厅。",
+     "cloze": "Évitez les restaurants trop {{touristiques}} autour de la cathédrale."
+    }
+   ]
+  },
+  {
+   "headword": "écologie",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le parti a fait de l'écologie sa priorité.",
+     "zh": "该党把环保作为优先事项。",
+     "cloze": "Le parti a fait de l'{{écologie}} sa priorité."
+    }
+   ]
+  },
+  {
+   "headword": "épuisé",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les infirmières sont épuisées après des mois de sous-effectif.",
+     "zh": "人手不足好几个月，护士们已精疲力竭。",
+     "cloze": "Les infirmières sont {{épuisées}} après des mois de sous-effectif."
+    }
+   ]
+  },
+  {
+   "headword": "altitude",
+   "tags": [
+    "travel",
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'avion vole à une altitude de dix mille mètres.",
+     "zh": "飞机在一万米的高度飞行。",
+     "cloze": "L'avion vole à une {{altitude}} de dix mille mètres."
+    }
+   ]
+  },
+  {
+   "headword": "animé",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La rue Saint-Michel est animée jusqu'à tard dans la nuit.",
+     "zh": "圣米歇尔街一直热闹到深夜。",
+     "cloze": "La rue Saint-Michel est {{animée}} jusqu'à tard dans la nuit."
+    }
+   ]
+  },
+  {
+   "headword": "bénévole",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le festival fonctionne grâce à deux cents bénévoles.",
+     "zh": "这个节日靠两百名志愿者来运作。",
+     "cloze": "Le festival fonctionne grâce à deux cents {{bénévoles}}."
+    }
+   ]
+  },
+  {
+   "headword": "caution",
+   "tags": [
+    "home",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le propriétaire ne nous a jamais rendu la caution.",
+     "zh": "房东一直没退还我们的押金。",
+     "cloze": "Le propriétaire ne nous a jamais rendu la {{caution}}."
+    }
+   ]
+  },
+  {
+   "headword": "cru",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le steak tartare se mange cru.",
+     "zh": "鞑靼牛排是生吃的。",
+     "cloze": "Le steak tartare se mange {{cru}}."
+    }
+   ]
+  },
+  {
+   "headword": "emballage",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le magasin vend tout en vrac, sans emballage.",
+     "zh": "这家店所有东西都散装出售，不用包装。",
+     "cloze": "Le magasin vend tout en vrac, sans {{emballage}}."
+    }
+   ]
+  },
+  {
+   "headword": "ralentir",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'économie chinoise a ralenti cette année.",
+     "zh": "今年中国经济放缓了。",
+     "cloze": "L'économie chinoise a {{ralenti}} cette année."
+    }
+   ]
+  },
+  {
+   "headword": "romancier",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce romancier a passé dix ans à écrire son dernier livre.",
+     "zh": "这位小说家花了十年时间写他的新书。",
+     "cloze": "Ce {{romancier}} a passé dix ans à écrire son dernier livre."
+    }
+   ]
+  },
+  {
+   "headword": "s'abonner",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je me suis abonné à un journal en ligne pour suivre l'actualité.",
+     "zh": "我订阅了一份网络报纸来关注时事。",
+     "cloze": "Je {{me suis abonné}} à un journal en ligne pour suivre l'actualité."
+    }
+   ]
+  },
+  {
+   "headword": "virtuel",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les visites virtuelles permettent de voir un appartement à distance.",
+     "zh": "虚拟看房让人可以远程看公寓。",
+     "cloze": "Les visites {{virtuelles}} permettent de voir un appartement à distance."
+    }
+   ]
+  },
+  {
+   "headword": "réchauffement",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le réchauffement climatique avance les vendanges de plusieurs semaines.",
+     "zh": "气候变暖使葡萄采收提前了好几周。",
+     "cloze": "Le {{réchauffement}} climatique avance les vendanges de plusieurs semaines."
+    }
+   ]
+  },
+  {
+   "headword": "bande dessinée",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le festival de la bande dessinée d'Angoulême attire des visiteurs du monde entier.",
+     "zh": "昂古莱姆漫画节吸引了世界各地的游客。",
+     "cloze": "Le festival de la {{bande dessinée}} d'Angoulême attire des visiteurs du monde entier."
+    }
+   ]
+  },
+  {
+   "headword": "cheville",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle s'est foulé la cheville en descendant de l'avion.",
+     "zh": "她下飞机时扭伤了脚踝。",
+     "cloze": "Elle s'est foulé la {{cheville}} en descendant de l'avion."
+    }
+   ]
+  },
+  {
+   "headword": "consoler",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ses collègues ont essayé de la consoler après son licenciement.",
+     "zh": "她被解雇后，同事们试着安慰她。",
+     "cloze": "Ses collègues ont essayé de la {{consoler}} après son licenciement."
+    }
+   ]
+  },
+  {
+   "headword": "fracture",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le skieur souffre d'une double fracture de la jambe.",
+     "zh": "这位滑雪者腿部两处骨折。",
+     "cloze": "Le skieur souffre d'une double {{fracture}} de la jambe."
+    }
+   ]
+  }
+ ]
+}
