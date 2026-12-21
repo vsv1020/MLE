@@ -100,6 +100,25 @@ public final class StudyPreferences {
     /// The one evening "a few words before bed?" nudge when a streak of two or more is waiting.
     public var streakReminderEnabled: Bool = true
 
+    // MARK: Study loop (1.1)
+    //
+    // Declaration defaults again, for the same lightweight migration. The defaults are what an
+    // existing install opens with, which is the point for `studyStyleRaw`: everyone, including
+    // people who have studied with flip cards for months, starts 1.1 on guided sets. Classic stays
+    // one switch away in 设置 ▸ 学习方式. See docs/STUDY-LOOP-1.1.md.
+
+    /// ``StudyStyle`` raw value. Read through ``studyStyle``.
+    public var studyStyleRaw: String = "guided"
+    /// Items in one guided set: one of ``setSizeOptions``. Read through ``effectiveSetSize``.
+    public var setSize: Int = 12
+    /// New words one guided set may introduce, before the backlog rule lowers it to zero.
+    public var newPerSet: Int = 4
+    /// Mochi as a small still figure in a corner of the study screen (设置 ▸ 学习页显示麻薯).
+    public var showsMochiOnStudyScreen: Bool = true
+    /// The topic tag guided sets draw new words from; empty for none. Applied only with
+    /// ``PlusFeature/topicStudy``. Read through ``studyTopic``.
+    public var studyTopicRaw: String = ""
+
     // MARK: Day boundary
 
     /// The user's timezone at last write, so a day boundary computed on one device
@@ -148,6 +167,11 @@ public final class StudyPreferences {
         self.soundEffectsEnabled = true
         self.quizModesEnabled = true
         self.streakReminderEnabled = true
+        self.studyStyleRaw = StudyStyle.guided.rawValue
+        self.setSize = StudyPreferences.defaultSetSize
+        self.newPerSet = StudyPreferences.defaultNewPerSet
+        self.showsMochiOnStudyScreen = true
+        self.studyTopicRaw = ""
         self.timeZoneIdentifier = TimeZone.current.identifier
         self.dayStartHour = 4
         self.updatedAt = now
@@ -194,6 +218,36 @@ public final class StudyPreferences {
 
     public var timeZone: TimeZone { TimeZone(identifier: timeZoneIdentifier) ?? .current }
 
+    /// Guided sets or classic flip cards. An unknown stored value reads as guided.
+    public var studyStyle: StudyStyle {
+        get { StudyStyle(rawValue: studyStyleRaw) ?? .guided }
+        set { studyStyleRaw = newValue.rawValue }
+    }
+
+    /// The chosen topic, `nil` for none.
+    public var studyTopic: String? {
+        get { studyTopicRaw.isEmpty ? nil : studyTopicRaw }
+        set { studyTopicRaw = newValue ?? "" }
+    }
+
+    public static let setSizeOptions = [8, 12, 16]
+    public static let defaultSetSize = 12
+    public static let defaultNewPerSet = 4
+    /// The most new words a set takes, whatever is stored: each one fills two slots.
+    public static let maxNewPerSet = 8
+
+    /// ``setSize`` snapped to the nearest offered size, so a corrupt or synced-in value cannot
+    /// produce a set of one item or of a hundred.
+    public var effectiveSetSize: Int {
+        StudyPreferences.setSizeOptions.min { abs($0 - setSize) < abs($1 - setSize) }
+            ?? StudyPreferences.defaultSetSize
+    }
+
+    /// ``newPerSet`` clamped to `0…maxNewPerSet`.
+    public var effectiveNewPerSet: Int {
+        min(max(newPerSet, 0), StudyPreferences.maxNewPerSet)
+    }
+
     /// Assembles the value type the schedulers take. Always sanitised, so a corrupt
     /// persisted value cannot produce absurd intervals.
     public var schedulerConfig: SchedulerConfig {
@@ -231,5 +285,31 @@ public final class StudyPreferences {
         if !codes.contains("en") { codes.append("en") }
         var seen = Set<String>()
         return codes.filter { seen.insert($0).inserted }
+    }
+}
+
+/// How a study session runs (设置 ▸ 学习方式).
+///
+/// `guided` is the 1.1 loop: a fixed set of auto-graded items, a speed round and a summary.
+/// `classic` is the endless flip-and-self-grade queue the app had before, kept unchanged for
+/// people who prefer it.
+public enum StudyStyle: String, Codable, CaseIterable, Hashable, Sendable, Identifiable {
+    case guided
+    case classic
+
+    public var id: String { rawValue }
+
+    public var displayName: String {
+        switch self {
+        case .guided: "成组练习"
+        case .classic: "经典翻卡"
+        }
+    }
+
+    public var explanation: String {
+        switch self {
+        case .guided: "每组十几题，自动判对错，结束时看这一组的结果"
+        case .classic: "翻开卡片，自己判断记得还是忘了"
+        }
     }
 }

@@ -1,0 +1,1524 @@
+{
+ "entries": [
+  {
+   "headword": "map",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel gave us a map of the old town.",
+     "zh": "酒店给了我们一张老城区的地图。"
+    }
+   ]
+  },
+  {
+   "headword": "milk",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "neck",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "A giraffe has a very long neck.",
+     "text": "I hurt my neck on the long flight.",
+     "zh": "长途飞行让我的脖子很不舒服。"
+    }
+   ]
+  },
+  {
+   "headword": "noise",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Please don't make so much noise.",
+     "text": "The noise from the street kept us awake.",
+     "zh": "街上的噪音吵得我们睡不着。"
+    }
+   ]
+  },
+  {
+   "headword": "opposite",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "prefer",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I prefer a quiet table away from the bar.",
+     "zh": "我更喜欢离吧台远一点的安静位子。"
+    }
+   ]
+  },
+  {
+   "headword": "rain",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "reply",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "soft",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "terrible",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The service at the hotel was terrible.",
+     "zh": "这家酒店的服务糟透了。"
+    }
+   ]
+  },
+  {
+   "headword": "traffic",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The traffic to the airport was terrible this morning.",
+     "zh": "今早去机场的路上堵得厉害。"
+    }
+   ]
+  },
+  {
+   "headword": "visitor",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "wash",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "wood",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "slowly",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "accident",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "actor",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "He wants to be an actor.",
+     "text": "He worked as an actor before he became a lawyer.",
+     "zh": "他当律师之前做过演员。"
+    }
+   ]
+  },
+  {
+   "headword": "bear",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We saw a brown bear at the zoo.",
+     "text": "We saw a brown bear in the national park.",
+     "zh": "我们在国家公园里看到了一只棕熊。"
+    }
+   ]
+  },
+  {
+   "headword": "bottle",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We ordered a bottle of red wine with dinner.",
+     "zh": "我们晚餐点了一瓶红葡萄酒。"
+    }
+   ]
+  },
+  {
+   "headword": "crowd",
+   "tags": [
+    "society-media"
+   ]
+  },
+  {
+   "headword": "dress",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Get dressed quickly, we're late!",
+     "text": "Get dressed quickly; the taxi is waiting.",
+     "zh": "快穿好衣服，出租车在等着呢。"
+    }
+   ]
+  },
+  {
+   "headword": "forest",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "friendly",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "funny",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "hide",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I hid the present in the cupboard.",
+     "text": "I hid the present in the wardrobe.",
+     "zh": "我把礼物藏在了衣柜里。",
+     "cloze": "I {{hid}} the present in the wardrobe."
+    }
+   ]
+  },
+  {
+   "headword": "repeat",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "roof",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There's a bird on the roof.",
+     "text": "We had drinks on the roof of the hotel.",
+     "zh": "我们在酒店屋顶上喝了点东西。"
+    }
+   ]
+  },
+  {
+   "headword": "shoe",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "medicine",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "birthday",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Happy birthday, Tom!",
+     "text": "Happy birthday, Tom! Have a great evening.",
+     "zh": "生日快乐，汤姆！祝你今晚过得开心。"
+    }
+   ]
+  },
+  {
+   "headword": "breakfast",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Breakfast is served on the terrace until ten.",
+     "zh": "早餐在露台供应，到十点为止。"
+    }
+   ]
+  },
+  {
+   "headword": "chicken",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "circle",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Draw a circle on the paper.",
+     "text": "Draw a circle around the dates you are free.",
+     "zh": "把你有空的日期圈出来。"
+    }
+   ]
+  },
+  {
+   "headword": "climb",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The boys climbed the tree.",
+     "text": "We climbed the hill behind the hotel.",
+     "zh": "我们爬上了酒店后面的小山。"
+    }
+   ]
+  },
+  {
+   "headword": "comfortable",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The beds in this hotel are very comfortable.",
+     "zh": "这家酒店的床非常舒服。"
+    }
+   ]
+  },
+  {
+   "headword": "crazy",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "diet",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "ear",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Rabbits have long ears.",
+     "text": "My ears hurt when the plane lands.",
+     "zh": "飞机降落时我的耳朵疼。"
+    }
+   ]
+  },
+  {
+   "headword": "fat",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Our cat is getting fat.",
+     "text": "Our cat is getting fat.",
+     "zh": "我们的猫越来越胖了。"
+    }
+   ]
+  },
+  {
+   "headword": "gift",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "grey",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "healthy",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "luck",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Good luck with your exam!",
+     "text": "Good luck with your interview!",
+     "zh": "祝你面试顺利！"
+    }
+   ]
+  },
+  {
+   "headword": "magazine",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She reads a science magazine.",
+     "text": "She reads a business magazine on the train.",
+     "zh": "她在火车上看一本商业杂志。"
+    }
+   ]
+  },
+  {
+   "headword": "meat",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "mix",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "moon",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "nose",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The clown has a red nose.",
+     "text": "My nose gets red in the cold.",
+     "zh": "天冷时我的鼻子会冻红。"
+    }
+   ]
+  },
+  {
+   "headword": "ocean",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "plastic",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "sick",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Tom is sick, so he stayed home.",
+     "text": "Tom is sick, so he's working from home.",
+     "zh": "汤姆病了，所以在家办公。"
+    }
+   ]
+  },
+  {
+   "headword": "tall",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My dad is very tall.",
+     "text": "My husband is very tall.",
+     "zh": "我丈夫个子很高。"
+    }
+   ]
+  },
+  {
+   "headword": "twice",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I brush my teeth twice a day.",
+     "text": "I go to the gym twice a week.",
+     "zh": "我每周去两次健身房。"
+    }
+   ]
+  },
+  {
+   "headword": "false",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "gate",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "prize",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She won first prize in the art contest.",
+     "text": "She won first prize in a photography contest.",
+     "zh": "她在一次摄影比赛中获得了一等奖。"
+    }
+   ]
+  },
+  {
+   "headword": "expensive",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Eating out in Zurich is very expensive.",
+     "zh": "在苏黎世下馆子非常贵。"
+    }
+   ]
+  },
+  {
+   "headword": "badly",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I played badly in the match today.",
+     "text": "I played badly in the tennis match today.",
+     "zh": "我今天网球比赛打得很差。"
+    }
+   ]
+  },
+  {
+   "headword": "bedroom",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My bedroom is small but nice.",
+     "text": "Our bedroom is small but quiet.",
+     "zh": "我们的卧室虽小，但很安静。"
+    }
+   ]
+  },
+  {
+   "headword": "bone",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The dog is playing with a bone.",
+     "text": "He broke a bone in his foot.",
+     "zh": "他脚上的一根骨头断了。"
+    }
+   ]
+  },
+  {
+   "headword": "cloud",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "coat",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "engineer",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My uncle is an engineer.",
+     "text": "My husband is an engineer.",
+     "zh": "我丈夫是一名工程师。"
+    }
+   ]
+  },
+  {
+   "headword": "fashion",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "festival",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "joke",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad told a funny joke.",
+     "text": "My colleague told a funny joke.",
+     "zh": "我同事讲了个好笑的笑话。"
+    }
+   ]
+  },
+  {
+   "headword": "lovely",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "orange",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "pool",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "shout",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "sweet",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Don't eat too many sweets.",
+     "text": "The hotel leaves sweets on the pillow.",
+     "zh": "酒店在枕头上放了糖果。"
+    }
+   ]
+  },
+  {
+   "headword": "ticket",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "favourite",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "careful",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "factory",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My uncle works in a car factory.",
+     "text": "My brother works in a car factory.",
+     "zh": "我哥哥在一家汽车厂工作。"
+    }
+   ]
+  },
+  {
+   "headword": "grass",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "knife",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "lucky",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "nervous",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I always feel nervous before exams.",
+     "text": "I always feel nervous before a big presentation.",
+     "zh": "每次重要演讲前我都会紧张。"
+    }
+   ]
+  },
+  {
+   "headword": "paint",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "pocket",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "shopping",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "smell",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "cheap",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "afterwards",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "airport",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The airport is forty minutes from the city by train.",
+     "zh": "坐火车从市区到机场要四十分钟。"
+    }
+   ]
+  },
+  {
+   "headword": "amazing",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "aunt",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "bread",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "clock",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "concert",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "drama",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We have drama lessons on Tuesday.",
+     "text": "She studied drama in London.",
+     "zh": "她在伦敦学过戏剧。"
+    }
+   ]
+  },
+  {
+   "headword": "exciting",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "farmer",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "glad",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "hat",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "ill",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Tom is ill today, so he's at home.",
+     "text": "Tom is ill today, so he isn't in the office.",
+     "zh": "汤姆今天病了，所以没来办公室。"
+    }
+   ]
+  },
+  {
+   "headword": "illness",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "He missed school because of illness.",
+     "text": "He missed the meeting because of illness.",
+     "zh": "他因病没来开会。"
+    }
+   ]
+  },
+  {
+   "headword": "knee",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "loud",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "narrow",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "painting",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "pilot",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My uncle is a pilot.",
+     "text": "My brother-in-law is a pilot.",
+     "zh": "我的姐夫是一名飞行员。"
+    }
+   ]
+  },
+  {
+   "headword": "plate",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "sad",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She was sad when her friend moved away.",
+     "text": "She was sad when her friend moved abroad.",
+     "zh": "朋友移居国外，她很难过。"
+    }
+   ]
+  },
+  {
+   "headword": "sentence",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "shirt",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "snow",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The children played in the snow.",
+     "text": "We walked through the snow to the restaurant.",
+     "zh": "我们踏着雪走到餐厅。"
+    }
+   ]
+  },
+  {
+   "headword": "sugar",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "swim",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "apartment",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "dirty",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "dish",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "exam",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I have a maths exam tomorrow.",
+     "text": "My daughter has a law exam tomorrow.",
+     "zh": "我女儿明天有一场法律考试。"
+    }
+   ]
+  },
+  {
+   "headword": "excited",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The kids are excited about the trip.",
+     "text": "We're excited about our trip to Japan.",
+     "zh": "我们对日本之行感到很兴奋。"
+    }
+   ]
+  },
+  {
+   "headword": "hello",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "hungry",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "kick",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Kick the ball to me!",
+     "text": "He kicked the ball into the net.",
+     "zh": "他把球踢进了网。"
+    }
+   ]
+  },
+  {
+   "headword": "metre",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "tourist",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "uncle",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "vegetable",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Eat your vegetables!",
+     "text": "The restaurant grows its own vegetables.",
+     "zh": "这家餐厅自己种菜。"
+    }
+   ]
+  },
+  {
+   "headword": "apple",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "bathroom",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "boot",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "cake",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Mum made a chocolate cake.",
+     "text": "My wife made a chocolate cake.",
+     "zh": "我妻子做了一个巧克力蛋糕。"
+    }
+   ]
+  },
+  {
+   "headword": "drawing",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "What a lovely drawing!",
+     "text": "The architect showed us a drawing of the house.",
+     "zh": "建筑师给我们看了房子的图纸。"
+    }
+   ]
+  },
+  {
+   "headword": "entrance",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "hurry",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "jacket",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "lock",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "mobile",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "headword": "passenger",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "salt",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "wet",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "bowl",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "button",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "headword": "chocolate",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "pleased",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "rice",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "autumn",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "cheese",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "cooking",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "cousin",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "desert",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "helpful",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "neighbour",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "stairs",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "tooth",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My little sister lost a tooth.",
+     "text": "I broke a tooth on an olive stone.",
+     "zh": "我被橄榄核硌坏了一颗牙。"
+    }
+   ]
+  },
+  {
+   "headword": "fantastic",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "borrow",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "bath",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "bell",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The school bell rings at nine.",
+     "text": "Ring the bell at reception.",
+     "zh": "在前台按一下铃。"
+    }
+   ]
+  },
+  {
+   "headword": "belt",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "bite",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "chat",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "comedy",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "eleven",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My brother is eleven years old.",
+     "text": "The meeting starts at eleven.",
+     "zh": "会议十一点开始。"
+    }
+   ]
+  },
+  {
+   "headword": "exit",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "guitar",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "kilometre",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My school is two kilometres from home.",
+     "text": "The office is two kilometres from home.",
+     "zh": "办公室离家两公里。"
+    }
+   ]
+  },
+  {
+   "headword": "leaf",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "menu",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "mirror",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "o'clock",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "School starts at eight o'clock.",
+     "text": "The shop opens at eight o'clock.",
+     "zh": "商店八点开门。"
+    }
+   ]
+  },
+  {
+   "headword": "pen",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "relax",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "zero",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "lend",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "asleep",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "pink",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She has a pink bike.",
+     "text": "She has a pink bike.",
+     "zh": "她有一辆粉色的自行车。"
+    }
+   ]
+  },
+  {
+   "headword": "abroad",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "castle",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "coin",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "everyday",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "furniture",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "garage",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad parked the car in the garage.",
+     "text": "My husband parked the car in the garage.",
+     "zh": "我丈夫把车停进了车库。"
+    }
+   ]
+  },
+  {
+   "headword": "juice",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "midnight",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "mouse",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The cat is chasing a mouse.",
+     "text": "We had a mouse in the kitchen.",
+     "zh": "我们的厨房里有一只老鼠。"
+    }
+   ]
+  }
+ ]
+}

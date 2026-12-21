@@ -4,15 +4,15 @@
   "locales": {
     "zh-Hans": {
       "name": "麻薯背单词",
-      "subtitle": "打开就背，会记住的单词卡",
+      "subtitle": "先定级，再用例句和小测记住单词",
       "privacyPolicyUrl": "https://mle.doge6.com/privacy.html",
       "privacyChoicesUrl": null,
-      "description": "麻薯背单词是一款打开就能背的单词卡，帮你学英语、法语和泰语。\n\n没有菜单，没有关卡，打开 App 就是一张单词卡。想背多少背多少，停了就停了。\n\n【三门语言，8,000 多个词】\n• 英语 3,300 多词，法语 2,600 多词，泰语 2,300 多词，从入门 A1 到高级 C1\n• 每个词都有中文释义、发音、例句和例句翻译\n• 法语名词标出阴阳性，泰语每个词都标出声调和量词\n• 全中文界面，孩子也能自己用\n\n【会记住，是因为复习得刚刚好】\n麻薯背单词使用 FSRS 记忆算法，为每个单词计算你大概什么时候会忘，并在那之前安排复习。背得越熟，间隔越长；容易忘的词会更常出现。\n\n【轻松开始】\n• 打开就学，常用词自动安排\n• 每日目标可设可不设，达成时有小小的庆祝\n• 发音、例句、填空卡、小测验\n• 陪你背单词的小伙伴麻薯：升级、换装扮、集贴纸、拿徽章\n• 一键生成分享海报，晒出今天的进步\n\n【安心】\n• 无广告、无追踪，不收集姓名、邮箱等个人信息\n• 全部离线可用，学习数据只保存在你的设备上\n• 活动和新功能通知默认关闭；只有你在设置里打开后，才会把推送标识发送到我们的服务器\n• 可以不注册直接使用；也支持邮箱、Apple、Google 登录\n\n【麻薯 Plus · 一次买断】\n背单词永久免费，三门语言的 A1–A2 核心词全部免费。Plus 为一次性购买（非订阅），解锁：\n• 英语、法语、泰语的 B1–B2 和 C1 进阶词库，以及今后所有新词库\n• 根据你的复习记录调节记忆算法\n• 麻薯的 Plus 衣橱和家长报告历史\n\n使用条款：https://mle.doge6.com/terms.html\n隐私政策：https://mle.doge6.com/privacy.html",
-      "keywords": "单词,背单词,英语单词,法语,泰语,词汇,记单词,单词卡,闪卡,记忆曲线,艾宾浩斯,四级,六级,雅思,托福,小学英语",
-      "promotionalText": "英语、法语、泰语，打开就是单词卡。FSRS 记忆算法在你快忘的时候提醒复习。全中文界面，无广告、不追踪、离线可用。",
+      "description": "麻薯背单词帮你学英语、法语和泰语。不是一张张翻卡片自己打分，而是每组几分钟的小测：看例句猜词义、填空、听音选词、拼写、连词成句，答完就知道对错。\n\n【两分钟定级，从你的水平开始】\n• 第一次打开先做一个两分钟的词汇定级，已经会的词直接跳过\n• 新词遇到认识的，点一下「我认识」就不再出现\n\n【一组十来题，三五分钟】\n• 新词先放在例句里让你猜，再换一种题型考一次\n• 复习题型轮换：选择、听音、填空、拼写、连词成句，不会连着两题一样\n• 每组最后有 45 秒快答，挑战自己的最好成绩\n• 想继续就再来一组，不想学就停，没有欠账提醒\n\n【看得见的进步】\n• 每组结束给出正确率、新学词数和词汇量估算\n• 进度页显示各等级掌握了多少\n\n【三门语言，8,000 多个词，全部免费】\n• 英语 3,300 多词，法语 2,600 多词，泰语 2,300 多词，从入门 A1 到高级 C1，所有词库免费\n• 每个词都有中文释义、发音和成人语境的例句：职场、理财、旅行、餐饮、时事\n• 法语名词标出阴阳性，泰语每个词都标出声调和量词\n\n【会记住，是因为复习得刚刚好】\n使用 FSRS 记忆算法，为每个单词计算你大概什么时候会忘，并在那之前安排复习。喜欢老式翻卡的话，可以在设置里切回「经典」方式。\n\n【安心】\n• 无广告、无追踪，不收集姓名、邮箱等个人信息\n• 全部离线可用，学习数据只保存在你的设备上\n• 活动和新功能通知默认关闭；只有你在设置里打开后，才会把推送标识发送到我们的服务器\n• 可以不注册直接使用；也支持邮箱、Apple、Google 登录\n\n【麻薯 Plus · 一次买断】\n全部词库和全部题型永久免费。Plus 为一次性购买（非订阅），增加：\n• 主题学习：按职场商务、金融理财、旅行出行、餐饮美食等主题学新词\n• 进度报告：第 7 天、第 14 天与第一天的对比，以及各题型正确率\n• 根据你的复习记录调节记忆算法\n• 麻薯的 Plus 衣橱和家长报告历史\n\n使用条款：https://mle.doge6.com/terms.html\n隐私政策：https://mle.doge6.com/privacy.html",
+      "keywords": "单词,背单词,英语单词,法语,泰语,词汇,记单词,词汇量,定级,记忆曲线,艾宾浩斯,四级,六级,雅思,托福,商务英语",
+      "promotionalText": "两分钟定级，从你的水平开始。每组三五分钟：看例句猜词义、填空、听音、拼写。英语、法语、泰语全部词库免费，无广告、离线可用。",
       "supportUrl": "https://mle.doge6.com/support.html",
       "marketingUrl": "https://mle.doge6.com/",
-      "whatsNew": "• 分享海报改成直接以图片发送：发到微信聊天和朋友圈都是图片，也能直接存到相册\n• 海报上会显示你的名字和麻薯背单词的图标"
+      "whatsNew": "全新的学习方式：\n• 两分钟词汇定级，从你的水平开始，会的词不再重复\n• 不用再翻卡自己打分：看例句猜词义、填空、听音、拼写、连词成句，答完即知对错\n• 每组十来题、三五分钟，结尾有 45 秒快答\n• 每组结束显示正确率和词汇量估算，进度页显示各等级掌握情况\n• 英语、法语、泰语 A1–C1 全部词库现在免费\n• 例句全面更新为成人语境，每个词至少两条例句\n• Plus 新增主题学习和进度报告；已购买的用户自动获得\n• 喜欢原来的翻卡方式，可在设置里切回「经典」"
     }
   },
   "copyright": "© 2026 Zhang Tao",
@@ -24,7 +24,7 @@
     "madeForKids": false
   },
   "review": {
-    "notes": "VocabLoop works fully without an account (guest mode). Email sign-up is local to the device; Sign in with Apple and Sign in with Google are optional.\nThe in-app purchase \"VocabLoop Plus Lifetime\" (non-consumable) is in Settings > VocabLoop Plus, with a Restore Purchase button.\nStudy data stays on the device. Optional: if the user turns on \"接收活动和新功能通知\" (announcements) in Settings, the APNs device token is sent to our server (mle.doge6.com) only to deliver those notifications; it is off by default and removed when turned off.",
+    "notes": "VocabLoop works fully without an account (guest mode). Email sign-up is local to the device; Sign in with Apple and Sign in with Google are optional.\nNew in 1.1: a first run offers a 2-minute placement check (skippable), then study happens in short auto-graded sets. All word packs (A1–C1, three languages) are now free.\nThe in-app purchase \"VocabLoop Plus Lifetime\" (non-consumable) is in Settings > 麻薯 Plus, with a Restore Purchase button. It now unlocks topic study (Settings > 学习主题), progress reports (进度 tab), memory tuning and the Plus closet. It no longer gates any word pack; existing purchasers keep Plus.\nStudy data stays on the device. Optional: if the user turns on \"接收活动和新功能通知\" (announcements) in Settings, the APNs device token is sent to our server (mle.doge6.com) only to deliver those notifications; it is off by default and removed when turned off.",
     "demoAccountRequired": false,
     "contactFirstName": "Tao",
     "contactLastName": "Zhang",
@@ -54,15 +54,15 @@
     "type": "NON_CONSUMABLE",
     "referenceName": "VocabLoop Plus Lifetime",
     "familySharable": true,
-    "reviewNote": "Plus unlocks the B1–B2 and C1 word packs and memory tuning. Open Settings ▸ VocabLoop Plus.",
+    "reviewNote": "Plus unlocks topic study, progress reports, memory tuning and the Plus closet. All word packs are free. Open Settings ▸ 麻薯 Plus.",
     "localizations": {
       "zh-Hans": {
         "name": "VocabLoop Plus 终身版",
-        "description": "一次买断：解锁全部进阶词库与记忆调节"
+        "description": "一次买断：主题学习、进度报告与记忆调节"
       },
       "en-US": {
         "name": "VocabLoop Plus Lifetime",
-        "description": "Unlock every word pack and memory tuning"
+        "description": "Topic study, progress reports and memory tuning"
       }
     },
     "price": {

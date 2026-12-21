@@ -75,13 +75,15 @@ public enum AutoGrader {
 
     public static func rating(kind: QuestionKind, quality: MatchQuality, responseMS: Int) -> Rating {
         switch kind {
-        case .typed:
+        case .typed, .sentenceBuild:
+            // `sentenceBuild` is guided-only and graded by `guidedRating`; here only so this
+            // function stays total and keeps its never-`easy` promise.
             switch quality {
             case .exact: return responseMS <= typedFastMS ? .good : .hard
             case .nearMiss: return .hard
             case .wrong: return .again
             }
-        case .multipleChoice, .listenChoose, .clozeChoose, .flip:
+        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess, .flip:
             // A pick is right or wrong; there is no near miss among four options, so anything but
             // an exact match is a lapse. `flip` is self-graded and never asks — it is answered
             // like a choice only so this function is total.
@@ -89,6 +91,53 @@ public enum AutoGrader {
             case .exact: return responseMS <= choiceFastMS ? .good : .hard
             case .nearMiss, .wrong: return .again
             }
+        }
+    }
+
+    // MARK: - Guided (1.1)
+
+    /// Guided choice answers within this many milliseconds are `good`; slower is `hard`.
+    public static let guidedChoiceFastMS = 8_000
+    /// Guided `typed`: right, no hints, within this → `easy`; within ``typedFastMS`` → `good`.
+    public static let guidedTypedEasyMS = 5_000
+    /// Guided `sentenceBuild`: right within this → `easy`; within ``guidedSentenceFastMS`` → `good`.
+    /// Tapping five to nine tiles takes longer than typing one word.
+    public static let guidedSentenceEasyMS = 10_000
+    public static let guidedSentenceFastMS = 25_000
+    /// From this many hints on, a right answer counts as not remembered: by the third hint
+    /// every other letter is on screen.
+    public static let guidedHintsForLapse = 3
+
+    /// The grade for a guided answer (docs/STUDY-LOOP-1.1.md §3).
+    ///
+    /// - Wrong → `again`, always.
+    /// - `isIntroduction` (a new word's first answer) right → `good`, whatever the time: it moves
+    ///   to the first learning step exactly as Good on a flip card does.
+    /// - Choice formats: right → `good`, right but slower than ``guidedChoiceFastMS`` → `hard`.
+    ///   Never `easy`: a pick among four has a 25 % guess floor.
+    /// - `typed` / `sentenceBuild` are free recall, so `easy` is allowed: right, no hints and fast
+    ///   → `easy`; right → `good`; slow, a near miss, or one or two hints → `hard`; three hints →
+    ///   `again`. Each hint takes the grade at least one step below what the answer alone earned.
+    public static func guidedRating(
+        kind: QuestionKind,
+        quality: MatchQuality,
+        responseMS: Int,
+        hintsUsed: Int = 0,
+        isIntroduction: Bool = false
+    ) -> Rating {
+        guard quality != .wrong else { return .again }
+        if isIntroduction { return quality == .exact ? .good : .again }
+        switch kind {
+        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess, .flip:
+            guard quality == .exact else { return .again }
+            return responseMS <= guidedChoiceFastMS ? .good : .hard
+        case .typed, .sentenceBuild:
+            if hintsUsed >= guidedHintsForLapse { return .again }
+            if hintsUsed > 0 || quality == .nearMiss { return .hard }
+            let easyMS = kind == .typed ? guidedTypedEasyMS : guidedSentenceEasyMS
+            let fastMS = kind == .typed ? typedFastMS : guidedSentenceFastMS
+            if responseMS <= easyMS { return .easy }
+            return responseMS <= fastMS ? .good : .hard
         }
     }
 }

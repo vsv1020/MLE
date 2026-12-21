@@ -17,7 +17,13 @@ final class StudyViewModel {
         /// resumes exactly where the user was.
         case goalReached
         case finished
+        /// Guided style (1.1): the session is ``guided``, a set with its own stages. Nothing in
+        /// the classic state below is used.
+        case guided
     }
+
+    /// The set being studied, while the study style is guided. `nil` in classic style.
+    private(set) var guided: GuidedSetSession?
 
     var phase: Phase = .loading
     var isAnswerRevealed = false
@@ -185,7 +191,33 @@ final class StudyViewModel {
             phase = .finished
             return
         }
+        // Known words (placement, "我认识") are never introduced, in either style. Only for a
+        // session scoped to one language: the marker's bands are that language's.
+        var options = options
+        if let code = options.languageCode, options.knownWords.isEmpty,
+           let known = try? dependencies.context.knownWords(languageCode: code) {
+            options.knownWords = known
+        }
         self.options = options
+
+        // Guided style takes over the root session. A deck session and study-ahead stay classic:
+        // both are about a specific pile of cards, which a set does not model.
+        if dependencies.studyStyle(for: preferences) == .guided,
+           options.deckSlug == nil, !options.includeAhead {
+            openEngagement(dependencies: dependencies, preferences: preferences, now: now)
+            phase = .guided
+            // `start` also runs when the library sheet closes or the language chip is used. A set
+            // in progress (or on its summary) in the same language is kept; "再来一组" is
+            // `GuidedSetSession.startNextSet`.
+            if let guided, guided.shouldResume(now: now), guided.languageCode == preferences.activeLanguageCode {
+                return
+            }
+            let session = guided ?? GuidedSetSession(dependencies: dependencies)
+            guided = session
+            session.start(topic: preferences.studyTopic, now: now)
+            return
+        }
+        guided = nil
         lastRating = nil
         lastComboMilestone = nil
         // Whatever was waiting to be shown belonged to the previous queue. The combo itself is
@@ -822,7 +854,9 @@ final class StudyViewModel {
     private func syncLiveActivity(now: Date) {
         guard let liveActivity else { return }
         switch phase {
-        case .loading:
+        case .loading, .guided:
+            // No Lock Screen activity for a guided set: it is a few minutes long and its stages
+            // do not map onto the activity's review count.
             return
         case .reviewing:
             liveActivity.update(

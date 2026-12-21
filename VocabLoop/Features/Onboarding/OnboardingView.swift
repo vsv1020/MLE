@@ -1,6 +1,7 @@
 import SwiftUI
 
-/// Four questions, asked once, each of which changes what the app does.
+/// Two questions, asked once, each of which changes what the app does: the language, and a
+/// two-minute placement check (skippable).
 ///
 /// Nothing is asked here that could be inferred or defaulted well — an onboarding flow
 /// that collects information it does not use is pure friction. Every answer writes to
@@ -16,32 +17,43 @@ struct OnboardingView: View {
     @State private var step = 0
 
     @State private var language: LearningLanguage = .english
-    @State private var level: CEFRLevel = .a1
-    @State private var newWordsPerDay = 8
+    /// "开始定级" was tapped: the chosen language's packs are being installed.
+    @State private var isPreparingPlacement = false
+    /// The placement check is on screen.
+    @State private var isPlacing = false
 
-    /// Three, not four. The step this replaced asked the user to commit to a number of reviews
-    /// per day *before they had seen a single card* — a decision nobody can make well at that
-    /// point, and one the app then held them to. The goal now starts unset and lives in
-    /// Settings, where it can be chosen by someone who knows what a review feels like.
-    private let stepCount = 3
+    /// Two: the language, then placement (1.1). Placement replaced the self-declared level —
+    /// two minutes of answers say more than a guess at "B1" — and the goal and new-words
+    /// numbers stay in Settings for someone who has seen a set.
+    private let stepCount = 2
 
     var body: some View {
-        VStack(spacing: Spacing.lg) {
-            progressBar
-
-            TabView(selection: $step) {
-                languageStep.tag(0)
-                levelStep.tag(1)
-                summaryStep.tag(2)
+        if isPlacing {
+            PlacementView { outcome in
+                if outcome != nil {
+                    // Placement set the level range; finishing must not overwrite it.
+                    applyAndFinish(level: nil)
+                } else {
+                    isPlacing = false
+                }
             }
-            .tabViewStyle(.page(indexDisplayMode: .never))
-            .animation(Motion.phase(reduceMotion), value: step)
+        } else {
+            VStack(spacing: Spacing.lg) {
+                progressBar
 
-            controls
+                TabView(selection: $step) {
+                    languageStep.tag(0)
+                    placementStep.tag(1)
+                }
+                .tabViewStyle(.page(indexDisplayMode: .never))
+                .animation(Motion.phase(reduceMotion), value: step)
+
+                controls
+            }
+            .padding(Spacing.md)
+            .readableWidth()
+            .screenBackground()
         }
-        .padding(Spacing.md)
-        .readableWidth()
-        .screenBackground()
     }
 
     private var progressBar: some View {
@@ -61,16 +73,14 @@ struct OnboardingView: View {
     private var languageStep: some View {
         OnboardingStep(
             title: "你想学哪种语言？",
-            subtitle: "英语的词库最完整。法语和泰语目前是入门词库。"
+            subtitle: "三种语言都有 A1 到 C1 的完整词库，全部免费。"
         ) {
             VStack(spacing: Spacing.sm) {
                 ForEach(LearningLanguage.allCases) { candidate in
                     SelectableRow(
                         isSelected: language == candidate,
-                        title: "\(candidate.flagEmoji)  \(candidate.displayName)",
-                        subtitle: candidate.isFullyStocked
-                            ? candidate.endonym
-                            : "\(candidate.endonym) · 入门词库"
+                        title: candidate.displayName,
+                        subtitle: candidate.endonym
                     ) {
                         language = candidate
                     }
@@ -79,45 +89,22 @@ struct OnboardingView: View {
         }
     }
 
-    private var levelStep: some View {
+    private var placementStep: some View {
         OnboardingStep(
-            title: "你现在是什么水平？",
-            subtitle: "这决定了给你推荐哪些单词。之后随时可以扩大范围。"
+            title: "先测一下你的水平",
+            subtitle: "约 2 分钟，最多 24 个词。每个词选出它的中文意思，不认识就选“不认识”。结果决定新词从哪个级别开始，已经认识的级别直接计入词汇量。"
         ) {
-            VStack(spacing: Spacing.sm) {
-                ForEach([CEFRLevel.a1, .a2, .b1, .b2, .c1], id: \.self) { candidate in
-                    SelectableRow(
-                        isSelected: level == candidate,
-                        title: "\(candidate.rawValue) · \(candidate.description)",
-                        subtitle: nil
-                    ) {
-                        level = candidate
-                    }
+            VStack(alignment: .leading, spacing: Spacing.sm) {
+                PrimaryButton("开始定级", isLoading: isPreparingPlacement) {
+                    startPlacement()
                 }
+                .accessibilityIdentifier("onboarding.placement.start")
+                Text("之后也可以在设置或进度页定级。")
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.textTertiary)
             }
         }
     }
-
-    private var summaryStep: some View {
-        OnboardingStep(
-            title: "准备好了",
-            subtitle: "下面这些都可以在设置里修改。"
-        ) {
-            VStack(spacing: Spacing.sm) {
-                SummaryRow(label: "学习语言", value: "\(language.flagEmoji) \(language.displayName)")
-                SummaryRow(label: "起始水平", value: level.rawValue)
-                SummaryRow(label: "每天新词", value: "\(newWordsPerDay)")
-                SummaryRow(label: "记忆算法", value: SchedulerKind.fsrs5.displayName)
-                SummaryRow(label: "离线可用", value: "一直可以")
-            }
-        }
-    }
-
-    /// Rough count so the "new words per day" dial has a visible consequence.
-    ///
-    /// Four reviews in the first month is what FSRS produces for a card answered `Good`
-    /// each time — a real number rather than a scare figure.
-    private var estimatedReviewsPerNewWord: Int { 4 }
 
     // MARK: - Controls
 
@@ -129,28 +116,51 @@ struct OnboardingView: View {
                 }
                 .frame(maxWidth: 120)
             }
-            PrimaryButton(step == stepCount - 1 ? "开始学习" : "继续") {
-                if step == stepCount - 1 {
-                    applyAndFinish()
-                } else {
+            if step == stepCount - 1 {
+                PrimaryButton("跳过，从基础开始", isEnabled: !isPreparingPlacement, role: .secondary) {
+                    applyAndFinish(level: .a1)
+                }
+                .accessibilityIdentifier("onboarding.placement.skip")
+            } else {
+                PrimaryButton("继续") {
                     step += 1
                 }
             }
         }
     }
 
-    private func applyAndFinish() {
+    /// Make the chosen language active and installed, then show the check: placement samples
+    /// the active language's words.
+    private func startPlacement() {
+        guard !isPreparingPlacement else { return }
+        isPreparingPlacement = true
         if let preferences = dependencies.preferences {
             preferences.activeLanguage = language
             if !preferences.installedLanguageCodes.contains(language.rawValue) {
                 preferences.installedLanguageCodes.append(language.rawValue)
             }
-            preferences.cefrFloor = level
-            // Offer a band rather than a single level: a learner at B1 still benefits from
-            // A2 words they have not met, and being shown only C1 words at B1 is
-            // demoralising.
-            preferences.cefrCeiling = Self.ceiling(for: level)
-            preferences.newWordsPerDay = newWordsPerDay
+            dependencies.savePreferences()
+        }
+        Task {
+            await dependencies.installLanguage(language)
+            isPreparingPlacement = false
+            isPlacing = true
+        }
+    }
+
+    /// - Parameter level: The floor to start from, or `nil` to keep what placement wrote.
+    private func applyAndFinish(level: CEFRLevel?) {
+        if let preferences = dependencies.preferences {
+            preferences.activeLanguage = language
+            if !preferences.installedLanguageCodes.contains(language.rawValue) {
+                preferences.installedLanguageCodes.append(language.rawValue)
+            }
+            if let level {
+                preferences.cefrFloor = level
+                // Offer a band rather than a single level: a learner at B1 still benefits from
+                // A2 words they have not met.
+                preferences.cefrCeiling = Self.ceiling(for: level)
+            }
             dependencies.savePreferences()
         }
         Task {
@@ -229,28 +239,6 @@ private struct SelectableRow: View {
         }
         .pressable(scale: 0.985)
         .accessibilityAddTraits(isSelected ? [.isSelected, .isButton] : .isButton)
-    }
-}
-
-private struct SummaryRow: View {
-    let label: String
-    let value: String
-
-    var body: some View {
-        HStack {
-            Text(label)
-                .font(Typography.body)
-                .foregroundStyle(Palette.textSecondary)
-            Spacer()
-            Text(value)
-                .font(Typography.bodyEmphasis)
-                .foregroundStyle(Palette.textPrimary)
-        }
-        .padding(.vertical, Spacing.xs)
-        .padding(.horizontal, Spacing.sm)
-        .background(Palette.surfaceRaised)
-        .clipShape(RoundedRectangle(cornerRadius: Radius.nested, style: .continuous))
-        .accessibilityElement(children: .combine)
     }
 }
 

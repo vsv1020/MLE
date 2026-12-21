@@ -1,0 +1,23 @@
+{
+ "about": "The fixed topic vocabulary for every language's packs. Each entry gets 1-2 tags. Keep in step with TopicTag.displayNames in VocabLoop/Core/Models/TopicTag.swift.",
+ "topics": {
+  "business": "职场商务",
+  "finance": "金融理财",
+  "law-politics": "法律政治",
+  "society-media": "社会新闻",
+  "tech": "科技数码",
+  "science-nature": "自然科学",
+  "travel": "旅行出行",
+  "food-drink": "餐饮美食",
+  "health": "健康身体",
+  "home": "居家生活",
+  "shopping-style": "购物穿搭",
+  "people-relationships": "人际情感",
+  "culture-arts": "文化艺术",
+  "sport-leisure": "运动休闲",
+  "education": "教育学术",
+  "ideas-communication": "观点表达",
+  "time-quantity": "时间度量",
+  "function-words": "功能词"
+ }
+}

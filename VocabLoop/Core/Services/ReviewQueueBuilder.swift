@@ -63,6 +63,9 @@ public struct ReviewQueueBuilder: Sendable {
         public var includeAhead: Bool
         /// Minimum queue positions between two cards of the same entry.
         public var siblingSpacing: Int
+        /// Words the learner already knows. Their never-answered cards are not introduced;
+        /// cards already being learned are unaffected.
+        public var knownWords: KnownWords
 
         public init(
             maxCards: Int = 60,
@@ -70,7 +73,8 @@ public struct ReviewQueueBuilder: Sendable {
             languageCode: String? = nil,
             deckSlug: String? = nil,
             includeAhead: Bool = false,
-            siblingSpacing: Int = 4
+            siblingSpacing: Int = 4,
+            knownWords: KnownWords = .none
         ) {
             self.maxCards = maxCards
             self.maxNewCards = maxNewCards
@@ -78,6 +82,7 @@ public struct ReviewQueueBuilder: Sendable {
             self.deckSlug = deckSlug
             self.includeAhead = includeAhead
             self.siblingSpacing = siblingSpacing
+            self.knownWords = knownWords
         }
     }
 
@@ -94,6 +99,10 @@ public struct ReviewQueueBuilder: Sendable {
         for card in candidates {
             guard card.isAvailable else { continue }
             if card.phase == .new {
+                if !options.knownWords.isEmpty, let entry = card.entry,
+                   options.knownWords.contains(entryStableID: entry.stableID, cefr: entry.cefr) {
+                    continue
+                }
                 new.append(card)
             } else if card.isDue(at: now) {
                 if card.phase.isIntraday { intraday.append(card) } else { due.append(card) }

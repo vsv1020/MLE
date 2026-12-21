@@ -120,6 +120,9 @@ enum AppStoreScreenshots {
         preferences.dailyGoal = dailyGoal
         preferences.quizModesEnabled = true
         preferences.enabledDirections = [.recognition]
+        // The scripted shots are of the classic card screen (flip cards, the rating bar, the goal
+        // screen). Guided sets have no scripted shots yet; retaking them needs a seeded set.
+        preferences.studyStyle = .classic
         preferences.touch(now)
         try context.save()
 

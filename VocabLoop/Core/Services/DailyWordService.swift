@@ -105,19 +105,52 @@ public final class DailyWordService {
     /// and everything already enrolled is done: the same eligibility rules (language, level
     /// range, not declined, deck active), in plain frequency order, with no daily shuffle,
     /// because a session that keeps going should keep going through the most common words.
+    ///
+    /// - Parameter topic: Only words carrying this tag (``Entry/tags``). The caller decides
+    ///   whether the learner may study by topic (``PlusFeature/topicStudy``); this applies it.
     public func nextEntriesToIntroduce(
         for account: UserAccount,
         preferences: StudyPreferences,
-        limit: Int
+        limit: Int,
+        topic: String? = nil
     ) throws -> [Entry] {
         guard limit > 0 else { return [] }
-        return Array(try rankedEligibleEntries(for: account, preferences: preferences).prefix(limit))
+        return Array(try rankedEligibleEntries(for: account, preferences: preferences, topic: topic).prefix(limit))
     }
 
-    /// Unenrolled, undeclined, level-appropriate entries in active decks, by frequency rank.
+    /// The topics the active language's words carry, with how many words each has and how many
+    /// are still to learn (eligible to introduce now: unenrolled, not known, in the level range).
+    /// Read from the data, so a topic exists exactly when some word is tagged with it. Sorted by
+    /// words remaining, then name.
+    public func topics(for account: UserAccount, preferences: StudyPreferences) throws -> [StudyTopic] {
+        let languageCode = preferences.activeLanguage.rawValue
+        let all = try context.fetch(
+            FetchDescriptor<Entry>(predicate: #Predicate { $0.languageCode == languageCode })
+        )
+        var totals: [String: Int] = [:]
+        for entry in all {
+            for tag in Set(entry.tags) where !tag.isEmpty { totals[tag, default: 0] += 1 }
+        }
+        // Grammar words are tagged for completeness, not offered as something to study by.
+        totals["function-words"] = nil
+        guard !totals.isEmpty else { return [] }
+        var remaining: [String: Int] = [:]
+        for entry in try rankedEligibleEntries(for: account, preferences: preferences, topic: nil) {
+            for tag in Set(entry.tags) where !tag.isEmpty { remaining[tag, default: 0] += 1 }
+        }
+        let isAvailable = entitlements.has(.topicStudy)
+        return totals.map { tag, total in
+            StudyTopic(tag: tag, totalWords: total, remainingWords: remaining[tag] ?? 0, isAvailable: isAvailable)
+        }
+        .sorted { $0.remainingWords == $1.remainingWords ? $0.tag < $1.tag : $0.remainingWords > $1.remainingWords }
+    }
+
+    /// Unenrolled, undeclined, level-appropriate entries in active decks, by frequency rank —
+    /// only those tagged `topic` when one is given.
     private func rankedEligibleEntries(
         for account: UserAccount,
-        preferences: StudyPreferences
+        preferences: StudyPreferences,
+        topic: String? = nil
     ) throws -> [Entry] {
         let languageCode = preferences.activeLanguage.rawValue
         let floor = preferences.cefrFloor
@@ -127,19 +160,20 @@ public final class DailyWordService {
             FetchDescriptor<Entry>(predicate: #Predicate { $0.languageCode == languageCode })
         )
 
-        // Excluded: already enrolled, dismissed on any earlier day, or offered by a
-        // deck the user has parked.
+        // Excluded: already enrolled, dismissed on any earlier day, known (placement or
+        // "我认识"), or offered by a deck the user has parked.
         let dismissed = try previouslyDismissed(userID: account.userID, languageCode: languageCode)
-        var activeDeckSlugs = try activeDeckSlugs(languageCode: languageCode)
-        // Plus packs still show in Decks and Browse — seeing what is in them is how anyone
-        // decides to buy — but only offer new words once unlocked.
-        if !entitlements.isPlus {
-            activeDeckSlugs.subtract(PlusCatalog.premiumDeckSlugs)
-        }
+        let known = try context.languageProfile(
+            userID: account.userID, languageCode: languageCode, create: false
+        )?.knownWords ?? .none
+        // Every pack offers new words to everyone since 1.1 — see `PlusCatalog`.
+        let activeDeckSlugs = try activeDeckSlugs(languageCode: languageCode)
 
         let eligible = candidates.filter { entry in
             guard !entry.isEnrolled else { return false }
             guard !dismissed.contains(entry.stableID) else { return false }
+            guard !known.contains(entryStableID: entry.stableID, cefr: entry.cefr) else { return false }
+            if let topic, !entry.tags.contains(topic) { return false }
             if let level = entry.cefr, level < floor || level > ceiling { return false }
             // An entry in no deck at all (a user's own word) is always eligible.
             guard !entry.decks.isEmpty else { return true }
@@ -210,5 +244,25 @@ public final class DailyWordService {
     public func dismiss(entry: Entry, in batch: DailyBatch, now: Date = Date()) throws {
         batch.markDismissed(entry.stableID, now: now)
         try context.save()
+    }
+}
+
+/// A topic tag of the active language, for the topic picker.
+public struct StudyTopic: Identifiable, Hashable, Sendable {
+    /// The tag as the content carries it (`business`, `travel`, …). Display names are the UI's.
+    public var tag: String
+    public var totalWords: Int
+    /// Words that studying this topic would still introduce.
+    public var remainingWords: Int
+    /// `false` without Plus (``PlusFeature/topicStudy``): show the topic with a lock.
+    public var isAvailable: Bool
+
+    public var id: String { tag }
+
+    public init(tag: String, totalWords: Int, remainingWords: Int, isAvailable: Bool) {
+        self.tag = tag
+        self.totalWords = totalWords
+        self.remainingWords = remainingWords
+        self.isAvailable = isAvailable
     }
 }

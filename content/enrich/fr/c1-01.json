@@ -1,0 +1,1948 @@
+{
+ "entries": [
+  {
+   "headword": "enjeu",
+   "tags": [
+    "society-media",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour le club, l'enjeu de ce match est tout simplement le maintien en première division.",
+     "zh": "对俱乐部来说，这场比赛关系到的就是能否保级。",
+     "cloze": "Pour le club, l'{{enjeu}} de ce match est tout simplement le maintien en première division."
+    }
+   ]
+  },
+  {
+   "headword": "or",
+   "homograph": 2,
+   "tags": [
+    "function-words",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le contrat exigeait une livraison avant juin ; or rien n'est arrivé avant septembre.",
+     "zh": "合同要求六月前交货，可是直到九月什么都没到。"
+    }
+   ]
+  },
+  {
+   "headword": "contrainte",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec deux enfants en bas âge, les horaires tardifs deviennent vite une contrainte.",
+     "zh": "家里有两个年幼的孩子，下班晚很快就成了一种束缚。",
+     "cloze": "Avec deux enfants en bas âge, les horaires tardifs deviennent vite une {{contrainte}}."
+    }
+   ]
+  },
+  {
+   "headword": "condamner",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Plusieurs ONG ont fermement condamné la répression des manifestants.",
+     "zh": "多个非政府组织强烈谴责对示威者的镇压。",
+     "cloze": "Plusieurs ONG ont fermement {{condamné}} la répression des manifestants."
+    }
+   ]
+  },
+  {
+   "headword": "bilan",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Au moment de partir à la retraite, il a dressé le bilan de quarante ans de carrière.",
+     "zh": "临近退休，他对自己四十年的职业生涯做了一番总结。",
+     "cloze": "Au moment de partir à la retraite, il a dressé le {{bilan}} de quarante ans de carrière."
+    }
+   ]
+  },
+  {
+   "headword": "ampleur",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Personne n'avait mesuré l'ampleur des dégâts avant le lever du jour.",
+     "zh": "天亮之前，谁都没有意识到损失有多严重。",
+     "cloze": "Personne n'avait mesuré l'{{ampleur}} des dégâts avant le lever du jour."
+    }
+   ]
+  },
+  {
+   "headword": "s'avérer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vin que le caviste nous avait conseillé s'est avéré excellent.",
+     "zh": "酒窖老板推荐给我们的那款酒果然非常好。",
+     "cloze": "Le vin que le caviste nous avait conseillé {{s'est avéré}} excellent."
+    }
+   ]
+  },
+  {
+   "headword": "pertinent",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le jury a salué une analyse claire et pertinente du marché asiatique.",
+     "zh": "评审团称赞这份对亚洲市场的分析清晰而中肯。",
+     "cloze": "Le jury a salué une analyse claire et {{pertinente}} du marché asiatique."
+    }
+   ]
+  },
+  {
+   "headword": "remettre en cause",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après ce voyage, elle a remis en cause toute sa façon de consommer.",
+     "zh": "这次旅行之后，她对自己的整个消费方式产生了怀疑。",
+     "cloze": "Après ce voyage, elle a {{remis en cause}} toute sa façon de consommer."
+    }
+   ]
+  },
+  {
+   "headword": "sanction",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le joueur a écopé d'une lourde sanction pour avoir insulté l'arbitre.",
+     "zh": "这名球员因辱骂裁判而受到重罚。",
+     "cloze": "Le joueur a écopé d'une lourde {{sanction}} pour avoir insulté l'arbitre."
+    }
+   ]
+  },
+  {
+   "headword": "traité",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les deux pays ont signé un traité de libre-échange après dix ans de négociations.",
+     "zh": "经过十年谈判，两国签署了一项自由贸易条约。",
+     "cloze": "Les deux pays ont signé un {{traité}} de libre-échange après dix ans de négociations."
+    }
+   ]
+  },
+  {
+   "headword": "voire",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un bon champagne peut se garder dix ans, voire davantage.",
+     "zh": "一瓶好香槟可以存放十年，甚至更久。",
+     "cloze": "Un bon champagne peut se garder dix ans, {{voire}} davantage."
+    }
+   ]
+  },
+  {
+   "headword": "chiffre d'affaires",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant réalise la moitié de son chiffre d'affaires pendant l'été.",
+     "zh": "这家餐厅一半的营业额是在夏季实现的。",
+     "cloze": "Le restaurant réalise la moitié de son {{chiffre d'affaires}} pendant l'été."
+    }
+   ]
+  },
+  {
+   "headword": "mandat",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le syndicat a reçu le mandat de négocier au nom de tous les salariés.",
+     "zh": "工会获得授权，代表全体员工进行谈判。",
+     "cloze": "Le syndicat a reçu le {{mandat}} de négocier au nom de tous les salariés."
+    }
+   ]
+  },
+  {
+   "headword": "témoignage",
+   "tags": [
+    "law-politics",
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le livre rassemble des témoignages de femmes qui ont quitté leur pays.",
+     "zh": "这本书汇集了一些离开祖国的女性的亲身讲述。",
+     "cloze": "Le livre rassemble des {{témoignages}} de femmes qui ont quitté leur pays."
+    }
+   ]
+  },
+  {
+   "headword": "mettre en évidence",
+   "tags": [
+    "science-nature",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'audit a mis en évidence de graves failles dans la sécurité informatique.",
+     "zh": "审计揭示了信息安全方面的严重漏洞。",
+     "cloze": "L'audit a {{mis en évidence}} de graves failles dans la sécurité informatique."
+    }
+   ]
+  },
+  {
+   "headword": "portée",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le ministre n'a pas mesuré la portée symbolique de ses propos.",
+     "zh": "部长没有意识到自己那番话的象征意义。",
+     "cloze": "Le ministre n'a pas mesuré la {{portée}} symbolique de ses propos."
+    }
+   ]
+  },
+  {
+   "headword": "marge",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En quittant le bureau à 18 h, on a encore une petite marge pour attraper le train.",
+     "zh": "六点离开办公室的话，赶火车还有一点余地。",
+     "cloze": "En quittant le bureau à 18 h, on a encore une petite {{marge}} pour attraper le train."
+    }
+   ]
+  },
+  {
+   "headword": "boulot",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Entre le boulot et les trajets, il ne me reste plus de temps pour le sport.",
+     "zh": "上班加上通勤，我已经没时间运动了。",
+     "cloze": "Entre le {{boulot}} et les trajets, il ne me reste plus de temps pour le sport."
+    }
+   ]
+  },
+  {
+   "headword": "recours",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En cas de litige, le recours à un médiateur est gratuit.",
+     "zh": "发生纠纷时，求助调解员是免费的。",
+     "cloze": "En cas de litige, le {{recours}} à un médiateur est gratuit."
+    }
+   ]
+  },
+  {
+   "headword": "cohérence",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On s'interroge sur la cohérence d'un gouvernement qui taxe le carburant tout en subventionnant l'avion.",
+     "zh": "政府一边对燃油征税、一边补贴航空，人们质疑其政策是否一致。",
+     "cloze": "On s'interroge sur la {{cohérence}} d'un gouvernement qui taxe le carburant tout en subventionnant l'avion."
+    }
+   ]
+  },
+  {
+   "headword": "dès lors",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vendeur a reconnu le défaut ; dès lors, le remboursement ne posait plus de problème.",
+     "zh": "卖家承认了产品缺陷，因此退款就不成问题了。",
+     "cloze": "Le vendeur a reconnu le défaut ; {{dès lors}}, le remboursement ne posait plus de problème."
+    }
+   ]
+  },
+  {
+   "headword": "engendrer",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les travaux sur le périphérique engendrent des bouchons interminables.",
+     "zh": "环城公路施工造成了没完没了的堵车。",
+     "cloze": "Les travaux sur le périphérique {{engendrent}} des bouchons interminables."
+    }
+   ]
+  },
+  {
+   "headword": "fondement",
+   "tags": [
+    "ideas-communication",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La liberté d'expression est l'un des fondements de la démocratie.",
+     "zh": "言论自由是民主的基础之一。",
+     "cloze": "La liberté d'expression est l'un des {{fondements}} de la démocratie."
+    }
+   ]
+  },
+  {
+   "headword": "paradoxe",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Par un curieux paradoxe, les vols les moins chers partent souvent à l'heure.",
+     "zh": "说来也怪，最便宜的航班反倒常常准点起飞。",
+     "cloze": "Par un curieux {{paradoxe}}, les vols les moins chers partent souvent à l'heure."
+    }
+   ]
+  },
+  {
+   "headword": "pour autant",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les ventes ont progressé, sans que les salaires augmentent pour autant.",
+     "zh": "销售额上升了，工资却并没有因此而上涨。",
+     "cloze": "Les ventes ont progressé, sans que les salaires augmentent {{pour autant}}."
+    }
+   ]
+  },
+  {
+   "headword": "problématique",
+   "tags": [
+    "ideas-communication",
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La problématique du logement étudiant revient à chaque rentrée universitaire.",
+     "zh": "每到大学开学，学生住房问题就又被提了出来。",
+     "cloze": "La {{problématique}} du logement étudiant revient à chaque rentrée universitaire."
+    }
+   ]
+  },
+  {
+   "headword": "relever de",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Choisir son vin au restaurant relève de l'art plus que de la science.",
+     "zh": "在餐厅选酒与其说是科学，不如说是艺术。",
+     "cloze": "Choisir son vin au restaurant {{relève de}} l'art plus que de la science."
+    }
+   ]
+  },
+  {
+   "headword": "reposer sur",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Toute la stratégie de la marque repose sur le bouche-à-oreille.",
+     "zh": "这个品牌的整个战略都建立在口碑传播之上。",
+     "cloze": "Toute la stratégie de la marque {{repose sur}} le bouche-à-oreille."
+    }
+   ]
+  },
+  {
+   "headword": "rédaction",
+   "tags": [
+    "society-media",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La rédaction du contrat a pris plus de temps que la négociation elle-même.",
+     "zh": "起草合同花的时间比谈判本身还长。",
+     "cloze": "La {{rédaction}} du contrat a pris plus de temps que la négociation elle-même."
+    }
+   ]
+  },
+  {
+   "headword": "élu",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le nouvel élu a promis de rouvrir la maternité de la ville.",
+     "zh": "新当选的议员承诺重开城里的妇产医院。",
+     "cloze": "Le nouvel {{élu}} a promis de rouvrir la maternité de la ville."
+    }
+   ]
+  },
+  {
+   "headword": "diagnostic",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un diagnostic énergétique est obligatoire avant de vendre un appartement.",
+     "zh": "出售公寓之前必须做能耗诊断。",
+     "cloze": "Un {{diagnostic}} énergétique est obligatoire avant de vendre un appartement."
+    }
+   ]
+  },
+  {
+   "headword": "fusion",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La fusion des deux régions a fait de Lyon une capitale administrative encore plus importante.",
+     "zh": "两个大区合并后，里昂成了更重要的行政中心。",
+     "cloze": "La {{fusion}} des deux régions a fait de Lyon une capitale administrative encore plus importante."
+    }
+   ]
+  },
+  {
+   "headword": "militant",
+   "tags": [
+    "law-politics",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Militant syndical depuis trente ans, il connaît par cœur le droit du travail.",
+     "zh": "他做了三十年的工会积极分子，对劳动法了如指掌。",
+     "cloze": "{{Militant}} syndical depuis trente ans, il connaît par cœur le droit du travail."
+    }
+   ]
+  },
+  {
+   "headword": "rentable",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec le prix actuel de l'électricité, les panneaux solaires deviennent enfin rentables.",
+     "zh": "按现在的电价，太阳能电池板终于开始划算了。",
+     "cloze": "Avec le prix actuel de l'électricité, les panneaux solaires deviennent enfin {{rentables}}."
+    }
+   ]
+  },
+  {
+   "headword": "mec",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle sort avec un mec qui travaille dans la finance à Londres.",
+     "zh": "她在跟一个在伦敦做金融的男的交往。",
+     "cloze": "Elle sort avec un {{mec}} qui travaille dans la finance à Londres."
+    }
+   ]
+  },
+  {
+   "headword": "préconiser",
+   "tags": [
+    "health",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les médecins préconisent au moins trente minutes de marche par jour.",
+     "zh": "医生建议每天至少步行三十分钟。",
+     "cloze": "Les médecins {{préconisent}} au moins trente minutes de marche par jour."
+    }
+   ]
+  },
+  {
+   "headword": "rigueur",
+   "tags": [
+    "business",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un bon comptable se reconnaît à la rigueur avec laquelle il tient ses dossiers.",
+     "zh": "好会计的标志就是他管理账目时的一丝不苟。",
+     "cloze": "Un bon comptable se reconnaît à la {{rigueur}} avec laquelle il tient ses dossiers."
+    }
+   ]
+  },
+  {
+   "headword": "emprunt",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Dans « week-end », on reconnaît facilement un emprunt à l'anglais.",
+     "zh": "从“week-end”一词，很容易看出这是从英语借来的。",
+     "cloze": "Dans « week-end », on reconnaît facilement un {{emprunt}} à l'anglais."
+    }
+   ]
+  },
+  {
+   "headword": "délit",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le délit de fuite est puni de trois ans de prison.",
+     "zh": "肇事逃逸可判处三年监禁。",
+     "cloze": "Le {{délit}} de fuite est puni de trois ans de prison."
+    }
+   ]
+  },
+  {
+   "headword": "décret",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un décret paru ce matin fixe le nouveau montant du salaire minimum.",
+     "zh": "今天上午发布的一项政令确定了最低工资的新标准。",
+     "cloze": "Un {{décret}} paru ce matin fixe le nouveau montant du salaire minimum."
+    }
+   ]
+  },
+  {
+   "headword": "taux d'intérêt",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec des taux d'intérêt aussi bas, c'est le moment de renégocier son crédit.",
+     "zh": "利率这么低，正是重新商谈贷款的好时机。",
+     "cloze": "Avec des {{taux d'intérêt}} aussi bas, c'est le moment de renégocier son crédit."
+    }
+   ]
+  },
+  {
+   "headword": "actionnaire",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le fondateur reste l'actionnaire majoritaire de la société.",
+     "zh": "创始人仍是公司的控股股东。",
+     "cloze": "Le fondateur reste l'{{actionnaire}} majoritaire de la société."
+    }
+   ]
+  },
+  {
+   "headword": "a priori",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A priori, ce petit vin ne payait pas de mine, mais il nous a bluffés.",
+     "zh": "乍一看，这款小酒不起眼，却让我们大吃一惊。",
+     "cloze": "{{A priori}}, ce petit vin ne payait pas de mine, mais il nous a bluffés."
+    }
+   ]
+  },
+  {
+   "headword": "chef d'état",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les chefs d'État européens se retrouvent jeudi à Bruxelles pour un sommet.",
+     "zh": "欧洲各国元首周四将在布鲁塞尔举行峰会。",
+     "cloze": "Les {{chefs d'État}} européens se retrouvent jeudi à Bruxelles pour un sommet."
+    }
+   ]
+  },
+  {
+   "headword": "compromettre",
+   "tags": [
+    "business",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La grève des contrôleurs risque de compromettre nos vacances en Grèce.",
+     "zh": "空管罢工可能会让我们的希腊假期泡汤。",
+     "cloze": "La grève des contrôleurs risque de {{compromettre}} nos vacances en Grèce."
+    }
+   ]
+  },
+  {
+   "headword": "compte tenu de",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Compte tenu de son expérience, son salaire de départ semble plutôt bas.",
+     "zh": "考虑到他的经验，他的起薪显得偏低。",
+     "cloze": "{{Compte tenu de}} son expérience, son salaire de départ semble plutôt bas."
+    }
+   ]
+  },
+  {
+   "headword": "constat",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le constat des urgentistes est unanime : l'hôpital ne tient plus.",
+     "zh": "急诊医生们的判断一致：医院已经撑不住了。",
+     "cloze": "Le {{constat}} des urgentistes est unanime : l'hôpital ne tient plus."
+    }
+   ]
+  },
+  {
+   "headword": "d'emblée",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le recruteur m'a annoncé d'emblée que le poste était à pourvoir en urgence.",
+     "zh": "招聘人员一开始就告诉我，这个职位急需有人。",
+     "cloze": "Le recruteur m'a annoncé {{d'emblée}} que le poste était à pourvoir en urgence."
+    }
+   ]
+  },
+  {
+   "headword": "découler",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "De cette décision découlent plusieurs conséquences pour les locataires.",
+     "zh": "这一决定给租户带来了几项后果。",
+     "cloze": "De cette décision {{découlent}} plusieurs conséquences pour les locataires."
+    }
+   ]
+  },
+  {
+   "headword": "en matière de",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En matière de vin, il ne jure que par la Bourgogne.",
+     "zh": "说到葡萄酒，他只认勃艮第。",
+     "cloze": "{{En matière de}} vin, il ne jure que par la Bourgogne."
+    }
+   ]
+  },
+  {
+   "headword": "licenciement",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il conteste son licenciement devant les prud'hommes.",
+     "zh": "他向劳资调解委员会对自己被解雇一事提出申诉。",
+     "cloze": "Il conteste son {{licenciement}} devant les prud'hommes."
+    }
+   ]
+  },
+  {
+   "headword": "mutation",
+   "tags": [
+    "business",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec le numérique, la presse écrite vit une mutation sans précédent.",
+     "zh": "随着数字化，纸媒正经历前所未有的转型。",
+     "cloze": "Avec le numérique, la presse écrite vit une {{mutation}} sans précédent."
+    }
+   ]
+  },
+  {
+   "headword": "privilégier",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour les trajets courts, mieux vaut privilégier le vélo ou la marche.",
+     "zh": "短途出行最好优先选择骑车或步行。",
+     "cloze": "Pour les trajets courts, mieux vaut {{privilégier}} le vélo ou la marche."
+    }
+   ]
+  },
+  {
+   "headword": "s'inscrire dans",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette hausse des prix s'inscrit dans une tendance générale en Europe.",
+     "zh": "这次涨价是欧洲普遍趋势的一部分。",
+     "cloze": "Cette hausse des prix {{s'inscrit dans}} une tendance générale en Europe."
+    }
+   ]
+  },
+  {
+   "headword": "se dégager",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après deux heures de discussion, un consensus a fini par se dégager.",
+     "zh": "讨论了两个小时之后，终于形成了共识。",
+     "cloze": "Après deux heures de discussion, un consensus a fini par {{se dégager}}."
+    }
+   ]
+  },
+  {
+   "headword": "se traduire par",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le stress au travail se traduit par des troubles du sommeil.",
+     "zh": "工作压力常常表现为睡眠障碍。",
+     "cloze": "Le stress au travail {{se traduit par}} des troubles du sommeil."
+    }
+   ]
+  },
+  {
+   "headword": "témoigner de",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ses mains abîmées témoignent d'une vie de travail à la ferme.",
+     "zh": "他那双粗糙的手见证了在农场劳作的一生。",
+     "cloze": "Ses mains abîmées {{témoignent d'}}une vie de travail à la ferme."
+    }
+   ]
+  },
+  {
+   "headword": "polémique",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le prix du billet pour la finale a suscité une polémique chez les supporters.",
+     "zh": "决赛门票的价格在球迷中引发了争议。",
+     "cloze": "Le prix du billet pour la finale a suscité une {{polémique}} chez les supporters."
+    }
+   ]
+  },
+  {
+   "headword": "rendement",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Depuis l'arrivée des nouvelles machines, le rendement de l'usine a doublé.",
+     "zh": "新机器到位以后，工厂的产量翻了一番。",
+     "cloze": "Depuis l'arrivée des nouvelles machines, le {{rendement}} de l'usine a doublé."
+    }
+   ]
+  },
+  {
+   "headword": "porte-parole",
+   "tags": [
+    "law-politics",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les locataires ont choisi une porte-parole pour négocier avec le propriétaire.",
+     "zh": "租户们推选了一位女代表去和房东谈判。",
+     "cloze": "Les locataires ont choisi une {{porte-parole}} pour négocier avec le propriétaire."
+    }
+   ]
+  },
+  {
+   "headword": "faillite",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La faillite de la compagnie aérienne a laissé des milliers de voyageurs sans billet retour.",
+     "zh": "这家航空公司破产，导致数千名旅客没了回程机票。",
+     "cloze": "La {{faillite}} de la compagnie aérienne a laissé des milliers de voyageurs sans billet retour."
+    }
+   ]
+  },
+  {
+   "headword": "investisseur",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La start-up cherche un investisseur capable de financer son développement en Asie.",
+     "zh": "这家初创公司在寻找一位能资助其拓展亚洲业务的投资人。",
+     "cloze": "La start-up cherche un {{investisseur}} capable de financer son développement en Asie."
+    }
+   ]
+  },
+  {
+   "headword": "tribune",
+   "tags": [
+    "society-media",
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les supporters ont envahi la tribune bien avant le coup d'envoi.",
+     "zh": "开球前很久，球迷就已经挤满了看台。",
+     "cloze": "Les supporters ont envahi la {{tribune}} bien avant le coup d'envoi."
+    }
+   ]
+  },
+  {
+   "headword": "asile",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le nombre de demandes d'asile a fortement augmenté cette année.",
+     "zh": "今年的庇护申请数量大幅增加。",
+     "cloze": "Le nombre de demandes d'{{asile}} a fortement augmenté cette année."
+    }
+   ]
+  },
+  {
+   "headword": "atténuer",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une tisane chaude peut atténuer les maux de gorge.",
+     "zh": "一杯热的花草茶可以缓解嗓子疼。",
+     "cloze": "Une tisane chaude peut {{atténuer}} les maux de gorge."
+    }
+   ]
+  },
+  {
+   "headword": "bosser",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle bosse le week-end dans un bar pour payer son loyer.",
+     "zh": "她周末在酒吧打工来付房租。",
+     "cloze": "Elle {{bosse}} le week-end dans un bar pour payer son loyer."
+    }
+   ]
+  },
+  {
+   "headword": "nuancer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le ministre a dû nuancer ses propos après la publication des chiffres.",
+     "zh": "数据公布之后，部长不得不收敛自己的说法。",
+     "cloze": "Le ministre a dû {{nuancer}} ses propos après la publication des chiffres."
+    }
+   ]
+  },
+  {
+   "headword": "remédier",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La mairie promet de remédier rapidement au manque de places en crèche.",
+     "zh": "市政府承诺尽快解决托儿所名额不足的问题。",
+     "cloze": "La mairie promet de {{remédier}} rapidement au manque de places en crèche."
+    }
+   ]
+  },
+  {
+   "headword": "placement",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon conseiller m'a déconseillé ce placement, jugé trop risqué.",
+     "zh": "我的理财顾问认为这项投资风险太大，劝我不要做。",
+     "cloze": "Mon conseiller m'a déconseillé ce {{placement}}, jugé trop risqué."
+    }
+   ]
+  },
+  {
+   "headword": "rentabilité",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour améliorer sa rentabilité, l'hôtel ouvre désormais toute l'année.",
+     "zh": "为了提高盈利能力，这家酒店现在全年营业。",
+     "cloze": "Pour améliorer sa {{rentabilité}}, l'hôtel ouvre désormais toute l'année."
+    }
+   ]
+  },
+  {
+   "headword": "référendum",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les Suisses votent par référendum plusieurs fois par an.",
+     "zh": "瑞士人每年都要进行好几次全民公投。",
+     "cloze": "Les Suisses votent par {{référendum}} plusieurs fois par an."
+    }
+   ]
+  },
+  {
+   "headword": "coalition",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une coalition d'associations de consommateurs a porté plainte contre le fabricant.",
+     "zh": "一个消费者协会联盟起诉了这家制造商。",
+     "cloze": "Une {{coalition}} d'associations de consommateurs a porté plainte contre le fabricant."
+    }
+   ]
+  },
+  {
+   "headword": "magistrat",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le magistrat chargé du dossier a ordonné une nouvelle expertise.",
+     "zh": "负责此案的法官下令重新进行鉴定。",
+     "cloze": "Le {{magistrat}} chargé du dossier a ordonné une nouvelle expertise."
+    }
+   ]
+  },
+  {
+   "headword": "ambigu",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Sa réponse au téléphone était si ambiguë que je ne sais toujours pas s'il vient dîner.",
+     "zh": "他在电话里的回答太含糊了，我到现在都不知道他来不来吃晚饭。",
+     "cloze": "Sa réponse au téléphone était si {{ambiguë}} que je ne sais toujours pas s'il vient dîner."
+    }
+   ]
+  },
+  {
+   "headword": "biais",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les algorithmes de recrutement peuvent reproduire les biais des humains qui les ont conçus.",
+     "zh": "招聘算法可能会复制设计者自身的偏见。",
+     "cloze": "Les algorithmes de recrutement peuvent reproduire les {{biais}} des humains qui les ont conçus."
+    }
+   ]
+  },
+  {
+   "headword": "controverse",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La construction d'un aéroport dans la région fait l'objet d'une longue controverse.",
+     "zh": "在当地修建机场一事长期以来饱受争议。",
+     "cloze": "La construction d'un aéroport dans la région fait l'objet d'une longue {{controverse}}."
+    }
+   ]
+  },
+  {
+   "headword": "de fait",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Officiellement, il est consultant ; de fait, c'est lui qui dirige l'équipe.",
+     "zh": "他名义上是顾问，实际上是他在领导团队。",
+     "cloze": "Officiellement, il est consultant ; {{de fait}}, c'est lui qui dirige l'équipe."
+    }
+   ]
+  },
+  {
+   "headword": "en l'occurrence",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut un responsable pour le dossier, en l'occurrence quelqu'un qui parle chinois.",
+     "zh": "这个项目需要一位负责人，具体说就是一个会讲中文的人。",
+     "cloze": "Il faut un responsable pour le dossier, {{en l'occurrence}} quelqu'un qui parle chinois."
+    }
+   ]
+  },
+  {
+   "headword": "entraver",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La neige a entravé la circulation sur l'autoroute pendant toute la nuit.",
+     "zh": "大雪整夜阻碍了高速公路的交通。",
+     "cloze": "La neige a {{entravé}} la circulation sur l'autoroute pendant toute la nuit."
+    }
+   ]
+  },
+  {
+   "headword": "essor",
+   "tags": [
+    "business",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le télétravail a favorisé l'essor des espaces de coworking en province.",
+     "zh": "远程办公推动了外省共享办公空间的蓬勃发展。",
+     "cloze": "Le télétravail a favorisé l'{{essor}} des espaces de coworking en province."
+    }
+   ]
+  },
+  {
+   "headword": "exécutif",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le Parlement accuse l'exécutif de contourner le débat sur le budget.",
+     "zh": "议会指责政府绕开预算辩论。",
+     "cloze": "Le Parlement accuse l'{{exécutif}} de contourner le débat sur le budget."
+    }
+   ]
+  },
+  {
+   "headword": "flic",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un flic en civil l'a arrêté à la sortie du magasin.",
+     "zh": "一个便衣警察在商店门口把他拦了下来。",
+     "cloze": "Un {{flic}} en civil l'a arrêté à la sortie du magasin."
+    }
+   ]
+  },
+  {
+   "headword": "induire",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le passage à la semaine de quatre jours induit une réorganisation complète des équipes.",
+     "zh": "改为四天工作制意味着要对团队进行全面重组。",
+     "cloze": "Le passage à la semaine de quatre jours {{induit}} une réorganisation complète des équipes."
+    }
+   ]
+  },
+  {
+   "headword": "pandémie",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pendant la pandémie, beaucoup de citadins se sont installés à la campagne.",
+     "zh": "疫情大流行期间，许多城里人搬到了乡下。",
+     "cloze": "Pendant la {{pandémie}}, beaucoup de citadins se sont installés à la campagne."
+    }
+   ]
+  },
+  {
+   "headword": "pertinence",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le jury a été frappé par la pertinence de ses questions.",
+     "zh": "评审团对他提问之中肯印象深刻。",
+     "cloze": "Le jury a été frappé par la {{pertinence}} de ses questions."
+    }
+   ]
+  },
+  {
+   "headword": "ressortir",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il ressort du sondage que les Français boivent moins de vin qu'avant.",
+     "zh": "民调显示，法国人喝的葡萄酒比以前少了。",
+     "cloze": "Il {{ressort}} du sondage que les Français boivent moins de vin qu'avant."
+    }
+   ]
+  },
+  {
+   "headword": "s'interroger sur",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Beaucoup de salariés s'interrogent sur l'avenir de leur poste.",
+     "zh": "许多员工对自己职位的前景心存疑问。",
+     "cloze": "Beaucoup de salariés {{s'interrogent sur}} l'avenir de leur poste."
+    }
+   ]
+  },
+  {
+   "headword": "se pencher sur",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avant de signer, prenez le temps de vous pencher sur les conditions du prêt.",
+     "zh": "签字之前，花点时间仔细研究一下贷款条件。",
+     "cloze": "Avant de signer, prenez le temps de {{vous pencher sur}} les conditions du prêt."
+    }
+   ]
+  },
+  {
+   "headword": "sensiblement",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Depuis l'isolation des combles, notre facture de chauffage a sensiblement baissé.",
+     "zh": "阁楼做了保温之后，我们的取暖费明显下降了。",
+     "cloze": "Depuis l'isolation des combles, notre facture de chauffage a {{sensiblement}} baissé."
+    }
+   ]
+  },
+  {
+   "headword": "souveraineté",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La souveraineté alimentaire est devenue un thème majeur de la campagne.",
+     "zh": "粮食主权已成为竞选的一大主题。",
+     "cloze": "La {{souveraineté}} alimentaire est devenue un thème majeur de la campagne."
+    }
+   ]
+  },
+  {
+   "headword": "échéance",
+   "tags": [
+    "finance",
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "À l'approche de l'échéance électorale, les promesses se multiplient.",
+     "zh": "随着选举临近，各种承诺层出不穷。",
+     "cloze": "À l'approche de l'{{échéance}} électorale, les promesses se multiplient."
+    }
+   ]
+  },
+  {
+   "headword": "scrutin",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les bureaux de vote fermeront à vingt heures, le soir du scrutin.",
+     "zh": "投票当天晚上八点，各投票站将关闭。",
+     "cloze": "Les bureaux de vote fermeront à vingt heures, le soir du {{scrutin}}."
+    }
+   ]
+  },
+  {
+   "headword": "cerner",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après un an à Paris, j'ai enfin cerné le caractère de mes collègues.",
+     "zh": "在巴黎待了一年，我终于摸清了同事们的性格。",
+     "cloze": "Après un an à Paris, j'ai enfin {{cerné}} le caractère de mes collègues."
+    }
+   ]
+  },
+  {
+   "headword": "démentir",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les chiffres du chômage viennent démentir l'optimisme du gouvernement.",
+     "zh": "失业数据否定了政府的乐观看法。",
+     "cloze": "Les chiffres du chômage viennent {{démentir}} l'optimisme du gouvernement."
+    }
+   ]
+  },
+  {
+   "headword": "pote",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon meilleur pote se marie en juin à Lisbonne.",
+     "zh": "我最好的哥们六月在里斯本结婚。",
+     "cloze": "Mon meilleur {{pote}} se marie en juin à Lisbonne."
+    }
+   ]
+  },
+  {
+   "headword": "récession",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pendant la récession, de nombreux restaurants ont fermé définitivement.",
+     "zh": "经济衰退期间，许多餐馆永久关门了。",
+     "cloze": "Pendant la {{récession}}, de nombreux restaurants ont fermé définitivement."
+    }
+   ]
+  },
+  {
+   "headword": "filiale",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après la vente de sa filiale allemande, le groupe s'est recentré sur la France.",
+     "zh": "卖掉德国子公司后，集团把重心收回到了法国。",
+     "cloze": "Après la vente de sa {{filiale}} allemande, le groupe s'est recentré sur la France."
+    }
+   ]
+  },
+  {
+   "headword": "tumeur",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chirurgien a retiré la tumeur sans aucune complication.",
+     "zh": "外科医生顺利切除了肿瘤，没有任何并发症。",
+     "cloze": "Le chirurgien a retiré la {{tumeur}} sans aucune complication."
+    }
+   ]
+  },
+  {
+   "headword": "verdict",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le verdict des critiques est tombé : le nouveau restaurant déçoit.",
+     "zh": "评论家们给出了结论：这家新餐厅令人失望。",
+     "cloze": "Le {{verdict}} des critiques est tombé : le nouveau restaurant déçoit."
+    }
+   ]
+  },
+  {
+   "headword": "censure",
+   "tags": [
+    "law-politics",
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La censure a fait retirer plusieurs passages du roman avant sa traduction.",
+     "zh": "在小说翻译出版前，审查部门删去了好几个段落。",
+     "cloze": "La {{censure}} a fait retirer plusieurs passages du roman avant sa traduction."
+    }
+   ]
+  },
+  {
+   "headword": "comptabilité",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle tient la comptabilité de plusieurs petits commerces du quartier.",
+     "zh": "她为街区的几家小店记账。",
+     "cloze": "Elle tient la {{comptabilité}} de plusieurs petits commerces du quartier."
+    }
+   ]
+  },
+  {
+   "headword": "abstention",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le parti a appelé ses électeurs à l'abstention au second tour.",
+     "zh": "该党呼吁其选民在第二轮投票中弃权。",
+     "cloze": "Le parti a appelé ses électeurs à l'{{abstention}} au second tour."
+    }
+   ]
+  },
+  {
+   "headword": "ambiguïté",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le contrat de location contient une ambiguïté sur le paiement des charges.",
+     "zh": "租房合同在杂费由谁承担这一点上有歧义。",
+     "cloze": "Le contrat de location contient une {{ambiguïté}} sur le paiement des charges."
+    }
+   ]
+  },
+  {
+   "headword": "appréhender",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut du temps pour appréhender toutes les subtilités du droit fiscal.",
+     "zh": "要掌握税法的种种微妙之处需要时间。",
+     "cloze": "Il faut du temps pour {{appréhender}} toutes les subtilités du droit fiscal."
+    },
+    {
+     "sense": 2,
+     "text": "Beaucoup de voyageurs appréhendent les longs vols de nuit.",
+     "zh": "许多旅客对长途夜航心怀畏惧。",
+     "cloze": "Beaucoup de voyageurs {{appréhendent}} les longs vols de nuit."
+    }
+   ]
+  },
+  {
+   "headword": "assimiler",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On a tort d'assimiler le vin naturel à un simple effet de mode.",
+     "zh": "把自然酒等同于一时的潮流是错误的。",
+     "cloze": "On a tort d'{{assimiler}} le vin naturel à un simple effet de mode."
+    },
+    {
+     "sense": 2,
+     "replace": "Les élèves ont du mal à assimiler toutes ces notions.",
+     "text": "Les nouveaux arrivants mettent souvent des mois à assimiler les codes de l'entreprise.",
+     "zh": "新员工往往要几个月才能吃透公司的规矩。",
+     "cloze": "Les nouveaux arrivants mettent souvent des mois à {{assimiler}} les codes de l'entreprise."
+    }
+   ]
+  },
+  {
+   "headword": "au détriment de",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Certaines villes se développent au détriment de leurs espaces verts.",
+     "zh": "有些城市的发展是以牺牲绿地为代价的。",
+     "cloze": "Certaines villes se développent {{au détriment de}} leurs espaces verts."
+    }
+   ]
+  },
+  {
+   "headword": "au regard de",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Au regard de ses résultats, le directeur mérite largement sa prime.",
+     "zh": "从业绩来看，这位经理完全配得上他的奖金。",
+     "cloze": "{{Au regard de}} ses résultats, le directeur mérite largement sa prime."
+    }
+   ]
+  },
+  {
+   "headword": "avoir du pain sur la planche",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec l'ouverture du deuxième restaurant, le chef a du pain sur la planche.",
+     "zh": "第二家餐厅开张在即，主厨有的忙了。",
+     "cloze": "Avec l'ouverture du deuxième restaurant, le chef {{a du pain sur la planche}}."
+    }
+   ]
+  },
+  {
+   "headword": "conditionner",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le prix du billet conditionne souvent le choix de la destination.",
+     "zh": "机票价格往往决定了目的地的选择。",
+     "cloze": "Le prix du billet {{conditionne}} souvent le choix de la destination."
+    }
+   ]
+  },
+  {
+   "headword": "conforter",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce premier séjour au Japon l'a conforté dans son envie d'y vivre.",
+     "zh": "第一次去日本，让他更坚定了在那里生活的愿望。",
+     "cloze": "Ce premier séjour au Japon l'a {{conforté}} dans son envie d'y vivre."
+    }
+   ]
+  },
+  {
+   "headword": "conseil d'administration",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle est la première femme à siéger au conseil d'administration de la banque.",
+     "zh": "她是第一位进入这家银行董事会的女性。",
+     "cloze": "Elle est la première femme à siéger au {{conseil d'administration}} de la banque."
+    }
+   ]
+  },
+  {
+   "headword": "discutable",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'arbitre a sifflé un penalty très discutable à la dernière minute.",
+     "zh": "裁判在最后一分钟判了一个很有争议的点球。",
+     "cloze": "L'arbitre a sifflé un penalty très {{discutable}} à la dernière minute."
+    }
+   ]
+  },
+  {
+   "headword": "divergence",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Des divergences sur la stratégie ont conduit les deux associés à se séparer.",
+     "zh": "在战略上的分歧导致两位合伙人分道扬镳。",
+     "cloze": "Des {{divergences}} sur la stratégie ont conduit les deux associés à se séparer."
+    }
+   ]
+  },
+  {
+   "headword": "déboucher sur",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une simple dispute au bureau peut déboucher sur un vrai conflit.",
+     "zh": "办公室里的一次小争吵可能会演变成真正的冲突。",
+     "cloze": "Une simple dispute au bureau peut {{déboucher sur}} un vrai conflit."
+    }
+   ]
+  },
+  {
+   "headword": "dérive",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le documentaire dénonce les dérives de la téléréalité.",
+     "zh": "这部纪录片揭露了真人秀的种种乱象。",
+     "cloze": "Le documentaire dénonce les {{dérives}} de la téléréalité."
+    }
+   ]
+  },
+  {
+   "headword": "effet secondaire",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La fatigue est l'effet secondaire le plus courant de ce vaccin.",
+     "zh": "疲劳是这种疫苗最常见的副作用。",
+     "cloze": "La fatigue est l'{{effet secondaire}} le plus courant de ce vaccin."
+    }
+   ]
+  },
+  {
+   "headword": "en vertu de",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En vertu de la nouvelle loi, les loyers ne pourront plus augmenter de plus de 3 %.",
+     "zh": "根据新法律，房租涨幅不得超过3%。",
+     "cloze": "{{En vertu de}} la nouvelle loi, les loyers ne pourront plus augmenter de plus de 3 %."
+    }
+   ]
+  },
+  {
+   "headword": "envergure",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "C'est une négociatrice d'une rare envergure.",
+     "zh": "她是一位才干罕见的谈判高手。",
+     "cloze": "C'est une négociatrice d'une rare {{envergure}}."
+    }
+   ]
+  },
+  {
+   "headword": "flagrant",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le contraste entre les deux rives de la ville est flagrant.",
+     "zh": "城市两岸之间的反差十分明显。",
+     "cloze": "Le contraste entre les deux rives de la ville est {{flagrant}}."
+    }
+   ]
+  },
+  {
+   "headword": "fric",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce week-end à Courchevel nous a coûté un fric fou.",
+     "zh": "在高雪维尔过的这个周末花了我们一大笔钱。",
+     "cloze": "Ce week-end à Courchevel nous a coûté un {{fric}} fou."
+    },
+    {
+     "sense": 1,
+     "replace": "Il n'a jamais un sou, il demande toujours du fric à ses parents.",
+     "text": "Il n'a jamais un sou et il emprunte toujours du fric à ses collègues.",
+     "zh": "他总是身无分文，老向同事借钱。",
+     "cloze": "Il n'a jamais un sou et il emprunte toujours du {{fric}} à ses collègues."
+    }
+   ]
+  },
+  {
+   "headword": "implicite",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Dans cette entreprise, la règle implicite est de ne jamais partir avant le chef.",
+     "zh": "在这家公司，不成文的规矩是绝不在老板之前下班。",
+     "cloze": "Dans cette entreprise, la règle {{implicite}} est de ne jamais partir avant le chef."
+    }
+   ]
+  },
+  {
+   "headword": "imputer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le retard du chantier est imputé aux fortes pluies de l'hiver.",
+     "zh": "工程延误被归咎于冬季的大雨。",
+     "cloze": "Le retard du chantier est {{imputé}} aux fortes pluies de l'hiver."
+    }
+   ]
+  },
+  {
+   "headword": "lacune",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a de grosses lacunes en géographie, mais il voyage énormément.",
+     "zh": "他的地理知识有很大欠缺，不过他到处旅行。",
+     "cloze": "Il a de grosses {{lacunes}} en géographie, mais il voyage énormément."
+    }
+   ]
+  },
+  {
+   "headword": "levier",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La baisse des impôts est un levier que le gouvernement hésite à utiliser.",
+     "zh": "减税是政府犹豫是否动用的一种手段。",
+     "cloze": "La baisse des impôts est un {{levier}} que le gouvernement hésite à utiliser."
+    }
+   ]
+  },
+  {
+   "headword": "législatif",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les élections législatives auront lieu dans un mois.",
+     "zh": "议会选举将在一个月后举行。",
+     "cloze": "Les élections {{législatives}} auront lieu dans un mois."
+    }
+   ]
+  },
+  {
+   "headword": "manifestement",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur était manifestement débordé ce soir-là.",
+     "zh": "那天晚上服务员显然忙不过来了。",
+     "cloze": "Le serveur était {{manifestement}} débordé ce soir-là."
+    }
+   ]
+  },
+  {
+   "headword": "pallier",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour pallier la fermeture de la ligne, la région a mis en place des bus.",
+     "zh": "为了弥补线路停运，大区开通了公交车。",
+     "cloze": "Pour {{pallier}} la fermeture de la ligne, la région a mis en place des bus."
+    }
+   ]
+  },
+  {
+   "headword": "primer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En cas d'urgence, la sécurité des passagers prime sur tout le reste.",
+     "zh": "遇到紧急情况，乘客的安全高于一切。",
+     "cloze": "En cas d'urgence, la sécurité des passagers {{prime}} sur tout le reste."
+    }
+   ]
+  },
+  {
+   "headword": "primordial",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour un vin de garde, la qualité du bouchon est primordiale.",
+     "zh": "对于陈年酒来说，瓶塞的质量至关重要。",
+     "cloze": "Pour un vin de garde, la qualité du bouchon est {{primordiale}}."
+    }
+   ]
+  },
+  {
+   "headword": "préalable",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un accord sur les salaires est le préalable à toute reprise du travail.",
+     "zh": "在工资问题上达成一致，是复工的先决条件。",
+     "cloze": "Un accord sur les salaires est le {{préalable}} à toute reprise du travail."
+    }
+   ]
+  },
+  {
+   "headword": "ressort",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'humour reste le meilleur ressort de sa campagne publicitaire.",
+     "zh": "幽默仍是他这场广告宣传最好的推动力。",
+     "cloze": "L'humour reste le meilleur {{ressort}} de sa campagne publicitaire."
+    },
+    {
+     "sense": 2,
+     "text": "Les questions de visa ne sont pas du ressort de l'ambassade, mais du consulat.",
+     "zh": "签证问题不归大使馆管，而是由领事馆负责。",
+     "cloze": "Les questions de visa ne sont pas du {{ressort}} de l'ambassade, mais du consulat."
+    }
+   ]
+  },
+  {
+   "headword": "répercussion",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La hausse du prix du pétrole a des répercussions directes sur le prix des billets d'avion.",
+     "zh": "油价上涨直接影响到机票价格。",
+     "cloze": "La hausse du prix du pétrole a des {{répercussions}} directes sur le prix des billets d'avion."
+    }
+   ]
+  },
+  {
+   "headword": "se démarquer",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour se démarquer, ce petit hôtel propose des cours de cuisine à ses clients.",
+     "zh": "为了与众不同，这家小酒店为客人开设烹饪课。",
+     "cloze": "Pour {{se démarquer}}, ce petit hôtel propose des cours de cuisine à ses clients."
+    }
+   ]
+  },
+  {
+   "headword": "se heurter à",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les nouveaux expatriés se heurtent à la barrière de la langue.",
+     "zh": "新来的外籍人士常常遭遇语言障碍。",
+     "cloze": "Les nouveaux expatriés {{se heurtent à}} la barrière de la langue."
+    }
+   ]
+  }
+ ]
+}

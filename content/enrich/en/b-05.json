@@ -1,0 +1,2188 @@
+{
+ "entries": [
+  {
+   "headword": "priority",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "For the new government, cutting inflation is the top priority.",
+     "zh": "对新政府来说，抑制通胀是头等大事。"
+    }
+   ]
+  },
+  {
+   "headword": "procedure",
+   "tags": [
+    "business",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The complaints procedure is explained on the bank's website.",
+     "zh": "银行网站上说明了投诉的办理程序。"
+    }
+   ]
+  },
+  {
+   "headword": "proud",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My parents were proud of my school report.",
+     "text": "My parents were proud when I opened my own firm.",
+     "zh": "我开了自己的公司，父母为此感到自豪。"
+    },
+    {
+     "sense": 1,
+     "text": "We are proud of the service our staff provide.",
+     "zh": "我们为员工提供的服务感到自豪。"
+    }
+   ]
+  },
+  {
+   "headword": "recover",
+   "tags": [
+    "health",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It took the airline five years to recover from the crisis.",
+     "zh": "这家航空公司花了五年才从危机中恢复过来。"
+    }
+   ]
+  },
+  {
+   "headword": "relevant",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please bring all relevant documents to the meeting with the lawyer.",
+     "zh": "与律师见面时，请带上所有相关文件。"
+    }
+   ]
+  },
+  {
+   "headword": "route",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The airline has cancelled its route to Moscow.",
+     "zh": "这家航空公司取消了飞往莫斯科的航线。"
+    }
+   ]
+  },
+  {
+   "headword": "scientific",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There is no scientific evidence that the diet works.",
+     "zh": "没有科学证据表明这种饮食法有效。"
+    }
+   ]
+  },
+  {
+   "headword": "settle",
+   "tags": [
+    "home",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "After years abroad, they finally settled in Singapore.",
+     "zh": "在国外漂泊多年后，他们终于在新加坡定居下来。"
+    }
+   ]
+  },
+  {
+   "headword": "shock",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The sudden resignation of the chief executive came as a shock.",
+     "zh": "首席执行官突然辞职，令人震惊。"
+    }
+   ]
+  },
+  {
+   "headword": "silence",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The students worked in silence.",
+     "text": "The board listened to the report in silence.",
+     "zh": "董事会默默地听完了报告。"
+    },
+    {
+     "sense": 1,
+     "text": "The minister broke his silence on the scandal last night.",
+     "zh": "部长昨晚就这起丑闻打破了沉默。"
+    }
+   ]
+  },
+  {
+   "headword": "threaten",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The strike threatens to close the airport for a week.",
+     "zh": "这次罢工可能导致机场关闭一周。"
+    }
+   ]
+  },
+  {
+   "headword": "unfortunately",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Unfortunately, the restaurant was fully booked that night.",
+     "zh": "遗憾的是，那天晚上餐厅订满了。"
+    }
+   ]
+  },
+  {
+   "headword": "vast",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The family owns a vast estate in Scotland.",
+     "zh": "这个家族在苏格兰拥有一大片庄园。"
+    }
+   ]
+  },
+  {
+   "headword": "widely",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She is widely regarded as the best chef in the city.",
+     "zh": "她被普遍认为是这座城市最好的厨师。"
+    }
+   ]
+  },
+  {
+   "headword": "zone",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel is in a quiet zone, away from the nightclubs.",
+     "zh": "酒店位于远离夜总会的安静区域。"
+    }
+   ]
+  },
+  {
+   "headword": "efficient",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Trains are a more efficient way to travel between the two cities.",
+     "zh": "在这两座城市之间，坐火车出行效率更高。"
+    }
+   ]
+  },
+  {
+   "headword": "convince",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She convinced the bank to lend her the money.",
+     "zh": "她说服了银行借钱给她。"
+    }
+   ]
+  },
+  {
+   "headword": "guarantee",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel guarantees the lowest price if you book directly.",
+     "zh": "酒店保证直接预订可享最低价格。"
+    }
+   ]
+  },
+  {
+   "headword": "advance",
+   "tags": [
+    "science-nature",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Advances in technology have made banking much cheaper.",
+     "zh": "科技的进步让银行业务的成本大大降低。"
+    }
+   ]
+  },
+  {
+   "headword": "ancient",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We walked through the ancient streets of Kyoto at dawn.",
+     "zh": "黎明时分，我们漫步在京都古老的街道上。"
+    }
+   ]
+  },
+  {
+   "headword": "basically",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Basically, the game is about collecting stars.",
+     "text": "Basically, the job is about keeping clients happy.",
+     "zh": "说白了，这份工作就是让客户满意。"
+    },
+    {
+     "sense": 1,
+     "text": "The plan is basically sound, but the costs are too high.",
+     "zh": "这个计划基本上是可行的，只是成本太高。"
+    }
+   ]
+  },
+  {
+   "headword": "cast",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The cast of the school play took a bow.",
+     "text": "The cast of the new play took a bow to loud applause.",
+     "zh": "新剧的全体演员在热烈的掌声中鞠躬谢幕。"
+    },
+    {
+     "sense": 1,
+     "text": "The film has an all-star cast.",
+     "zh": "这部电影的演员阵容全是明星。"
+    }
+   ]
+  },
+  {
+   "headword": "chest",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He went to hospital with chest pains.",
+     "zh": "他因胸痛去了医院。"
+    }
+   ]
+  },
+  {
+   "headword": "colleague",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My mum had lunch with her colleagues.",
+     "text": "My wife had lunch with her colleagues from the bank.",
+     "zh": "我妻子和她银行的同事们一起吃了午饭。"
+    },
+    {
+     "sense": 1,
+     "text": "I asked a colleague to cover my meetings while I was away.",
+     "zh": "我请一位同事在我外出期间替我开会。"
+    }
+   ]
+  },
+  {
+   "headword": "complaint",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel received a complaint about the noise from the bar.",
+     "zh": "酒店收到了一起关于酒吧噪音的投诉。"
+    }
+   ]
+  },
+  {
+   "headword": "conclude",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The inspectors concluded that the building was unsafe.",
+     "zh": "检查人员得出结论：这栋楼不安全。"
+    }
+   ]
+  },
+  {
+   "headword": "crash",
+   "tags": [
+    "tech",
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Two lorries crashed on the motorway this morning, causing long delays.",
+     "zh": "今早两辆卡车在高速公路上相撞，造成长时间拥堵。"
+    }
+   ]
+  },
+  {
+   "headword": "creative",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She is very creative and loves to draw.",
+     "text": "She is very creative and designs all the hotel's interiors herself.",
+     "zh": "她很有创意，酒店的室内设计全是她亲手做的。"
+    },
+    {
+     "sense": 1,
+     "text": "The agency is looking for a creative director.",
+     "zh": "这家广告公司正在招聘一位创意总监。"
+    }
+   ]
+  },
+  {
+   "headword": "delay",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Any delay in payment will cost us interest.",
+     "zh": "付款若有任何延误，我们都得承担利息。"
+    }
+   ]
+  },
+  {
+   "headword": "disaster",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The launch of the new website was a complete disaster.",
+     "zh": "新网站的上线彻底搞砸了。"
+    }
+   ]
+  },
+  {
+   "headword": "dramatic",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Prices have fallen by a dramatic forty per cent.",
+     "zh": "价格骤降了百分之四十。"
+    }
+   ]
+  },
+  {
+   "headword": "examination",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The examination starts at nine o'clock.",
+     "text": "The medical examination starts at nine o'clock.",
+     "zh": "体检九点开始。"
+    },
+    {
+     "sense": 1,
+     "text": "A closer examination of the accounts revealed the fraud.",
+     "zh": "仔细审查账目后，欺诈行为暴露了出来。"
+    }
+   ]
+  },
+  {
+   "headword": "export",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Germany exports more cars to China than any other country.",
+     "zh": "德国对中国出口的汽车比任何国家都多。"
+    }
+   ]
+  },
+  {
+   "headword": "forever",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Low interest rates will not last forever.",
+     "zh": "低利率不会永远持续下去。"
+    }
+   ]
+  },
+  {
+   "headword": "improvement",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There has been a big improvement in your writing.",
+     "text": "There has been a big improvement in the hotel's service.",
+     "zh": "这家酒店的服务有了很大的改善。"
+    },
+    {
+     "sense": 1,
+     "text": "Home improvements can add a lot to the value of a flat.",
+     "zh": "房屋装修可以大大提升公寓的价值。"
+    }
+   ]
+  },
+  {
+   "headword": "initiative",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She took the initiative and organised the class trip.",
+     "text": "She took the initiative and organised the team dinner.",
+     "zh": "她主动组织了团队聚餐。"
+    },
+    {
+     "sense": 1,
+     "text": "The bank launched an initiative to help small businesses.",
+     "zh": "这家银行推出了一项扶持小企业的计划。"
+    }
+   ]
+  },
+  {
+   "headword": "instrument",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The surgeon's instruments are cleaned after every operation.",
+     "zh": "每次手术后，外科医生的器械都要清洗。"
+    }
+   ]
+  },
+  {
+   "headword": "minimum",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "You need a minimum of four players for this game.",
+     "text": "You need a minimum of four players for a game of doubles.",
+     "zh": "打一场双打至少需要四个人。"
+    },
+    {
+     "sense": 1,
+     "text": "The bank requires a minimum deposit of ten thousand dollars.",
+     "zh": "这家银行要求最低存款一万美元。"
+    }
+   ]
+  },
+  {
+   "headword": "obtain",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You must obtain a work permit before you start the job.",
+     "zh": "开始工作之前，你必须取得工作许可。"
+    }
+   ]
+  },
+  {
+   "headword": "philosophy",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My grandad's philosophy is to enjoy every day.",
+     "text": "My father's philosophy is to spend money on experiences, not things.",
+     "zh": "我父亲的人生理念是把钱花在体验上，而不是物品上。"
+    },
+    {
+     "sense": 1,
+     "text": "The restaurant's philosophy is simple: local food, cooked well.",
+     "zh": "这家餐厅的理念很简单：本地食材，用心烹饪。"
+    }
+   ]
+  },
+  {
+   "headword": "provided",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "You can go out, provided you finish your homework first.",
+     "text": "You can work from home, provided you finish the report first.",
+     "zh": "只要你先完成报告，就可以在家办公。"
+    },
+    {
+     "sense": 1,
+     "text": "We'll sign the contract provided the price stays the same.",
+     "zh": "只要价格不变，我们就签合同。"
+    }
+   ]
+  },
+  {
+   "headword": "quote",
+   "tags": [
+    "culture-arts",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The builder quoted us forty thousand pounds for the new kitchen.",
+     "zh": "装修师傅给我们新厨房的报价是四万英镑。"
+    }
+   ]
+  },
+  {
+   "headword": "reasonable",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The offer seems reasonable, but let's ask our lawyer.",
+     "zh": "这个报价看起来合理，不过我们还是问问律师吧。"
+    }
+   ]
+  },
+  {
+   "headword": "resolve",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The teacher helped us resolve our argument.",
+     "text": "A mediator helped the two partners resolve their dispute.",
+     "zh": "一位调解人帮助两位合伙人解决了纠纷。"
+    },
+    {
+     "sense": 1,
+     "text": "The airline is working to resolve the problem with its booking system.",
+     "zh": "航空公司正在设法解决订票系统的问题。"
+    }
+   ]
+  },
+  {
+   "headword": "set up",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "They want to set up a reading club at school.",
+     "text": "They want to set up a wine club in the neighbourhood.",
+     "zh": "他们想在社区里成立一个葡萄酒俱乐部。",
+     "cloze": "They want to {{set up}} a wine club in the neighbourhood."
+    },
+    {
+     "sense": 1,
+     "text": "She set up her own consultancy after leaving the bank.",
+     "zh": "离开银行后，她自己开了一家咨询公司。",
+     "cloze": "She {{set up}} her own consultancy after leaving the bank."
+    }
+   ]
+  },
+  {
+   "headword": "solve",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Can you solve this maths problem?",
+     "text": "Can you solve this problem with the spreadsheet?",
+     "zh": "你能解决这张电子表格的问题吗？"
+    },
+    {
+     "sense": 1,
+     "text": "Building more homes is the only way to solve the housing crisis.",
+     "zh": "多建住房是解决住房危机的唯一办法。"
+    }
+   ]
+  },
+  {
+   "headword": "tip",
+   "tags": [
+    "travel",
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My best tip for long flights is to drink plenty of water.",
+     "zh": "长途飞行我最好的建议是多喝水。"
+    }
+   ]
+  },
+  {
+   "headword": "upper",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The upper floors of the hotel have views of the bay.",
+     "zh": "酒店的高层能看到海湾的景色。"
+    }
+   ]
+  },
+  {
+   "headword": "vital",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Sleep is vital for growing children.",
+     "text": "Sleep is vital for good health.",
+     "zh": "睡眠对健康至关重要。"
+    },
+    {
+     "sense": 1,
+     "text": "Tourism is vital to the island's economy.",
+     "zh": "旅游业对这座岛屿的经济至关重要。"
+    }
+   ]
+  },
+  {
+   "headword": "wealth",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Most of his wealth is in property and art.",
+     "zh": "他的大部分财富是房产和艺术品。"
+    }
+   ]
+  },
+  {
+   "headword": "welfare",
+   "tags": [
+    "society-media",
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Staff welfare should come before short-term profit.",
+     "zh": "员工福利应该先于短期利润。"
+    }
+   ]
+  },
+  {
+   "headword": "witness",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We witnessed a remarkable change in the city over ten years.",
+     "zh": "我们见证了这座城市十年间的巨大变化。"
+    }
+   ]
+  },
+  {
+   "headword": "genuine",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The leather on these bags is genuine.",
+     "zh": "这些包用的是真皮。"
+    }
+   ]
+  },
+  {
+   "headword": "concentrate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It's hard to concentrate in an open-plan office.",
+     "zh": "在开放式办公室里很难集中注意力。"
+    }
+   ]
+  },
+  {
+   "headword": "complain",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Guests complained that the pool was too cold.",
+     "zh": "客人们抱怨游泳池的水太冷。"
+    }
+   ]
+  },
+  {
+   "headword": "academic",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Her academic background is in economics.",
+     "zh": "她的学术背景是经济学。"
+    }
+   ]
+  },
+  {
+   "headword": "apparent",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "For no apparent reason, the shares fell ten per cent.",
+     "zh": "股价毫无明显原因地下跌了百分之十。"
+    }
+   ]
+  },
+  {
+   "headword": "approval",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "You need your parents' approval to join the trip.",
+     "text": "You need your manager's approval to book business-class flights.",
+     "zh": "预订商务舱机票需要经理批准。"
+    },
+    {
+     "sense": 1,
+     "text": "The new drug has finally received government approval.",
+     "zh": "这种新药终于获得了政府批准。"
+    }
+   ]
+  },
+  {
+   "headword": "brand",
+   "tags": [
+    "business",
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The brand is famous for its leather handbags.",
+     "zh": "这个品牌以皮革手袋闻名。"
+    }
+   ]
+  },
+  {
+   "headword": "capable",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He is perfectly capable of running the company on his own.",
+     "zh": "他完全有能力独自经营这家公司。"
+    }
+   ]
+  },
+  {
+   "headword": "comparison",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "In comparison with London, rents in Lisbon are still low.",
+     "zh": "与伦敦相比，里斯本的房租仍然很低。"
+    }
+   ]
+  },
+  {
+   "headword": "compete",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Twenty schools will compete in the quiz.",
+     "text": "Twenty restaurants will compete for the award.",
+     "zh": "二十家餐厅将角逐这个奖项。"
+    },
+    {
+     "sense": 1,
+     "text": "Small shops cannot compete with online prices.",
+     "zh": "小商店无法与网上的价格竞争。"
+    }
+   ]
+  },
+  {
+   "headword": "contemporary",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel mixes contemporary furniture with antique rugs.",
+     "zh": "这家酒店把当代家具与古董地毯搭配在一起。"
+    }
+   ]
+  },
+  {
+   "headword": "crop",
+   "tags": [
+    "science-nature",
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The frost destroyed much of this year's grape crop.",
+     "zh": "霜冻毁掉了今年的大部分葡萄收成。"
+    }
+   ]
+  },
+  {
+   "headword": "defeat",
+   "tags": [
+    "sport-leisure",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The government was defeated in a vote on the budget.",
+     "zh": "政府在预算表决中失利。"
+    }
+   ]
+  },
+  {
+   "headword": "delivery",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The restaurant offers delivery until midnight.",
+     "zh": "这家餐厅提供外卖服务，送到午夜。"
+    }
+   ]
+  },
+  {
+   "headword": "discovery",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The discovery of oil changed the country completely.",
+     "zh": "石油的发现彻底改变了这个国家。"
+    }
+   ]
+  },
+  {
+   "headword": "electronic",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please switch off all electronic devices during take-off.",
+     "zh": "飞机起飞时请关闭所有电子设备。"
+    }
+   ]
+  },
+  {
+   "headword": "engage",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Good teachers engage students with fun activities.",
+     "text": "Good speakers engage the audience with stories.",
+     "zh": "好的演讲者会用故事吸引听众。"
+    },
+    {
+     "sense": 1,
+     "text": "The company engaged a law firm to handle the merger.",
+     "zh": "公司聘请了一家律师事务所处理合并事宜。"
+    }
+   ]
+  },
+  {
+   "headword": "era",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The end of cheap money marks the end of an era.",
+     "zh": "廉价资金时代的结束标志着一个时代的终结。"
+    }
+   ]
+  },
+  {
+   "headword": "expectation",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The company's profits were well above expectations.",
+     "zh": "公司的利润远超预期。"
+    }
+   ]
+  },
+  {
+   "headword": "fault",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The delay was caused by a fault in the engine.",
+     "zh": "延误是由发动机故障造成的。"
+    }
+   ]
+  },
+  {
+   "headword": "frame",
+   "tags": [
+    "home",
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The painting was sold in its original gold frame.",
+     "zh": "这幅画连同原装的金色画框一起售出。"
+    }
+   ]
+  },
+  {
+   "headword": "guilty",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I felt guilty about eating the last biscuit.",
+     "text": "I felt guilty about missing my sister's birthday dinner.",
+     "zh": "错过了姐姐的生日晚餐，我心里很内疚。"
+    },
+    {
+     "sense": 1,
+     "text": "The jury found him guilty of fraud.",
+     "zh": "陪审团裁定他犯有欺诈罪。"
+    }
+   ]
+  },
+  {
+   "headword": "habit",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Brushing your teeth twice a day is a good habit.",
+     "text": "Checking emails in bed is a bad habit.",
+     "zh": "在床上看邮件是个坏习惯。"
+    },
+    {
+     "sense": 1,
+     "text": "He has a habit of arriving late to meetings.",
+     "zh": "他开会总爱迟到。"
+    }
+   ]
+  },
+  {
+   "headword": "honour",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The dinner was held in honour of the retiring chairman.",
+     "zh": "这次晚宴是为即将退休的董事长而举办的。"
+    }
+   ]
+  },
+  {
+   "headword": "illegal",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It is illegal to drive after more than two glasses of wine.",
+     "zh": "喝了两杯以上葡萄酒后开车是违法的。"
+    }
+   ]
+  },
+  {
+   "headword": "infection",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hospital is fighting an infection that resists most drugs.",
+     "zh": "这家医院正在应对一种对大多数药物都有抗药性的感染。"
+    }
+   ]
+  },
+  {
+   "headword": "intelligence",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Artificial intelligence could replace many office jobs.",
+     "zh": "人工智能可能会取代许多办公室工作。"
+    }
+   ]
+  },
+  {
+   "headword": "investigate",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Regulators are investigating the bank's trading activities.",
+     "zh": "监管机构正在调查这家银行的交易活动。"
+    }
+   ]
+  },
+  {
+   "headword": "maximum",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The maximum fine for the offence is ten thousand pounds.",
+     "zh": "这项违规行为的最高罚款为一万英镑。"
+    }
+   ]
+  },
+  {
+   "headword": "muscle",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Regular swimming helped strengthen the muscles in my back.",
+     "zh": "经常游泳帮助我增强了背部肌肉。"
+    }
+   ]
+  },
+  {
+   "headword": "necessarily",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A higher salary doesn't necessarily mean a better life.",
+     "zh": "更高的薪水并不一定意味着更好的生活。"
+    }
+   ]
+  },
+  {
+   "headword": "neighbourhood",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Property prices in our neighbourhood have doubled in ten years.",
+     "zh": "十年间，我们这片社区的房价翻了一番。"
+    }
+   ]
+  },
+  {
+   "headword": "oppose",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Local residents oppose the plan for a third runway.",
+     "zh": "当地居民反对修建第三条跑道的计划。"
+    }
+   ]
+  },
+  {
+   "headword": "perfectly",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The plan worked perfectly, and the deal closed on time.",
+     "zh": "计划进行得非常顺利，交易如期完成。"
+    }
+   ]
+  },
+  {
+   "headword": "permission",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "You need your parents' permission to go on the trip.",
+     "text": "You need the landlord's permission to keep a pet in the flat.",
+     "zh": "在公寓里养宠物需要得到房东的许可。"
+    },
+    {
+     "sense": 1,
+     "text": "The hotel was built without planning permission.",
+     "zh": "这家酒店是在没有获得规划许可的情况下建造的。"
+    }
+   ]
+  },
+  {
+   "headword": "phase",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The first phase of the new terminal is finished.",
+     "zh": "新航站楼的一期工程已经完工。"
+    }
+   ]
+  },
+  {
+   "headword": "pure",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The scarf is made of pure cashmere.",
+     "zh": "这条围巾是纯羊绒的。"
+    }
+   ]
+  },
+  {
+   "headword": "quantity",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The restaurant buys fish in large quantities every morning.",
+     "zh": "这家餐厅每天早上大量采购鱼。"
+    }
+   ]
+  },
+  {
+   "headword": "relate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Many students can relate to her story.",
+     "text": "Many working parents can relate to her story.",
+     "zh": "许多职场父母都能对她的经历产生共鸣。"
+    },
+    {
+     "sense": 1,
+     "text": "The lawsuit relates to a property deal in 2015.",
+     "zh": "这起诉讼与2015年的一笔房产交易有关。"
+    }
+   ]
+  },
+  {
+   "headword": "relative",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Most of our relatives live in Guangzhou.",
+     "zh": "我们的大部分亲戚都住在广州。"
+    }
+   ]
+  },
+  {
+   "headword": "relief",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It was a relief when the bank finally approved the loan.",
+     "zh": "银行终于批准贷款时，大家都松了一口气。"
+    }
+   ]
+  },
+  {
+   "headword": "remarkable",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel has a remarkable collection of modern art.",
+     "zh": "这家酒店收藏的现代艺术品非常可观。"
+    }
+   ]
+  },
+  {
+   "headword": "resist",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The chief executive resisted pressure to resign.",
+     "zh": "首席执行官顶住了要求他辞职的压力。"
+    }
+   ]
+  },
+  {
+   "headword": "secure",
+   "tags": [
+    "finance",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Make sure your online banking password is secure.",
+     "zh": "确保你的网银密码足够安全。"
+    }
+   ]
+  },
+  {
+   "headword": "stretch",
+   "tags": [
+    "sport-leisure",
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I stretch for ten minutes after every run.",
+     "zh": "每次跑完步，我都会拉伸十分钟。"
+    }
+   ]
+  },
+  {
+   "headword": "sum",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel was sold for an undisclosed sum.",
+     "zh": "这家酒店以未公开的价格售出。"
+    },
+    {
+     "sense": 2,
+     "replace": "The children are doing sums in class.",
+     "text": "She can do complex sums in her head faster than a calculator.",
+     "zh": "她心算复杂的算术比计算器还快。"
+    }
+   ]
+  },
+  {
+   "headword": "theme",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The theme of the party is 'under the sea'.",
+     "text": "The theme of this year's conference is artificial intelligence.",
+     "zh": "今年会议的主题是人工智能。"
+    },
+    {
+     "sense": 1,
+     "text": "Loneliness is a common theme in her novels.",
+     "zh": "孤独是她小说中常见的主题。"
+    }
+   ]
+  },
+  {
+   "headword": "transform",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The new owners transformed the old factory into a luxury hotel.",
+     "zh": "新东家把旧工厂改造成了一家豪华酒店。"
+    }
+   ]
+  },
+  {
+   "headword": "unusual",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It is unusual for the central bank to change rates in August.",
+     "zh": "央行在八月调整利率并不常见。"
+    }
+   ]
+  },
+  {
+   "headword": "virus",
+   "tags": [
+    "health",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A computer virus shut down the hospital's systems.",
+     "zh": "一种电脑病毒导致这家医院的系统瘫痪。"
+    }
+   ]
+  },
+  {
+   "headword": "alongside",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I worked alongside my dad in the garden.",
+     "text": "I worked alongside my father in the family business for ten years.",
+     "zh": "我和父亲一起打理家族生意十年。"
+    },
+    {
+     "sense": 1,
+     "text": "The new tower stands alongside the old cathedral.",
+     "zh": "新大楼紧挨着古老的大教堂。"
+    }
+   ]
+  },
+  {
+   "headword": "assess",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Teachers assess our progress every term.",
+     "text": "Managers assess each employee's performance once a year.",
+     "zh": "经理每年评估一次每位员工的绩效。"
+    },
+    {
+     "sense": 1,
+     "text": "The insurers are still assessing the damage from the storm.",
+     "zh": "保险公司仍在评估暴风雨造成的损失。"
+    }
+   ]
+  },
+  {
+   "headword": "atmosphere",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The atmosphere in the office has changed since the redundancies.",
+     "zh": "裁员之后，办公室的气氛变了。"
+    }
+   ]
+  },
+  {
+   "headword": "attractive",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The salary is attractive, but the hours are long.",
+     "zh": "薪水很诱人，但工作时间很长。"
+    }
+   ]
+  },
+  {
+   "headword": "breathe",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It's hard to breathe in the city when the air is this bad.",
+     "zh": "空气这么差的时候，在城里呼吸都困难。"
+    }
+   ]
+  },
+  {
+   "headword": "calm",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Try to stay calm during the test.",
+     "text": "Try to stay calm during the negotiation.",
+     "zh": "谈判时尽量保持冷静。"
+    },
+    {
+     "sense": 1,
+     "text": "The sea was calm, so we took the boat out to the island.",
+     "zh": "海面很平静，我们就开船去了那座岛。"
+    }
+   ]
+  },
+  {
+   "headword": "characteristic",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Patience is a characteristic of successful investors.",
+     "zh": "耐心是成功投资者的一个特点。"
+    }
+   ]
+  },
+  {
+   "headword": "column",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She writes a weekly column on personal finance.",
+     "zh": "她每周写一个关于个人理财的专栏。"
+    }
+   ]
+  },
+  {
+   "headword": "communicate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The company failed to communicate the changes to its staff.",
+     "zh": "公司没有把这些变化传达给员工。"
+    }
+   ]
+  },
+  {
+   "headword": "critic",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The film critic loved the new cartoon.",
+     "text": "The restaurant critic loved the new tasting menu.",
+     "zh": "那位美食评论家很喜欢新推出的品鉴菜单。"
+    },
+    {
+     "sense": 1,
+     "text": "Critics of the plan say it will raise house prices.",
+     "zh": "该计划的批评者称它会推高房价。"
+    }
+   ]
+  },
+  {
+   "headword": "declare",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You must declare any cash over ten thousand euros at customs.",
+     "zh": "携带超过一万欧元的现金必须在海关申报。"
+    }
+   ]
+  },
+  {
+   "headword": "electricity",
+   "tags": [
+    "science-nature",
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The cost of electricity has risen sharply this winter.",
+     "zh": "今年冬天电费大幅上涨。"
+    }
+   ]
+  },
+  {
+   "headword": "emphasis",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Our school puts a strong emphasis on reading.",
+     "text": "The firm puts a strong emphasis on training.",
+     "zh": "这家公司非常重视培训。"
+    },
+    {
+     "sense": 1,
+     "text": "The new menu puts the emphasis on fish and vegetables.",
+     "zh": "新菜单以鱼和蔬菜为重点。"
+    }
+   ]
+  },
+  {
+   "headword": "entertainment",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel spends a lot on entertainment for its guests.",
+     "zh": "这家酒店为客人的娱乐活动投入很大。"
+    }
+   ]
+  },
+  {
+   "headword": "exception",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Most of the shops close on Sunday, with the exception of the bakery.",
+     "zh": "除了面包店，大多数商店周日都关门。"
+    }
+   ]
+  },
+  {
+   "headword": "exhibition",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We visited a dinosaur exhibition at the museum.",
+     "text": "We visited an exhibition of Japanese prints at the museum.",
+     "zh": "我们去博物馆看了一场日本版画展。"
+    },
+    {
+     "sense": 1,
+     "text": "The car company will show its new model at the exhibition in Geneva.",
+     "zh": "这家汽车公司将在日内瓦车展上展示其新车型。"
+    }
+   ]
+  },
+  {
+   "headword": "flood",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The flood closed the airport for two days.",
+     "zh": "洪水导致机场关闭了两天。"
+    }
+   ]
+  },
+  {
+   "headword": "gallery",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She owns a small gallery that sells contemporary Chinese art.",
+     "zh": "她开了一家小画廊，出售中国当代艺术品。"
+    }
+   ]
+  },
+  {
+   "headword": "ideal",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The flat is ideal for a young professional couple.",
+     "zh": "这套公寓非常适合年轻的职场夫妇。"
+    }
+   ]
+  },
+  {
+   "headword": "impression",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The candidate made a good impression on the board.",
+     "zh": "这位候选人给董事会留下了好印象。"
+    }
+   ]
+  },
+  {
+   "headword": "load",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The new system will take some of the load off our staff.",
+     "zh": "新系统将减轻我们员工的一部分负担。"
+    }
+   ]
+  },
+  {
+   "headword": "mood",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The mood in the markets improved after the announcement.",
+     "zh": "宣布消息后，市场情绪有所好转。"
+    }
+   ]
+  },
+  {
+   "headword": "moral",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Companies have a moral duty to pay their taxes.",
+     "zh": "企业有缴税的道德责任。"
+    }
+   ]
+  },
+  {
+   "headword": "origin",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The wine list shows the origin of every bottle.",
+     "zh": "酒单上标明了每瓶酒的产地。"
+    }
+   ]
+  },
+  {
+   "headword": "partly",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The rise in prices is partly due to the weak currency.",
+     "zh": "物价上涨部分是由于货币疲软。"
+    }
+   ]
+  },
+  {
+   "headword": "passage",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Read the passage and answer the questions.",
+     "text": "She read a passage from her new book at the launch.",
+     "zh": "她在新书发布会上朗读了书中的一段。"
+    },
+    {
+     "sense": 1,
+     "text": "A narrow passage leads from the lobby to the garden.",
+     "zh": "一条狭窄的通道从大堂通往花园。"
+    }
+   ]
+  },
+  {
+   "headword": "permanent",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "After six months, the job became permanent.",
+     "zh": "六个月后，这份工作转成了长期职位。"
+    }
+   ]
+  },
+  {
+   "headword": "perspective",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Living abroad gave me a different perspective on my own country.",
+     "zh": "旅居海外让我从不同的角度看待自己的国家。"
+    }
+   ]
+  },
+  {
+   "headword": "phrase",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He used the phrase 'temporary difficulties' to describe the losses.",
+     "zh": "他用“暂时困难”这个说法来形容亏损。"
+    }
+   ]
+  },
+  {
+   "headword": "predict",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Very few economists predicted the crisis of 2008.",
+     "zh": "几乎没有经济学家预测到2008年的那场危机。"
+    }
+   ]
+  },
+  {
+   "headword": "resident",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Residents of the building have their own private gym.",
+     "zh": "这栋楼的住户有自己的私人健身房。"
+    }
+   ]
+  },
+  {
+   "headword": "rush",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Don't rush your homework — take your time.",
+     "text": "Don't rush the decision — take your time.",
+     "zh": "别急着做决定，慢慢来。"
+    },
+    {
+     "sense": 1,
+     "text": "Investors rushed to sell their shares after the warning.",
+     "zh": "预警发布后，投资者争相抛售股票。"
+    }
+   ]
+  },
+  {
+   "headword": "sudden",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The sudden fall in the yen surprised the markets.",
+     "zh": "日元突然下跌令市场意外。"
+    }
+   ]
+  },
+  {
+   "headword": "tension",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There is growing tension between the two partners.",
+     "zh": "两位合伙人之间的关系越来越紧张。"
+    }
+   ]
+  },
+  {
+   "headword": "tight",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Money is tight this month because of the tax bill.",
+     "zh": "由于要交税，这个月手头很紧。"
+    }
+   ]
+  },
+  {
+   "headword": "update",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The bank will update customers by email.",
+     "zh": "银行将通过电子邮件向客户通报最新情况。"
+    }
+   ]
+  },
+  {
+   "headword": "advise",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our lawyer advised us not to sign the contract yet.",
+     "zh": "我们的律师建议我们暂时不要签合同。"
+    }
+   ]
+  },
+  {
+   "headword": "associate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Many people associate Switzerland with banking and chocolate.",
+     "zh": "许多人一提到瑞士就会想到银行和巧克力。"
+    }
+   ]
+  },
+  {
+   "headword": "capture",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The film captures the excitement of Hong Kong in the 1980s.",
+     "zh": "这部电影捕捉到了八十年代香港的那份激情。"
+    }
+   ]
+  },
+  {
+   "headword": "comfort",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She comforted her colleague after he lost his job.",
+     "zh": "同事丢了工作后，她安慰了他。"
+    }
+   ]
+  },
+  {
+   "headword": "encounter",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We encountered heavy traffic on the way to the airport.",
+     "zh": "我们在去机场的路上遇到了严重的交通堵塞。"
+    }
+   ]
+  },
+  {
+   "headword": "extraordinary",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The board called an extraordinary meeting to discuss the offer.",
+     "zh": "董事会召开了一次特别会议来讨论这个报价。"
+    }
+   ]
+  },
+  {
+   "headword": "fundamental",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There is a fundamental problem with the business model.",
+     "zh": "这个商业模式存在一个根本性问题。"
+    }
+   ]
+  },
+  {
+   "headword": "giant",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We saw a giant panda at the zoo.",
+     "text": "A giant screen in the square showed the final.",
+     "zh": "广场上的一块巨型屏幕播放着决赛。"
+    },
+    {
+     "sense": 1,
+     "text": "The tech giant has offices in every major city.",
+     "zh": "这家科技巨头在每个大城市都设有办事处。"
+    }
+   ]
+  },
+  {
+   "headword": "graduate",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She graduated in law before joining the bank.",
+     "zh": "她在加入银行之前读的是法律专业。"
+    }
+   ]
+  },
+  {
+   "headword": "inform",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Please inform the teacher if you will be absent.",
+     "text": "Please inform your manager if you will be absent.",
+     "zh": "如果你要缺勤，请告知你的经理。"
+    },
+    {
+     "sense": 1,
+     "text": "The airline informed us that the flight was cancelled.",
+     "zh": "航空公司通知我们航班取消了。"
+    }
+   ]
+  },
+  {
+   "headword": "laboratory",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The students did an experiment in the school laboratory.",
+     "text": "The researchers tested the water in a laboratory.",
+     "zh": "研究人员在实验室里检测了水样。"
+    },
+    {
+     "sense": 1,
+     "text": "The company opened a new research laboratory in Shanghai.",
+     "zh": "公司在上海新开了一家研究实验室。"
+    }
+   ]
+  },
+  {
+   "headword": "layer",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Add a layer of insulation to cut your heating bills.",
+     "zh": "加一层隔热材料可以降低供暖费用。"
+    }
+   ]
+  }
+ ]
+}

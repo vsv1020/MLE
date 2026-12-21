@@ -3,24 +3,15 @@ import Observation
 
 /// What VocabLoop Plus unlocks, and whether this device has it.
 ///
-/// One lifetime, non-consumable purchase. Studying itself is never behind it: every card,
-/// every review, the daily goal, pronunciation and the whole starter pack stay free. Plus adds
-/// *more* — larger word packs and personal tuning — so a free user never hits a wall mid-habit.
+/// One lifetime, non-consumable purchase. Since 1.1 every word is free: all three languages'
+/// A1–C1 packs introduce new words for everyone, because placement puts many learners at B1 or
+/// above and a paywall there would leave them nothing to learn. Studying itself — every card,
+/// every review, the daily goal, pronunciation, the set summary, the vocabulary estimate and the
+/// band bars — is never behind Plus. Plus sells depth instead: the features in ``PlusFeature``.
+/// Anyone who bought Plus for the packs before 1.1 keeps it and gains those features.
 public enum PlusCatalog {
     /// App Store Connect product ID. Must match the in-app purchase exactly.
     public static let lifetimeProductID = "com.vocabloop.app.plus.lifetime"
-
-    /// Content packs that introduce new words only for Plus. Everything else — the A1–A2 core,
-    /// the language starters, the user's own decks — is free.
-    public static let premiumDeckSlugs: Set<String> = [
-        "en_core_b1_b2", "en_core_c1",
-        "fr_core_b1_b2", "fr_core_c1",
-        "th_core_b1_b2", "th_core_c1",
-    ]
-
-    public static func requiresPlus(deckSlug: String) -> Bool {
-        premiumDeckSlugs.contains(deckSlug)
-    }
 
     /// Mochi accessories that are Plus extras (``MochiAccessory`` raw values).
     ///
@@ -34,9 +25,17 @@ public enum PlusCatalog {
     public static let plusClosetColorIDs: Set<String> = ["lavender", "mint", "cocoa", "galaxy"]
 }
 
-extension Deck {
-    /// `true` for a pack that offers new words only with Plus.
-    public var requiresPlus: Bool { PlusCatalog.requiresPlus(deckSlug: slug) }
+/// What Plus adds. Ask ``Entitlements/has(_:)`` rather than reading ``Entitlements/isPlus`` at a
+/// call site, so a feature can change hands without hunting for every check.
+public enum PlusFeature: String, CaseIterable, Hashable, Sendable {
+    /// Studying by topic tag (business, travel, …): new words from one topic only.
+    case topicStudy
+    /// The day-7 and day-14 progress reports and the per-format accuracy breakdown.
+    case progressReports
+    /// Fitting the scheduler to the learner's own review history (``OptimizerService``).
+    case memoryTuning
+    /// The Mochi Plus closet (``plusClosetAccessoryIDs``, ``plusClosetColorIDs``).
+    case closet
 }
 
 /// The unlock flag, cached so the app knows it offline and before StoreKit answers.
@@ -58,6 +57,11 @@ public final class Entitlements {
     public init(defaults: UserDefaults? = .standard) {
         self.defaults = defaults
         self.isPlus = defaults?.bool(forKey: Self.key) ?? false
+    }
+
+    /// `true` when this device may use `feature`. Every feature comes with Plus.
+    public func has(_ feature: PlusFeature) -> Bool {
+        isPlus
     }
 
     public func setPlus(_ value: Bool) {

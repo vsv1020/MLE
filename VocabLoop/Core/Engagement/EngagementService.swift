@@ -152,11 +152,11 @@ public final class EngagementService {
         let calendar = StudyCalendar(preferences: preferences)
         let streak = StreakService.streak(days: days, calendar: calendar, now: now)
         let todayKey = calendar.dayKey(for: now)
-        let studiedToday = days.contains { $0.dayKey == todayKey && $0.reviewsCompleted > 0 }
+        let studiedToday = days.contains { $0.dayKey == todayKey && $0.countsForStreak }
 
         // Installs upgrading to 1.0.7 have history but no `lastStudiedAt` yet; their last
         // active study day stands in, so "Mochi missed you" works for them on day one.
-        let lastActiveDay = days.filter { $0.reviewsCompleted > 0 }.map(\.dayStart).max()
+        let lastActiveDay = days.filter(\.countsForStreak).map(\.dayStart).max()
         let lastStudied = profile.lastStudiedAt ?? lastActiveDay
         let daysSince = lastStudied.map { max(0, calendar.dayDifference(from: $0, to: now)) }
 
@@ -220,7 +220,7 @@ public final class EngagementService {
         // already; if it has not, this review is still today's, so it counts.
         let days = try studyDays()
         let streak = StreakService.streak(days: days, calendar: calendar, now: now)
-        let studiedTodayInStore = days.contains { $0.dayKey == todayKey && $0.reviewsCompleted > 0 }
+        let studiedTodayInStore = days.contains { $0.dayKey == todayKey && $0.countsForStreak }
         let currentStreak = studiedTodayInStore ? streak.current : streak.current + 1
         let longestStreak = max(streak.longest, currentStreak)
 
@@ -397,7 +397,7 @@ public final class EngagementService {
             let calendar = StudyCalendar(preferences: preferences)
             let todayKey = calendar.dayKey(for: now)
             streak = StreakService.streak(days: days, calendar: calendar, now: now).current
-            studiedToday = days.contains { $0.dayKey == todayKey && $0.reviewsCompleted > 0 }
+            studiedToday = days.contains { $0.dayKey == todayKey && $0.countsForStreak }
         }
         await notifications.refreshStreakReminder(
             preferences: preferences, streak: streak, studiedToday: studiedToday, now: now
@@ -434,7 +434,7 @@ public final class EngagementService {
                     reviewsToday: today?.reviewsCompleted ?? 0,
                     dailyGoal: preferences.dailyGoal,
                     streak: streak.current,
-                    studiedToday: (today?.reviewsCompleted ?? 0) > 0,
+                    studiedToday: today?.countsForStreak ?? false,
                     mochiLevel: profile.level,
                     candy: profile.candyTotal,
                     bodyColor: look.color.rawValue,
@@ -550,7 +550,7 @@ public final class EngagementService {
 
     /// Plus closet items need Plus; everything else is earned and, once earned, always free.
     private func isUnlocked(_ accessory: MochiAccessory, profile: EngagementProfile) -> Bool {
-        if accessory.requiresPlus { return entitlements.isPlus }
+        if accessory.requiresPlus { return entitlements.has(.closet) }
         if let level = accessory.unlockLevel, profile.level >= level { return true }
         if let achievement = accessory.unlockAchievement,
            profile.unlockedAchievementIDs.contains(achievement.rawValue) {
@@ -560,7 +560,7 @@ public final class EngagementService {
     }
 
     private func isUnlocked(_ color: MochiBodyColor, profile: EngagementProfile) -> Bool {
-        if color.requiresPlus { return entitlements.isPlus }
+        if color.requiresPlus { return entitlements.has(.closet) }
         guard let level = color.unlockLevel else { return false }
         return profile.level >= level
     }

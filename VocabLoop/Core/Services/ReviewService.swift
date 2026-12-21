@@ -87,12 +87,15 @@ public final class ReviewService {
     /// - Parameters:
     ///   - durationMS: Time from answer reveal to rating. Logged for statistics and,
     ///     later, as a signal that a `Good` was really a `Hard`.
+    ///   - inGuidedSet: The review belongs to a guided set, so it alone does not keep the day's
+    ///     streak — finishing the set does. See ``StudyDay/countsForStreak``.
     @discardableResult
     public func grade(
         card: Card,
         rating: Rating,
         preferences: StudyPreferences,
         durationMS: Int = 0,
+        inGuidedSet: Bool = false,
         now: Date = Date()
     ) throws -> GradeResult {
         // A card graded under one algorithm and then under another keeps its state;
@@ -128,6 +131,7 @@ public final class ReviewService {
             rating: rating,
             wasIntroduction: stateBefore.phase == .new,
             durationMS: durationMS,
+            inGuidedSet: inGuidedSet,
             preferences: preferences,
             now: now
         )
@@ -222,11 +226,13 @@ public final class ReviewService {
         rating: Rating,
         wasIntroduction: Bool,
         durationMS: Int,
+        inGuidedSet: Bool,
         preferences: StudyPreferences,
         now: Date
     ) throws {
         guard let day = try studyDay(for: now, preferences: preferences, createIfMissing: true) else { return }
         day.reviewsCompleted += 1
+        if inGuidedSet { day.setReviewsCompleted += 1 }
         if rating.isSuccess { day.correctCount += 1 }
         if wasIntroduction { day.newCardsIntroduced += 1 }
         day.studySeconds += Self.cappedSeconds(durationMS)

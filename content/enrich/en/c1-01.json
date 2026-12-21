@@ -1,0 +1,2263 @@
+{
+ "entries": [
+  {
+   "headword": "substantial",
+   "tags": [
+    "time-quantity",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The bank wants a substantial deposit before it will approve the mortgage.",
+     "zh": "银行要求先付一笔可观的首付，才肯批准这笔房贷。"
+    }
+   ]
+  },
+  {
+   "headword": "comprehensive",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Before signing, we commissioned a comprehensive survey of the building.",
+     "zh": "签约之前，我们请人对这栋楼做了一次全面的勘察。"
+    }
+   ]
+  },
+  {
+   "headword": "revenue",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Advertising revenue fell sharply as brands cut their marketing budgets.",
+     "zh": "由于各品牌削减营销预算，广告收入大幅下滑。"
+    }
+   ]
+  },
+  {
+   "headword": "provision",
+   "tags": [
+    "law-politics",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The town has good provision for young children.",
+     "text": "The provision of affordable housing is a major issue in the election.",
+     "zh": "提供平价住房是这次选举的一大议题。"
+    },
+    {
+     "sense": 1,
+     "text": "The contract makes provision for a rent review every five years.",
+     "zh": "合同中约定每五年对租金进行一次复核。"
+    }
+   ]
+  },
+  {
+   "headword": "legislation",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The new legislation will force landlords to improve energy efficiency.",
+     "zh": "新法将强制房东提升房屋的能效。"
+    }
+   ]
+  },
+  {
+   "headword": "transition",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The transition from primary to secondary school can be hard.",
+     "text": "The transition from start-up to listed company was far from smooth.",
+     "zh": "从初创公司到上市公司的转型远非一帆风顺。"
+    },
+    {
+     "sense": 1,
+     "text": "The bank is planning a smooth transition when its chief executive retires.",
+     "zh": "银行计划在首席执行官退休时实现平稳过渡。"
+    }
+   ]
+  },
+  {
+   "headword": "notion",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He has no notion of how much the renovation will actually cost.",
+     "zh": "他完全不知道这次装修实际要花多少钱。"
+    }
+   ]
+  },
+  {
+   "headword": "subsequent",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The first test was hard, but subsequent tests were easier.",
+     "text": "The first quarter was weak, but subsequent months brought a strong recovery.",
+     "zh": "第一季度表现疲软，但随后几个月出现了强劲复苏。"
+    },
+    {
+     "sense": 1,
+     "text": "Subsequent investigations revealed that the accounts had been falsified.",
+     "zh": "随后的调查显示，账目曾被人做了假。"
+    }
+   ]
+  },
+  {
+   "headword": "legacy",
+   "tags": [
+    "business",
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The outgoing chairman's legacy is a leaner and far more profitable company.",
+     "zh": "即将卸任的董事长留下的遗产，是一家更精简、利润也高得多的公司。"
+    }
+   ]
+  },
+  {
+   "headword": "yield",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The negotiations finally yielded an agreement both sides could accept.",
+     "zh": "谈判终于达成了一项双方都能接受的协议。"
+    },
+    {
+     "sense": 2,
+     "text": "Ten-year bond yields rose to their highest level in fifteen years.",
+     "zh": "十年期国债收益率升至十五年来的最高水平。"
+    }
+   ]
+  },
+  {
+   "headword": "attribute",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The company attributes its strong results to rising demand in Asia.",
+     "zh": "公司将其强劲的业绩归功于亚洲需求的增长。"
+    }
+   ]
+  },
+  {
+   "headword": "radical",
+   "tags": [
+    "law-politics",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The school made radical changes to its timetable.",
+     "text": "The new management made radical changes to the way the firm is run.",
+     "zh": "新管理层彻底改变了公司的运营方式。"
+    },
+    {
+     "sense": 1,
+     "text": "His radical views on taxation alarmed many of the party's donors.",
+     "zh": "他在税收问题上的激进观点令该党许多捐款人深感不安。"
+    }
+   ]
+  },
+  {
+   "headword": "constitute",
+   "tags": [
+    "ideas-communication",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Girls constitute more than half of the class.",
+     "text": "Women constitute nearly half of the firm's senior partners.",
+     "zh": "女性占了该律所高级合伙人的近一半。"
+    },
+    {
+     "sense": 1,
+     "text": "Failing to disclose the loan could constitute a breach of contract.",
+     "zh": "未披露这笔贷款可能构成违约。"
+    }
+   ]
+  },
+  {
+   "headword": "narrative",
+   "tags": [
+    "culture-arts",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The government's narrative of a swift recovery is not supported by the data.",
+     "zh": "政府那套“经济将迅速复苏”的说法并没有数据支撑。"
+    }
+   ]
+  },
+  {
+   "headword": "sophisticated",
+   "tags": [
+    "tech",
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The restaurant attracts a sophisticated crowd who know their wine.",
+     "zh": "这家餐厅吸引的是一群懂葡萄酒、品位不俗的客人。"
+    }
+   ]
+  },
+  {
+   "headword": "anticipate",
+   "tags": [
+    "business",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We anticipate that interest rates will stay high until next spring.",
+     "zh": "我们预计利率会一直维持在高位，直到明年春天。"
+    }
+   ]
+  },
+  {
+   "headword": "implication",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The ruling has serious implications for anyone who rents out property.",
+     "zh": "这项裁决对所有出租房产的人都会产生重大影响。"
+    }
+   ]
+  },
+  {
+   "headword": "legitimate",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Being ill is a legitimate reason for missing school.",
+     "text": "Shareholders have legitimate concerns about the chief executive's pay.",
+     "zh": "股东对首席执行官的薪酬有合理的担忧。"
+    },
+    {
+     "sense": 1,
+     "text": "The business is entirely legitimate, but its accounts are hard to follow.",
+     "zh": "这家企业完全合法，只是账目很难看懂。"
+    }
+   ]
+  },
+  {
+   "headword": "prominent",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A prominent lawyer has agreed to represent the family in court.",
+     "zh": "一位知名律师已同意在法庭上代理这家人。"
+    }
+   ]
+  },
+  {
+   "headword": "vulnerable",
+   "tags": [
+    "health",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Older people are especially vulnerable to online fraud.",
+     "zh": "老年人尤其容易成为网络诈骗的受害者。"
+    }
+   ]
+  },
+  {
+   "headword": "acquisition",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The acquisition of the hotel chain made them the largest operator in Asia.",
+     "zh": "收购这家连锁酒店后，他们成为亚洲最大的酒店运营商。"
+    }
+   ]
+  },
+  {
+   "headword": "retain",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Companies are offering flexible hours to retain experienced staff.",
+     "zh": "公司纷纷推出弹性工时，以留住经验丰富的员工。"
+    }
+   ]
+  },
+  {
+   "headword": "advocate",
+   "tags": [
+    "law-politics",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She has long advocated stricter rules on political donations.",
+     "zh": "她长期主张对政治捐款实行更严格的规定。"
+    }
+   ]
+  },
+  {
+   "headword": "implement",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The school implemented a new recycling scheme.",
+     "text": "The city implemented a congestion charge to cut traffic in the centre.",
+     "zh": "该市开征拥堵费，以减少市中心的车流。"
+    },
+    {
+     "sense": 1,
+     "text": "The bank has two years to implement the new capital requirements.",
+     "zh": "这家银行有两年时间来落实新的资本要求。"
+    }
+   ]
+  },
+  {
+   "headword": "moderate",
+   "tags": [
+    "health",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The party's moderate wing is pushing for a compromise on tax.",
+     "zh": "该党的温和派正在推动在税收问题上达成妥协。"
+    }
+   ]
+  },
+  {
+   "headword": "perception",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Public perception of the brand changed after the safety scandal.",
+     "zh": "安全丑闻之后，公众对这个品牌的看法变了。"
+    }
+   ]
+  },
+  {
+   "headword": "variable",
+   "tags": [
+    "science-nature",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Exchange rates are the one variable we cannot control in this deal.",
+     "zh": "在这笔交易中，汇率是我们唯一无法控制的变量。"
+    }
+   ]
+  },
+  {
+   "headword": "robust",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Despite the slowdown, consumer spending has remained surprisingly robust.",
+     "zh": "尽管经济放缓，消费支出依然出人意料地强劲。"
+    }
+   ]
+  },
+  {
+   "headword": "bias",
+   "tags": [
+    "ideas-communication",
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hiring panel was trained to recognise its own unconscious bias.",
+     "zh": "招聘小组接受过培训，学会识别自身的无意识偏见。"
+    }
+   ]
+  },
+  {
+   "headword": "enhance",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A well-chosen wine can enhance even the simplest meal.",
+     "zh": "一款选得好的葡萄酒，能为最简单的饭菜增色。"
+    }
+   ]
+  },
+  {
+   "headword": "comprise",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The team comprises five boys and six girls.",
+     "text": "The board comprises seven directors, three of them independent.",
+     "zh": "董事会由七名董事组成，其中三名是独立董事。"
+    },
+    {
+     "sense": 1,
+     "text": "The estate comprises a main house, two cottages and forty acres of land.",
+     "zh": "这处庄园包括一栋主宅、两座小屋和四十英亩土地。"
+    }
+   ]
+  },
+  {
+   "headword": "likelihood",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There is little likelihood of a rate cut before the summer.",
+     "zh": "夏季之前降息的可能性很小。"
+    }
+   ]
+  },
+  {
+   "headword": "mutual",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The two firms parted ways by mutual agreement.",
+     "zh": "两家公司经双方协商一致后分道扬镳。"
+    }
+   ]
+  },
+  {
+   "headword": "scenario",
+   "tags": [
+    "ideas-communication",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "In the best-case scenario, the deal closes before the end of the year.",
+     "zh": "在最理想的情况下，交易会在年底前完成。"
+    }
+   ]
+  },
+  {
+   "headword": "trigger",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The chief executive's sudden resignation triggered a sharp fall in the share price.",
+     "zh": "首席执行官突然辞职，引发股价大跌。"
+    }
+   ]
+  },
+  {
+   "headword": "underlying",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Investors worry about the underlying weakness of the property market.",
+     "zh": "投资者担心房地产市场潜在的疲软。"
+    }
+   ]
+  },
+  {
+   "headword": "assert",
+   "tags": [
+    "ideas-communication",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "He asserted that the answer in the book was wrong.",
+     "text": "He asserted that the figures in the report were wrong.",
+     "zh": "他坚称报告里的数字有误。"
+    },
+    {
+     "sense": 1,
+     "text": "She asserted her right to read the documents before signing.",
+     "zh": "她坚持自己有权在签字前看过这些文件。"
+    }
+   ]
+  },
+  {
+   "headword": "convey",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It is hard to convey tone in an email, so I prefer to call.",
+     "zh": "邮件很难传达语气，所以我更愿意打电话。"
+    }
+   ]
+  },
+  {
+   "headword": "notable",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The most notable absence at the summit was the French president.",
+     "zh": "这次峰会上最引人注目的缺席者是法国总统。"
+    }
+   ]
+  },
+  {
+   "headword": "compelling",
+   "tags": [
+    "ideas-communication",
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The documentary is a compelling portrait of a family firm in decline.",
+     "zh": "这部纪录片引人入胜地刻画了一家日渐衰落的家族企业。"
+    }
+   ]
+  },
+  {
+   "headword": "cease",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The noise ceased as soon as the teacher walked in.",
+     "text": "The noise ceased as soon as the chairman stood up to speak.",
+     "zh": "董事长一起身发言，嘈杂声就停了下来。"
+    },
+    {
+     "sense": 1,
+     "text": "The company will cease trading at the end of the month.",
+     "zh": "该公司将于月底停止营业。"
+    }
+   ]
+  },
+  {
+   "headword": "incentive",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Free stickers are an incentive for children to read more.",
+     "text": "Tax breaks give companies an incentive to invest in green energy.",
+     "zh": "税收减免激励企业投资绿色能源。"
+    },
+    {
+     "sense": 1,
+     "text": "Without a bonus, there is little incentive to stay late.",
+     "zh": "没有奖金，就没什么动力留下来加班。"
+    }
+   ]
+  },
+  {
+   "headword": "mainstream",
+   "tags": [
+    "society-media",
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Her ideas were once dismissed as fringe but have now entered the mainstream.",
+     "zh": "她的观点曾被视为边缘看法而遭到忽视，如今已进入主流。"
+    }
+   ]
+  },
+  {
+   "headword": "scope",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "That question is beyond the scope of this lesson.",
+     "text": "That question is beyond the scope of this meeting.",
+     "zh": "那个问题超出了本次会议的范围。"
+    },
+    {
+     "sense": 1,
+     "text": "There is plenty of scope for cutting costs in the supply chain.",
+     "zh": "供应链方面还有很大的降本空间。"
+    }
+   ]
+  },
+  {
+   "headword": "inherent",
+   "tags": [
+    "ideas-communication",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Difficulty is inherent to the item, not to the day you study it.",
+     "text": "Some risk is inherent in any investment.",
+     "zh": "任何投资都有其固有的风险。"
+    },
+    {
+     "sense": 1,
+     "text": "The plan has an inherent flaw: it assumes prices will keep rising.",
+     "zh": "这个计划有个先天缺陷：它假定价格会一直上涨。"
+    }
+   ]
+  },
+  {
+   "headword": "arbitrary",
+   "tags": [
+    "law-politics",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Critics say the visa rules are applied in an arbitrary way.",
+     "zh": "批评者称签证规定的执行十分随意。"
+    }
+   ]
+  },
+  {
+   "headword": "allocate",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The teacher allocated each group a different topic.",
+     "text": "The manager allocated each team a different region.",
+     "zh": "经理给每个团队分配了不同的区域。"
+    },
+    {
+     "sense": 1,
+     "text": "The government has allocated two billion pounds to rebuild the railway.",
+     "zh": "政府已拨款二十亿英镑用于重建铁路。"
+    }
+   ]
+  },
+  {
+   "headword": "norm",
+   "tags": [
+    "society-media",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "In this industry, seventy-hour weeks are the norm rather than the exception.",
+     "zh": "在这个行业，每周工作七十小时是常态而非例外。"
+    }
+   ]
+  },
+  {
+   "headword": "venture",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The venture lost money for three years before turning a profit.",
+     "zh": "这家企业亏损了三年才开始盈利。"
+    }
+   ]
+  },
+  {
+   "headword": "consensus",
+   "tags": [
+    "ideas-communication",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The growing consensus among economists is that inflation has peaked.",
+     "zh": "经济学家越来越一致地认为通胀已经见顶。"
+    }
+   ]
+  },
+  {
+   "headword": "breakthrough",
+   "tags": [
+    "science-nature",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Talks with the unions reached a breakthrough late on Friday night.",
+     "zh": "与工会的谈判在周五深夜取得了突破。"
+    }
+   ]
+  },
+  {
+   "headword": "deliberate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Investigators believe the warehouse fire was deliberate.",
+     "zh": "调查人员认为仓库那场火是有人蓄意纵火。"
+    }
+   ]
+  },
+  {
+   "headword": "minimal",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The storm caused only minimal damage to the school.",
+     "text": "The storm caused only minimal damage to the harbour.",
+     "zh": "暴风雨只对港口造成了极小的损坏。"
+    },
+    {
+     "sense": 1,
+     "text": "The flat needs minimal work before it can be let.",
+     "zh": "这套公寓只需稍加整修就能出租。"
+    }
+   ]
+  },
+  {
+   "headword": "sustain",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Few start-ups can sustain such rapid growth for long.",
+     "zh": "很少有初创公司能长期维持如此快速的增长。"
+    }
+   ]
+  },
+  {
+   "headword": "deficit",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The government plans to cut the budget deficit by raising taxes.",
+     "zh": "政府计划通过加税来削减预算赤字。"
+    }
+   ]
+  },
+  {
+   "headword": "liability",
+   "tags": [
+    "law-politics",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "After the scandal, the minister had become a liability to the party.",
+     "zh": "丑闻过后，这位部长已成了党的累赘。"
+    }
+   ]
+  },
+  {
+   "headword": "sole",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "After her father died, she became the sole owner of the vineyard.",
+     "zh": "父亲去世后，她成了这座葡萄园唯一的主人。"
+    }
+   ]
+  },
+  {
+   "headword": "whilst",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Whilst the hotel is expensive, the service is faultless.",
+     "zh": "这家酒店虽然价格不菲，但服务无可挑剔。"
+    }
+   ]
+  },
+  {
+   "headword": "accommodate",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel can accommodate special dietary requests if told in advance.",
+     "zh": "只要提前告知，酒店可以满足特殊的饮食要求。"
+    }
+   ]
+  },
+  {
+   "headword": "chronic",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The city suffers from a chronic shortage of affordable housing.",
+     "zh": "这座城市长期缺乏平价住房。"
+    }
+   ]
+  },
+  {
+   "headword": "momentum",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The recovery lost momentum in the second half of the year.",
+     "zh": "下半年经济复苏失去了势头。"
+    }
+   ]
+  },
+  {
+   "headword": "array",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The shop sells a wide array of colourful kites.",
+     "text": "The market sells a wide array of spices, teas and dried fruit.",
+     "zh": "这个市场出售种类繁多的香料、茶叶和干果。"
+    },
+    {
+     "sense": 1,
+     "text": "The spa offers an impressive array of treatments.",
+     "zh": "这家水疗中心提供一系列令人眼前一亮的护理项目。"
+    }
+   ]
+  },
+  {
+   "headword": "compensate",
+   "tags": [
+    "finance",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The airline compensated passengers for the six-hour delay.",
+     "zh": "航空公司就六小时的延误向乘客作出了赔偿。"
+    }
+   ]
+  },
+  {
+   "headword": "domain",
+   "tags": [
+    "tech",
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The company paid a surprisingly large sum for the domain name.",
+     "zh": "公司花了一笔惊人的巨款买下这个域名。"
+    }
+   ]
+  },
+  {
+   "headword": "facilitate",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The new visa scheme is designed to facilitate business travel.",
+     "zh": "新的签证计划旨在为商务出行提供便利。"
+    }
+   ]
+  },
+  {
+   "headword": "readily",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He readily admitted that the forecast had been too optimistic.",
+     "zh": "他爽快地承认预测过于乐观了。"
+    }
+   ]
+  },
+  {
+   "headword": "breach",
+   "tags": [
+    "law-politics",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The data breach exposed the bank details of two million customers.",
+     "zh": "这次数据泄露导致两百万名客户的银行信息外泄。"
+    }
+   ]
+  },
+  {
+   "headword": "ethical",
+   "tags": [
+    "society-media",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "More investors now want their savings in ethical funds.",
+     "zh": "如今越来越多的投资者希望把积蓄投进道德投资基金。"
+    }
+   ]
+  },
+  {
+   "headword": "incorporate",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The design incorporates ideas from all the students.",
+     "text": "The design incorporates ideas from the whole team.",
+     "zh": "这个设计融合了整个团队的想法。"
+    },
+    {
+     "sense": 1,
+     "text": "The new kitchen incorporates a wine fridge and a built-in coffee machine.",
+     "zh": "新厨房里配有一台酒柜和一台嵌入式咖啡机。"
+    }
+   ]
+  },
+  {
+   "headword": "protocol",
+   "tags": [
+    "law-politics",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Diplomatic protocol required the ambassador to arrive before the guests.",
+     "zh": "按照外交礼仪，大使需要先于宾客到场。"
+    }
+   ]
+  },
+  {
+   "headword": "implicit",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "By saying nothing, the board gave its implicit approval.",
+     "zh": "董事会不置一词，等于默许了。"
+    }
+   ]
+  },
+  {
+   "headword": "accumulate",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He had accumulated a fortune in property before he turned forty.",
+     "zh": "他四十岁之前就靠房地产积累了一大笔财富。"
+    }
+   ]
+  },
+  {
+   "headword": "comply",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Firms that fail to comply with the rules face heavy fines.",
+     "zh": "不遵守规定的公司将面临巨额罚款。"
+    }
+   ]
+  },
+  {
+   "headword": "hypothesis",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The data do not support the hypothesis that higher wages cause inflation.",
+     "zh": "数据并不支持“工资上涨导致通胀”这一假设。"
+    }
+   ]
+  },
+  {
+   "headword": "reinforce",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Regular practice reinforces what you learn in class.",
+     "text": "The scandal only reinforced public distrust of the banks.",
+     "zh": "这起丑闻只是加深了公众对银行的不信任。"
+    },
+    {
+     "sense": 1,
+     "text": "Engineers reinforced the old bridge with steel beams.",
+     "zh": "工程师用钢梁加固了那座旧桥。"
+    }
+   ]
+  },
+  {
+   "headword": "batch",
+   "tags": [
+    "food-drink",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We baked a batch of twenty cookies.",
+     "text": "The bakery makes a fresh batch of croissants every morning.",
+     "zh": "这家面包店每天早上都会烤一炉新鲜的牛角包。"
+    },
+    {
+     "sense": 1,
+     "text": "The first batch of the new phones sold out in minutes.",
+     "zh": "第一批新手机几分钟内就卖光了。"
+    }
+   ]
+  },
+  {
+   "headword": "compatible",
+   "tags": [
+    "tech",
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Their goals were never really compatible, so the partnership ended.",
+     "zh": "他们的目标从来就不太契合，于是合伙关系就此结束。"
+    }
+   ]
+  },
+  {
+   "headword": "deploy",
+   "tags": [
+    "tech",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The government deployed extra troops along the northern border.",
+     "zh": "政府在北部边境增派了部队。"
+    }
+   ]
+  },
+  {
+   "headword": "entrepreneur",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The tech entrepreneur sold her company for three hundred million dollars.",
+     "zh": "这位科技创业者以三亿美元卖掉了自己的公司。"
+    }
+   ]
+  },
+  {
+   "headword": "integrity",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The scandal raised questions about the integrity of the election.",
+     "zh": "这起丑闻让人怀疑选举是否公正。"
+    }
+   ]
+  },
+  {
+   "headword": "magnitude",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Few economists predicted the magnitude of the downturn.",
+     "zh": "几乎没有经济学家预料到这次经济下滑的严重程度。"
+    }
+   ]
+  },
+  {
+   "headword": "profound",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Losing his business partner had a profound effect on him.",
+     "zh": "失去生意伙伴对他产生了深远的影响。"
+    }
+   ]
+  },
+  {
+   "headword": "segment",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Luxury travel is the fastest-growing segment of the market.",
+     "zh": "奢华旅行是这个市场中增长最快的细分领域。"
+    }
+   ]
+  },
+  {
+   "headword": "accelerate",
+   "tags": [
+    "business",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The pandemic accelerated the shift to online banking.",
+     "zh": "疫情加速了人们向网上银行的转移。"
+    }
+   ]
+  },
+  {
+   "headword": "competent",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We need a competent accountant, not a cheap one.",
+     "zh": "我们需要的是一位称职的会计，而不是便宜的。"
+    }
+   ]
+  },
+  {
+   "headword": "default",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "If you do nothing, the default option is to stay in the pension scheme.",
+     "zh": "如果你什么都不做，默认选项就是继续留在养老金计划里。"
+    }
+   ]
+  },
+  {
+   "headword": "exploit",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The scheme exploited a loophole in the tax law.",
+     "zh": "该计划钻了税法的一个漏洞。"
+    }
+   ]
+  },
+  {
+   "headword": "render",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The scandal rendered his position as chairman untenable.",
+     "zh": "这起丑闻使他的董事长职位难以为继。"
+    }
+   ]
+  },
+  {
+   "headword": "ambiguous",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Her reply to the offer was polite but deliberately ambiguous.",
+     "zh": "她对这份邀约的答复很客气，却故意含糊其辞。"
+    }
+   ]
+  },
+  {
+   "headword": "audit",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "An independent audit found serious problems with the charity's accounts.",
+     "zh": "一项独立审计发现，这家慈善机构的账目存在严重问题。"
+    }
+   ]
+  },
+  {
+   "headword": "compassion",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The judge showed compassion and gave him a suspended sentence.",
+     "zh": "法官动了恻隐之心，判他缓刑。"
+    }
+   ]
+  },
+  {
+   "headword": "initiate",
+   "tags": [
+    "business",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Our class initiated a project to plant more trees.",
+     "text": "Local residents initiated a project to plant more trees.",
+     "zh": "当地居民发起了一个多种树的项目。"
+    },
+    {
+     "sense": 1,
+     "text": "The bank has initiated legal proceedings against its former director.",
+     "zh": "这家银行已对其前董事提起诉讼。"
+    }
+   ]
+  },
+  {
+   "headword": "merit",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There is some merit in waiting until prices fall.",
+     "zh": "等价格降下来再说，也不无道理。"
+    }
+   ]
+  },
+  {
+   "headword": "pursuit",
+   "tags": [
+    "ideas-communication",
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The pursuit of profit should never come at the expense of safety.",
+     "zh": "追求利润绝不应以牺牲安全为代价。"
+    }
+   ]
+  },
+  {
+   "headword": "unprecedented",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The central bank took the unprecedented step of buying shares.",
+     "zh": "央行采取了史无前例的举措：直接购买股票。"
+    }
+   ]
+  },
+  {
+   "headword": "aesthetic",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "For him, the car's aesthetic qualities matter more than its speed.",
+     "zh": "对他来说，这辆车的外观美感比速度更重要。"
+    }
+   ]
+  },
+  {
+   "headword": "bizarre",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "In a bizarre twist, the buyer turned out to be the seller's brother.",
+     "zh": "离奇的是，买家竟然是卖家的亲兄弟。"
+    }
+   ]
+  },
+  {
+   "headword": "compliance",
+   "tags": [
+    "law-politics",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "All toys must be in compliance with safety standards.",
+     "text": "All products must be in compliance with EU safety standards.",
+     "zh": "所有产品都必须符合欧盟的安全标准。"
+    },
+    {
+     "sense": 1,
+     "text": "The bank hired fifty extra staff to handle regulatory compliance.",
+     "zh": "这家银行增聘了五十名员工处理监管合规事务。"
+    }
+   ]
+  },
+  {
+   "headword": "concede",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "He conceded that his sister had won fairly.",
+     "text": "He conceded that his rival had won fairly.",
+     "zh": "他承认对手赢得光明正大。"
+    },
+    {
+     "sense": 1,
+     "text": "The minister conceded that mistakes had been made.",
+     "zh": "部长承认确实出了差错。"
+    }
+   ]
+  },
+  {
+   "headword": "diminish",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "His influence in the party has diminished since the election.",
+     "zh": "选举以来，他在党内的影响力已经减弱。"
+    }
+   ]
+  },
+  {
+   "headword": "explicit",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The instructions were explicit: no phones in the exam.",
+     "text": "The instructions were explicit: no phones in the boardroom.",
+     "zh": "指示写得很明确：会议室内禁止使用手机。"
+    },
+    {
+     "sense": 1,
+     "text": "The contract makes no explicit mention of overtime pay.",
+     "zh": "合同中没有明确提到加班费。"
+    }
+   ]
+  },
+  {
+   "headword": "innovative",
+   "tags": [
+    "business",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The chef is known for innovative dishes that blend Thai and French cooking.",
+     "zh": "这位主厨以融合泰式与法式烹饪的创新菜品著称。"
+    }
+   ]
+  },
+  {
+   "headword": "parameter",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The software lets you adjust every parameter of the model.",
+     "zh": "这款软件可以让你调整模型的每一个参数。"
+    }
+   ]
+  },
+  {
+   "headword": "subtle",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The wine has subtle notes of cherry and oak.",
+     "zh": "这款葡萄酒带有淡淡的樱桃和橡木香气。"
+    }
+   ]
+  },
+  {
+   "headword": "warrant",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The results do not warrant such an optimistic forecast.",
+     "zh": "这些结果不足以支撑如此乐观的预测。"
+    }
+   ]
+  },
+  {
+   "headword": "adverse",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The drug has very few adverse side effects.",
+     "zh": "这种药几乎没有什么不良副作用。"
+    }
+   ]
+  },
+  {
+   "headword": "collaborate",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Two classes collaborated on a big wall painting.",
+     "text": "Two studios collaborated on the film's special effects.",
+     "zh": "两家工作室合作完成了这部电影的特效。"
+    },
+    {
+     "sense": 1,
+     "text": "The two banks are collaborating on a new payments platform.",
+     "zh": "这两家银行正在合作开发一个新的支付平台。"
+    }
+   ]
+  },
+  {
+   "headword": "criterion",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Originality is one criterion for judging the stories.",
+     "text": "Price is only one criterion for choosing a supplier.",
+     "zh": "价格只是挑选供应商的标准之一。"
+    },
+    {
+     "sense": 1,
+     "text": "Which criterion matters most to you when you choose a hotel?",
+     "zh": "选酒店时，你最看重哪一条标准？"
+    }
+   ]
+  },
+  {
+   "headword": "depict",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The film depicts the banker as a lonely and ruthless man.",
+     "zh": "这部电影把那位银行家刻画成一个孤独而冷酷的人。"
+    }
+   ]
+  },
+  {
+   "headword": "elaborate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "They built an elaborate sandcastle with towers and bridges.",
+     "text": "The chef prepared an elaborate dessert of spun sugar and gold leaf.",
+     "zh": "主厨做了一道用拉丝糖和金箔装饰的精致甜点。"
+    },
+    {
+     "sense": 1,
+     "text": "The gang had devised an elaborate scheme to launder the money.",
+     "zh": "这个团伙设计了一套复杂的洗钱方案。"
+    }
+   ]
+  },
+  {
+   "headword": "grim",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The latest figures paint a grim picture of the economy.",
+     "zh": "最新数据显示，经济形势相当严峻。"
+    }
+   ]
+  },
+  {
+   "headword": "methodology",
+   "tags": [
+    "education",
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Critics questioned the methodology behind the poll.",
+     "zh": "批评者质疑这项民调所用的方法。"
+    }
+   ]
+  },
+  {
+   "headword": "regulate",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A new agency will regulate the cryptocurrency market.",
+     "zh": "一个新机构将负责监管加密货币市场。"
+    }
+   ]
+  },
+  {
+   "headword": "sanction",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The trip went ahead with the sanction of the head teacher.",
+     "text": "The deal went ahead with the sanction of the board.",
+     "zh": "这笔交易在董事会的批准下得以推进。"
+    },
+    {
+     "sense": 1,
+     "text": "The UN imposed economic sanctions on the regime.",
+     "zh": "联合国对该政权实施了经济制裁。"
+    }
+   ]
+  },
+  {
+   "headword": "tactic",
+   "tags": [
+    "business",
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Delaying payment is a common tactic among large retailers.",
+     "zh": "拖延付款是大型零售商惯用的手段。"
+    }
+   ]
+  },
+  {
+   "headword": "undermine",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Constant criticism can undermine a child's confidence.",
+     "text": "Constant criticism can undermine an employee's confidence.",
+     "zh": "没完没了的批评会削弱员工的自信心。"
+    },
+    {
+     "sense": 1,
+     "text": "Rising debt could undermine the country's recovery.",
+     "zh": "不断攀升的债务可能拖累国家的经济复苏。"
+    }
+   ]
+  },
+  {
+   "headword": "viable",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Without new investors, the airline is no longer commercially viable.",
+     "zh": "没有新的投资者，这家航空公司在商业上已难以为继。"
+    }
+   ]
+  },
+  {
+   "headword": "autonomy",
+   "tags": [
+    "law-politics",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The teacher gave each group autonomy to choose their project.",
+     "text": "The manager gave each team autonomy to set its own targets.",
+     "zh": "经理让各团队自主设定目标。"
+    },
+    {
+     "sense": 1,
+     "text": "The region has long demanded greater autonomy from the central government.",
+     "zh": "该地区长期以来一直要求中央政府给予更大的自治权。"
+    }
+   ]
+  },
+  {
+   "headword": "conceive",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel was conceived as a retreat for busy executives.",
+     "zh": "这家酒店最初的构想是做忙碌高管的休憩之所。"
+    }
+   ]
+  },
+  {
+   "headword": "contend",
+   "tags": [
+    "ideas-communication",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Her lawyers contend that the contract was never valid.",
+     "zh": "她的律师主张该合同从来就不具法律效力。"
+    }
+   ]
+  },
+  {
+   "headword": "disrupt",
+   "tags": [
+    "business",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Streaming services have disrupted the entire music industry.",
+     "zh": "流媒体服务颠覆了整个音乐产业。"
+    }
+   ]
+  },
+  {
+   "headword": "hierarchy",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There is a clear hierarchy in the school's leadership.",
+     "text": "There is a rigid hierarchy in the bank's management.",
+     "zh": "这家银行的管理层等级森严。"
+    },
+    {
+     "sense": 1,
+     "text": "In many Asian firms, respect for hierarchy shapes every meeting.",
+     "zh": "在许多亚洲公司里，对层级的尊重左右着每一次会议。"
+    }
+   ]
+  },
+  {
+   "headword": "mandate",
+   "tags": [
+    "law-politics",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The committee has a mandate to improve school meals.",
+     "text": "The new government has a clear mandate for tax reform.",
+     "zh": "新政府获得了推行税制改革的明确授权。"
+    },
+    {
+     "sense": 1,
+     "text": "The board gave the chief executive a mandate to sell the loss-making division.",
+     "zh": "董事会授权首席执行官出售亏损的部门。"
+    }
+   ]
+  },
+  {
+   "headword": "supplement",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The website is a useful supplement to the textbook.",
+     "text": "The website is a useful supplement to the printed guide.",
+     "zh": "这个网站是印刷版指南的有益补充。"
+    },
+    {
+     "sense": 1,
+     "text": "She takes a vitamin D supplement during the winter months.",
+     "zh": "冬天那几个月，她会服用维生素D补充剂。"
+    }
+   ]
+  },
+  {
+   "headword": "verify",
+   "tags": [
+    "society-media",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Journalists could not verify the claims made in the leaked memo.",
+     "zh": "记者无法核实那份泄露备忘录中的说法。"
+    }
+   ]
+  },
+  {
+   "headword": "coherent",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The government still lacks a coherent strategy on housing.",
+     "zh": "政府在住房问题上仍缺乏一套连贯的策略。"
+    }
+   ]
+  },
+  {
+   "headword": "aspiration",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The brand appeals to the aspirations of China's growing middle class.",
+     "zh": "这个品牌迎合了中国日益壮大的中产阶层的向往。"
+    }
+   ]
+  },
+  {
+   "headword": "commodity",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Oil prices rose as commodity markets reacted to the news.",
+     "zh": "大宗商品市场对这一消息作出反应，油价随之上涨。"
+    }
+   ]
+  },
+  {
+   "headword": "confidential",
+   "tags": [
+    "business",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Your exam results are confidential.",
+     "text": "Your medical records are strictly confidential.",
+     "zh": "你的医疗记录是严格保密的。"
+    },
+    {
+     "sense": 1,
+     "text": "The terms of the settlement remain confidential.",
+     "zh": "和解条款至今仍是保密的。"
+    }
+   ]
+  },
+  {
+   "headword": "delegate",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She delegated the negotiations to her deputy.",
+     "zh": "她把谈判工作交给了副手。"
+    }
+   ]
+  },
+  {
+   "headword": "foster",
+   "tags": [
+    "business",
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The new tax rules are meant to foster investment in small firms.",
+     "zh": "新的税收规定旨在促进对小企业的投资。"
+    }
+   ]
+  },
+  {
+   "headword": "intervene",
+   "tags": [
+    "law-politics",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The teacher intervened to stop the argument.",
+     "text": "The manager intervened to stop the argument.",
+     "zh": "经理出面制止了争吵。"
+    },
+    {
+     "sense": 1,
+     "text": "The central bank intervened to support the falling currency.",
+     "zh": "央行出手干预，以托住不断下跌的本币。"
+    }
+   ]
+  },
+  {
+   "headword": "remedy",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There is no quick remedy for the housing shortage.",
+     "zh": "住房短缺问题没有立竿见影的解决办法。"
+    }
+   ]
+  },
+  {
+   "headword": "systematic",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The auditors found systematic errors in the way costs were recorded.",
+     "zh": "审计人员发现，成本的记账方式存在系统性错误。"
+    }
+   ]
+  },
+  {
+   "headword": "feasible",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Moving the headquarters to Singapore is feasible but expensive.",
+     "zh": "把总部搬到新加坡可行，但代价不菲。"
+    }
+   ]
+  },
+  {
+   "headword": "amend",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We amended the report after the teacher's comments.",
+     "text": "We amended the report after the client's comments.",
+     "zh": "根据客户的意见，我们修改了报告。"
+    },
+    {
+     "sense": 1,
+     "text": "Parliament voted to amend the constitution.",
+     "zh": "议会投票通过了修宪。"
+    }
+   ]
+  },
+  {
+   "headword": "bulk",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The bulk of his wealth is tied up in property.",
+     "zh": "他的大部分财富都压在房产上。"
+    }
+   ]
+  },
+  {
+   "headword": "complement",
+   "tags": [
+    "ideas-communication",
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A dry Riesling complements spicy Thai food beautifully.",
+     "zh": "干型雷司令与辛辣的泰国菜相得益彰。"
+    }
+   ]
+  },
+  {
+   "headword": "contradict",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Her account of the meeting contradicts what the minister told reporters.",
+     "zh": "她对会议的描述与部长对记者的说法相矛盾。"
+    }
+   ]
+  },
+  {
+   "headword": "dilemma",
+   "tags": [
+    "ideas-communication",
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I was in a dilemma about which club to join.",
+     "text": "I was in a dilemma about whether to accept the job in Singapore.",
+     "zh": "要不要接受新加坡那份工作，我左右为难。"
+    },
+    {
+     "sense": 1,
+     "text": "The central bank faces a dilemma: fight inflation or protect growth.",
+     "zh": "央行面临两难：是抑制通胀，还是保增长。"
+    }
+   ]
+  },
+  {
+   "headword": "entity",
+   "tags": [
+    "business",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The two schools are now one entity.",
+     "text": "After the merger, the two banks became a single entity.",
+     "zh": "合并之后，两家银行成了一个实体。"
+    },
+    {
+     "sense": 1,
+     "text": "The subsidiary is a separate legal entity from its parent company.",
+     "zh": "子公司是独立于母公司的法律实体。"
+    }
+   ]
+  },
+  {
+   "headword": "surge",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A surge in demand pushed hotel prices to record levels.",
+     "zh": "需求激增，把酒店价格推到了创纪录的水平。"
+    }
+   ]
+  },
+  {
+   "headword": "threshold",
+   "tags": [
+    "time-quantity",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Children have a low pain threshold when they are tired.",
+     "text": "She has a high pain threshold and rarely takes painkillers.",
+     "zh": "她对疼痛的耐受力很强，很少吃止痛药。"
+    },
+    {
+     "sense": 1,
+     "text": "Earnings above this threshold are taxed at forty per cent.",
+     "zh": "超过这个门槛的收入按百分之四十征税。"
+    }
+   ]
+  },
+  {
+   "headword": "abolish",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The school abolished its old rule about wearing hats indoors.",
+     "text": "Several states have abolished the death penalty.",
+     "zh": "好几个州已经废除了死刑。"
+    },
+    {
+     "sense": 1,
+     "text": "The new owners abolished the dress code at headquarters.",
+     "zh": "新东家取消了总部的着装规定。"
+    }
+   ]
+  },
+  {
+   "headword": "attain",
+   "tags": [
+    "ideas-communication",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She attained the highest grade in the class.",
+     "text": "She attained the rank of general at forty-five.",
+     "zh": "她四十五岁时晋升为将军。"
+    },
+    {
+     "sense": 1,
+     "text": "Few companies ever attain that level of customer loyalty.",
+     "zh": "很少有公司能达到那样的客户忠诚度。"
+    }
+   ]
+  },
+  {
+   "headword": "coincide",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The product launch was timed to coincide with the trade fair.",
+     "zh": "产品发布特意安排在与展会同期举行。"
+    }
+   ]
+  },
+  {
+   "headword": "contemplate",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The board is contemplating a sale of the company.",
+     "zh": "董事会正在考虑出售公司。"
+    }
+   ]
+  },
+  {
+   "headword": "decisive",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Lower prices proved decisive in winning the contract.",
+     "zh": "事实证明，较低的报价是赢得合同的决定性因素。"
+    }
+   ]
+  },
+  {
+   "headword": "eligible",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Children under twelve are eligible for free entry.",
+     "text": "Residents over sixty-five are eligible for free bus travel.",
+     "zh": "六十五岁以上的居民可免费乘坐公交车。"
+    },
+    {
+     "sense": 1,
+     "text": "Only staff with two years' service are eligible for the bonus.",
+     "zh": "只有工作满两年的员工才有资格领取奖金。"
+    }
+   ]
+  },
+  {
+   "headword": "fiscal",
+   "tags": [
+    "finance",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The government's fiscal policy has done little to curb inflation.",
+     "zh": "政府的财政政策对抑制通胀收效甚微。"
+    }
+   ]
+  }
+ ]
+}

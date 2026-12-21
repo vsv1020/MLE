@@ -3,13 +3,12 @@ import SwiftUI
 /// The sticker book's contents: every page of the active language, by level, then by family.
 ///
 /// Albums are derived from the dictionary and stored nowhere (`ENGAGEMENT-PLAN.md` §1.7), so this
-/// screen is one cached album list plus one card fetch for the sticker states. Plus-pack pages
-/// carry a small "Plus" tag and stay browsable — looking at a page is never what Plus sells.
+/// screen is one cached album list plus one card fetch for the sticker states. Every page is free
+/// since 1.1, so none carries a Plus tag.
 struct StickerBookView: View {
     @Environment(\.appDependencies) private var dependencies
 
     @State private var progresses: [AlbumProgress] = []
-    @State private var plusOnlyEntryIDs: Set<String> = []
     @State private var level: AlbumLevel = .a1
     @State private var hasLoaded = false
 
@@ -121,11 +120,10 @@ struct StickerBookView: View {
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 SectionHeader(family.title, subtitle: "\(pages.count) 页")
                 ForEach(pages, id: \.album.id) { progress in
-                    let isPlus = CollectionService.isPlusAlbum(progress.album, plusOnlyEntryIDs: plusOnlyEntryIDs)
                     NavigationLink {
-                        AlbumGridView(album: progress.album, isPlusAlbum: isPlus)
+                        AlbumGridView(album: progress.album)
                     } label: {
-                        StickerAlbumRow(progress: progress, isPlus: isPlus)
+                        StickerAlbumRow(progress: progress)
                     }
                     .pressable()
                 }
@@ -136,7 +134,6 @@ struct StickerBookView: View {
     private func load() {
         let languageCode = dependencies.preferences?.activeLanguageCode ?? LearningLanguage.default.rawValue
         progresses = (try? dependencies.collection.allProgress(languageCode: languageCode)) ?? []
-        plusOnlyEntryIDs = (try? dependencies.collection.plusOnlyEntryIDs(languageCode: languageCode)) ?? []
         // Open on the first level that has pages, if A1 has none (a user-only language, say).
         let levels = availableLevels
         if !levels.contains(level), let first = levels.first {
@@ -149,7 +146,6 @@ struct StickerBookView: View {
 /// One page in the contents list: a 3×4 dot map of its stickers and `7 / 12`.
 private struct StickerAlbumRow: View {
     let progress: AlbumProgress
-    let isPlus: Bool
 
     var body: some View {
         HStack(spacing: Spacing.md) {
@@ -164,9 +160,6 @@ private struct StickerAlbumRow: View {
                 HStack(spacing: Spacing.xs) {
                     if progress.isComplete {
                         Chip("已集齐", color: Palette.success, systemImage: "star.fill")
-                    }
-                    if isPlus {
-                        Chip("Plus", color: Palette.brandSecondary, systemImage: "sparkles")
                     }
                 }
             }
@@ -193,7 +186,6 @@ private struct StickerAlbumRow: View {
         var label = "\(progress.album.family.title)，第 \(progress.album.page) 页。"
             + "\(progress.states.count) 张贴纸中有 \(progress.shinyCount) 张闪亮"
         if progress.isComplete { label += "。已集齐" }
-        if isPlus { label += "。麻薯 Plus 词库" }
         return label
     }
 }

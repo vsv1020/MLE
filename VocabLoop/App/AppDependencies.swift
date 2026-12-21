@@ -38,6 +38,11 @@ public final class AppDependencies {
     public let sounds: SoundService
     public let widgetSnapshots: WidgetSnapshotWriter
 
+    // MARK: Study loop (1.1)
+
+    public let placement: PlacementService
+    public let progress: ProgressService
+
     // MARK: Widgets (1.0.8)
 
     /// The study-session Live Activity. Inert in the unit-test host and wherever ActivityKit
@@ -117,6 +122,8 @@ public final class AppDependencies {
         self.collection = CollectionService(context: context)
         self.recap = WeeklyRecapService(context: context, engagement: engagement)
         self.questions = QuestionGenerator(context: context)
+        self.placement = PlacementService(context: context)
+        self.progress = ProgressService(context: context)
         self.sounds = SoundService()
         self.liveActivity = StudyActivityController()
         #if DEBUG
@@ -186,6 +193,12 @@ public final class AppDependencies {
         )
     }
 
+    /// How sessions run for these preferences. Classic whenever the UI tests ask for flip cards
+    /// only, so their taps stay predictable.
+    public func studyStyle(for preferences: StudyPreferences) -> StudyStyle {
+        isFlipOnlyForUITesting ? .classic : preferences.studyStyle
+    }
+
     /// The active account, guaranteed to exist.
     public var account: UserAccount? {
         try? context.activeAccount()
@@ -252,7 +265,10 @@ public final class AppDependencies {
     public func switchLanguage(to language: LearningLanguage) async {
         guard let preferences, preferences.activeLanguage != language else { return }
         await installLanguage(language)
+        let previousCode = preferences.activeLanguageCode
         preferences.activeLanguage = language
+        // Placement is per language; the level range is not. See `PlacementService`.
+        _ = try? placement.languageDidChange(from: previousCode, preferences: preferences)
         savePreferences()
         // Announcements are segmented by language; a no-op unless the user opted in.
         Task { await push.languageDidChange() }
