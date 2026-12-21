@@ -29,12 +29,18 @@ struct SettingsView: View {
                     .accessibilityIdentifier("settings.plus")
                 }
 
-                Section {
-                    DailyGoalStepper()
-                } header: {
-                    Text("每日目标")
-                } footer: {
-                    Text("达成目标会有小庆祝，然后你可以选择停下或继续背。设为 0 就是不设目标。")
+                StudyLoopSettingsSections()
+
+                // Classic only: in guided style the day's goal is one set (docs/STUDY-LOOP-1.1.md
+                // §4). The number stays in 每日计划 for the widgets.
+                if dependencies.preferences?.studyStyle == .classic {
+                    Section {
+                        DailyGoalStepper()
+                    } header: {
+                        Text("每日目标")
+                    } footer: {
+                        Text("达成目标会有小庆祝，然后你可以选择停下或继续背。设为 0 就是不设目标。")
+                    }
                 }
 
                 Section("学习") {

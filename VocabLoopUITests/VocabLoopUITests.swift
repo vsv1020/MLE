@@ -243,8 +243,11 @@ final class VocabLoopUITests: XCTestCase {
     /// learning) and nothing else is present, but checking "继续" (Continue) first would be wrong
     /// the moment a screen shows both. ("Get started" was dropped: no screen offers it, in
     /// English or Chinese.)
+    ///
+    /// "跳过，从基础开始" is onboarding's placement step (1.1): the tests skip the check, which is
+    /// a two-minute quiz with randomly sampled words and no fixed answers to tap.
     private static let firstRunAdvanceButtons = [
-        "不注册，直接使用", "开始学习", "继续",
+        "不注册，直接使用", "开始学习", "跳过，从基础开始", "继续",
     ]
 
     /// The root session's leading button, which opens the tabs.

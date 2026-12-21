@@ -14,6 +14,16 @@ struct HomeView: View {
     @State private var isConfirmingStudyAhead = false
     @State private var isShowingMochi = false
 
+    // MARK: Study loop (1.1)
+
+    /// Set by the root session on the library sheet; `nil` in classic style.
+    @Environment(\.guidedSetStatus) private var guidedSetStatus
+    @State private var isGuided = false
+    @State private var setsToday = 0
+    @State private var vocabularyEstimate: Int?
+    @State private var showsPlacementInvite = false
+    @State private var isPlacing = false
+
     /// Today lives inside the library sheet presented by the root session, so dismissing it is
     /// how you get back to a card.
     @Environment(\.dismiss) private var dismiss
@@ -23,13 +33,26 @@ struct HomeView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: Spacing.lg) {
                     header
-                    statusCard
+                    if isGuided {
+                        guidedStatusCard
+                    } else {
+                        statusCard
+                    }
+                    if showsPlacementInvite {
+                        PlacementInviteCard(
+                            onStart: { isPlacing = true },
+                            onDismiss: dismissPlacementInvite
+                        )
+                    }
                     if !visibleDailyEntries.isEmpty {
                         dailyWordsSection
                     }
                     statsRow
                     mochiRow
-                    studyAheadFooter
+                    // Study-ahead is about the due pile, which guided style never shows.
+                    if !isGuided {
+                        studyAheadFooter
+                    }
                 }
                 .padding(Spacing.md)
                 .readableWidth()
@@ -54,6 +77,9 @@ struct HomeView: View {
             }
             .sheet(isPresented: $isShowingMochi, onDismiss: reload) {
                 MochiHomeView()
+            }
+            .fullScreenCover(isPresented: $isPlacing, onDismiss: reload) {
+                PlacementView { _ in isPlacing = false }
             }
             .overlay {
                 if model.isLoading && !dependencies.isContentReady {
@@ -98,6 +124,49 @@ struct HomeView: View {
         guard days > 0 else { return "还没有开始连续打卡" }
         let suffix = model.statistics.reviewsToday == 0 ? "。今天还没学习。" : ""
         return "连续打卡 \(days) 天\(suffix)"
+    }
+
+    // MARK: - Guided status
+
+    /// Guided style: the next set, not the backlog. No due count, no ring — a set takes the most
+    /// at-risk cards and leaves the rest, so the pile is not the learner's number to carry
+    /// (docs/STUDY-LOOP-1.1.md §4).
+    private var guidedStatusCard: some View {
+        let status = guidedSetStatus ?? GuidedSetStatus.make(
+            stage: nil, introLine: "", itemNumber: 0, itemCount: 0,
+            setSize: dependencies.preferences?.effectiveSetSize ?? StudyPreferences.defaultSetSize
+        )
+        return CardContainer(style: .crayon, wobbleSeed: 0x60E0_0001) {
+            VStack(alignment: .leading, spacing: Spacing.md) {
+                VStack(alignment: .leading, spacing: Spacing.xxs) {
+                    Text(setsToday == 0 ? "今天还没有完成一组" : "今天完成了 \(setsToday) 组")
+                        .font(Typography.sectionHeader)
+                        .foregroundStyle(Palette.textPrimary)
+                    Text(status.line)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                    if let vocabularyEstimate {
+                        Text("词汇量估计 \(vocabularyEstimate.formatted())")
+                            .font(Typography.caption)
+                            .monospacedDigit()
+                            .foregroundStyle(Palette.textTertiary)
+                    }
+                }
+                .accessibilityElement(children: .combine)
+
+                // Dismisses: the set lives in the root session behind this sheet.
+                PrimaryButton(status.actionTitle, systemImage: "arrow.uturn.backward") {
+                    dismiss()
+                }
+                .accessibilityIdentifier("home.startSet")
+            }
+        }
+    }
+
+    private func dismissPlacementInvite() {
+        guard let code = dependencies.preferences?.activeLanguageCode else { return }
+        try? dependencies.placement.dismissPlacementInvite(languageCode: code)
+        showsPlacementInvite = false
     }
 
     // MARK: - Status
@@ -322,9 +391,26 @@ struct HomeView: View {
     private func reload() {
         model.goalTarget = dependencies.preferences.flatMap(\.dailyGoalTarget)
         model.load(dependencies: dependencies)
+        loadStudyLoop()
         Task {
             await dependencies.notifications.updateBadge(to: model.statistics.dueNow)
         }
+    }
+
+    /// Style, today's sets, the estimate and whether to invite to placement.
+    private func loadStudyLoop() {
+        guard let preferences = dependencies.preferences else { return }
+        let code = preferences.activeLanguageCode
+        isGuided = dependencies.studyStyle(for: preferences) == .guided
+        showsPlacementInvite = dependencies.placement.shouldInviteToPlacement(languageCode: code)
+        guard isGuided else { return }
+        // `try?` flattens to `StudyDay?`; opening Today is not activity, so nothing is created.
+        setsToday = (try? dependencies.review.studyDay(
+            for: Date(), preferences: preferences, createIfMissing: false
+        ))?.setsCompleted ?? 0
+        vocabularyEstimate = (try? dependencies.progress.vocabularyEstimate(
+            languageCode: code, preferences: preferences
+        ))?.total
     }
 
     /// The one path that still presents its own session, because it is genuinely a different
