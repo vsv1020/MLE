@@ -44,7 +44,9 @@ struct HomeView: View {
                             onDismiss: dismissPlacementInvite
                         )
                     }
-                    if !visibleDailyEntries.isEmpty {
+                    // A set picks and introduces its own new words; offering them one by one here
+                    // as well would be a second, competing way to start a word.
+                    if !isGuided, !visibleDailyEntries.isEmpty {
                         dailyWordsSection
                     }
                     statsRow

@@ -44,12 +44,14 @@ struct GuidedItemView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            ScrollViewReader { (proxy: ScrollViewProxy) in
             ScrollView {
                 VStack(alignment: .leading, spacing: Spacing.lg) {
                     metaRow
                     formatBody
                     if let feedback {
                         resultLine(feedback)
+                            .id("guided.resultAnchor")
                         if !feedback.isCorrect {
                             GuidedWordPanel(card: card, question: question, language: language)
                                 .transition(.opacity)
@@ -61,6 +63,17 @@ struct GuidedItemView: View {
                 .readableWidth()
             }
             .scrollBounceBehavior(.basedOnSize)
+            // A wrong answer's explanation sits below the options; bring it into view rather
+            // than leave it under the "继续" button.
+            .onChange(of: session.feedback) { (_: GuidedFeedback?, newValue: GuidedFeedback?) in
+                guard let newValue, !newValue.isCorrect else { return }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
+                    withAnimation(.easeOut(duration: 0.25)) {
+                        proxy.scrollTo("guided.resultAnchor", anchor: .top)
+                    }
+                }
+            }
+            }
             // Only while the right answer is showing: a tap holds the item. Added after the
             // answer, so the tap that answered can never land on it.
             .overlay {
