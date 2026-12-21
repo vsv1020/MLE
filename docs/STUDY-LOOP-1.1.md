@@ -105,6 +105,20 @@ A session is a **set**, not an endless queue.
 - Copy is plain and adult: no 啦 / 哦, no exclamation marks, numbers over adjectives.
 - The card shows the word's band ("B2") quietly beside the part of speech.
 
+## 7. Plus
+
+Words are free: every pack in every language, A1 to C1, introduces new words for everyone, and
+placement applies its result with no entitlement check. A learner placed at B1 must never find
+nothing to learn. Plus (one lifetime purchase, unchanged price) sells depth instead:
+
+- 主题学习 — sets whose new words come from one topic (商务, 金融, 旅行, 餐酒 …), from `Entry.tags`.
+- 进度报告 — the day-7 / day-14 comparisons and the per-format accuracy breakdown. The set summary,
+  vocabulary estimate and band bars stay free.
+- 记忆调节 and the 麻薯 Plus closet, as today.
+
+Existing purchasers keep everything and gain the new features. A locked feature is shown, named and
+explained once, never as an interruption inside a set.
+
 ## Out of scope
 
 Leaderboards, random rewards, new notifications, anything that needs a network at study time.
