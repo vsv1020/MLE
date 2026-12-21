@@ -1,0 +1,2067 @@
+{
+ "entries": [
+  {
+   "headword": "hanche",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après sa prothèse de hanche, il a repris le golf en trois mois.",
+     "zh": "装了人工髋关节后，他三个月就重新打起了高尔夫。",
+     "cloze": "Après sa prothèse de {{hanche}}, il a repris le golf en trois mois."
+    }
+   ]
+  },
+  {
+   "headword": "hébergement",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hébergement chez l'habitant coûte deux fois moins cher qu'à l'hôtel.",
+     "zh": "住民宿比住酒店便宜一半。",
+     "cloze": "L'{{hébergement}} chez l'habitant coûte deux fois moins cher qu'à l'hôtel."
+    }
+   ]
+  },
+  {
+   "headword": "itinéraire",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le GPS a choisi un itinéraire qui évite les péages.",
+     "zh": "导航选了一条避开收费站的路线。",
+     "cloze": "Le GPS a choisi un {{itinéraire}} qui évite les péages."
+    }
+   ]
+  },
+  {
+   "headword": "jalousie",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Sa promotion a provoqué la jalousie de certains collègues.",
+     "zh": "他的升职引起了一些同事的嫉妒。",
+     "cloze": "Sa promotion a provoqué la {{jalousie}} de certains collègues."
+    }
+   ]
+  },
+  {
+   "headword": "jumeau",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les deux sœurs jumelles ont ouvert un restaurant ensemble.",
+     "zh": "这对双胞胎姐妹一起开了一家餐厅。",
+     "cloze": "Les deux sœurs {{jumelles}} ont ouvert un restaurant ensemble."
+    }
+   ]
+  },
+  {
+   "headword": "locataire",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le locataire précédent a laissé l'appartement dans un état déplorable.",
+     "zh": "前一位租户把公寓弄得一团糟。",
+     "cloze": "Le {{locataire}} précédent a laissé l'appartement dans un état déplorable."
+    }
+   ]
+  },
+  {
+   "headword": "lâche",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Envoyer un SMS pour rompre, c'est un peu lâche.",
+     "zh": "发短信分手有点懦弱。",
+     "cloze": "Envoyer un SMS pour rompre, c'est un peu {{lâche}}."
+    }
+   ]
+  },
+  {
+   "headword": "mettre en scène",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette saison, c'est une jeune réalisatrice qui met en scène l'opéra.",
+     "zh": "本季的这部歌剧由一位年轻女导演执导。",
+     "cloze": "Cette saison, c'est une jeune réalisatrice qui {{met en scène}} l'opéra."
+    }
+   ]
+  },
+  {
+   "headword": "motivé",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous cherchons un vendeur motivé, disponible le week-end.",
+     "zh": "我们在招一名有干劲、周末能上班的售货员。",
+     "cloze": "Nous cherchons un vendeur {{motivé}}, disponible le week-end."
+    },
+    {
+     "sense": 1,
+     "replace": "Les élèves sont très motivés cette année.",
+     "text": "Après la formation, toute l'équipe était très motivée.",
+     "zh": "培训之后，整个团队干劲十足。",
+     "cloze": "Après la formation, toute l'équipe était très {{motivée}}."
+    }
+   ]
+  },
+  {
+   "headword": "moustache",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur à la moustache nous a recommandé le plat du jour.",
+     "zh": "那位留小胡子的服务员向我们推荐了今日特色菜。",
+     "cloze": "Le serveur à la {{moustache}} nous a recommandé le plat du jour."
+    }
+   ]
+  },
+  {
+   "headword": "métropole",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La métropole lyonnaise compte plus d'un million d'habitants.",
+     "zh": "里昂都市圈有一百多万居民。",
+     "cloze": "La {{métropole}} lyonnaise compte plus d'un million d'habitants."
+    }
+   ]
+  },
+  {
+   "headword": "naïf",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai été naïf de croire que le vendeur me ferait une remise.",
+     "zh": "我太天真了，竟以为卖家会给我打折。",
+     "cloze": "J'ai été {{naïf}} de croire que le vendeur me ferait une remise."
+    }
+   ]
+  },
+  {
+   "headword": "nièce",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ma nièce vient de finir ses études d'architecture à Milan.",
+     "zh": "我侄女刚在米兰完成建筑专业的学业。",
+     "cloze": "Ma {{nièce}} vient de finir ses études d'architecture à Milan."
+    }
+   ]
+  },
+  {
+   "headword": "ongle",
+   "tags": [
+    "health",
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle se fait faire les ongles dans un salon tous les quinze jours.",
+     "zh": "她每两周去美甲店做一次指甲。",
+     "cloze": "Elle se fait faire les {{ongles}} dans un salon tous les quinze jours."
+    },
+    {
+     "sense": 1,
+     "replace": "Arrête de te ronger les ongles !",
+     "text": "Il se ronge les ongles avant chaque entretien.",
+     "zh": "每次面试前他都会咬指甲。",
+     "cloze": "Il se ronge les {{ongles}} avant chaque entretien."
+    }
+   ]
+  },
+  {
+   "headword": "petite-fille",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a appris à cuisiner avec sa grand-mère et passe la recette à sa petite-fille.",
+     "zh": "她跟祖母学会了做饭，如今又把这道菜谱传给了孙女。",
+     "cloze": "Elle a appris à cuisiner avec sa grand-mère et passe la recette à sa {{petite-fille}}."
+    }
+   ]
+  },
+  {
+   "headword": "postuler",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Plus de trois cents candidats ont postulé pour ce poste de sommelier.",
+     "zh": "三百多名候选人申请了这个侍酒师职位。",
+     "cloze": "Plus de trois cents candidats ont {{postulé}} pour ce poste de sommelier."
+    }
+   ]
+  },
+  {
+   "headword": "raide",
+   "tags": [
+    "health",
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a les cheveux très raides et rêve de boucles.",
+     "zh": "她的头发很直，梦想着有一头卷发。",
+     "cloze": "Elle a les cheveux très {{raides}} et rêve de boucles."
+    }
+   ]
+  },
+  {
+   "headword": "rez-de-chaussée",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les appartements en rez-de-chaussée se vendent moins cher.",
+     "zh": "底层的公寓卖得便宜一些。",
+     "cloze": "Les appartements en {{rez-de-chaussée}} se vendent moins cher."
+    }
+   ]
+  },
+  {
+   "headword": "se calmer",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vent devrait se calmer en fin de journée.",
+     "zh": "风傍晚应该会小下来。",
+     "cloze": "Le vent devrait {{se calmer}} en fin de journée."
+    }
+   ]
+  },
+  {
+   "headword": "se garer",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a mis vingt minutes à se garer devant le restaurant.",
+     "zh": "他花了二十分钟才在餐厅门口停好车。",
+     "cloze": "Il a mis vingt minutes à {{se garer}} devant le restaurant."
+    }
+   ]
+  },
+  {
+   "headword": "se réjouir",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les hôteliers se réjouissent du retour des touristes américains.",
+     "zh": "酒店老板们为美国游客的回归感到高兴。",
+     "cloze": "Les hôteliers {{se réjouissent}} du retour des touristes américains."
+    }
+   ]
+  },
+  {
+   "headword": "sourcil",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le sommelier a levé un sourcil quand j'ai demandé des glaçons.",
+     "zh": "我要冰块时，侍酒师挑了挑眉毛。",
+     "cloze": "Le sommelier a levé un {{sourcil}} quand j'ai demandé des glaçons."
+    }
+   ]
+  },
+  {
+   "headword": "souriant",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le personnel de l'hôtel est toujours souriant, même à minuit.",
+     "zh": "酒店员工即使在午夜也总是面带笑容。",
+     "cloze": "Le personnel de l'hôtel est toujours {{souriant}}, même à minuit."
+    }
+   ]
+  },
+  {
+   "headword": "spontané",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le public a réservé au chanteur une ovation spontanée.",
+     "zh": "观众自发地为歌手起立鼓掌。",
+     "cloze": "Le public a réservé au chanteur une ovation {{spontanée}}."
+    }
+   ]
+  },
+  {
+   "headword": "teint",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après une semaine au soleil, elle avait un joli teint hâlé.",
+     "zh": "晒了一周太阳，她的肤色晒成了好看的小麦色。",
+     "cloze": "Après une semaine au soleil, elle avait un joli {{teint}} hâlé."
+    }
+   ]
+  },
+  {
+   "headword": "visa",
+   "tags": [
+    "travel",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les Français n'ont pas besoin de visa pour aller au Japon.",
+     "zh": "法国人去日本不需要签证。",
+     "cloze": "Les Français n'ont pas besoin de {{visa}} pour aller au Japon."
+    }
+   ]
+  },
+  {
+   "headword": "volcan",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le volcan islandais a paralysé le trafic aérien pendant une semaine.",
+     "zh": "冰岛的那座火山让航空交通瘫痪了一周。",
+     "cloze": "Le {{volcan}} islandais a paralysé le trafic aérien pendant une semaine."
+    }
+   ]
+  },
+  {
+   "headword": "égoïste",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il est trop égoïste pour penser aux autres.",
+     "zh": "他太自私了，根本不会为别人着想。",
+     "cloze": "Il est trop {{égoïste}} pour penser aux autres."
+    },
+    {
+     "sense": 1,
+     "replace": "Ne sois pas égoïste, partage avec ta sœur.",
+     "text": "Ne sois pas égoïste, laisse ta place à cette dame âgée.",
+     "zh": "别那么自私，把座位让给这位老太太。",
+     "cloze": "Ne sois pas {{égoïste}}, laisse ta place à cette dame âgée."
+    }
+   ]
+  },
+  {
+   "headword": "épice",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le marché d'Istanbul est célèbre pour ses épices.",
+     "zh": "伊斯坦布尔的市场以香料闻名。",
+     "cloze": "Le marché d'Istanbul est célèbre pour ses {{épices}}."
+    }
+   ]
+  },
+  {
+   "headword": "déménagement",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le déménagement de Paris à Marseille nous a coûté deux mille euros.",
+     "zh": "从巴黎搬到马赛花了我们两千欧元。",
+     "cloze": "Le {{déménagement}} de Paris à Marseille nous a coûté deux mille euros."
+    }
+   ]
+  },
+  {
+   "headword": "farine",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce boulanger utilise uniquement de la farine bio.",
+     "zh": "这位面包师只用有机面粉。",
+     "cloze": "Ce boulanger utilise uniquement de la {{farine}} bio."
+    }
+   ]
+  },
+  {
+   "headword": "grotte",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les peintures de la grotte de Lascaux ont plus de dix-sept mille ans.",
+     "zh": "拉斯科洞穴的壁画已有一万七千多年历史。",
+     "cloze": "Les peintures de la {{grotte}} de Lascaux ont plus de dix-sept mille ans."
+    }
+   ]
+  },
+  {
+   "headword": "renouvelable",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel est entièrement chauffé grâce aux énergies renouvelables.",
+     "zh": "这家酒店完全依靠可再生能源供暖。",
+     "cloze": "L'hôtel est entièrement chauffé grâce aux énergies {{renouvelables}}."
+    }
+   ]
+  },
+  {
+   "headword": "arrogant",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur parisien n'était pas arrogant, juste pressé.",
+     "zh": "那个巴黎服务员并不傲慢，只是太忙了。",
+     "cloze": "Le serveur parisien n'était pas {{arrogant}}, juste pressé."
+    }
+   ]
+  },
+  {
+   "headword": "bouillir",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Faites bouillir l'eau avant d'ajouter le riz.",
+     "zh": "先把水烧开，再放米。",
+     "cloze": "Faites {{bouillir}} l'eau avant d'ajouter le riz."
+    }
+   ]
+  },
+  {
+   "headword": "bouleversé",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les habitants sont bouleversés par l'incendie de la cathédrale.",
+     "zh": "大教堂失火让居民们深受震动。",
+     "cloze": "Les habitants sont {{bouleversés}} par l'incendie de la cathédrale."
+    }
+   ]
+  },
+  {
+   "headword": "carbone",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'entreprise veut atteindre la neutralité carbone en 2040.",
+     "zh": "公司希望在2040年实现碳中和。",
+     "cloze": "L'entreprise veut atteindre la neutralité {{carbone}} en 2040."
+    }
+   ]
+  },
+  {
+   "headword": "chauve",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il est devenu chauve à trente ans et s'est rasé la tête.",
+     "zh": "他三十岁就秃了，干脆剃了光头。",
+     "cloze": "Il est devenu {{chauve}} à trente ans et s'est rasé la tête."
+    }
+   ]
+  },
+  {
+   "headword": "cicatrice",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'opération n'a laissé qu'une petite cicatrice.",
+     "zh": "手术只留下了一道小疤。",
+     "cloze": "L'opération n'a laissé qu'une petite {{cicatrice}}."
+    }
+   ]
+  },
+  {
+   "headword": "divorcer",
+   "tags": [
+    "people-relationships",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "De plus en plus de couples divorcent après la retraite.",
+     "zh": "越来越多的夫妇在退休后离婚。",
+     "cloze": "De plus en plus de couples {{divorcent}} après la retraite."
+    }
+   ]
+  },
+  {
+   "headword": "décoller",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vol a décollé avec deux heures de retard.",
+     "zh": "航班晚了两个小时起飞。",
+     "cloze": "Le vol a {{décollé}} avec deux heures de retard."
+    }
+   ]
+  },
+  {
+   "headword": "détendu",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'ambiance au bureau est plus détendue le vendredi.",
+     "zh": "周五办公室的气氛更轻松。",
+     "cloze": "L'ambiance au bureau est plus {{détendue}} le vendredi."
+    }
+   ]
+  },
+  {
+   "headword": "enterrement",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a pris l'avion pour assister à l'enterrement de son oncle.",
+     "zh": "他坐飞机去参加叔叔的葬礼。",
+     "cloze": "Il a pris l'avion pour assister à l'{{enterrement}} de son oncle."
+    }
+   ]
+  },
+  {
+   "headword": "environnemental",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le projet d'aéroport a été refusé pour des raisons environnementales.",
+     "zh": "机场项目因环境原因被否决。",
+     "cloze": "Le projet d'aéroport a été refusé pour des raisons {{environnementales}}."
+    }
+   ]
+  },
+  {
+   "headword": "excursion",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel organise une excursion au Mont-Saint-Michel chaque mardi.",
+     "zh": "酒店每周二组织去圣米歇尔山的短途游。",
+     "cloze": "L'hôtel organise une {{excursion}} au Mont-Saint-Michel chaque mardi."
+    }
+   ]
+  },
+  {
+   "headword": "grenier",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils ont transformé le grenier en bureau.",
+     "zh": "他们把阁楼改成了书房。",
+     "cloze": "Ils ont transformé le {{grenier}} en bureau."
+    }
+   ]
+  },
+  {
+   "headword": "grossir",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec le télétravail, beaucoup de gens ont grossi.",
+     "zh": "远程办公以来，很多人都长胖了。",
+     "cloze": "Avec le télétravail, beaucoup de gens ont {{grossi}}."
+    }
+   ]
+  },
+  {
+   "headword": "guérison",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Sa guérison a surpris tous les médecins.",
+     "zh": "他的痊愈让所有医生都感到惊讶。",
+     "cloze": "Sa {{guérison}} a surpris tous les médecins."
+    }
+   ]
+  },
+  {
+   "headword": "honteux",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il était honteux d'avoir oublié le prénom de son client.",
+     "zh": "他忘了客户的名字，感到很羞愧。",
+     "cloze": "Il était {{honteux}} d'avoir oublié le prénom de son client."
+    }
+   ]
+  },
+  {
+   "headword": "inondation",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'inondation a envahi les caves de tout le quartier.",
+     "zh": "洪水淹没了整个街区的地窖。",
+     "cloze": "L'{{inondation}} a envahi les caves de tout le quartier."
+    }
+   ]
+  },
+  {
+   "headword": "intelligence artificielle",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'intelligence artificielle traduit déjà les menus en temps réel.",
+     "zh": "人工智能已经能实时翻译菜单了。",
+     "cloze": "L'{{intelligence artificielle}} traduit déjà les menus en temps réel."
+    }
+   ]
+  },
+  {
+   "headword": "maquillage",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le maquillage des actrices prend parfois deux heures.",
+     "zh": "女演员的妆有时要化两个小时。",
+     "cloze": "Le {{maquillage}} des actrices prend parfois deux heures."
+    }
+   ]
+  },
+  {
+   "headword": "marée",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les pêcheurs partent en mer à marée haute.",
+     "zh": "渔民在涨潮时出海。",
+     "cloze": "Les pêcheurs partent en mer à {{marée}} haute."
+    }
+   ]
+  },
+  {
+   "headword": "moteur de recherche",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce site apparaît en premier dans les moteurs de recherche.",
+     "zh": "这个网站在搜索引擎里排在第一位。",
+     "cloze": "Ce site apparaît en premier dans les {{moteurs de recherche}}."
+    }
+   ]
+  },
+  {
+   "headword": "moyen de transport",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vélo est devenu un moyen de transport à part entière à Paris.",
+     "zh": "在巴黎，自行车已成为一种名副其实的交通工具。",
+     "cloze": "Le vélo est devenu un {{moyen de transport}} à part entière à Paris."
+    }
+   ]
+  },
+  {
+   "headword": "nostalgie",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce bistrot a gardé un charme qui donne la nostalgie des années cinquante.",
+     "zh": "这家小酒馆保留着一种让人怀念五十年代的魅力。",
+     "cloze": "Ce bistrot a gardé un charme qui donne la {{nostalgie}} des années cinquante."
+    }
+   ]
+  },
+  {
+   "headword": "pessimiste",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les économistes sont pessimistes pour le secteur de l'immobilier.",
+     "zh": "经济学家们对房地产行业持悲观态度。",
+     "cloze": "Les économistes sont {{pessimistes}} pour le secteur de l'immobilier."
+    }
+   ]
+  },
+  {
+   "headword": "pharmacien",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le pharmacien m'a déconseillé de prendre ces deux médicaments ensemble.",
+     "zh": "药剂师建议我不要同时服用这两种药。",
+     "cloze": "Le {{pharmacien}} m'a déconseillé de prendre ces deux médicaments ensemble."
+    }
+   ]
+  },
+  {
+   "headword": "plâtre",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a passé ses vacances avec un plâtre au bras.",
+     "zh": "他整个假期胳膊上都打着石膏。",
+     "cloze": "Il a passé ses vacances avec un {{plâtre}} au bras."
+    }
+   ]
+  },
+  {
+   "headword": "recharger",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On peut recharger sa voiture électrique sur le parking de l'hôtel.",
+     "zh": "可以在酒店停车场给电动车充电。",
+     "cloze": "On peut {{recharger}} sa voiture électrique sur le parking de l'hôtel."
+    }
+   ]
+  },
+  {
+   "headword": "ride",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce vieux vigneron a le visage couvert de rides.",
+     "zh": "这位老酒农满脸皱纹。",
+     "cloze": "Ce vieux vigneron a le visage couvert de {{rides}}."
+    }
+   ]
+  },
+  {
+   "headword": "s'énerver",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le client a commencé à s'énerver parce que son plat n'arrivait pas.",
+     "zh": "菜迟迟不来，那位顾客开始发火了。",
+     "cloze": "Le client a commencé à {{s'énerver}} parce que son plat n'arrivait pas."
+    }
+   ]
+  },
+  {
+   "headword": "se détendre",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un bain chaud aide à se détendre après une longue journée.",
+     "zh": "漫长的一天之后，泡个热水澡有助于放松。",
+     "cloze": "Un bain chaud aide à {{se détendre}} après une longue journée."
+    }
+   ]
+  },
+  {
+   "headword": "soulagé",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les passagers étaient soulagés quand l'avion a enfin atterri.",
+     "zh": "飞机终于降落时，乘客们都松了一口气。",
+     "cloze": "Les passagers étaient {{soulagés}} quand l'avion a enfin atterri."
+    }
+   ]
+  },
+  {
+   "headword": "susceptible",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef est très susceptible : ne critiquez jamais sa cuisine.",
+     "zh": "主厨很容易生气：千万别批评他的菜。",
+     "cloze": "Le chef est très {{susceptible}} : ne critiquez jamais sa cuisine."
+    }
+   ]
+  },
+  {
+   "headword": "séduisant",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'offre d'emploi est séduisante, mais le poste est à Dubaï.",
+     "zh": "这份工作很诱人，但职位在迪拜。",
+     "cloze": "L'offre d'emploi est {{séduisante}}, mais le poste est à Dubaï."
+    }
+   ]
+  },
+  {
+   "headword": "tatouage",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Certaines entreprises acceptent mal les tatouages visibles.",
+     "zh": "有些公司不太接受露在外面的文身。",
+     "cloze": "Certaines entreprises acceptent mal les {{tatouages}} visibles."
+    }
+   ]
+  },
+  {
+   "headword": "transports en commun",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les transports en commun sont gratuits le jour des élections.",
+     "zh": "选举日公共交通免费。",
+     "cloze": "Les {{transports en commun}} sont gratuits le jour des élections."
+    }
+   ]
+  },
+  {
+   "headword": "télétravail",
+   "tags": [
+    "business",
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le télétravail a permis à beaucoup de familles de quitter Paris.",
+     "zh": "远程办公让很多家庭得以离开巴黎。",
+     "cloze": "Le {{télétravail}} a permis à beaucoup de familles de quitter Paris."
+    }
+   ]
+  },
+  {
+   "headword": "têtu",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon associé est têtu : impossible de le faire changer d'avis.",
+     "zh": "我的合伙人很固执，根本没法让他改变主意。",
+     "cloze": "Mon associé est {{têtu}} : impossible de le faire changer d'avis."
+    }
+   ]
+  },
+  {
+   "headword": "vertige",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a refusé de monter au sommet de la tour Eiffel à cause du vertige.",
+     "zh": "他因为恐高，不肯登上埃菲尔铁塔顶。",
+     "cloze": "Il a refusé de monter au sommet de la tour Eiffel à cause du {{vertige}}."
+    }
+   ]
+  },
+  {
+   "headword": "veuf",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Veuf depuis peu, il a vendu la maison et s'est installé près de sa fille.",
+     "zh": "他刚丧偶不久，就卖了房子，搬到女儿家附近。",
+     "cloze": "{{Veuf}} depuis peu, il a vendu la maison et s'est installé près de sa fille."
+    }
+   ]
+  },
+  {
+   "headword": "voisinage",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un nouveau supermarché a ouvert dans le voisinage.",
+     "zh": "附近新开了一家超市。",
+     "cloze": "Un nouveau supermarché a ouvert dans le {{voisinage}}."
+    }
+   ]
+  },
+  {
+   "headword": "bail",
+   "tags": [
+    "home",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le propriétaire ne peut pas résilier le bail sans motif sérieux.",
+     "zh": "没有正当理由，房东不能解除租约。",
+     "cloze": "Le propriétaire ne peut pas résilier le {{bail}} sans motif sérieux."
+    }
+   ]
+  },
+  {
+   "headword": "croisière",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une croisière sur le Nil était le rêve de sa vie.",
+     "zh": "乘船游尼罗河是她毕生的梦想。",
+     "cloze": "Une {{croisière}} sur le Nil était le rêve de sa vie."
+    }
+   ]
+  },
+  {
+   "headword": "cuisson",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La cuisson du riz demande vingt minutes.",
+     "zh": "煮米饭需要二十分钟。",
+     "cloze": "La {{cuisson}} du riz demande vingt minutes."
+    }
+   ]
+  },
+  {
+   "headword": "escale",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous avons profité d'une escale de dix heures pour visiter Istanbul.",
+     "zh": "我们利用十个小时的经停游览了伊斯坦布尔。",
+     "cloze": "Nous avons profité d'une {{escale}} de dix heures pour visiter Istanbul."
+    }
+   ]
+  },
+  {
+   "headword": "falaise",
+   "tags": [
+    "travel",
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les falaises d'Étretat attirent des milliers de photographes.",
+     "zh": "埃特勒塔的悬崖吸引了成千上万的摄影师。",
+     "cloze": "Les {{falaises}} d'Étretat attirent des milliers de photographes."
+    }
+   ]
+  },
+  {
+   "headword": "gaspiller",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les restaurants gaspillent chaque jour des tonnes de nourriture.",
+     "zh": "餐馆每天浪费数吨食物。",
+     "cloze": "Les restaurants {{gaspillent}} chaque jour des tonnes de nourriture."
+    }
+   ]
+  },
+  {
+   "headword": "rénover",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La mairie a rénové la place du marché.",
+     "zh": "市政府翻修了集市广场。",
+     "cloze": "La mairie a {{rénové}} la place du marché."
+    }
+   ]
+  },
+  {
+   "headword": "sécheresse",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La sécheresse a fait monter le prix du blé.",
+     "zh": "干旱推高了小麦价格。",
+     "cloze": "La {{sécheresse}} a fait monter le prix du blé."
+    }
+   ]
+  },
+  {
+   "headword": "accoucher",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a accouché dans le taxi, sur la route de l'hôpital.",
+     "zh": "她在去医院路上的出租车里生了孩子。",
+     "cloze": "Elle a {{accouché}} dans le taxi, sur la route de l'hôpital."
+    }
+   ]
+  },
+  {
+   "headword": "allergique",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur doit savoir si vous êtes allergique aux fruits à coque.",
+     "zh": "服务员需要知道您是否对坚果过敏。",
+     "cloze": "Le serveur doit savoir si vous êtes {{allergique}} aux fruits à coque."
+    }
+   ]
+  },
+  {
+   "headword": "anxieux",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il est anxieux à l'idée de prendre la parole en public.",
+     "zh": "一想到要当众讲话，他就很焦虑。",
+     "cloze": "Il est {{anxieux}} à l'idée de prendre la parole en public."
+    }
+   ]
+  },
+  {
+   "headword": "atterrir",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous avons atterri à Pékin sous la neige.",
+     "zh": "我们在大雪中降落在北京。",
+     "cloze": "Nous avons {{atterri}} à Pékin sous la neige."
+    }
+   ]
+  },
+  {
+   "headword": "déprimé",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hiver gris de Paris le rend un peu déprimé.",
+     "zh": "巴黎灰蒙蒙的冬天让他有点消沉。",
+     "cloze": "L'hiver gris de Paris le rend un peu {{déprimé}}."
+    }
+   ]
+  },
+  {
+   "headword": "freiner",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chauffeur du bus a freiné brusquement et un passager est tombé.",
+     "zh": "公交车司机猛地一刹车，一位乘客摔倒了。",
+     "cloze": "Le chauffeur du bus a {{freiné}} brusquement et un passager est tombé."
+    }
+   ]
+  },
+  {
+   "headword": "glacier",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le glacier du Rhône est recouvert de bâches pour ralentir la fonte.",
+     "zh": "罗讷冰川被盖上了篷布，以减缓融化。",
+     "cloze": "Le {{glacier}} du Rhône est recouvert de bâches pour ralentir la fonte."
+    }
+   ]
+  },
+  {
+   "headword": "griller",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le poisson est grillé au feu de bois et servi avec des légumes.",
+     "zh": "鱼用柴火烤，配蔬菜上桌。",
+     "cloze": "Le poisson est {{grillé}} au feu de bois et servi avec des légumes."
+    }
+   ]
+  },
+  {
+   "headword": "hypocrite",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce compliment était un peu hypocrite, tout le monde l'a compris.",
+     "zh": "这句恭维有点虚伪，大家都听得出来。",
+     "cloze": "Ce compliment était un peu {{hypocrite}}, tout le monde l'a compris."
+    }
+   ]
+  },
+  {
+   "headword": "migraine",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les écrans me donnent souvent la migraine.",
+     "zh": "看屏幕常常让我偏头痛。",
+     "cloze": "Les écrans me donnent souvent la {{migraine}}."
+    }
+   ]
+  },
+  {
+   "headword": "nausée",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Certains médicaments contre le cancer provoquent des nausées.",
+     "zh": "有些抗癌药会引起恶心。",
+     "cloze": "Certains médicaments contre le cancer provoquent des {{nausées}}."
+    }
+   ]
+  },
+  {
+   "headword": "rougir",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a rougi quand le chef a félicité son travail devant tout le monde.",
+     "zh": "主管当着大家的面表扬她的工作，她脸红了。",
+     "cloze": "Elle a {{rougi}} quand le chef a félicité son travail devant tout le monde."
+    }
+   ]
+  },
+  {
+   "headword": "se fâcher",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le patron s'est fâché quand il a vu le montant de la facture.",
+     "zh": "老板看到账单金额时发火了。",
+     "cloze": "Le patron {{s'est fâché}} quand il a vu le montant de la facture."
+    }
+   ]
+  },
+  {
+   "headword": "tousser",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La fumée des cigarettes le fait tousser.",
+     "zh": "烟味让他咳嗽。",
+     "cloze": "La fumée des cigarettes le fait {{tousser}}."
+    }
+   ]
+  },
+  {
+   "headword": "végétarien",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "De plus en plus de restaurants proposent un plat végétarien.",
+     "zh": "越来越多的餐厅提供素食菜品。",
+     "cloze": "De plus en plus de restaurants proposent un plat {{végétarien}}."
+    }
+   ]
+  },
+  {
+   "headword": "cascade",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après deux heures de marche, nous avons atteint la cascade.",
+     "zh": "走了两个小时后，我们到达了瀑布。",
+     "cloze": "Après deux heures de marche, nous avons atteint la {{cascade}}."
+    }
+   ]
+  },
+  {
+   "headword": "déguster",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous avons dégusté des huîtres directement sur le port.",
+     "zh": "我们直接在港口品尝了生蚝。",
+     "cloze": "Nous avons {{dégusté}} des huîtres directement sur le port."
+    }
+   ]
+  },
+  {
+   "headword": "effet de serre",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'élevage intensif contribue fortement à l'effet de serre.",
+     "zh": "集约化养殖大大加剧了温室效应。",
+     "cloze": "L'élevage intensif contribue fortement à l'{{effet de serre}}."
+    }
+   ]
+  },
+  {
+   "headword": "gaspillage",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Laisser la lumière allumée toute la nuit, c'est du gaspillage.",
+     "zh": "灯开一整夜，这是浪费。",
+     "cloze": "Laisser la lumière allumée toute la nuit, c'est du {{gaspillage}}."
+    }
+   ]
+  },
+  {
+   "headword": "gastronomie",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Lyon est considérée comme la capitale de la gastronomie.",
+     "zh": "里昂被视为美食之都。",
+     "cloze": "Lyon est considérée comme la capitale de la {{gastronomie}}."
+    }
+   ]
+  },
+  {
+   "headword": "maladroit",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je suis trop maladroit pour monter ce meuble tout seul.",
+     "zh": "我太笨手笨脚了，没法一个人组装这件家具。",
+     "cloze": "Je suis trop {{maladroit}} pour monter ce meuble tout seul."
+    }
+   ]
+  },
+  {
+   "headword": "meublé",
+   "homograph": 2,
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les appartements meublés se louent plus cher.",
+     "zh": "带家具的公寓租金更高。",
+     "cloze": "Les appartements {{meublés}} se louent plus cher."
+    }
+   ]
+  },
+  {
+   "headword": "pourboire",
+   "tags": [
+    "food-drink",
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Aux États-Unis, le pourboire représente une grande partie du salaire des serveurs.",
+     "zh": "在美国，小费占服务员收入的很大一部分。",
+     "cloze": "Aux États-Unis, le {{pourboire}} représente une grande partie du salaire des serveurs."
+    }
+   ]
+  },
+  {
+   "headword": "tramway",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le tramway relie l'aéroport au centre-ville en vingt minutes.",
+     "zh": "有轨电车二十分钟就能从机场到市中心。",
+     "cloze": "Le {{tramway}} relie l'aéroport au centre-ville en vingt minutes."
+    }
+   ]
+  },
+  {
+   "headword": "vomir",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le mal de mer l'a fait vomir pendant toute la traversée.",
+     "zh": "晕船让他整个航程都在呕吐。",
+     "cloze": "Le mal de mer l'a fait {{vomir}} pendant toute la traversée."
+    },
+    {
+     "sense": 1,
+     "replace": "L'enfant a vomi dans la voiture.",
+     "text": "Il a trop bu à la soirée et il a vomi dans le taxi.",
+     "zh": "他在晚会上喝多了，在出租车里吐了。",
+     "cloze": "Il a trop bu à la soirée et il a {{vomi}} dans le taxi."
+    }
+   ]
+  },
+  {
+   "headword": "épanoui",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle semble très épanouie dans sa nouvelle vie à la campagne.",
+     "zh": "她在乡下的新生活似乎过得很舒心。",
+     "cloze": "Elle semble très {{épanouie}} dans sa nouvelle vie à la campagne."
+    }
+   ]
+  },
+  {
+   "headword": "avare",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le patron est trop avare pour payer les heures supplémentaires.",
+     "zh": "老板太抠门，连加班费都不肯付。",
+     "cloze": "Le patron est trop {{avare}} pour payer les heures supplémentaires."
+    }
+   ]
+  },
+  {
+   "headword": "bronzé",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les touristes reviennent bronzés de leur semaine à la plage.",
+     "zh": "游客们在海滩待了一周，晒得黑黑地回来了。",
+     "cloze": "Les touristes reviennent {{bronzés}} de leur semaine à la plage."
+    }
+   ]
+  },
+  {
+   "headword": "compagnie aérienne",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La compagnie aérienne a perdu ma valise à Francfort.",
+     "zh": "航空公司在法兰克福把我的行李箱弄丢了。",
+     "cloze": "La {{compagnie aérienne}} a perdu ma valise à Francfort."
+    }
+   ]
+  },
+  {
+   "headword": "contagieux",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son rire est contagieux : tout le bureau s'est mis à rire.",
+     "zh": "他的笑声很有感染力，整个办公室都笑了起来。",
+     "cloze": "Son rire est {{contagieux}} : tout le bureau s'est mis à rire."
+    }
+   ]
+  },
+  {
+   "headword": "costaud",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut être costaud pour porter des caisses de vin toute la journée.",
+     "zh": "要整天搬酒箱，身体得很结实。",
+     "cloze": "Il faut être {{costaud}} pour porter des caisses de vin toute la journée."
+    }
+   ]
+  },
+  {
+   "headword": "distrait",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur, un peu distrait, a oublié notre commande.",
+     "zh": "服务员有点心不在焉，忘了我们点的菜。",
+     "cloze": "Le serveur, un peu {{distrait}}, a oublié notre commande."
+    }
+   ]
+  },
+  {
+   "headword": "embarquement",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La porte d'embarquement a changé à la dernière minute.",
+     "zh": "登机口在最后一刻变更了。",
+     "cloze": "La porte d'{{embarquement}} a changé à la dernière minute."
+    }
+   ]
+  },
+  {
+   "headword": "emménager",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils ont emménagé à Lisbonne juste avant l'été.",
+     "zh": "他们在入夏之前搬到了里斯本。",
+     "cloze": "Ils ont {{emménagé}} à Lisbonne juste avant l'été."
+    }
+   ]
+  },
+  {
+   "headword": "espace vert",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le nouveau quartier comprend un grand espace vert au bord du fleuve.",
+     "zh": "新街区包括河边的一大片绿地。",
+     "cloze": "Le nouveau quartier comprend un grand {{espace vert}} au bord du fleuve."
+    }
+   ]
+  },
+  {
+   "headword": "frisé",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur aux cheveux frisés est le fils du patron.",
+     "zh": "那个卷头发的服务员是老板的儿子。",
+     "cloze": "Le serveur aux cheveux {{frisés}} est le fils du patron."
+    }
+   ]
+  },
+  {
+   "headword": "gêné",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'étais gêné de ne pas pouvoir payer ma part de l'addition.",
+     "zh": "付不起我那份账单，我觉得很尴尬。",
+     "cloze": "J'étais {{gêné}} de ne pas pouvoir payer ma part de l'addition."
+    }
+   ]
+  },
+  {
+   "headword": "impoli",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "C'est impoli de regarder son téléphone pendant un dîner.",
+     "zh": "吃饭时看手机是不礼貌的。",
+     "cloze": "C'est {{impoli}} de regarder son téléphone pendant un dîner."
+    },
+    {
+     "sense": 1,
+     "replace": "C'est impoli de parler la bouche pleine.",
+     "text": "Le chauffeur de taxi était impoli et n'a pas dit un mot.",
+     "zh": "出租车司机很没礼貌，一句话都没说。",
+     "cloze": "Le chauffeur de taxi était {{impoli}} et n'a pas dit un mot."
+    }
+   ]
+  },
+  {
+   "headword": "insomnie",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le café après seize heures me donne des insomnies.",
+     "zh": "下午四点以后喝咖啡会让我失眠。",
+     "cloze": "Le café après seize heures me donne des {{insomnies}}."
+    }
+   ]
+  },
+  {
+   "headword": "musclé",
+   "homograph": 2,
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les déménageurs étaient grands et musclés.",
+     "zh": "搬家工人们又高又壮。",
+     "cloze": "Les déménageurs étaient grands et {{musclés}}."
+    }
+   ]
+  },
+  {
+   "headword": "méfiant",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après l'arnaque, il est devenu très méfiant avec les vendeurs en ligne.",
+     "zh": "被骗之后，他对网上的卖家变得很有戒心。",
+     "cloze": "Après l'arnaque, il est devenu très {{méfiant}} avec les vendeurs en ligne."
+    }
+   ]
+  },
+  {
+   "headword": "paniquer",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a paniqué en voyant qu'elle avait perdu son passeport.",
+     "zh": "发现护照丢了，她慌了神。",
+     "cloze": "Elle a {{paniqué}} en voyant qu'elle avait perdu son passeport."
+    }
+   ]
+  },
+  {
+   "headword": "savoureux",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les fraises de Plougastel sont particulièrement savoureuses.",
+     "zh": "普卢加斯泰勒的草莓格外香甜。",
+     "cloze": "Les fraises de Plougastel sont particulièrement {{savoureuses}}."
+    }
+   ]
+  },
+  {
+   "headword": "se réconcilier",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le footballeur et son entraîneur se sont réconciliés avant la finale.",
+     "zh": "这名球员和主教练在决赛前和好了。",
+     "cloze": "Le footballeur et son entraîneur {{se sont réconciliés}} avant la finale."
+    }
+   ]
+  },
+  {
+   "headword": "sociable",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour travailler dans l'hôtellerie, il faut être sociable.",
+     "zh": "在酒店业工作，必须善于交际。",
+     "cloze": "Pour travailler dans l'hôtellerie, il faut être {{sociable}}."
+    }
+   ]
+  },
+  {
+   "headword": "stationner",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les cars de touristes ne peuvent pas stationner dans le centre historique.",
+     "zh": "旅游大巴不能在历史城区停放。",
+     "cloze": "Les cars de touristes ne peuvent pas {{stationner}} dans le centre historique."
+    }
+   ]
+  },
+  {
+   "headword": "éolienne",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les habitants s'opposent à l'installation d'éoliennes près du village.",
+     "zh": "居民们反对在村子附近安装风力发电机。",
+     "cloze": "Les habitants s'opposent à l'installation d'{{éoliennes}} près du village."
+    }
+   ]
+  },
+  {
+   "headword": "surgelé",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce restaurant prétend tout faire maison, mais ses frites sont surgelées.",
+     "zh": "这家餐厅号称一切自制，可它的薯条却是速冻的。",
+     "cloze": "Ce restaurant prétend tout faire maison, mais ses frites sont {{surgelées}}."
+    }
+   ]
+  },
+  {
+   "headword": "agence immobilière",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'agence immobilière demande un mois de loyer de frais.",
+     "zh": "房产中介要收一个月房租作为中介费。",
+     "cloze": "L'{{agence immobilière}} demande un mois de loyer de frais."
+    }
+   ]
+  },
+  {
+   "headword": "biodiversité",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les haies protègent la biodiversité dans les vignes.",
+     "zh": "树篱保护着葡萄园里的生物多样性。",
+     "cloze": "Les haies protègent la {{biodiversité}} dans les vignes."
+    }
+   ]
+  },
+  {
+   "headword": "terroir",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce vigneron parle de son terroir avec passion.",
+     "zh": "这位酿酒师满怀激情地谈起他的风土。",
+     "cloze": "Ce vigneron parle de son {{terroir}} avec passion."
+    }
+   ]
+  },
+  {
+   "headword": "éplucher",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "En cuisine, le commis passe ses matinées à éplucher des légumes.",
+     "zh": "在厨房里，帮厨整个上午都在削蔬菜皮。",
+     "cloze": "En cuisine, le commis passe ses matinées à {{éplucher}} des légumes."
+    }
+   ]
+  },
+  {
+   "headword": "colocation",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La colocation séduit aussi les jeunes actifs, pas seulement les étudiants.",
+     "zh": "合租不仅吸引学生，也吸引刚工作的年轻人。",
+     "cloze": "La {{colocation}} séduit aussi les jeunes actifs, pas seulement les étudiants."
+    }
+   ]
+  },
+  {
+   "headword": "dégustation",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La dégustation de six vins est offerte avec la visite du château.",
+     "zh": "参观酒庄时附赠六款酒的品鉴。",
+     "cloze": "La {{dégustation}} de six vins est offerte avec la visite du château."
+    }
+   ]
+  },
+  {
+   "headword": "enrhumé",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je suis enrhumé depuis le vol, la climatisation était trop forte.",
+     "zh": "坐飞机之后我就感冒了，空调开得太猛了。",
+     "cloze": "Je suis {{enrhumé}} depuis le vol, la climatisation était trop forte."
+    }
+   ]
+  },
+  {
+   "headword": "éternuer",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il n'arrête pas d'éternuer depuis qu'on a ouvert la fenêtre.",
+     "zh": "自从打开窗户，他就喷嚏不断。",
+     "cloze": "Il n'arrête pas d'{{éternuer}} depuis qu'on a ouvert la fenêtre."
+    }
+   ]
+  },
+  {
+   "headword": "colocataire",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ma colocataire travaille de nuit, on se croise rarement.",
+     "zh": "我的室友上夜班，我们很少碰面。",
+     "cloze": "Ma {{colocataire}} travaille de nuit, on se croise rarement."
+    }
+   ]
+  },
+  {
+   "headword": "covoiturage",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le covoiturage coûte moins cher que le train pour ce trajet.",
+     "zh": "走这段路，拼车比坐火车便宜。",
+     "cloze": "Le {{covoiturage}} coûte moins cher que le train pour ce trajet."
+    }
+   ]
+  },
+  {
+   "headword": "décalage horaire",
+   "tags": [
+    "travel",
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il m'a fallu une semaine pour me remettre du décalage horaire.",
+     "zh": "我花了一个星期才倒过时差来。",
+     "cloze": "Il m'a fallu une semaine pour me remettre du {{décalage horaire}}."
+    }
+   ]
+  },
+  {
+   "headword": "piste cyclable",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le long du canal, une piste cyclable mène jusqu'à la mer.",
+     "zh": "沿着运河，一条自行车道一直通到海边。",
+     "cloze": "Le long du canal, une {{piste cyclable}} mène jusqu'à la mer."
+    }
+   ]
+  },
+  {
+   "headword": "embouchure",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On pêche beaucoup de saumons à l'embouchure du fleuve.",
+     "zh": "在河口能捕到很多三文鱼。",
+     "cloze": "On pêche beaucoup de saumons à l'{{embouchure}} du fleuve."
+    }
+   ]
+  },
+  {
+   "headword": "dépaysement",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour un vrai dépaysement, partez une semaine en Laponie.",
+     "zh": "想要真正换个环境，就去拉普兰待一个星期吧。",
+     "cloze": "Pour un vrai {{dépaysement}}, partez une semaine en Laponie."
+    }
+   ]
+  },
+  {
+   "headword": "randonneur",
+   "tags": [
+    "travel",
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le refuge accueille les randonneurs de juin à septembre.",
+     "zh": "这个山间小屋六月到九月接待徒步者。",
+     "cloze": "Le refuge accueille les {{randonneurs}} de juin à septembre."
+    }
+   ]
+  }
+ ]
+}
