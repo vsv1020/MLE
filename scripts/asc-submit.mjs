@@ -29,6 +29,12 @@ async function api(method, path, payload) {
   const json = text ? JSON.parse(text) : {};
   if (!res.ok) {
     const detail = (json.errors || []).map((e) => `${e.code}: ${e.detail}`).join('; ') || text;
+    // Apple puts the actual reasons ("what is missing on the version") here.
+    for (const e of json.errors || []) {
+      for (const [where, list] of Object.entries(e.meta?.associatedErrors ?? {})) {
+        for (const a of list) console.error(`::error::${where}: ${a.code}: ${a.detail}`);
+      }
+    }
     throw new Error(`${method} ${path} → ${res.status} ${detail}`);
   }
   return json;
