@@ -1,0 +1,38 @@
+{
+ "entries": [
+  {
+   "headword": "think",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I thought you were at school.",
+     "text": "I thought you were in Paris this week.",
+     "zh": "我以为你这周在巴黎。",
+     "cloze": "I {{thought}} you were in Paris this week."
+    }
+   ]
+  },
+  {
+   "headword": "school",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I walk to school every day.",
+     "text": "We chose the flat because it's near a good school.",
+     "zh": "我们选这套公寓，是因为它离一所好学校很近。"
+    }
+   ]
+  },
+  {
+   "headword": "prepare",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Mum is preparing dinner.",
+     "text": "My husband is preparing dinner.",
+     "zh": "我丈夫正在准备晚饭。"
+    }
+   ]
+  }
+ ]
+}

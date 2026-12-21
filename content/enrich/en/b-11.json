@@ -1,0 +1,70 @@
+{
+ "entries": [
+  {
+   "headword": "suitable",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "This film is suitable for children.",
+     "text": "This wine is suitable for vegetarians.",
+     "zh": "这款葡萄酒适合素食者饮用。"
+    }
+   ]
+  },
+  {
+   "headword": "chase",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The puppy chased the ball across the garden.",
+     "text": "Photographers chased the actress down the street.",
+     "zh": "摄影记者沿街追着那位女演员。"
+    }
+   ]
+  },
+  {
+   "headword": "accompany",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Children must be accompanied by an adult.",
+     "text": "Live music will accompany dinner on the terrace.",
+     "zh": "露台晚餐期间会有现场音乐伴奏。"
+    }
+   ]
+  },
+  {
+   "headword": "illustrate",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The teacher illustrated her point with a simple drawing.",
+     "text": "The speaker illustrated her point with a simple chart.",
+     "zh": "演讲者用一张简单的图表来说明她的观点。"
+    }
+   ]
+  },
+  {
+   "headword": "steam",
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "My mum steams fish with ginger.",
+     "text": "The chef steams the fish with ginger.",
+     "zh": "主厨用姜来蒸这条鱼。"
+    }
+   ]
+  },
+  {
+   "headword": "unhealthy",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Eating too many sweets is unhealthy.",
+     "text": "Eating too much sugar is unhealthy.",
+     "zh": "吃太多糖对健康不好。"
+    }
+   ]
+  }
+ ]
+}

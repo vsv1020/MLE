@@ -1,0 +1,1728 @@
+{
+ "entries": [
+  {
+   "headword": "job",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He left his job at the bank to open a café.",
+     "zh": "他辞去了银行的工作，开了一家咖啡馆。"
+    }
+   ]
+  },
+  {
+   "headword": "kind",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "line",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There was a long line at passport control.",
+     "zh": "护照检查处排起了长队。"
+    }
+   ]
+  },
+  {
+   "headword": "love",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We love the food in this part of Italy.",
+     "zh": "我们很喜欢意大利这一带的美食。"
+    }
+   ]
+  },
+  {
+   "headword": "market",
+   "tags": [
+    "business",
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The fish market opens at five in the morning.",
+     "zh": "鱼市早上五点开门。"
+    }
+   ]
+  },
+  {
+   "headword": "meet",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Let's meet for lunch next week.",
+     "zh": "我们下周约个午饭吧。"
+    }
+   ]
+  },
+  {
+   "headword": "member",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She is a member of the chess club.",
+     "text": "She is a member of the tennis club.",
+     "zh": "她是网球俱乐部的会员。"
+    },
+    {
+     "sense": 1,
+     "text": "Members get a free drink at the bar.",
+     "zh": "会员在酒吧可以免费喝一杯。"
+    }
+   ]
+  },
+  {
+   "headword": "month",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The rent is two thousand pounds a month.",
+     "zh": "房租每月两千英镑。"
+    }
+   ]
+  },
+  {
+   "headword": "nothing",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "often",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I often walk to school.",
+     "text": "I often walk to work.",
+     "zh": "我经常走路去上班。"
+    }
+   ]
+  },
+  {
+   "headword": "once",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Once upon a time, there was a little bear.",
+     "text": "Once a year, we take the whole team to dinner.",
+     "zh": "我们每年请整个团队吃一次饭。"
+    }
+   ]
+  },
+  {
+   "headword": "question",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "read",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I read a story to my little brother.",
+     "text": "I read the newspaper on the train every morning.",
+     "zh": "我每天早上在火车上看报纸。"
+    },
+    {
+     "sense": 1,
+     "text": "Have you read her new novel?",
+     "zh": "你读过她的新小说吗？"
+    }
+   ]
+  },
+  {
+   "headword": "second",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "sure",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "turn",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "It's your turn to choose a game.",
+     "text": "It's your turn to choose the restaurant.",
+     "zh": "轮到你选餐厅了。"
+    }
+   ]
+  },
+  {
+   "headword": "white",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'd like a glass of white wine, please.",
+     "zh": "请给我来一杯白葡萄酒。"
+    }
+   ]
+  },
+  {
+   "headword": "form",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "hour",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "less",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "light",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "minute",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "person",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "seem",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "study",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He studied law in London before joining the bank.",
+     "zh": "他在加入银行之前在伦敦学过法律。"
+    }
+   ]
+  },
+  {
+   "headword": "talk",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Can we talk about the contract tomorrow?",
+     "zh": "我们明天谈谈合同的事好吗？"
+    }
+   ]
+  },
+  {
+   "headword": "today",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "until",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "friend",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A friend of mine owns a restaurant in Bangkok.",
+     "zh": "我的一个朋友在曼谷开了一家餐厅。"
+    }
+   ]
+  },
+  {
+   "headword": "able",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "face",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "enough",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "begin",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The lesson begins at nine.",
+     "text": "The meeting begins at nine.",
+     "zh": "会议九点开始。"
+    }
+   ]
+  },
+  {
+   "headword": "black",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She has a black cat.",
+     "text": "She wore a black dress to the party.",
+     "zh": "她穿了一条黑色连衣裙去参加派对。"
+    },
+    {
+     "sense": 1,
+     "text": "I take my coffee black, no sugar.",
+     "zh": "我的咖啡要黑的，不加糖。"
+    }
+   ]
+  },
+  {
+   "headword": "body",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A massage is good for your body and mind.",
+     "zh": "按摩对身心都有好处。"
+    }
+   ]
+  },
+  {
+   "headword": "close",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "cut",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The chef cut the fish into thin slices.",
+     "zh": "主厨把鱼切成了薄片。"
+    }
+   ]
+  },
+  {
+   "headword": "early",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "everything",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "experience",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "She has a lot of experience with children.",
+     "text": "She has a lot of experience in hotel management.",
+     "zh": "她在酒店管理方面很有经验。"
+    }
+   ]
+  },
+  {
+   "headword": "eye",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "follow",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "free",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "girl",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There are ten girls in my class.",
+     "text": "The girl at the front desk was very helpful.",
+     "zh": "前台的那个女孩非常热心。"
+    }
+   ]
+  },
+  {
+   "headword": "health",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Long hours are bad for your health.",
+     "zh": "长时间工作对健康有害。"
+    }
+   ]
+  },
+  {
+   "headword": "history",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "History is my favourite subject.",
+     "text": "The city has a long and rich history.",
+     "zh": "这座城市有着悠久而丰富的历史。"
+    },
+    {
+     "sense": 1,
+     "text": "He reads a lot of history books.",
+     "zh": "他读了很多历史书。"
+    }
+   ]
+  },
+  {
+   "headword": "later",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "mind",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "mother",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My mother still calls me every Sunday.",
+     "zh": "我母亲至今每个星期天都会给我打电话。"
+    }
+   ]
+  },
+  {
+   "headword": "music",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel bar has live music on Friday nights.",
+     "zh": "酒店酒吧每周五晚上有现场音乐表演。"
+    }
+   ]
+  },
+  {
+   "headword": "near",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "news",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I watch the news every evening.",
+     "zh": "我每天晚上都看新闻。"
+    }
+   ]
+  },
+  {
+   "headword": "office",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My mum works in an office.",
+     "text": "My wife works in an office in the city centre.",
+     "zh": "我妻子在市中心的一间办公室上班。"
+    },
+    {
+     "sense": 1,
+     "text": "Our office is on the tenth floor.",
+     "zh": "我们的办公室在十楼。"
+    }
+   ]
+  },
+  {
+   "headword": "plan",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "real",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "speak",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "stand",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Please stand in a line.",
+     "text": "Please stand in line for the taxi.",
+     "zh": "请排队等出租车。"
+    }
+   ]
+  },
+  {
+   "headword": "stop",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The bus stopped outside the school.",
+     "text": "The bus stopped outside the hotel.",
+     "zh": "公交车停在了酒店外面。"
+    }
+   ]
+  },
+  {
+   "headword": "story",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Grandma told us a funny story.",
+     "text": "My grandmother told us a funny story about her first job.",
+     "zh": "我奶奶给我们讲了她第一份工作的趣事。"
+    },
+    {
+     "sense": 1,
+     "text": "The story was on the front page of every newspaper.",
+     "zh": "这件事登上了每份报纸的头版。"
+    }
+   ]
+  },
+  {
+   "headword": "together",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Let's do our homework together.",
+     "text": "Let's have dinner together on Friday.",
+     "zh": "我们周五一起吃晚饭吧。"
+    }
+   ]
+  },
+  {
+   "headword": "view",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "yet",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Have you finished your homework yet?",
+     "text": "Have you finished the report yet?",
+     "zh": "你报告写完了吗？"
+    }
+   ]
+  },
+  {
+   "headword": "young",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My mum is younger than my dad.",
+     "text": "My wife is younger than me.",
+     "zh": "我妻子比我年轻。"
+    },
+    {
+     "sense": 1,
+     "text": "The company is run by a young team.",
+     "zh": "这家公司由一支年轻的团队经营。"
+    }
+   ]
+  },
+  {
+   "headword": "student",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She was my best student that year.",
+     "text": "She was a student in Paris for two years.",
+     "zh": "她在巴黎读了两年书。"
+    }
+   ]
+  },
+  {
+   "headword": "learn",
+   "tags": [
+    "education"
+   ]
+  },
+  {
+   "headword": "fact",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Here is a fun fact about bees.",
+     "text": "Here is an interesting fact about the hotel's history.",
+     "zh": "这里有一个关于这家酒店历史的有趣事实。"
+    }
+   ]
+  },
+  {
+   "headword": "party",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We're having a party for Tom's birthday.",
+     "text": "We're having a party for my husband's fortieth birthday.",
+     "zh": "我们要为我丈夫的四十岁生日开个派对。"
+    }
+   ]
+  },
+  {
+   "headword": "understand",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I don't understand this question.",
+     "text": "I don't understand this part of the contract.",
+     "zh": "我不明白合同的这一部分。"
+    }
+   ]
+  },
+  {
+   "headword": "along",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "bad",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I had a bad day at school.",
+     "text": "I had a bad day at work.",
+     "zh": "我今天上班过得很糟糕。"
+    },
+    {
+     "sense": 1,
+     "text": "The weather was bad, so the flight was late.",
+     "zh": "天气不好，所以航班晚点了。"
+    }
+   ]
+  },
+  {
+   "headword": "believe",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "build",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Let's build a sandcastle.",
+     "text": "They are building a new hotel by the beach.",
+     "zh": "他们正在海边建一家新酒店。"
+    },
+    {
+     "sense": 1,
+     "text": "My grandfather built this house himself.",
+     "zh": "这栋房子是我祖父亲手建的。",
+     "cloze": "My grandfather {{built}} this house himself."
+    }
+   ]
+  },
+  {
+   "headword": "car",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We went to the park by car.",
+     "text": "We went to the coast by car.",
+     "zh": "我们开车去了海边。"
+    },
+    {
+     "sense": 1,
+     "text": "We hired a car at the airport.",
+     "zh": "我们在机场租了一辆车。"
+    }
+   ]
+  },
+  {
+   "headword": "father",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My father is a bus driver.",
+     "text": "My father was a bus driver for thirty years.",
+     "zh": "我父亲当了三十年公交车司机。"
+    }
+   ]
+  },
+  {
+   "headword": "grow",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "hard",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "This question is too hard.",
+     "text": "This decision is very hard.",
+     "zh": "这个决定很难做。"
+    }
+   ]
+  },
+  {
+   "headword": "matter",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "moment",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "pay",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our company pays for the hotel.",
+     "zh": "酒店费用由我们公司支付。"
+    }
+   ]
+  },
+  {
+   "headword": "reason",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "someone",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "stay",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "team",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Our team won the game.",
+     "text": "Our team won the contract.",
+     "zh": "我们团队赢得了这份合同。"
+    },
+    {
+     "sense": 1,
+     "text": "She leads a team of ten people.",
+     "zh": "她带领着一个十人团队。"
+    }
+   ]
+  },
+  {
+   "headword": "wait",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "food",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Thai food is my favourite, especially green curry.",
+     "zh": "泰国菜是我的最爱，尤其是绿咖喱。"
+    }
+   ]
+  },
+  {
+   "headword": "remember",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "add",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "air",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "almost",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "already",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "among",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "boy",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There are ten boys in my class.",
+     "text": "A boy brought our bags up to the room.",
+     "zh": "一个男孩把我们的包送到了房间。"
+    }
+   ]
+  },
+  {
+   "headword": "break",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Let's take a ten-minute break.",
+     "text": "Let's take a ten-minute coffee break.",
+     "zh": "我们休息十分钟，喝杯咖啡吧。"
+    }
+   ]
+  },
+  {
+   "headword": "care",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Take care of your little sister.",
+     "text": "Nurses take good care of the patients here.",
+     "zh": "这里的护士对病人照顾得很好。"
+    }
+   ]
+  },
+  {
+   "headword": "class",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There are thirty students in my class.",
+     "text": "There are fifteen people in my Spanish class.",
+     "zh": "我的西班牙语班上有十五个人。"
+    },
+    {
+     "sense": 2,
+     "replace": "I have a maths class at ten.",
+     "text": "I have a yoga class at seven.",
+     "zh": "我七点有瑜伽课。"
+    }
+   ]
+  },
+  {
+   "headword": "clear",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "die",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The flowers died because it was too hot.",
+     "text": "The flowers died in the heat.",
+     "zh": "花在高温中枯死了。"
+    }
+   ]
+  },
+  {
+   "headword": "event",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The school sports day is a big event.",
+     "text": "The wine festival is a big event in the town.",
+     "zh": "葡萄酒节是这个小镇的一件大事。"
+    },
+    {
+     "sense": 1,
+     "text": "The hotel hosts weddings and business events.",
+     "zh": "这家酒店承办婚礼和商务活动。"
+    }
+   ]
+  },
+  {
+   "headword": "everyone",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "expect",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "full",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "future",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "What do you want to do in the future?",
+     "text": "What do you want to do in the future?",
+     "zh": "你将来想做什么？"
+    }
+   ]
+  },
+  {
+   "headword": "half",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "hope",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "land",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "language",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "English is the main language of business.",
+     "zh": "英语是商务的主要语言。"
+    }
+   ]
+  },
+  {
+   "headword": "late",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Don't be late for school.",
+     "text": "Don't be late for the meeting.",
+     "zh": "开会别迟到。"
+    }
+   ]
+  },
+  {
+   "headword": "lose",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "low",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "main",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "meeting",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad has a meeting at ten.",
+     "text": "My husband has a meeting at ten.",
+     "zh": "我丈夫十点有个会。"
+    },
+    {
+     "sense": 1,
+     "text": "The meeting went on for three hours.",
+     "zh": "会议开了三个小时。"
+    }
+   ]
+  },
+  {
+   "headword": "offer",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "police",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The police helped the lost boy.",
+     "text": "The police helped the lost tourist.",
+     "zh": "警察帮助了那位迷路的游客。"
+    }
+   ]
+  },
+  {
+   "headword": "possible",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "quite",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "return",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "road",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "several",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "soon",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "spend",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "walk",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We walked to the park.",
+     "text": "We walked to the restaurant.",
+     "zh": "我们走路去了那家餐厅。"
+    }
+   ]
+  },
+  {
+   "headword": "win",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "buy",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We want to buy a flat near the sea.",
+     "zh": "我们想在海边买一套公寓。"
+    }
+   ]
+  },
+  {
+   "headword": "paper",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "My dad reads the paper every morning.",
+     "text": "My father reads the paper every morning.",
+     "zh": "我父亲每天早上看报纸。"
+    }
+   ]
+  },
+  {
+   "headword": "morning",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "across",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "centre",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "decide",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "past",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "rest",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "sit",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "special",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Today is a special day for our family.",
+     "text": "Today is a special day for our company.",
+     "zh": "今天对我们公司来说是个特别的日子。"
+    }
+   ]
+  },
+  {
+   "headword": "table",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We'd like a table for two by the window.",
+     "zh": "我们想要一张靠窗的两人桌。"
+    }
+   ]
+  },
+  {
+   "headword": "test",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We have a spelling test tomorrow.",
+     "text": "I have a driving test tomorrow.",
+     "zh": "我明天有驾照考试。"
+    },
+    {
+     "sense": 1,
+     "text": "The doctor did a blood test.",
+     "zh": "医生做了血液检查。"
+    }
+   ]
+  },
+  {
+   "headword": "top",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "town",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "page",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Please open your books at page ten.",
+     "text": "The story is on page three of the newspaper.",
+     "zh": "这则报道在报纸第三版。"
+    }
+   ]
+  },
+  {
+   "headword": "actually",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "age",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "anyone",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "art",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Art is my favourite subject.",
+     "text": "Modern art is my passion.",
+     "zh": "现代艺术是我的热爱。"
+    },
+    {
+     "sense": 1,
+     "text": "The hotel has a fine collection of modern art.",
+     "zh": "这家酒店收藏了不少精美的现代艺术品。"
+    }
+   ]
+  },
+  {
+   "headword": "building",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "carry",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "chance",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "cost",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "difference",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "door",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "drive",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My mum drives me to school.",
+     "text": "My husband drives me to the station every morning.",
+     "zh": "我丈夫每天早上开车送我去车站。"
+    }
+   ]
+  },
+  {
+   "headword": "eat",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "either",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "else",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "fall",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "ground",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "list",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "maybe",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "note",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Take notes in class.",
+     "text": "Take notes in the meeting.",
+     "zh": "开会时做好笔记。"
+    }
+   ]
+  },
+  {
+   "headword": "outside",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The children are playing outside.",
+     "text": "We had dinner outside on the terrace.",
+     "zh": "我们在露台上吃了晚饭。"
+    }
+   ]
+  },
+  {
+   "headword": "picture",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Look at the picture on page six.",
+     "text": "There's a picture of the hotel on the first page.",
+     "zh": "第一页上有一张这家酒店的照片。"
+    }
+   ]
+  },
+  {
+   "headword": "player",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "programme",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "red",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "send",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "short",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "sometimes",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "sound",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "space",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "true",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "usually",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "visit",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We visited our aunt at the weekend.",
+     "text": "We visited my sister in Hong Kong at the weekend.",
+     "zh": "我们周末去香港看望了我姐姐。"
+    }
+   ]
+  },
+  {
+   "headword": "watch",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "wife",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "wrong",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "happy",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "action",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "bank",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad went to the bank this morning.",
+     "text": "I went to the bank this morning.",
+     "zh": "我今天早上去了银行。"
+    }
+   ]
+  },
+  {
+   "headword": "behind",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "board",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Look at the words on the board.",
+     "text": "The prices are on the board behind the bar.",
+     "zh": "价格写在吧台后面的板子上。"
+    },
+    {
+     "sense": 2,
+     "replace": "Let's play a board game.",
+     "text": "Let's play a board game after dinner.",
+     "zh": "晚饭后我们玩桌游吧。"
+    }
+   ]
+  },
+  {
+   "headword": "check",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Check your answers before you finish.",
+     "text": "Check your passport before you leave for the airport.",
+     "zh": "出发去机场前检查一下护照。"
+    }
+   ]
+  },
+  {
+   "headword": "field",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "fire",
+   "tags": [
+    "home"
+   ]
+  }
+ ]
+}

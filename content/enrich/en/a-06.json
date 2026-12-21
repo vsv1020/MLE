@@ -1,0 +1,1236 @@
+{
+ "entries": [
+  {
+   "headword": "potato",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "sheep",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "shelf",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "shower",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Every room has a large walk-in shower.",
+     "zh": "每个房间都有一个宽敞的步入式淋浴间。"
+    }
+   ]
+  },
+  {
+   "headword": "singer",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She wants to be a singer.",
+     "text": "The singer in the hotel bar was excellent.",
+     "zh": "酒店酒吧里的那位歌手唱得极好。"
+    }
+   ]
+  },
+  {
+   "headword": "spell",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "stomach",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "taxi",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The taxi to the airport costs about forty euros.",
+     "zh": "坐出租车去机场大约要四十欧元。"
+    }
+   ]
+  },
+  {
+   "headword": "toy",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Please put your toys away.",
+     "text": "The shop sells expensive wooden toys.",
+     "zh": "这家店出售昂贵的木制玩具。"
+    }
+   ]
+  },
+  {
+   "headword": "twin",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "adventure",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The book is about a great adventure.",
+     "text": "Our trip across Mongolia was a real adventure.",
+     "zh": "我们横穿蒙古的旅行是一次真正的冒险。"
+    }
+   ]
+  },
+  {
+   "headword": "grandfather",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "piano",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My sister plays the piano.",
+     "text": "There's a piano in the hotel lobby.",
+     "zh": "酒店大堂里有一架钢琴。"
+    }
+   ]
+  },
+  {
+   "headword": "teenager",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Many teenagers like playing video games.",
+     "text": "Many teenagers spend hours on their phones.",
+     "zh": "很多青少年在手机上一花就是好几个小时。"
+    }
+   ]
+  },
+  {
+   "headword": "tennis",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "cinema",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "grandmother",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "palace",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "awful",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "basketball",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We play basketball after school.",
+     "text": "We play basketball after work on Wednesdays.",
+     "zh": "我们每周三下班后打篮球。"
+    }
+   ]
+  },
+  {
+   "headword": "boring",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The meeting was long and boring.",
+     "zh": "会议又长又无聊。"
+    }
+   ]
+  },
+  {
+   "headword": "cap",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "chef",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The chef came out to talk to the guests.",
+     "zh": "主厨出来和客人们聊天。"
+    }
+   ]
+  },
+  {
+   "headword": "classroom",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Our classroom is on the second floor.",
+     "text": "The training takes place in a classroom on the second floor.",
+     "zh": "培训在二楼的一间教室里进行。"
+    }
+   ]
+  },
+  {
+   "headword": "cow",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "download",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I downloaded a new game.",
+     "text": "I downloaded the airline's app.",
+     "zh": "我下载了这家航空公司的应用。"
+    }
+   ]
+  },
+  {
+   "headword": "flag",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Each team has its own flag.",
+     "text": "The hotel flies the flags of many countries.",
+     "zh": "酒店挂着许多国家的国旗。"
+    }
+   ]
+  },
+  {
+   "headword": "goodbye",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Say goodbye to Grandma.",
+     "text": "Say goodbye to your colleagues before you leave.",
+     "zh": "走之前跟同事们道个别。"
+    }
+   ]
+  },
+  {
+   "headword": "insect",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "jeans",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "lion",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We saw a lion at the zoo.",
+     "text": "We saw a lion on safari in Kenya.",
+     "zh": "我们在肯尼亚游猎时看到了一头狮子。"
+    }
+   ]
+  },
+  {
+   "headword": "soup",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "toilet",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "unhappy",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She looked unhappy at school today.",
+     "text": "She looked unhappy at work today.",
+     "zh": "她今天上班时看起来不开心。"
+    }
+   ]
+  },
+  {
+   "headword": "butter",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "ceiling",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "gym",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "bored",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "brush",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Brush your teeth before bed.",
+     "text": "Brush your hair before the interview.",
+     "zh": "面试前梳一下头发。"
+    }
+   ]
+  },
+  {
+   "headword": "downstairs",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "frightened",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The little boy was frightened of the dark.",
+     "text": "The passengers were frightened when the plane shook.",
+     "zh": "飞机颠簸时，乘客们都吓坏了。"
+    }
+   ]
+  },
+  {
+   "headword": "lamp",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "uniform",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We wear a uniform at my school.",
+     "text": "The hotel staff wear a dark blue uniform.",
+     "zh": "酒店员工穿深蓝色制服。"
+    }
+   ]
+  },
+  {
+   "headword": "pet",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "blog",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "headword": "cafe",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "chips",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "clever",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She's a very clever girl.",
+     "text": "She's a very clever lawyer.",
+     "zh": "她是一位非常聪明的律师。"
+    }
+   ]
+  },
+  {
+   "headword": "diary",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I write in my diary every night.",
+     "text": "My diary is full this week.",
+     "zh": "我这周的日程排得满满的。"
+    }
+   ]
+  },
+  {
+   "headword": "drum",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "ice cream",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Can I have a chocolate ice cream?",
+     "text": "The hotel makes its own ice cream.",
+     "zh": "这家酒店自制冰激凌。",
+     "cloze": "The hotel makes its own {{ice cream}}."
+    }
+   ]
+  },
+  {
+   "headword": "laptop",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I do my homework on my laptop.",
+     "text": "I do most of my work on my laptop.",
+     "zh": "我大部分工作都用笔记本电脑完成。"
+    }
+   ]
+  },
+  {
+   "headword": "maths",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We have maths every morning.",
+     "text": "I use maths every day in my job.",
+     "zh": "我在工作中每天都要用到数学。"
+    }
+   ]
+  },
+  {
+   "headword": "salad",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "tomato",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "curtain",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "duck",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We fed the ducks in the park.",
+     "text": "We had roast duck in Beijing.",
+     "zh": "我们在北京吃了烤鸭。"
+    }
+   ]
+  },
+  {
+   "headword": "oven",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "pig",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "sandwich",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "soap",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "supermarket",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "upstairs",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "bake",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We baked a cake for Mum.",
+     "text": "We baked a cake for my mother's birthday.",
+     "zh": "我们为我母亲的生日烤了一个蛋糕。"
+    }
+   ]
+  },
+  {
+   "headword": "beef",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "bicycle",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I ride my bicycle to school.",
+     "text": "I ride my bicycle to work.",
+     "zh": "我骑自行车上班。"
+    }
+   ]
+  },
+  {
+   "headword": "bin",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "calendar",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "delicious",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "eighteen",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My cousin is eighteen.",
+     "text": "You must be eighteen to rent a car here.",
+     "zh": "在这里租车必须年满十八岁。"
+    }
+   ]
+  },
+  {
+   "headword": "elephant",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The elephant is drinking water.",
+     "text": "We saw elephants in the national park.",
+     "zh": "我们在国家公园里看到了大象。"
+    }
+   ]
+  },
+  {
+   "headword": "glove",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "homework",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I do my homework after dinner.",
+     "text": "My son does his homework after dinner.",
+     "zh": "我儿子晚饭后写作业。"
+    }
+   ]
+  },
+  {
+   "headword": "keyboard",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "headword": "lemon",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "purple",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "ugly",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "fork",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "passport",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Keep your passport in the hotel safe.",
+     "zh": "把护照放在酒店的保险箱里。"
+    }
+   ]
+  },
+  {
+   "headword": "onion",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "pepper",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "skirt",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "snack",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "trousers",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "blanket",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "cartoon",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The children are watching cartoons.",
+     "text": "The newspaper has a political cartoon on page two.",
+     "zh": "这份报纸第二版有一幅政治漫画。"
+    }
+   ]
+  },
+  {
+   "headword": "dictionary",
+   "tags": [
+    "education"
+   ]
+  },
+  {
+   "headword": "doll",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My little sister loves her doll.",
+     "text": "The museum has a collection of old Russian dolls.",
+     "zh": "这家博物馆收藏了一批古老的俄罗斯套娃。"
+    }
+   ]
+  },
+  {
+   "headword": "envelope",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "jam",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "lazy",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "rabbit",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "toast",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "fever",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The baby has a fever.",
+     "text": "My husband has a fever.",
+     "zh": "我丈夫发烧了。"
+    }
+   ]
+  },
+  {
+   "headword": "pencil",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "rubbish",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "shy",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "spoon",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "banana",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Monkeys love bananas.",
+     "text": "I have a banana before my morning run.",
+     "zh": "我晨跑前吃一根香蕉。"
+    }
+   ]
+  },
+  {
+   "headword": "boil",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "cupboard",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "cycling",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "fridge",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "hobby",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "nest",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "noisy",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The classroom is very noisy.",
+     "text": "The restaurant was very noisy.",
+     "zh": "那家餐厅很吵。"
+    }
+   ]
+  },
+  {
+   "headword": "polite",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "sock",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "towel",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "umbrella",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "zoo",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We saw lions at the zoo.",
+     "text": "The city zoo is famous for its pandas.",
+     "zh": "这座城市的动物园以大熊猫闻名。"
+    }
+   ]
+  },
+  {
+   "headword": "sausage",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "sofa",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "wallet",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "balloon",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We blew up balloons for the party.",
+     "text": "We took a hot-air balloon over the desert at sunrise.",
+     "zh": "日出时，我们乘热气球飞越沙漠。"
+    }
+   ]
+  },
+  {
+   "headword": "blonde",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "carrot",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "dentist",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "dessert",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "headache",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "queue",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "sunny",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "alphabet",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "There are 26 letters in the English alphabet.",
+     "text": "The Thai alphabet has forty-four consonants.",
+     "zh": "泰文字母表有四十四个辅音字母。"
+    }
+   ]
+  },
+  {
+   "headword": "barbecue",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "biscuit",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "burger",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "fry",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Mum fried some eggs for breakfast.",
+     "text": "My husband fried some eggs for breakfast.",
+     "zh": "我丈夫早饭煎了几个鸡蛋。"
+    }
+   ]
+  },
+  {
+   "headword": "quiz",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Our class had a music quiz today.",
+     "text": "Our team won the pub quiz on Thursday.",
+     "zh": "我们队周四赢了酒吧知识竞赛。"
+    }
+   ]
+  },
+  {
+   "headword": "scissors",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "strawberry",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "sweater",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "picnic",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "suitcase",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "aeroplane",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "bookshop",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "surname",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "thirsty",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "tidy",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Keep your room tidy, please.",
+     "text": "Keep your desk tidy, please.",
+     "zh": "请保持办公桌整洁。"
+    }
+   ]
+  },
+  {
+   "headword": "cloudy",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "kite",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We flew a kite on the beach.",
+     "text": "People fly kites on the beach in the evening.",
+     "zh": "傍晚人们在海滩上放风筝。"
+    }
+   ]
+  },
+  {
+   "headword": "windy",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "It's too windy to fly a kite.",
+     "text": "It's too windy to eat outside.",
+     "zh": "风太大了，没法在外面吃饭。"
+    }
+   ]
+  },
+  {
+   "headword": "rainy",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "yoghurt",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "housework",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "postcard",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "pyjamas",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Put your pyjamas on. It's bedtime.",
+     "text": "The hotel gives every guest silk pyjamas.",
+     "zh": "这家酒店为每位客人提供丝绸睡衣。"
+    }
+   ]
+  }
+ ]
+}

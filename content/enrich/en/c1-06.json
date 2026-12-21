@@ -1,0 +1,37 @@
+{
+ "entries": [
+  {
+   "headword": "nominal",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The museum charges a nominal fee for students.",
+     "text": "The club charges a nominal fee for guests.",
+     "zh": "俱乐部向来宾只收象征性的费用。"
+    }
+   ]
+  },
+  {
+   "headword": "qualitative",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The study used qualitative interviews with teachers.",
+     "text": "The study used qualitative interviews with doctors.",
+     "zh": "这项研究采用了对医生的定性访谈。"
+    }
+   ]
+  },
+  {
+   "headword": "benevolent",
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The benevolent old man gave books to the village school.",
+     "text": "The benevolent old man paid for a new library in his village.",
+     "zh": "那位仁慈的老人出钱在他的村子里建了一座新图书馆。"
+    }
+   ]
+  }
+ ]
+}
