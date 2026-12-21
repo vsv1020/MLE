@@ -96,7 +96,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/previews/guided
           git commit -m "Guided preview screenshots [skip ci]" || exit 0
-          git status --short | head -20
-          git reset --hard HEAD
-          git pull --rebase origin "${GITHUB_REF_NAME}"
+          # No pull: on the runner's case-insensitive disk APPSTORE and appstore/ collide, so the
+          # tree never looks clean. If the branch moved meanwhile the push fails; run it again.
           git push origin "HEAD:${GITHUB_REF_NAME}"
