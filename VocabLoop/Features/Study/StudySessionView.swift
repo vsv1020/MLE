@@ -34,10 +34,15 @@ struct StudySessionView: View {
     @State private var toast: ToastItem?
     @State private var isMochiHopping = false
     @State private var isShowingLanguages = false
+    /// Guided style, root only: "今天到这里" was chosen, so the summary rests.
+    @State private var isGuidedResting = false
 
     var body: some View {
         VStack(spacing: 0) {
-            topBar
+            // A guided set draws its own, quieter chrome (`GuidedSetView`).
+            if model.phase != .guided {
+                topBar
+            }
 
             // Wrapped so the toast overlays the content area — under the top bar, over the top of
             // the card, and never over the rating bar at the bottom.
@@ -46,7 +51,8 @@ struct StudySessionView: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .overlay(alignment: .top) {
-                if let toast {
+                // No toasts in a guided set (docs/STUDY-LOOP-1.1.md §6).
+                if let toast, model.phase != .guided {
                     RewardToast(event: toast.event) { showNextToast() }
                         .id(toast.id)
                         .padding(.horizontal, Spacing.md)
@@ -70,6 +76,10 @@ struct StudySessionView: View {
         // an app left open overnight would greet tomorrow's goal already asleep.
         .onChange(of: model.phase) { _, phase in
             if phase != .goalReached { isRestingForToday = false }
+        }
+        // Resting belongs to one summary: a new set, or leaving guided style, ends it.
+        .onChange(of: model.guided?.stage) { _, stage in
+            if stage != .summary { isGuidedResting = false }
         }
         // Drained one at a time; a new event never interrupts the one being shown.
         .onChange(of: model.events) { _, _ in
@@ -103,6 +113,7 @@ struct StudySessionView: View {
                 // Time spent in another app is not recall time; the quiz on screen starts its
                 // response clock again rather than grading the answer "slow".
                 model.restartQuestionClock()
+                model.guided?.restartQuestionClock()
             }
             // The widget reads this file and never the store, so it is refreshed on the way out as
             // well as after each grade. Backgrounding ends nothing on the Lock Screen: the glance
@@ -121,6 +132,7 @@ struct StudySessionView: View {
             startSession()
         }) {
             MainTabView()
+                .environment(\.guidedSetStatus, guidedStatus)
         }
         .sheet(isPresented: $isShowingLanguages) {
             LanguageSwitcherSheet {
@@ -134,6 +146,7 @@ struct StudySessionView: View {
             model.refreshEngagement(dependencies: dependencies)
             // Dressing Mochi is not recall time either: the quiz underneath restarts its clock.
             model.restartQuestionClock()
+            model.guided?.restartQuestionClock()
         }) {
             MochiHomeView()
         }
@@ -216,13 +229,40 @@ struct StudySessionView: View {
             )
 
         case .guided:
-            // UI AGENT: placeholder so the app builds. Replace with the guided set screens driven
-            // by `model.guided` (GuidedSetSession): intro line, items, speed round, summary.
-            Spacer()
-            Text(model.guided?.introLine ?? "")
-                .font(Typography.body)
-                .foregroundStyle(Palette.textSecondary)
-            Spacer()
+            if let guided = model.guided {
+                GuidedSetView(
+                    session: guided,
+                    presentation: presentation,
+                    activeLanguage: activeLanguage,
+                    look: model.look,
+                    isResting: isGuidedResting,
+                    onLeading: {
+                        switch presentation {
+                        case .root: isShowingLibrary = true
+                        // Every answer is graded the moment it is given: nothing to confirm.
+                        case .sheet: dismiss()
+                        }
+                    },
+                    onLanguage: { isShowingLanguages = true },
+                    onMochi: { isShowingMochi = true },
+                    onNextSet: {
+                        isGuidedResting = false
+                        // Read the topic afresh rather than `startNextSet()`, which keeps the
+                        // previous set's topic and so would ignore a switch to 不限主题.
+                        guided.start(topic: dependencies.preferences?.studyTopic)
+                    },
+                    onRest: {
+                        switch presentation {
+                        case .root: isGuidedResting = true
+                        case .sheet: dismiss()
+                        }
+                    }
+                )
+            } else {
+                Spacer()
+                ProgressView()
+                Spacer()
+            }
 
         case .finished:
             SessionSummaryView(model: model) {
@@ -262,6 +302,8 @@ struct StudySessionView: View {
         switch action {
         case .startReview:
             isShowingLibrary = false
+            // Asking to study is an answer to "今天到这里" as well.
+            isGuidedResting = false
             if model.phase == .finished {
                 model.start(dependencies: dependencies, options: sessionOptions)
             } else if model.phase == .goalReached {
@@ -296,6 +338,20 @@ struct StudySessionView: View {
         var scoped = options
         scoped.languageCode = code
         return scoped
+    }
+
+    /// Where the guided set stands, for 今天's call to action in the library sheet. `nil` in
+    /// classic style.
+    private var guidedStatus: GuidedSetStatus? {
+        guard model.phase == .guided else { return nil }
+        let guided = model.guided
+        return GuidedSetStatus.make(
+            stage: guided?.stage,
+            introLine: guided?.introLine ?? "",
+            itemNumber: guided?.itemNumber ?? 0,
+            itemCount: guided?.itemCount ?? 0,
+            setSize: dependencies.preferences?.effectiveSetSize ?? StudyPreferences.defaultSetSize
+        )
     }
 
     /// The chip naming the language being studied. Root only: a deck session is one deck in one
@@ -663,14 +719,8 @@ struct RatingBar: View {
                     onRate(rating)
                 } label: {
                     VStack(spacing: 1) {
-                        // The face carries the meaning at a glance; the word underneath is what
-                        // makes it unambiguous. Neither is ever alone — an emoji on its own is a
-                        // guess, and the words on their own were the metacognition problem.
-                        Text(rating.face)
-                            // A text style, not `size: 25`. This is the control a user presses
-                            // hundreds of times a day; if the labels grow with Dynamic Type and
-                            // the faces do not, the faces stop being the thing you aim at.
-                            .font(.system(.title2, design: .rounded))
+                        // Words only since 1.1: the emoji faces read as a children's app
+                        // (docs/STUDY-LOOP-1.1.md §6). The accessibility labels are unchanged.
                         Text(rating.shortLabel)
                             .font(Typography.buttonLabel)
                         if showsIntervals {
