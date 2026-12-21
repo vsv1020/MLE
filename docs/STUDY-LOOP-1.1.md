@@ -1,0 +1,110 @@
+# Study loop 1.1 — spec
+
+The owner (an adult, demanding, time-poor learner) finds studying dull and stops after two
+sessions. Three causes, all verified in code: the words are far below their level and cannot be
+skipped cheaply; days 1–4 are 100% flip-and-self-grade; the reward layer and the example sentences
+were written for children. 1.1 replaces the core loop. Target: this person uses it 14 days running.
+
+Everything here works offline from the bundled packs. Nothing in this spec needs new content; the
+content track (adult example sentences, topic tags) lands separately and this code must use a
+second example when one exists.
+
+## 1. Study style
+
+`StudyPreferences.studyStyle`: `guided` (default for everyone, including existing users) or
+`classic` (today's flip cards, kept as an option under 设置 ▸ 学习方式). Everything below describes
+`guided`. `classic` keeps today's behaviour, minus the emoji on the rating buttons.
+
+## 2. Placement (定级)
+
+- A 2-minute adaptive check, offered at the end of onboarding and from 设置 and the 进度 tab
+  ("重新定级"). Existing users see a one-time card inviting them to take it; it is never forced.
+- Items: a headword of the active language, four Chinese meanings, plus "不认识". Staircase over
+  CEFR bands A1→C1: start at A2, move up after two right, down after a miss or "不认识"; stop at 24
+  items or when the band has settled. Words are sampled across the frequency range of each band.
+- Result: the learner's band, and per band an estimated known share. Applying it:
+  - `cefrFloor` = the first band where the known share is below ~80%; ceiling = floor + 1 (C1 max).
+  - Words in bands below the floor are **known**: never introduced as new, counted in the
+    vocabulary estimate. Choose the mechanism that fits the models and sync best (a per-language
+    "known below band" marker is enough; do not create thousands of cards).
+- In a session, "我认识" on a new word (one tap, always visible on a new word) marks that word
+  known: it leaves the set, costs nothing, and the next new word takes its place.
+- Vocabulary estimate (词汇量估计) for a language = Σ over bands (band size × known share from
+  placement) for bands not being studied + words the learner has learned in the app (a card past
+  the learning steps) + words marked known. One function, unit-tested, used everywhere.
+
+## 3. Exercise formats
+
+Append to `QuestionKind` (raw values are append-only):
+
+- `contextGuess` — the example sentence with the headword emphasised; pick its meaning from four
+  Chinese options. The format for a word's **first** appearance.
+- `sentenceBuild` — the example's Chinese translation; rebuild the sentence from word tiles.
+  English and French only (split on whitespace, 4–9 tokens, punctuation attached to its word).
+  Never offered for Thai.
+- `typed` gains progressive hints: first letter → length → every other letter. Each hint lowers the
+  grade one step.
+
+Selection in `guided` (no flips at all):
+
+| card state | formats |
+|---|---|
+| new, first appearance | `contextGuess` |
+| learning / relearning | `clozeChoose`, `multipleChoice`, `listenChoose` |
+| review, interval < 21 d | those three + `typed` |
+| review, interval ≥ 21 d | `typed`, `sentenceBuild`, `clozeChoose`, `listenChoose` |
+
+Never the same format twice in a row when the next card allows another. A format falls back to
+`multipleChoice` when it cannot be built (no voice, too few distractors, Thai, example too long).
+When a sense has two examples, alternate between them by repetition count.
+
+Grading (auto, never self-graded): wrong → Again. Choice formats: right → Good, right but slow
+(> 8 s) → Hard; never Easy. `typed` / `sentenceBuild`: right, no hints, fast → Easy; right → Good;
+with hints or slow → Hard. A new word answered right in `contextGuess` goes to the learning step
+like Good does today.
+
+## 4. Sets
+
+A session is a **set**, not an endless queue.
+
+- 12 items by default (`setSize` 8 / 12 / 16 in settings), built up front:
+  1. warm-up: the 2–3 due reviews with the highest retrievability;
+  2. new words: up to `newPerSet` (default 4; 0 when the review backlog is large). Each new word
+     appears twice: `contextGuess`, then at least 4 items later in a learning format;
+  3. the rest: due reviews, lowest retrievability first;
+  4. finish: a **speed round** when at least 8 learned words exist.
+- With nothing due, a set is new words plus re-tests of today's words. A backlog never shows as a
+  number on the study screen; sets take the most at-risk cards and leave the rest.
+- Before the first item: one line, "这一组 12 题 · 约 4 分钟", then straight into it (no extra tap
+  after the first set of the day).
+- Speed round: 45 seconds, "这个词是这个意思吗？" — a headword with a meaning that is right half the
+  time, 对 / 不对. Learned words only. Score = right answers; the personal best per language is
+  stored and shown. It never changes scheduling.
+- Feedback: right → the option turns green with a light haptic and the set advances by itself after
+  ~0.8 s (tap to hold and read). Wrong → error haptic, the right answer and a compact word panel
+  (meaning, example, pronunciation), and "继续" to go on.
+- End of set → summary (§5). "再来一组" starts another; "今天到这里" rests. A day counts for the
+  streak when one set is finished. `dailyGoal` in reviews stays in the model for classic and for
+  widgets; in guided the goal is one set.
+
+## 5. Proof of progress
+
+- Set summary: 新学 n 个词 · 正确率 · 用时 · 快答 n（最好 m）, then 词汇量估计 with today's change,
+  and a bar for the current band ("B1 已掌握 37%").
+- A daily `ProgressSnapshot` (date, language, vocabulary estimate, learned count, accuracy per
+  format, speed best). Day 7 and day 14 after the first guided set: a report comparing with day 1,
+  reachable later from 进度.
+- 进度 tab leads with the vocabulary estimate and the band bars.
+
+## 6. Tone
+
+- The study screen loses: the candy pill, combo banner and combo toasts, emoji on rating buttons,
+  "麻薯想你啦"-style copy, particle bursts. Mochi stays as a small still figure in a corner and can
+  be hidden (设置 ▸ 学习页显示麻薯). Candy, levels, stickers and badges keep working and stay on
+  the 麻薯 / 收藏 pages.
+- Copy is plain and adult: no 啦 / 哦, no exclamation marks, numbers over adjectives.
+- The card shows the word's band ("B2") quietly beside the part of speech.
+
+## Out of scope
+
+Leaderboards, random rewards, new notifications, anything that needs a network at study time.
