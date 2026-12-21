@@ -190,10 +190,11 @@ public enum ClozeMasker {
     // MARK: - Languages without word separation
 
     private static func substringRange(of headword: String, in sentence: String) -> Range<String.Index>? {
-        // Case- and diacritic-insensitive, matching how the dictionary compares headwords.
+        // Literal: in Thai the tone and vowel marks are combining characters, so a
+        // diacritic-insensitive search would find ขาว inside ข้าว and blank the wrong word.
         sentence.range(
             of: headword,
-            options: [.caseInsensitive, .diacriticInsensitive],
+            options: [.literal],
             range: sentence.startIndex..<sentence.endIndex,
             locale: nil
         )
