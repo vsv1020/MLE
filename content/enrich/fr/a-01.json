@@ -323,9 +323,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Comment allez-vous ?",
-     "zh": "您好吗？",
-     "cloze": "Comment {{allez}}-vous ?"
+     "text": "Comment allez-vous depuis votre opération ?",
+     "zh": "您手术后身体怎么样？",
+     "cloze": "Comment {{allez}}-vous depuis votre opération ?"
     },
     {
      "sense": 1,
@@ -449,9 +449,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Ça coûte combien ?",
-     "zh": "这个多少钱？",
-     "cloze": "{{Ça}} coûte combien ?"
+     "text": "Ça ne me dérange pas d'attendre.",
+     "zh": "我不介意等。",
+     "cloze": "{{Ça}} ne me dérange pas d'attendre."
     }
    ]
   },
@@ -596,9 +596,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "D'où venez-vous ?",
-     "zh": "您从哪里来？",
-     "cloze": "D'où {{venez}}-vous ?"
+     "text": "Elle vient au bureau trois jours par semaine.",
+     "zh": "她每周来办公室三天。",
+     "cloze": "Elle {{vient}} au bureau trois jours par semaine."
     }
    ]
   },
@@ -1235,9 +1235,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Elle aime beaucoup son travail.",
-     "zh": "她很喜欢自己的工作。",
-     "cloze": "Elle {{aime}} beaucoup son travail."
+     "text": "Il aime beaucoup la cuisine italienne.",
+     "zh": "他很喜欢意大利菜。",
+     "cloze": "Il {{aime}} beaucoup la cuisine italienne."
     }
    ]
   },
@@ -2201,9 +2201,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Merci, c'était délicieux.",
-     "zh": "谢谢，太好吃了。",
-     "cloze": "{{Merci}}, c'était délicieux."
+     "text": "Merci pour le dîner, c'était délicieux.",
+     "zh": "谢谢你的晚餐，太好吃了。",
+     "cloze": "{{Merci}} pour le dîner, c'était délicieux."
     }
    ]
   },

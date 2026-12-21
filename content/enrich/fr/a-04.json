@@ -99,9 +99,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Le serveur nous apporte la carte.",
-     "zh": "服务员给我们拿来菜单。",
-     "cloze": "Le serveur nous {{apporte}} la carte."
+     "text": "Pouvez-vous m'apporter un verre d'eau ?",
+     "zh": "您能给我拿一杯水吗？",
+     "cloze": "Pouvez-vous m'{{apporter}} un verre d'eau ?"
     }
    ]
   },
@@ -2350,9 +2350,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Gardez la monnaie.",
-     "zh": "不用找零了。",
-     "cloze": "Gardez la {{monnaie}}."
+     "text": "Je n'ai pas de monnaie pour le parcmètre.",
+     "zh": "我没有零钱投停车计时器。",
+     "cloze": "Je n'ai pas de {{monnaie}} pour le parcmètre."
     }
    ]
   },

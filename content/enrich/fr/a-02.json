@@ -2250,9 +2250,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Vous voulez boire quelque chose ?",
-     "zh": "您想喝点什么吗？",
-     "cloze": "Vous voulez {{boire}} quelque chose ?"
+     "text": "Il ne boit jamais d'alcool le midi.",
+     "zh": "他中午从不喝酒。",
+     "cloze": "Il ne {{boit}} jamais d'alcool le midi."
     },
     {
      "sense": 1,
@@ -2320,9 +2320,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Le ciel est gris ce matin.",
-     "zh": "今天早上天空灰蒙蒙的。",
-     "cloze": "Le {{ciel}} est gris ce matin."
+     "text": "Le ciel est bleu, on peut déjeuner dehors.",
+     "zh": "天很蓝，我们可以在外面吃午饭。",
+     "cloze": "Le {{ciel}} est bleu, on peut déjeuner dehors."
     }
    ]
   },

@@ -463,9 +463,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Les soldes commencent en janvier.",
-     "zh": "一月份开始打折。",
-     "cloze": "Les soldes commencent en {{janvier}}."
+     "text": "Il fait très froid en janvier à Pékin.",
+     "zh": "北京一月份很冷。",
+     "cloze": "Il fait très froid en {{janvier}} à Pékin."
     }
    ]
   },
@@ -827,9 +827,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Cette viande est très tendre.",
-     "zh": "这块肉很嫩。",
-     "cloze": "Cette {{viande}} est très tendre."
+     "text": "La viande vient d'une ferme de la région.",
+     "zh": "肉来自当地的一个农场。",
+     "cloze": "La {{viande}} vient d'une ferme de la région."
     }
    ]
   },
@@ -1365,9 +1365,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Attention, peinture fraîche !",
-     "zh": "小心，油漆未干！",
-     "cloze": "Attention, {{peinture}} fraîche !"
+     "text": "La peinture de la chambre est encore fraîche.",
+     "zh": "房间的油漆还没干。",
+     "cloze": "La {{peinture}} de la chambre est encore fraîche."
     }
    ]
   },
@@ -2331,9 +2331,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Bonne nuit, à demain !",
-     "zh": "晚安，明天见！",
-     "cloze": "{{Bonne nuit}}, à demain !"
+     "text": "Bonne nuit, et merci pour cette soirée !",
+     "zh": "晚安，谢谢今晚的款待！",
+     "cloze": "{{Bonne nuit}}, et merci pour cette soirée !"
     },
     {
      "sense": 1,

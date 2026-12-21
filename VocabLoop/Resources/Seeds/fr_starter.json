@@ -812,11 +812,11 @@
        "cloze": "Je {{vais}} au bureau à vélo."
       },
       {
-       "text": "Comment allez-vous ?",
+       "text": "Comment allez-vous depuis votre opération ?",
        "translations": {
-        "zh": "您好吗？"
+        "zh": "您手术后身体怎么样？"
        },
-       "cloze": "Comment {{allez}}-vous ?"
+       "cloze": "Comment {{allez}}-vous depuis votre opération ?"
       }
      ],
      "usageNote": "Ça va ?（你好吗？/还好吗？）也用这个动词。"
@@ -1103,11 +1103,11 @@
        }
       },
       {
-       "text": "Ça coûte combien ?",
+       "text": "Ça ne me dérange pas d'attendre.",
        "translations": {
-        "zh": "这个多少钱？"
+        "zh": "我不介意等。"
        },
-       "cloze": "{{Ça}} coûte combien ?"
+       "cloze": "{{Ça}} ne me dérange pas d'attendre."
       }
      ],
      "usageNote": "Ça va ?（你好吗？）是最常用的问候。"
@@ -1461,11 +1461,11 @@
        }
       },
       {
-       "text": "D'où venez-vous ?",
+       "text": "Elle vient au bureau trois jours par semaine.",
        "translations": {
-        "zh": "您从哪里来？"
+        "zh": "她每周来办公室三天。"
        },
-       "cloze": "D'où {{venez}}-vous ?"
+       "cloze": "Elle {{vient}} au bureau trois jours par semaine."
       }
      ]
     }
@@ -3131,11 +3131,11 @@
        }
       },
       {
-       "text": "Elle aime beaucoup son travail.",
+       "text": "Il aime beaucoup la cuisine italienne.",
        "translations": {
-        "zh": "她很喜欢自己的工作。"
+        "zh": "他很喜欢意大利菜。"
        },
-       "cloze": "Elle {{aime}} beaucoup son travail."
+       "cloze": "Il {{aime}} beaucoup la cuisine italienne."
       }
      ],
      "usageNote": "对人说 je t'aime 是“我爱你”；je t'aime bien 只是“我挺喜欢你”。"
@@ -5466,11 +5466,11 @@
        }
       },
       {
-       "text": "Merci, c'était délicieux.",
+       "text": "Merci pour le dîner, c'était délicieux.",
        "translations": {
-        "zh": "谢谢，太好吃了。"
+        "zh": "谢谢你的晚餐，太好吃了。"
        },
-       "cloze": "{{Merci}}, c'était délicieux."
+       "cloze": "{{Merci}} pour le dîner, c'était délicieux."
       }
      ]
     }
@@ -11940,11 +11940,11 @@
        "cloze": "Je {{bois}} un verre de vin au dîner."
       },
       {
-       "text": "Vous voulez boire quelque chose ?",
+       "text": "Il ne boit jamais d'alcool le midi.",
        "translations": {
-        "zh": "您想喝点什么吗？"
+        "zh": "他中午从不喝酒。"
        },
-       "cloze": "Vous voulez {{boire}} quelque chose ?"
+       "cloze": "Il ne {{boit}} jamais d'alcool le midi."
       }
      ]
     }
@@ -12108,11 +12108,11 @@
        }
       },
       {
-       "text": "Le ciel est gris ce matin.",
+       "text": "Le ciel est bleu, on peut déjeuner dehors.",
        "translations": {
-        "zh": "今天早上天空灰蒙蒙的。"
+        "zh": "天很蓝，我们可以在外面吃午饭。"
        },
-       "cloze": "Le {{ciel}} est gris ce matin."
+       "cloze": "Le {{ciel}} est bleu, on peut déjeuner dehors."
       }
      ],
      "usageNote": "复数 les cieux 多用于文学或宗教；说天气时也用 des ciels。"
@@ -15888,11 +15888,11 @@
        "cloze": "Il a changé de métier à {{quarante}} ans."
       },
       {
-       "text": "Le trajet dure quarante minutes.",
+       "text": "Le bureau compte quarante employés.",
        "translations": {
-        "zh": "路上要四十分钟。"
+        "zh": "办公室有四十名员工。"
        },
-       "cloze": "Le trajet dure {{quarante}} minutes."
+       "cloze": "Le bureau compte {{quarante}} employés."
       }
      ]
     }
@@ -17345,11 +17345,11 @@
        }
       },
       {
-       "text": "Laissez la clé à la réception.",
+       "text": "J'ai oublié ma clé dans la chambre.",
        "translations": {
-        "zh": "请把钥匙留在前台。"
+        "zh": "我把钥匙忘在房间里了。"
        },
-       "cloze": "Laissez la {{clé}} à la réception."
+       "cloze": "J'ai oublié ma {{clé}} dans la chambre."
       }
      ],
      "usageNote": "也写作 clef，发音相同。"
@@ -18966,11 +18966,11 @@
        }
       },
       {
-       "text": "Le serveur nous apporte la carte.",
+       "text": "Pouvez-vous m'apporter un verre d'eau ?",
        "translations": {
-        "zh": "服务员给我们拿来菜单。"
+        "zh": "您能给我拿一杯水吗？"
        },
-       "cloze": "Le serveur nous {{apporte}} la carte."
+       "cloze": "Pouvez-vous m'{{apporter}} un verre d'eau ?"
       }
      ],
      "usageNote": "apporter 用于带“物”，带“人”用 amener / emmener。"
@@ -24876,11 +24876,11 @@
        }
       },
       {
-       "text": "Gardez la monnaie.",
+       "text": "Je n'ai pas de monnaie pour le parcmètre.",
        "translations": {
-        "zh": "不用找零了。"
+        "zh": "我没有零钱投停车计时器。"
        },
-       "cloze": "Gardez la {{monnaie}}."
+       "cloze": "Je n'ai pas de {{monnaie}} pour le parcmètre."
       }
      ],
      "usageNote": "假朋友：monnaie 是“零钱、货币”，英语 money 是 argent。"
@@ -26243,11 +26243,11 @@
        }
       },
       {
-       "text": "Les soldes commencent en janvier.",
+       "text": "Il fait très froid en janvier à Pékin.",
        "translations": {
-        "zh": "一月份开始打折。"
+        "zh": "北京一月份很冷。"
        },
-       "cloze": "Les soldes commencent en {{janvier}}."
+       "cloze": "Il fait très froid en {{janvier}} à Pékin."
       }
      ],
      "usageNote": "月份小写，用 en 或 au mois de 表示“在几月”：en mai。"
@@ -27217,11 +27217,11 @@
        }
       },
       {
-       "text": "Cette viande est très tendre.",
+       "text": "La viande vient d'une ferme de la région.",
        "translations": {
-        "zh": "这块肉很嫩。"
+        "zh": "肉来自当地的一个农场。"
        },
-       "cloze": "Cette {{viande}} est très tendre."
+       "cloze": "La {{viande}} vient d'une ferme de la région."
       }
      ]
     }
@@ -28605,11 +28605,11 @@
        }
       },
       {
-       "text": "Attention, peinture fraîche !",
+       "text": "La peinture de la chambre est encore fraîche.",
        "translations": {
-        "zh": "小心，油漆未干！"
+        "zh": "房间的油漆还没干。"
        },
-       "cloze": "Attention, {{peinture}} fraîche !"
+       "cloze": "La {{peinture}} de la chambre est encore fraîche."
       }
      ],
      "usageNote": "告示 Peinture fraîche = 油漆未干。"
@@ -31186,11 +31186,11 @@
        "cloze": "Je vous souhaite une {{bonne nuit}}, monsieur."
       },
       {
-       "text": "Bonne nuit, à demain !",
+       "text": "Bonne nuit, et merci pour cette soirée !",
        "translations": {
-        "zh": "晚安，明天见！"
+        "zh": "晚安，谢谢今晚的款待！"
        },
-       "cloze": "{{Bonne nuit}}, à demain !"
+       "cloze": "{{Bonne nuit}}, et merci pour cette soirée !"
       }
      ],
      "usageNote": "bonne nuit 只在睡前说；晚上见面打招呼用 bonsoir。"
@@ -37433,6 +37433,9 @@
    "phonetic": "/pi.sin/",
    "cefr": "A2",
    "frequencyRank": 4300,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "piscines"
@@ -37452,6 +37455,13 @@
         "zh": "我们今天下午去游泳池。",
         "en": "We're going to the pool this afternoon."
        }
+      },
+      {
+       "text": "L'hôtel a une piscine chauffée.",
+       "translations": {
+        "zh": "酒店有一个恒温游泳池。"
+       },
+       "cloze": "L'hôtel a une {{piscine}} chauffée."
       }
      ]
     }
@@ -37462,6 +37472,9 @@
    "phonetic": "/sɛ̃.kje.te/",
    "cefr": "A2",
    "frequencyRank": 4300,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "conjugation": "拼写变化：je m'inquiète, nous nous inquiétons, ils s'inquiètent"
    },
@@ -37481,6 +37494,13 @@
         "zh": "别担心，一切都好。",
         "en": "Don't worry, everything is fine."
        }
+      },
+      {
+       "text": "Ses parents s'inquiètent quand il voyage seul.",
+       "translations": {
+        "zh": "他一个人旅行时，父母会担心。"
+       },
+       "cloze": "Ses parents {{s'inquiètent}} quand il voyage seul."
       }
      ]
     }
@@ -37491,6 +37511,9 @@
    "phonetic": "/twa.lɛt/",
    "cefr": "A2",
    "frequencyRank": 4300,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "通常只用复数"
@@ -37510,6 +37533,13 @@
         "zh": "请问洗手间在哪儿？",
         "en": "Where's the toilet, please?"
        }
+      },
+      {
+       "text": "Les toilettes sont au fond du restaurant.",
+       "translations": {
+        "zh": "洗手间在餐厅最里面。"
+       },
+       "cloze": "Les {{toilettes}} sont au fond du restaurant."
       }
      ],
      "usageNote": "“厕所”总用复数 les toilettes；单数 la toilette 指“梳洗”。"
@@ -37521,6 +37551,9 @@
    "phonetic": "/kɔs.tym/",
    "cefr": "A2",
    "frequencyRank": 4400,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "costumes"
@@ -37540,6 +37573,13 @@
         "zh": "他穿西装去参加婚礼。",
         "en": "He's wearing a suit for the wedding."
        }
+      },
+      {
+       "text": "Les acteurs portent des costumes du dix-huitième siècle.",
+       "translations": {
+        "zh": "演员们穿着十八世纪的戏服。"
+       },
+       "cloze": "Les acteurs portent des {{costumes}} du dix-huitième siècle."
       }
      ]
     }
@@ -37550,6 +37590,9 @@
    "phonetic": "/ɔs/",
    "cefr": "A2",
    "frequencyRank": 4400,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "os"
@@ -37569,6 +37612,13 @@
         "zh": "狗在啃骨头。",
         "en": "The dog is eating a bone."
        }
+      },
+      {
+       "text": "Il s'est cassé un os du pied.",
+       "translations": {
+        "zh": "他脚上断了一根骨头。"
+       },
+       "cloze": "Il s'est cassé un {{os}} du pied."
       }
      ],
      "usageNote": "复数 os 读 /o/。"
@@ -37580,6 +37630,9 @@
    "phonetic": "/pas.pɔʁ/",
    "cefr": "A2",
    "frequencyRank": 4400,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "passeports"
@@ -37599,6 +37652,13 @@
         "zh": "别忘了你的护照！",
         "en": "Don't forget your passport!"
        }
+      },
+      {
+       "text": "Mon passeport n'est plus valable.",
+       "translations": {
+        "zh": "我的护照过期了。"
+       },
+       "cloze": "Mon {{passeport}} n'est plus valable."
       }
      ]
     }
@@ -37609,6 +37669,9 @@
    "phonetic": "/ʁɑ̃.tʁe/",
    "cefr": "A2",
    "frequencyRank": 4400,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "rentrées"
@@ -37628,6 +37691,13 @@
         "zh": "九月开学。",
         "en": "School starts again in September."
        }
+      },
+      {
+       "text": "Après la rentrée de septembre, les embouteillages reviennent.",
+       "translations": {
+        "zh": "九月返工以后，堵车又回来了。"
+       },
+       "cloze": "Après la {{rentrée}} de septembre, les embouteillages reviennent."
       }
      ],
      "usageNote": "法国特有说法，指暑假后的“开学季”。"
@@ -37639,6 +37709,9 @@
    "phonetic": "/ba.ɡaʒ/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "bagages"
@@ -37659,6 +37732,13 @@
         "zh": "您有几件行李？",
         "en": "How many bags do you have?"
        }
+      },
+      {
+       "text": "Les bagages en cabine ne doivent pas dépasser dix kilos.",
+       "translations": {
+        "zh": "随身行李不得超过十公斤。"
+       },
+       "cloze": "Les {{bagages}} en cabine ne doivent pas dépasser dix kilos."
       }
      ],
      "usageNote": "多用复数 les bagages；手提行李是 bagage à main。"
@@ -37670,6 +37750,9 @@
    "phonetic": "/ba.lɔ̃/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "ballons"
@@ -37684,11 +37767,18 @@
      },
      "examples": [
       {
-       "text": "Les enfants jouent au ballon.",
+       "text": "Pour l'anniversaire, on a décoré le salon avec des ballons.",
        "translations": {
-        "zh": "孩子们在玩球。",
-        "en": "The children are playing ball."
-       }
+        "zh": "为了庆祝生日，我们用气球装饰了客厅。"
+       },
+       "cloze": "Pour l'anniversaire, on a décoré le salon avec des {{ballons}}."
+      },
+      {
+       "text": "Le joueur a frappé le ballon de la tête.",
+       "translations": {
+        "zh": "球员用头顶了球。"
+       },
+       "cloze": "Le joueur a frappé le {{ballon}} de la tête."
       }
      ],
      "usageNote": "小球（网球等）用 balle。"
@@ -37700,6 +37790,9 @@
    "phonetic": "/ka.je/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "cahiers"
@@ -37714,11 +37807,18 @@
      },
      "examples": [
       {
-       "text": "Ouvrez votre cahier à la page dix.",
+       "text": "Le chef note toutes ses recettes dans un cahier.",
        "translations": {
-        "zh": "把本子翻到第十页。",
-        "en": "Open your exercise book at page ten."
-       }
+        "zh": "主厨把所有的菜谱都记在一个本子里。"
+       },
+       "cloze": "Le chef note toutes ses recettes dans un {{cahier}}."
+      },
+      {
+       "text": "Je note mes idées dans un petit cahier.",
+       "translations": {
+        "zh": "我把想法记在一个小本子里。"
+       },
+       "cloze": "Je note mes idées dans un petit {{cahier}}."
       }
      ]
     }
@@ -37729,6 +37829,9 @@
    "phonetic": "/ka.na.pe/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "canapés"
@@ -37743,11 +37846,18 @@
      },
      "examples": [
       {
-       "text": "Papa dort sur le canapé.",
+       "text": "Après le dîner, il s'endort sur le canapé.",
        "translations": {
-        "zh": "爸爸在沙发上睡觉。",
-        "en": "Dad is sleeping on the sofa."
-       }
+        "zh": "晚饭后他在沙发上睡着了。"
+       },
+       "cloze": "Après le dîner, il s'endort sur le {{canapé}}."
+      },
+      {
+       "text": "Le canapé du salon se transforme en lit.",
+       "translations": {
+        "zh": "客厅的沙发可以变成床。"
+       },
+       "cloze": "Le {{canapé}} du salon se transforme en lit."
       }
      ]
     }
@@ -37758,6 +37868,9 @@
    "phonetic": "/ka.ʁe/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -37774,6 +37887,13 @@
         "zh": "这个盒子是方的。",
         "en": "The box is square."
        }
+      },
+      {
+       "text": "L'appartement fait soixante mètres carrés.",
+       "translations": {
+        "zh": "这套公寓有六十平方米。"
+       },
+       "cloze": "L'appartement fait soixante mètres {{carrés}}."
       }
      ],
      "usageNote": "un mètre carré：一平方米。"
@@ -37785,6 +37905,9 @@
    "phonetic": "/kɔ̃.fɔʁ.tabl/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -37800,6 +37923,13 @@
         "zh": "这个沙发很舒服。",
         "en": "This sofa is very comfortable."
        }
+      },
+      {
+       "text": "Les sièges du train sont très confortables.",
+       "translations": {
+        "zh": "火车上的座位很舒服。"
+       },
+       "cloze": "Les sièges du train sont très {{confortables}}."
       }
      ],
      "usageNote": "说人“感觉舒服”不用 confortable，用 être bien / à l'aise。"
@@ -37811,6 +37941,9 @@
    "phonetic": "/ku.vɛʁ.tyʁ/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "couvertures"
@@ -37830,6 +37963,13 @@
         "zh": "我冷，给我一条毯子。",
         "en": "I'm cold, give me a blanket."
        }
+      },
+      {
+       "text": "Il y a une couverture en plus dans l'armoire.",
+       "translations": {
+        "zh": "衣柜里还有一条毯子。"
+       },
+       "cloze": "Il y a une {{couverture}} en plus dans l'armoire."
       }
      ],
      "usageNote": "也指书的“封面”。"
@@ -37841,6 +37981,9 @@
    "phonetic": "/kʁɛ.jɔ̃/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "crayons"
@@ -37855,11 +37998,18 @@
      },
      "examples": [
       {
-       "text": "Écris ton nom avec un crayon.",
+       "text": "Notez le numéro avec ce crayon.",
        "translations": {
-        "zh": "用铅笔写上你的名字。",
-        "en": "Write your name with a pencil."
-       }
+        "zh": "用这支铅笔把号码记下来。"
+       },
+       "cloze": "Notez le numéro avec ce {{crayon}}."
+      },
+      {
+       "text": "L'architecte dessine toujours au crayon.",
+       "translations": {
+        "zh": "这位建筑师总是用铅笔画图。"
+       },
+       "cloze": "L'architecte dessine toujours au {{crayon}}."
       }
      ]
     }
@@ -37870,6 +38020,9 @@
    "phonetic": "/də.vi.ne/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "ideas-communication"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -37886,6 +38039,13 @@
         "zh": "猜猜谁来了！",
         "en": "Guess who's here!"
        }
+      },
+      {
+       "text": "Devinez combien coûte cette bouteille !",
+       "translations": {
+        "zh": "猜猜这瓶酒多少钱！"
+       },
+       "cloze": "{{Devinez}} combien coûte cette bouteille !"
       }
      ]
     }
@@ -37896,6 +38056,9 @@
    "phonetic": "/diz.nœf/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "number",
@@ -37912,6 +38075,13 @@
         "zh": "我表姐十九岁。",
         "en": "My cousin is nineteen."
        }
+      },
+      {
+       "text": "Le dîner est servi à dix-neuf heures.",
+       "translations": {
+        "zh": "晚餐晚上七点开始。"
+       },
+       "cloze": "Le dîner est servi à {{dix-neuf}} heures."
       }
      ]
     }
@@ -37922,6 +38092,9 @@
    "phonetic": "/de.sy/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -37937,6 +38110,13 @@
         "zh": "这部电影让我有点失望。",
         "en": "I'm a bit disappointed with the film."
        }
+      },
+      {
+       "text": "Les clients étaient déçus par le service.",
+       "translations": {
+        "zh": "顾客们对服务很失望。"
+       },
+       "cloze": "Les clients étaient {{déçus}} par le service."
       }
      ],
      "usageNote": "是动词 décevoir（使失望）的过去分词。"
@@ -37948,6 +38128,9 @@
    "phonetic": "/ɑ̃.na.vɑ̃s/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "adverb",
@@ -37964,6 +38147,13 @@
         "zh": "我们提前到了。",
         "en": "We arrived early."
        }
+      },
+      {
+       "text": "Le train est arrivé en avance.",
+       "translations": {
+        "zh": "火车提前到了。"
+       },
+       "cloze": "Le train est arrivé {{en avance}}."
       }
      ]
     }
@@ -37974,6 +38164,9 @@
    "phonetic": "/fɛs.ti.val/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "festivals"
@@ -37993,6 +38186,13 @@
         "zh": "戛纳电影节在五月举行。",
         "en": "The Cannes Film Festival takes place in May."
        }
+      },
+      {
+       "text": "Le festival d'Avignon attire des milliers de spectateurs.",
+       "translations": {
+        "zh": "阿维尼翁戏剧节吸引了成千上万的观众。"
+       },
+       "cloze": "Le {{festival}} d'Avignon attire des milliers de spectateurs."
       }
      ],
      "usageNote": "复数 festivals（不是 -aux）。"
@@ -38004,6 +38204,9 @@
    "phonetic": "/ɡɑ̃/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "gants"
@@ -38023,6 +38226,13 @@
         "zh": "我丢了一只手套。",
         "en": "I've lost a glove."
        }
+      },
+      {
+       "text": "Prenez des gants, il fait très froid.",
+       "translations": {
+        "zh": "戴上手套，天很冷。"
+       },
+       "cloze": "Prenez des {{gants}}, il fait très froid."
       }
      ]
     }
@@ -38033,6 +38243,9 @@
    "phonetic": "/ɡi.taʁ/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "guitares"
@@ -38052,6 +38265,13 @@
         "zh": "我哥哥弹吉他。",
         "en": "My brother plays the guitar."
        }
+      },
+      {
+       "text": "Un musicien joue de la guitare dans le métro.",
+       "translations": {
+        "zh": "一个乐手在地铁里弹吉他。"
+       },
+       "cloze": "Un musicien joue de la {{guitare}} dans le métro."
       }
      ]
     }
@@ -38062,6 +38282,9 @@
    "phonetic": "/ʒe.ne.ʁø/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 généreuse；复数 généreux, généreuses"
    },
@@ -38080,6 +38303,13 @@
         "zh": "我叔叔很大方。",
         "en": "My uncle is very generous."
        }
+      },
+      {
+       "text": "Les portions sont généreuses dans ce restaurant.",
+       "translations": {
+        "zh": "这家餐厅分量很足。"
+       },
+       "cloze": "Les portions sont {{généreuses}} dans ce restaurant."
       }
      ]
     }
@@ -38090,6 +38320,9 @@
    "phonetic": "/la.pɛ̃/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "lapins"
@@ -38104,11 +38337,18 @@
      },
      "examples": [
       {
-       "text": "Le lapin a de longues oreilles.",
+       "text": "Nos voisins ont un lapin qui vit dans le jardin.",
        "translations": {
-        "zh": "兔子有长长的耳朵。",
-        "en": "The rabbit has long ears."
-       }
+        "zh": "我们的邻居养了一只兔子，住在花园里。"
+       },
+       "cloze": "Nos voisins ont un {{lapin}} qui vit dans le jardin."
+      },
+      {
+       "text": "Le lapin à la moutarde est un plat traditionnel.",
+       "translations": {
+        "zh": "芥末兔肉是一道传统菜。"
+       },
+       "cloze": "Le {{lapin}} à la moutarde est un plat traditionnel."
       }
      ]
     }
@@ -38119,6 +38359,9 @@
    "phonetic": "/ma.ʁɔ̃/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "irregularForms": "不变：des yeux marron"
    },
@@ -38137,6 +38380,13 @@
         "zh": "我的眼睛是棕色的。",
         "en": "I have brown eyes."
        }
+      },
+      {
+       "text": "Il porte des chaussures marron.",
+       "translations": {
+        "zh": "他穿着一双棕色的鞋。"
+       },
+       "cloze": "Il porte des chaussures {{marron}}."
       }
      ],
      "usageNote": "颜色 marron 不变性也不变数；说头发棕色常用 brun。"
@@ -38148,6 +38398,9 @@
    "phonetic": "/mɛ̃s/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "health"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -38163,6 +38416,13 @@
         "zh": "她又高又苗条。",
         "en": "She's tall and slim."
        }
+      },
+      {
+       "text": "Elle est restée mince grâce au sport.",
+       "translations": {
+        "zh": "她靠运动保持苗条。"
+       },
+       "cloze": "Elle est restée {{mince}} grâce au sport."
       }
      ],
      "usageNote": "口语中 Mince ! 是感叹“糟了！”。"
@@ -38174,6 +38434,9 @@
    "phonetic": "/nɛʁ.vø/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 nerveuse；复数 nerveux, nerveuses"
    },
@@ -38187,11 +38450,18 @@
      },
      "examples": [
       {
-       "text": "Je suis nerveux avant l'examen.",
+       "text": "Je suis nerveux avant mon entretien d'embauche.",
        "translations": {
-        "zh": "考试前我很紧张。",
-        "en": "I'm nervous before the exam."
-       }
+        "zh": "求职面试前我很紧张。"
+       },
+       "cloze": "Je suis {{nerveux}} avant mon entretien d'embauche."
+      },
+      {
+       "text": "Il est toujours nerveux avant de prendre l'avion.",
+       "translations": {
+        "zh": "他坐飞机前总是很紧张。"
+       },
+       "cloze": "Il est toujours {{nerveux}} avant de prendre l'avion."
       }
      ]
     }
@@ -38202,6 +38472,9 @@
    "phonetic": "/pa.sjɑ̃/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -38217,6 +38490,13 @@
         "zh": "对孩子要有耐心。",
         "en": "You have to be patient with children."
        }
+      },
+      {
+       "text": "Le guide est très patient avec les touristes.",
+       "translations": {
+        "zh": "导游对游客很有耐心。"
+       },
+       "cloze": "Le guide est très {{patient}} avec les touristes."
       }
      ]
     }
@@ -38227,6 +38507,9 @@
    "phonetic": "/pla.nɛt/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "planètes"
@@ -38246,6 +38529,13 @@
         "zh": "我们的地球处境危险。",
         "en": "Our planet is in danger."
        }
+      },
+      {
+       "text": "Il faut protéger la planète pour les générations futures.",
+       "translations": {
+        "zh": "必须为子孙后代保护地球。"
+       },
+       "cloze": "Il faut protéger la {{planète}} pour les générations futures."
       }
      ]
     }
@@ -38256,6 +38546,9 @@
    "phonetic": "/pu.lɛ/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "poulets"
@@ -38275,6 +38568,13 @@
         "zh": "我们今晚吃鸡肉。",
         "en": "We're having chicken tonight."
        }
+      },
+      {
+       "text": "Le poulet rôti est servi avec des frites.",
+       "translations": {
+        "zh": "烤鸡配薯条上桌。"
+       },
+       "cloze": "Le {{poulet}} rôti est servi avec des frites."
       }
      ]
     }
@@ -38285,6 +38585,9 @@
    "phonetic": "/ʁaʁ.mɑ̃/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "adverb",
@@ -38300,6 +38603,13 @@
         "zh": "我很少看电视。",
         "en": "I rarely watch TV."
        }
+      },
+      {
+       "text": "Il pleut rarement en été dans le Sud.",
+       "translations": {
+        "zh": "南方夏天很少下雨。"
+       },
+       "cloze": "Il pleut {{rarement}} en été dans le Sud."
       }
      ]
     }
@@ -38310,6 +38620,9 @@
    "phonetic": "/su.ʁi/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "souris"
@@ -38324,11 +38637,18 @@
      },
      "examples": [
       {
-       "text": "Le chat court après la souris.",
+       "text": "La cave est vieille, on y voit parfois une souris.",
        "translations": {
-        "zh": "猫在追老鼠。",
-        "en": "The cat is chasing the mouse."
-       }
+        "zh": "地窖很旧，有时能看到老鼠。"
+       },
+       "cloze": "La cave est vieille, on y voit parfois une {{souris}}."
+      },
+      {
+       "text": "Il y a une souris dans la cuisine du restaurant !",
+       "translations": {
+        "zh": "餐厅厨房里有一只老鼠！"
+       },
+       "cloze": "Il y a une {{souris}} dans la cuisine du restaurant !"
       }
      ],
      "usageNote": "单复数同形；也指电脑的“鼠标”。"
@@ -38340,6 +38660,9 @@
    "phonetic": "/spɔʁ.tif/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 sportive；复数 sportifs, sportives"
    },
@@ -38359,6 +38682,13 @@
         "zh": "我姐姐很爱运动。",
         "en": "My sister is very sporty."
        }
+      },
+      {
+       "text": "C'est un homme très sportif, il fait du vélo tous les jours.",
+       "translations": {
+        "zh": "他很爱运动，每天都骑车。"
+       },
+       "cloze": "C'est un homme très {{sportif}}, il fait du vélo tous les jours."
       }
      ]
     }
@@ -38369,6 +38699,9 @@
    "phonetic": "/sy.pɛʁ.maʁ.ʃe/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "supermarchés"
@@ -38388,6 +38721,13 @@
         "zh": "我在超市买牛奶。",
         "en": "I buy milk at the supermarket."
        }
+      },
+      {
+       "text": "Le supermarché est ouvert le dimanche matin.",
+       "translations": {
+        "zh": "超市星期天上午营业。"
+       },
+       "cloze": "Le {{supermarché}} est ouvert le dimanche matin."
       }
      ]
     }
@@ -38398,6 +38738,9 @@
    "phonetic": "/tɑ̃.mjø/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "function-words"
+   ],
    "senses": [
     {
      "partOfSpeech": "phrase",
@@ -38414,6 +38757,13 @@
         "zh": "你病好了？那太好了！",
         "en": "You're better? Great!"
        }
+      },
+      {
+       "text": "Il n'y a pas de grève demain ? Tant mieux !",
+       "translations": {
+        "zh": "明天不罢工？那太好了！"
+       },
+       "cloze": "Il n'y a pas de grève demain ? {{Tant mieux}} !"
       }
      ]
     }
@@ -38424,6 +38774,9 @@
    "phonetic": "/tɔ.mat/",
    "cefr": "A1",
    "frequencyRank": 4500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "tomates"
@@ -38443,6 +38796,13 @@
         "zh": "把西红柿切成两半。",
         "en": "Cut the tomato in half."
        }
+      },
+      {
+       "text": "Cette sauce tomate est faite maison.",
+       "translations": {
+        "zh": "这个番茄酱是自制的。"
+       },
+       "cloze": "Cette sauce {{tomate}} est faite maison."
       }
      ]
     }
@@ -38453,6 +38813,9 @@
    "phonetic": "/te.le.fɔ.ne/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -38469,6 +38832,13 @@
         "zh": "我每周日给妈妈打电话。",
         "en": "I phone my mother every Sunday."
        }
+      },
+      {
+       "text": "Je dois téléphoner à la banque.",
+       "translations": {
+        "zh": "我得给银行打个电话。"
+       },
+       "cloze": "Je dois {{téléphoner}} à la banque."
       }
      ],
      "usageNote": "后面接 à：téléphoner à qqn。"
@@ -38480,6 +38850,9 @@
    "phonetic": "/vi.de/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -38496,6 +38869,13 @@
         "zh": "他把垃圾桶倒空。",
         "en": "He empties the bin."
        }
+      },
+      {
+       "text": "Il faut vider le frigo avant de partir.",
+       "translations": {
+        "zh": "走之前得把冰箱清空。"
+       },
+       "cloze": "Il faut {{vider}} le frigo avant de partir."
       }
      ],
      "usageNote": "vide 也是形容词“空的”，这里是动词 vider 的变位。"
@@ -38507,6 +38887,9 @@
    "phonetic": "/e.tʁwa/",
    "cefr": "A2",
    "frequencyRank": 4500,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -38522,6 +38905,13 @@
         "zh": "这条小路很窄。",
         "en": "The path is very narrow."
        }
+      },
+      {
+       "text": "Les rues de la vieille ville sont très étroites.",
+       "translations": {
+        "zh": "老城的街道很窄。"
+       },
+       "cloze": "Les rues de la vieille ville sont très {{étroites}}."
       }
      ]
     }
@@ -38532,6 +38922,9 @@
    "phonetic": "/kɔ.lin/",
    "cefr": "A2",
    "frequencyRank": 4600,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "collines"
@@ -38551,6 +38944,13 @@
         "zh": "房子在山丘顶上。",
         "en": "The house is at the top of the hill."
        }
+      },
+      {
+       "text": "Le château est construit sur une colline.",
+       "translations": {
+        "zh": "城堡建在一座小山上。"
+       },
+       "cloze": "Le château est construit sur une {{colline}}."
       }
      ]
     }
@@ -38561,6 +38961,9 @@
    "phonetic": "/fak.tœʁ/",
    "cefr": "A2",
    "frequencyRank": 4600,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "facteurs"
@@ -38580,6 +38983,13 @@
         "zh": "邮递员每天早上都来。",
         "en": "The postman comes every morning."
        }
+      },
+      {
+       "text": "Le facteur a laissé un colis chez la voisine.",
+       "translations": {
+        "zh": "邮递员把一个包裹放在了邻居家。"
+       },
+       "cloze": "Le {{facteur}} a laissé un colis chez la voisine."
       }
      ],
      "usageNote": "facteur 还有“因素”的意思。"
@@ -38591,6 +39001,9 @@
    "phonetic": "/pa.no/",
    "cefr": "A2",
    "frequencyRank": 4600,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "panneaux"
@@ -38610,6 +39023,13 @@
         "zh": "跟着“市中心”的路牌走。",
         "en": "Follow the \"Town centre\" sign."
        }
+      },
+      {
+       "text": "Il y a un panneau « Attention travaux » sur la route.",
+       "translations": {
+        "zh": "路上有一块“注意施工”的牌子。"
+       },
+       "cloze": "Il y a un {{panneau}} « Attention travaux » sur la route."
       }
      ]
     }
@@ -38620,6 +39040,9 @@
    "phonetic": "/ɡa.ʁaʒ/",
    "cefr": "A2",
    "frequencyRank": 4700,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "garages"
@@ -38639,6 +39062,13 @@
         "zh": "车在车库（修车厂）里。",
         "en": "The car is in the garage."
        }
+      },
+      {
+       "text": "La maison a un garage pour deux voitures.",
+       "translations": {
+        "zh": "这栋房子有一个能停两辆车的车库。"
+       },
+       "cloze": "La maison a un {{garage}} pour deux voitures."
       }
      ]
     }
@@ -38649,6 +39079,9 @@
    "phonetic": "/lwa.ziʁ/",
    "cefr": "A2",
    "frequencyRank": 4700,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "loisirs"
@@ -38669,6 +39102,13 @@
         "zh": "你有什么业余爱好？",
         "en": "What are your hobbies?"
        }
+      },
+      {
+       "text": "Le golf est son loisir préféré.",
+       "translations": {
+        "zh": "高尔夫是他最喜欢的休闲活动。"
+       },
+       "cloze": "Le golf est son {{loisir}} préféré."
       }
      ],
      "usageNote": "常用复数 les loisirs。"
@@ -38680,6 +39120,9 @@
    "phonetic": "/ʁe.zɛʁ.va.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 4700,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "réservations"
@@ -38699,6 +39142,13 @@
         "zh": "我用王的名字订过。",
         "en": "I have a reservation under the name Wang."
        }
+      },
+      {
+       "text": "Votre réservation est confirmée.",
+       "translations": {
+        "zh": "您的预订已确认。"
+       },
+       "cloze": "Votre {{réservation}} est confirmée."
       }
      ]
     }
@@ -38709,6 +39159,9 @@
    "phonetic": "/o.to.ʁut/",
    "cefr": "A2",
    "frequencyRank": 4800,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "autoroutes"
@@ -38729,6 +39182,13 @@
         "zh": "我们走高速去里昂。",
         "en": "We take the motorway to Lyon."
        }
+      },
+      {
+       "text": "L'autoroute est payante en France.",
+       "translations": {
+        "zh": "法国的高速公路要收费。"
+       },
+       "cloze": "L'{{autoroute}} est payante en France."
       }
      ],
      "usageNote": "法国高速大多收费：le péage。"
@@ -38740,6 +39200,9 @@
    "phonetic": "/bɑ̃.ljø/",
    "cefr": "A2",
    "frequencyRank": 4800,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "banlieues"
@@ -38759,6 +39222,13 @@
         "zh": "他们住在巴黎郊区。",
         "en": "They live in the Paris suburbs."
        }
+      },
+      {
+       "text": "Beaucoup de gens travaillent à Paris et habitent en banlieue.",
+       "translations": {
+        "zh": "很多人在巴黎工作，住在郊区。"
+       },
+       "cloze": "Beaucoup de gens travaillent à Paris et habitent en {{banlieue}}."
       }
      ]
     }
@@ -38769,6 +39239,9 @@
    "phonetic": "/dik.sjɔ.nɛʁ/",
    "cefr": "A2",
    "frequencyRank": 4800,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "dictionnaires"
@@ -38783,11 +39256,18 @@
      },
      "examples": [
       {
-       "text": "Cherche ce mot dans le dictionnaire.",
+       "text": "Le traducteur garde toujours un dictionnaire sur son bureau.",
        "translations": {
-        "zh": "在词典里查这个词。",
-        "en": "Look this word up in the dictionary."
-       }
+        "zh": "这位翻译总在办公桌上放一本词典。"
+       },
+       "cloze": "Le traducteur garde toujours un {{dictionnaire}} sur son bureau."
+      },
+      {
+       "text": "Ce mot n'est même pas dans le dictionnaire.",
+       "translations": {
+        "zh": "这个词连词典里都没有。"
+       },
+       "cloze": "Ce mot n'est même pas dans le {{dictionnaire}}."
       }
      ]
     }
@@ -38798,6 +39278,9 @@
    "phonetic": "/sɑ̃.dɔʁ.miʁ/",
    "cefr": "A2",
    "frequencyRank": 4800,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "conjugation": "不规则：je m'endors, il s'endort, nous nous endormons, ils s'endorment；过去分词 endormi"
    },
@@ -38817,6 +39300,13 @@
         "zh": "宝宝马上就睡着了。",
         "en": "The baby falls asleep right away."
        }
+      },
+      {
+       "text": "Il s'est endormi pendant le film.",
+       "translations": {
+        "zh": "他看电影时睡着了。"
+       },
+       "cloze": "Il {{s'est endormi}} pendant le film."
       }
      ]
     }
@@ -38827,6 +39317,9 @@
    "phonetic": "/te.nis/",
    "cefr": "A2",
    "frequencyRank": 4800,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "tennis"
@@ -38846,6 +39339,13 @@
         "zh": "他和爸爸打网球。",
         "en": "He plays tennis with his father."
        }
+      },
+      {
+       "text": "Le tournoi de tennis de Roland-Garros a lieu en mai.",
+       "translations": {
+        "zh": "罗兰·加洛斯网球赛在五月举行。"
+       },
+       "cloze": "Le tournoi de {{tennis}} de Roland-Garros a lieu en mai."
       }
      ],
      "usageNote": "运动用 jouer au + 运动名；des tennis 口语也指“运动鞋”。"
@@ -38857,6 +39357,9 @@
    "phonetic": "/ʃo.fœʁ/",
    "cefr": "A2",
    "frequencyRank": 4900,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "chauffeurs"
@@ -38876,6 +39379,13 @@
         "zh": "公交车司机人很好。",
         "en": "The bus driver is nice."
        }
+      },
+      {
+       "text": "Le chauffeur de taxi connaissait bien la ville.",
+       "translations": {
+        "zh": "出租车司机对这座城市很熟。"
+       },
+       "cloze": "Le {{chauffeur}} de taxi connaissait bien la ville."
       }
      ],
      "usageNote": "职业司机用 chauffeur；一般“开车的人”说 conducteur。"
@@ -38887,6 +39397,9 @@
    "phonetic": "/me.naʒ/",
    "cefr": "A2",
    "frequencyRank": 4900,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "ménages"
@@ -38906,6 +39419,13 @@
         "zh": "我星期天打扫卫生。",
         "en": "I do the cleaning on Sundays."
        }
+      },
+      {
+       "text": "Une femme de ménage vient deux fois par semaine.",
+       "translations": {
+        "zh": "一位清洁女工每周来两次。"
+       },
+       "cloze": "Une femme de {{ménage}} vient deux fois par semaine."
       }
      ],
      "usageNote": "faire le ménage = 打扫房间。"
@@ -38917,6 +39437,9 @@
    "phonetic": "/pɛʃ/",
    "cefr": "A2",
    "frequencyRank": 4900,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "pêches"
@@ -38936,6 +39459,13 @@
         "zh": "这个桃子很甜。",
         "en": "This peach is very sweet."
        }
+      },
+      {
+       "text": "Les pêches de cette région sont délicieuses.",
+       "translations": {
+        "zh": "这个地区的桃子很好吃。"
+       },
+       "cloze": "Les {{pêches}} de cette région sont délicieuses."
       }
      ]
     },
@@ -38964,6 +39494,9 @@
    "phonetic": "/a.sɑ̃.sœʁ/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "ascenseurs"
@@ -38984,6 +39517,13 @@
         "zh": "电梯坏了。",
         "en": "The lift is out of order."
        }
+      },
+      {
+       "text": "Prenez l'ascenseur jusqu'au cinquième étage.",
+       "translations": {
+        "zh": "坐电梯到六楼。"
+       },
+       "cloze": "Prenez l'{{ascenseur}} jusqu'au cinquième étage."
       }
      ]
     }
@@ -38994,6 +39534,9 @@
    "phonetic": "/ba.ɡɛt/",
    "cefr": "A1",
    "frequencyRank": 5000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "baguettes"
@@ -39013,6 +39556,13 @@
         "zh": "我在面包店买一根法棍。",
         "en": "I buy a baguette at the bakery."
        }
+      },
+      {
+       "text": "Une baguette bien cuite, s'il vous plaît.",
+       "translations": {
+        "zh": "请来一根烤得焦一点的法棍。"
+       },
+       "cloze": "Une {{baguette}} bien cuite, s'il vous plaît."
       }
      ],
      "usageNote": "也指“小棍”：des baguettes 也可以是“筷子”。"
@@ -39024,6 +39574,9 @@
    "phonetic": "/bal.kɔ̃/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "balcons"
@@ -39043,6 +39596,13 @@
         "zh": "我们在阳台上喝咖啡。",
         "en": "We have coffee on the balcony."
        }
+      },
+      {
+       "text": "La chambre a un balcon avec vue sur la mer.",
+       "translations": {
+        "zh": "房间有一个海景阳台。"
+       },
+       "cloze": "La chambre a un {{balcon}} avec vue sur la mer."
       }
      ]
     }
@@ -39053,6 +39613,9 @@
    "phonetic": "/də.tɑ̃.zɑ̃.tɑ̃/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "adverb",
@@ -39069,6 +39632,13 @@
         "zh": "我们偶尔见见面。",
         "en": "We see each other from time to time."
        }
+      },
+      {
+       "text": "De temps en temps, nous dînons au restaurant.",
+       "translations": {
+        "zh": "我们偶尔去餐厅吃晚饭。"
+       },
+       "cloze": "{{De temps en temps}}, nous dînons au restaurant."
       }
      ]
     }
@@ -39079,6 +39649,9 @@
    "phonetic": "/ɑ̃.nɥi.jø/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 ennuyeuse；复数 ennuyeux, ennuyeuses"
    },
@@ -39097,6 +39670,13 @@
         "zh": "这本书有点无聊。",
         "en": "This book is a bit boring."
        }
+      },
+      {
+       "text": "La réunion était longue et ennuyeuse.",
+       "translations": {
+        "zh": "会议又长又无聊。"
+       },
+       "cloze": "La réunion était longue et {{ennuyeuse}}."
       }
      ]
     }
@@ -39107,6 +39687,9 @@
    "phonetic": "/fʁɛz/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "fraises"
@@ -39126,6 +39709,13 @@
         "zh": "这颗草莓很甜。",
         "en": "This strawberry is very sweet."
        }
+      },
+      {
+       "text": "La tarte aux fraises est le dessert du jour.",
+       "translations": {
+        "zh": "草莓挞是今日甜点。"
+       },
+       "cloze": "La tarte aux {{fraises}} est le dessert du jour."
       }
      ]
     }
@@ -39136,6 +39726,9 @@
    "phonetic": "/fe.li.si.ta.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "interjection",
@@ -39151,6 +39744,13 @@
         "zh": "恭喜你结婚！",
         "en": "Congratulations on your wedding!"
        }
+      },
+      {
+       "text": "Félicitations pour votre nouveau poste !",
+       "translations": {
+        "zh": "祝贺您获得新职位！"
+       },
+       "cloze": "{{Félicitations}} pour votre nouveau poste !"
       }
      ]
     }
@@ -39161,6 +39761,9 @@
    "phonetic": "/ɡu.te/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "food-drink"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -39177,6 +39780,13 @@
         "zh": "尝尝这个汤，很好喝！",
         "en": "Taste this soup, it's delicious!"
        }
+      },
+      {
+       "text": "Vous voulez goûter le vin avant de le servir ?",
+       "translations": {
+        "zh": "您想在上酒前先尝一下吗？"
+       },
+       "cloze": "Vous voulez {{goûter}} le vin avant de le servir ?"
       }
      ],
      "usageNote": "le goûter 是名词“（孩子的）下午点心”。"
@@ -39188,6 +39798,9 @@
    "phonetic": "/ʒe.njal/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 géniale；复数 géniaux, géniales"
    },
@@ -39207,6 +39820,13 @@
         "zh": "你的主意太棒了！",
         "en": "Your idea is brilliant!"
        }
+      },
+      {
+       "text": "Le concert était génial !",
+       "translations": {
+        "zh": "音乐会棒极了！"
+       },
+       "cloze": "Le concert était {{génial}} !"
       }
      ],
      "usageNote": "口语常单说 Génial !（太棒了！）"
@@ -39218,6 +39838,9 @@
    "phonetic": "/ʒa.lu/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 jalouse；复数 jaloux, jalouses"
    },
@@ -39236,6 +39859,13 @@
         "zh": "他嫉妒他哥哥。",
         "en": "He's jealous of his brother."
        }
+      },
+      {
+       "text": "Il est jaloux du succès de son collègue.",
+       "translations": {
+        "zh": "他嫉妒同事的成功。"
+       },
+       "cloze": "Il est {{jaloux}} du succès de son collègue."
       }
      ]
     }
@@ -39246,6 +39876,9 @@
    "phonetic": "/dʒin/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "jeans"
@@ -39265,6 +39898,13 @@
         "zh": "她穿着一条黑色牛仔裤。",
         "en": "She's wearing black jeans."
        }
+      },
+      {
+       "text": "On peut venir en jean au bureau le vendredi.",
+       "translations": {
+        "zh": "星期五可以穿牛仔裤来上班。"
+       },
+       "cloze": "On peut venir en {{jean}} au bureau le vendredi."
       }
      ],
      "usageNote": "单数 un jean 就是“一条牛仔裤”。"
@@ -39276,6 +39916,9 @@
    "phonetic": "/ʒy/",
    "cefr": "A1",
    "frequencyRank": 5000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "jus"
@@ -39295,6 +39938,13 @@
         "zh": "请来一杯橙汁。",
         "en": "An orange juice, please."
        }
+      },
+      {
+       "text": "Le petit-déjeuner comprend un jus de fruits frais.",
+       "translations": {
+        "zh": "早餐包括一杯鲜榨果汁。"
+       },
+       "cloze": "Le petit-déjeuner comprend un {{jus}} de fruits frais."
       }
      ]
     }
@@ -39305,6 +39955,9 @@
    "phonetic": "/li.vʁɛ.zɔ̃/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "livraisons"
@@ -39324,6 +39977,13 @@
         "zh": "免费送货。",
         "en": "Delivery is free."
        }
+      },
+      {
+       "text": "La livraison prend trois jours.",
+       "translations": {
+        "zh": "送货需要三天。"
+       },
+       "cloze": "La {{livraison}} prend trois jours."
       }
      ]
     }
@@ -39334,6 +39994,9 @@
    "phonetic": "/ɔ.ʁaʒ/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "orages"
@@ -39353,6 +40016,13 @@
         "zh": "今晚有雷雨。",
         "en": "There's a thunderstorm tonight."
        }
+      },
+      {
+       "text": "Un orage a coupé l'électricité dans tout le quartier.",
+       "translations": {
+        "zh": "一场雷雨使整个街区停了电。"
+       },
+       "cloze": "Un {{orage}} a coupé l'électricité dans tout le quartier."
       }
      ]
     }
@@ -39363,6 +40033,9 @@
    "phonetic": "/pɔ.li/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -39373,11 +40046,18 @@
      },
      "examples": [
       {
-       "text": "Sois poli avec ta grand-mère.",
+       "text": "Il est toujours poli avec ses clients, même les plus difficiles.",
        "translations": {
-        "zh": "对你奶奶要有礼貌。",
-        "en": "Be polite to your grandmother."
-       }
+        "zh": "他对客户总是很有礼貌，哪怕是最难缠的。"
+       },
+       "cloze": "Il est toujours {{poli}} avec ses clients, même les plus difficiles."
+      },
+      {
+       "text": "Le serveur était très poli.",
+       "translations": {
+        "zh": "服务员很有礼貌。"
+       },
+       "cloze": "Le serveur était très {{poli}}."
       }
      ]
     }
@@ -39388,6 +40068,9 @@
    "phonetic": "/kɛl.kə.fwa/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "adverb",
@@ -39403,6 +40086,13 @@
         "zh": "我有时去游泳池。",
         "en": "I sometimes go to the swimming pool."
        }
+      },
+      {
+       "text": "Nous travaillons quelquefois le samedi.",
+       "translations": {
+        "zh": "我们有时周六也上班。"
+       },
+       "cloze": "Nous travaillons {{quelquefois}} le samedi."
       }
      ],
      "usageNote": "意思同 parfois。"
@@ -39414,6 +40104,9 @@
    "phonetic": "/ʁa.te/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "travel"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -39430,6 +40123,13 @@
         "zh": "我没赶上火车。",
         "en": "I missed the train."
        }
+      },
+      {
+       "text": "Il a raté son examen de permis.",
+       "translations": {
+        "zh": "他驾照考试没过。"
+       },
+       "cloze": "Il a {{raté}} son examen de permis."
       }
      ],
      "usageNote": "口语常用词。"
@@ -39441,6 +40141,9 @@
    "phonetic": "/swa.sɑ̃t.dis/",
    "cefr": "A1",
    "frequencyRank": 5000,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "number",
@@ -39457,6 +40160,13 @@
         "zh": "我奶奶七十岁。",
         "en": "My grandmother is seventy."
        }
+      },
+      {
+       "text": "Le billet coûte soixante-dix euros.",
+       "translations": {
+        "zh": "票价七十欧元。"
+       },
+       "cloze": "Le billet coûte {{soixante-dix}} euros."
       }
      ],
      "usageNote": "70 = 60 + 10；71 是 soixante et onze。比利时和瑞士说 septante。"
@@ -39468,6 +40178,9 @@
    "phonetic": "/sti.lo/",
    "cefr": "A1",
    "frequencyRank": 5000,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "stylos"
@@ -39487,6 +40200,13 @@
         "zh": "你能把笔借我吗？",
         "en": "Can you lend me your pen?"
        }
+      },
+      {
+       "text": "Vous avez un stylo pour signer ?",
+       "translations": {
+        "zh": "您有笔签字吗？"
+       },
+       "cloze": "Vous avez un {{stylo}} pour signer ?"
       }
      ]
     }
@@ -39497,6 +40217,9 @@
    "phonetic": "/vjɔ.lɛ/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 violette；复数 violets, violettes"
    },
@@ -39515,6 +40238,13 @@
         "zh": "他有一件紫色毛衣。",
         "en": "He has a purple jumper."
        }
+      },
+      {
+       "text": "Les champs de lavande sont violets en juillet.",
+       "translations": {
+        "zh": "七月薰衣草田一片紫色。"
+       },
+       "cloze": "Les champs de lavande sont {{violets}} en juillet."
       }
      ]
     }
@@ -39525,6 +40255,9 @@
    "phonetic": "/a.tu.ta.lœʁ/",
    "cefr": "A2",
    "frequencyRank": 5000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "phrase",
@@ -39541,6 +40274,13 @@
         "zh": "我去趟邮局，待会儿见！",
         "en": "I'm going to the post office, see you later!"
        }
+      },
+      {
+       "text": "Je pars en réunion, à tout à l'heure !",
+       "translations": {
+        "zh": "我去开会了，待会儿见！"
+       },
+       "cloze": "Je pars en réunion, {{à tout à l'heure}} !"
       }
      ]
     }
@@ -39551,6 +40291,9 @@
    "phonetic": "/e.le.fɑ̃/",
    "cefr": "A1",
    "frequencyRank": 5000,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "éléphants"
@@ -39565,11 +40308,18 @@
      },
      "examples": [
       {
-       "text": "Cet éléphant est énorme.",
+       "text": "Les éléphants d'Afrique sont menacés par le braconnage.",
        "translations": {
-        "zh": "这头大象非常大。",
-        "en": "This elephant is huge."
-       }
+        "zh": "非洲象正受到偷猎的威胁。"
+       },
+       "cloze": "Les {{éléphants}} d'Afrique sont menacés par le braconnage."
+      },
+      {
+       "text": "Nous avons vu des éléphants pendant notre voyage en Thaïlande.",
+       "translations": {
+        "zh": "我们在泰国旅行时看到了大象。"
+       },
+       "cloze": "Nous avons vu des {{éléphants}} pendant notre voyage en Thaïlande."
       }
      ]
     }
@@ -39580,6 +40330,9 @@
    "phonetic": "/aʁ.ʃi.tɛkt/",
    "cefr": "A2",
    "frequencyRank": 5100,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "architectes"
@@ -39600,6 +40353,13 @@
         "zh": "建筑师给我们看图纸。",
         "en": "The architect shows us the plans."
        }
+      },
+      {
+       "text": "L'architecte a transformé l'usine en lofts.",
+       "translations": {
+        "zh": "建筑师把工厂改造成了阁楼公寓。"
+       },
+       "cloze": "L'{{architecte}} a transformé l'usine en lofts."
       }
      ],
      "usageNote": "阴阳同形：un/une architecte。"
@@ -39611,6 +40371,9 @@
    "phonetic": "/lɔ.ka.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 5100,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "locations"
@@ -39630,6 +40393,13 @@
         "zh": "租自行车要十欧元。",
         "en": "Bike hire costs ten euros."
        }
+      },
+      {
+       "text": "La location d'un appartement à Paris coûte cher.",
+       "translations": {
+        "zh": "在巴黎租公寓很贵。"
+       },
+       "cloze": "La {{location}} d'un appartement à Paris coûte cher."
       }
      ],
      "usageNote": "假朋友：不是“位置”（位置是 emplacement）。"
@@ -39641,6 +40411,9 @@
    "phonetic": "/fuʁ/",
    "cefr": "A2",
    "frequencyRank": 5200,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "fours"
@@ -39660,6 +40433,13 @@
         "zh": "蛋糕在烤箱里。",
         "en": "The cake is in the oven."
        }
+      },
+      {
+       "text": "Le pain est cuit dans un four à bois.",
+       "translations": {
+        "zh": "面包是用柴火烤炉烤的。"
+       },
+       "cloze": "Le pain est cuit dans un {{four}} à bois."
       }
      ]
     }
@@ -39670,6 +40450,9 @@
    "phonetic": "/ɛ̃.fiʁ.mje/",
    "cefr": "A2",
    "frequencyRank": 5200,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "infirmiers"
@@ -39690,6 +40473,13 @@
         "zh": "护士给我量体温。",
         "en": "The nurse takes my temperature."
        }
+      },
+      {
+       "text": "L'infirmier de nuit passe toutes les deux heures.",
+       "translations": {
+        "zh": "夜班护士每两个小时来巡一次房。"
+       },
+       "cloze": "L'{{infirmier}} de nuit passe toutes les deux heures."
       }
      ],
      "usageNote": "女护士是 infirmière。"
@@ -39701,6 +40491,9 @@
    "phonetic": "/kɔ.ʁɛs.pɔ̃.dɑ̃s/",
    "cefr": "A2",
    "frequencyRank": 5300,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "correspondances"
@@ -39720,6 +40513,13 @@
         "zh": "我要在里昂换车。",
         "en": "I have a connection in Lyon."
        }
+      },
+      {
+       "text": "J'ai raté ma correspondance à Francfort.",
+       "translations": {
+        "zh": "我在法兰克福错过了转机。"
+       },
+       "cloze": "J'ai raté ma {{correspondance}} à Francfort."
       }
      ]
     }
@@ -39730,6 +40530,9 @@
    "phonetic": "/li.bʁɛ.ʁi/",
    "cefr": "A2",
    "frequencyRank": 5300,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "librairies"
@@ -39749,6 +40552,13 @@
         "zh": "这本小说是我在书店买的。",
         "en": "I bought this novel at the bookshop."
        }
+      },
+      {
+       "text": "Cette petite librairie organise des rencontres avec des écrivains.",
+       "translations": {
+        "zh": "这家小书店组织与作家的见面会。"
+       },
+       "cloze": "Cette petite {{librairie}} organise des rencontres avec des écrivains."
       }
      ],
      "usageNote": "假朋友：图书馆是 bibliothèque。"
@@ -39760,6 +40570,9 @@
    "phonetic": "/de.ʃɛ/",
    "cefr": "A2",
    "frequencyRank": 5400,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "déchets"
@@ -39780,6 +40593,13 @@
         "zh": "请将垃圾分类。",
         "en": "Please sort your rubbish."
        }
+      },
+      {
+       "text": "Les déchets plastiques polluent les océans.",
+       "translations": {
+        "zh": "塑料垃圾污染了海洋。"
+       },
+       "cloze": "Les {{déchets}} plastiques polluent les océans."
       }
      ],
      "usageNote": "多用复数 les déchets。"
@@ -39791,6 +40611,9 @@
    "phonetic": "/sɛʁ.vœʁ/",
    "cefr": "A2",
    "frequencyRank": 5400,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "serveurs"
@@ -39810,6 +40633,13 @@
         "zh": "服务员把账单拿来了。",
         "en": "The waiter brings the bill."
        }
+      },
+      {
+       "text": "Le serveur nous a conseillé le plat du jour.",
+       "translations": {
+        "zh": "服务员向我们推荐了今日特色菜。"
+       },
+       "cloze": "Le {{serveur}} nous a conseillé le plat du jour."
       }
      ],
      "usageNote": "女服务员是 serveuse；serveur 也指“服务器”。"
@@ -39821,6 +40651,9 @@
    "phonetic": "/sɛʁ.vjɛt/",
    "cefr": "A2",
    "frequencyRank": 5400,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "serviettes"
@@ -39840,6 +40673,13 @@
         "zh": "带条毛巾去海滩。",
         "en": "Take a towel for the beach."
        }
+      },
+      {
+       "text": "Les serviettes de bain sont changées tous les jours.",
+       "translations": {
+        "zh": "浴巾每天更换。"
+       },
+       "cloze": "Les {{serviettes}} de bain sont changées tous les jours."
       }
      ],
      "usageNote": "餐巾也叫 serviette。"
@@ -39851,6 +40691,9 @@
    "phonetic": "/ka.naʁ/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "canards"
@@ -39870,6 +40713,13 @@
         "zh": "一只鸭子在湖上游。",
         "en": "A duck is swimming on the lake."
        }
+      },
+      {
+       "text": "Le confit de canard est la spécialité de la région.",
+       "translations": {
+        "zh": "油封鸭是该地区的特色菜。"
+       },
+       "cloze": "Le confit de {{canard}} est la spécialité de la région."
       }
      ]
     }
@@ -39880,6 +40730,9 @@
    "phonetic": "/sɑ̃.tim/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "finance"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "centimes"
@@ -39899,6 +40752,13 @@
         "zh": "我还差一分钱。",
         "en": "I'm one cent short."
        }
+      },
+      {
+       "text": "Le prix a augmenté de dix centimes.",
+       "translations": {
+        "zh": "价格涨了十分钱。"
+       },
+       "cloze": "Le prix a augmenté de dix {{centimes}}."
       }
      ]
     }
@@ -39909,6 +40769,9 @@
    "phonetic": "/dɑ̃.tist/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性或阴性",
     "plural": "dentistes"
@@ -39928,6 +40791,13 @@
         "zh": "我约了牙医。",
         "en": "I have an appointment at the dentist's."
        }
+      },
+      {
+       "text": "Le dentiste m'a enlevé une dent.",
+       "translations": {
+        "zh": "牙医给我拔了一颗牙。"
+       },
+       "cloze": "Le {{dentiste}} m'a enlevé une dent."
       }
      ]
     }
@@ -39938,6 +40808,9 @@
    "phonetic": "/mɛl/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "mails"
@@ -39957,6 +40830,13 @@
         "zh": "我今晚给你发邮件。",
         "en": "I'll send you an email tonight."
        }
+      },
+      {
+       "text": "J'ai reçu plus de cent mails pendant mes vacances.",
+       "translations": {
+        "zh": "我度假期间收到了一百多封邮件。"
+       },
+       "cloze": "J'ai reçu plus de cent {{mails}} pendant mes vacances."
       }
      ],
      "usageNote": "正式说法 courriel 或 e-mail。"
@@ -39968,6 +40848,9 @@
    "phonetic": "/pyl/",
    "cefr": "A1",
    "frequencyRank": 5500,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "pulls"
@@ -39987,6 +40870,13 @@
         "zh": "这件毛衣很柔软。",
         "en": "This jumper is very soft."
        }
+      },
+      {
+       "text": "Prenez un pull, les soirées sont fraîches.",
+       "translations": {
+        "zh": "带件毛衣吧，晚上很凉。"
+       },
+       "cloze": "Prenez un {{pull}}, les soirées sont fraîches."
       }
      ],
      "usageNote": "pull-over 的缩写；读 /pyl/。"
@@ -39998,6 +40888,9 @@
    "phonetic": "/sɑ̃.nɥi.je/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "conjugation": "拼写变化：je m'ennuie, nous nous ennuyons, ils s'ennuient"
    },
@@ -40017,6 +40910,13 @@
         "zh": "我在家里觉得好无聊。",
         "en": "I'm bored at home."
        }
+      },
+      {
+       "text": "On ne s'ennuie jamais à Paris.",
+       "translations": {
+        "zh": "在巴黎永远不会无聊。"
+       },
+       "cloze": "On ne {{s'ennuie}} jamais à Paris."
       }
      ]
     }
@@ -40027,6 +40927,9 @@
    "phonetic": "/ta.pi/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "tapis"
@@ -40046,6 +40949,13 @@
         "zh": "猫睡在地毯上。",
         "en": "The cat is sleeping on the rug."
        }
+      },
+      {
+       "text": "Il y a un grand tapis persan dans le salon.",
+       "translations": {
+        "zh": "客厅里有一块大波斯地毯。"
+       },
+       "cloze": "Il y a un grand {{tapis}} persan dans le salon."
       }
      ],
      "usageNote": "复数不变。"
@@ -40057,6 +40967,9 @@
    "phonetic": "/ti.mid/",
    "cefr": "A2",
    "frequencyRank": 5500,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -40072,6 +40985,13 @@
         "zh": "我弟弟很害羞。",
         "en": "My brother is very shy."
        }
+      },
+      {
+       "text": "Il est timide et parle peu en réunion.",
+       "translations": {
+        "zh": "他很腼腆，开会时很少发言。"
+       },
+       "cloze": "Il est {{timide}} et parle peu en réunion."
       }
      ]
     }
@@ -40082,6 +41002,9 @@
    "phonetic": "/lwa.je/",
    "cefr": "A2",
    "frequencyRank": 5600,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "loyers"
@@ -40101,6 +41024,13 @@
         "zh": "房租是八百欧元。",
         "en": "The rent is eight hundred euros."
        }
+      },
+      {
+       "text": "Le loyer a augmenté de cinquante euros.",
+       "translations": {
+        "zh": "房租涨了五十欧元。"
+       },
+       "cloze": "Le {{loyer}} a augmenté de cinquante euros."
       }
      ]
     }
@@ -40111,6 +41041,9 @@
    "phonetic": "/pɔ̃.pje/",
    "cefr": "A2",
    "frequencyRank": 5600,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "pompiers"
@@ -40131,6 +41064,13 @@
         "zh": "消防员很快就到了。",
         "en": "The firefighters arrive very quickly."
        }
+      },
+      {
+       "text": "Les pompiers ont éteint l'incendie en une heure.",
+       "translations": {
+        "zh": "消防员一个小时就扑灭了火灾。"
+       },
+       "cloze": "Les {{pompiers}} ont éteint l'incendie en une heure."
       }
      ],
      "usageNote": "法国的火警电话是 18。"
@@ -40142,6 +41082,9 @@
    "phonetic": "/tɑ̃t/",
    "cefr": "A2",
    "frequencyRank": 5600,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "tentes"
@@ -40161,6 +41104,13 @@
         "zh": "我们在湖边搭帐篷。",
         "en": "We put up the tent near the lake."
        }
+      },
+      {
+       "text": "Il a plu toute la nuit sur notre tente.",
+       "translations": {
+        "zh": "雨在我们的帐篷上下了一整夜。"
+       },
+       "cloze": "Il a plu toute la nuit sur notre {{tente}}."
       }
      ]
     }
@@ -40171,6 +41121,9 @@
    "phonetic": "/ɛ̃.sɛkt/",
    "cefr": "A2",
    "frequencyRank": 5700,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "insectes"
@@ -40191,6 +41144,13 @@
         "zh": "夏天虫子很多。",
         "en": "There are lots of insects in summer."
        }
+      },
+      {
+       "text": "Mettez de la crème contre les insectes.",
+       "translations": {
+        "zh": "涂点防虫霜吧。"
+       },
+       "cloze": "Mettez de la crème contre les {{insectes}}."
       }
      ]
     }
@@ -40201,6 +41161,9 @@
    "phonetic": "/ʁi.do/",
    "cefr": "A2",
    "frequencyRank": 5700,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "rideaux"
@@ -40221,6 +41184,13 @@
         "zh": "拉上窗帘，天黑了。",
         "en": "Close the curtains, it's dark."
        }
+      },
+      {
+       "text": "Les rideaux de la chambre ne ferment pas bien.",
+       "translations": {
+        "zh": "房间的窗帘拉不严。"
+       },
+       "cloze": "Les {{rideaux}} de la chambre ne ferment pas bien."
       }
      ]
     }
@@ -40231,6 +41201,9 @@
    "phonetic": "/ti.kɛ/",
    "cefr": "A2",
    "frequencyRank": 5700,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "tickets"
@@ -40250,6 +41223,13 @@
         "zh": "留着购物小票。",
         "en": "Keep the receipt."
        }
+      },
+      {
+       "text": "Un ticket de métro coûte deux euros.",
+       "translations": {
+        "zh": "一张地铁票两欧元。"
+       },
+       "cloze": "Un {{ticket}} de métro coûte deux euros."
       }
      ],
      "usageNote": "车票、电影票多用 billet；地铁票、小票常用 ticket。"
@@ -40261,6 +41241,9 @@
    "phonetic": "/ɛs.tɔ.ma/",
    "cefr": "A2",
    "frequencyRank": 5800,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "estomacs"
@@ -40281,6 +41264,13 @@
         "zh": "我胃疼。",
         "en": "I have a stomachache."
        }
+      },
+      {
+       "text": "Ne prenez pas ce médicament l'estomac vide.",
+       "translations": {
+        "zh": "不要空腹服用这种药。"
+       },
+       "cloze": "Ne prenez pas ce médicament l'{{estomac}} vide."
       }
      ],
      "usageNote": "词尾 c 不发音。"
@@ -40292,6 +41282,9 @@
    "phonetic": "/sɛk.sky.ze/",
    "cefr": "A2",
    "frequencyRank": 5800,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "conjugation": "je m'excuse, nous nous excusons, ils s'excusent"
    },
@@ -40311,6 +41304,13 @@
         "zh": "他为迟到道歉。",
         "en": "He apologizes for being late."
        }
+      },
+      {
+       "text": "Le directeur s'est excusé auprès des clients.",
+       "translations": {
+        "zh": "经理向客户们道了歉。"
+       },
+       "cloze": "Le directeur {{s'est excusé}} auprès des clients."
       }
      ]
     }
@@ -40321,6 +41321,9 @@
    "phonetic": "/ski/",
    "cefr": "A2",
    "frequencyRank": 5800,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "skis"
@@ -40340,6 +41343,13 @@
         "zh": "我们二月去滑雪。",
         "en": "We go skiing in February."
        }
+      },
+      {
+       "text": "La station de ski ouvre en décembre.",
+       "translations": {
+        "zh": "滑雪场十二月开放。"
+       },
+       "cloze": "La station de {{ski}} ouvre en décembre."
       }
      ],
      "usageNote": "也指“滑雪板”：une paire de skis。"
@@ -40351,6 +41361,9 @@
    "phonetic": "/bak/",
    "cefr": "A2",
    "frequencyRank": 5900,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "bacs"
@@ -40370,6 +41383,13 @@
         "zh": "她今年参加高中会考。",
         "en": "She's taking her baccalaureate this year."
        }
+      },
+      {
+       "text": "Il a quitté l'école sans le bac et il a créé son entreprise.",
+       "translations": {
+        "zh": "他没拿到高中文凭就离开了学校，自己创办了公司。"
+       },
+       "cloze": "Il a quitté l'école sans le {{bac}} et il a créé son entreprise."
       }
      ],
      "usageNote": "全称 baccalauréat；passer le bac = 参加会考。"
@@ -40381,6 +41401,9 @@
    "phonetic": "/ɑ̃.tʁɛn.mɑ̃/",
    "cefr": "A2",
    "frequencyRank": 5900,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "entraînements"
@@ -40401,6 +41424,13 @@
         "zh": "训练在星期二晚上。",
         "en": "Training is on Tuesday evenings."
        }
+      },
+      {
+       "text": "Le joueur s'est blessé à l'entraînement.",
+       "translations": {
+        "zh": "这名球员在训练中受了伤。"
+       },
+       "cloze": "Le joueur s'est blessé à l'{{entraînement}}."
       }
      ]
     }
@@ -40411,6 +41441,9 @@
    "phonetic": "/ɑ̃.vlɔp/",
    "cefr": "A2",
    "frequencyRank": 5900,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "enveloppes"
@@ -40431,6 +41464,13 @@
         "zh": "把地址写在信封上。",
         "en": "Write the address on the envelope."
        }
+      },
+      {
+       "text": "Mettez le chèque dans l'enveloppe.",
+       "translations": {
+        "zh": "把支票放进信封里。"
+       },
+       "cloze": "Mettez le chèque dans l'{{enveloppe}}."
       }
      ]
     }
@@ -40441,6 +41481,9 @@
    "phonetic": "/vwa.ja.ʒœʁ/",
    "cefr": "A2",
    "frequencyRank": 5900,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "voyageurs"
@@ -40461,6 +41504,13 @@
         "zh": "旅客们在站台上等车。",
         "en": "The passengers are waiting on the platform."
        }
+      },
+      {
+       "text": "Les voyageurs doivent présenter leur billet.",
+       "translations": {
+        "zh": "旅客必须出示车票。"
+       },
+       "cloze": "Les {{voyageurs}} doivent présenter leur billet."
       }
      ],
      "usageNote": "阴性 voyageuse。"
@@ -40472,6 +41522,9 @@
    "phonetic": "/ɑ̃.by.lɑ̃s/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "ambulances"
@@ -40492,6 +41545,13 @@
         "zh": "救护车五分钟后到。",
         "en": "The ambulance is arriving in five minutes."
        }
+      },
+      {
+       "text": "Une ambulance l'a conduit à l'hôpital.",
+       "translations": {
+        "zh": "一辆救护车把他送到了医院。"
+       },
+       "cloze": "Une {{ambulance}} l'a conduit à l'hôpital."
       }
      ]
     }
@@ -40502,6 +41562,9 @@
    "phonetic": "/ba.nan/",
    "cefr": "A1",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "bananes"
@@ -40516,11 +41579,18 @@
      },
      "examples": [
       {
-       "text": "Le singe mange une banane.",
+       "text": "Le kilo de bananes coûte deux euros au marché.",
        "translations": {
-        "zh": "猴子在吃香蕉。",
-        "en": "The monkey is eating a banana."
-       }
+        "zh": "集市上香蕉两欧元一公斤。"
+       },
+       "cloze": "Le kilo de {{bananes}} coûte deux euros au marché."
+      },
+      {
+       "text": "Je prends une banane avant d'aller courir.",
+       "translations": {
+        "zh": "我跑步前吃一根香蕉。"
+       },
+       "cloze": "Je prends une {{banane}} avant d'aller courir."
       }
      ]
     }
@@ -40531,6 +41601,9 @@
    "phonetic": "/bɔ.na.pe.ti/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "senses": [
     {
      "partOfSpeech": "phrase",
@@ -40547,6 +41620,13 @@
         "zh": "晚饭好了，大家慢慢吃！",
         "en": "Dinner's ready, enjoy your meal!"
        }
+      },
+      {
+       "text": "Voici vos plats, bon appétit !",
+       "translations": {
+        "zh": "这是您点的菜，请慢用！"
+       },
+       "cloze": "Voici vos plats, {{bon appétit}} !"
       }
      ]
     }
@@ -40557,6 +41637,9 @@
    "phonetic": "/bu.lɑ̃ʒ.ʁi/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "boulangeries"
@@ -40576,6 +41659,13 @@
         "zh": "面包店七点开门。",
         "en": "The bakery opens at seven."
        }
+      },
+      {
+       "text": "Cette boulangerie a gagné le prix de la meilleure baguette.",
+       "translations": {
+        "zh": "这家面包店获得了最佳法棍奖。"
+       },
+       "cloze": "Cette {{boulangerie}} a gagné le prix de la meilleure baguette."
       }
      ]
     }
@@ -40586,6 +41676,9 @@
    "phonetic": "/ka.ʁɔt/",
    "cefr": "A1",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "carottes"
@@ -40605,6 +41698,13 @@
         "zh": "我在汤里放了一根胡萝卜。",
         "en": "I put a carrot in the soup."
        }
+      },
+      {
+       "text": "La soupe de carottes est le plat du jour.",
+       "translations": {
+        "zh": "胡萝卜汤是今日特色菜。"
+       },
+       "cloze": "La soupe de {{carottes}} est le plat du jour."
       }
      ]
     }
@@ -40615,6 +41715,9 @@
    "phonetic": "/kaʁ.fuʁ/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "carrefours"
@@ -40634,6 +41737,13 @@
         "zh": "在路口左转。",
         "en": "Turn left at the crossroads."
        }
+      },
+      {
+       "text": "Il y a eu un accident au carrefour.",
+       "translations": {
+        "zh": "路口发生了一起事故。"
+       },
+       "cloze": "Il y a eu un accident au {{carrefour}}."
       }
      ]
     }
@@ -40644,6 +41754,9 @@
    "phonetic": "/ka.se/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -40659,6 +41772,13 @@
         "zh": "我的手机坏了。",
         "en": "My phone is broken."
        }
+      },
+      {
+       "text": "La machine à café est cassée.",
+       "translations": {
+        "zh": "咖啡机坏了。"
+       },
+       "cloze": "La machine à café est {{cassée}}."
       }
      ]
     }
@@ -40669,6 +41789,9 @@
    "phonetic": "/kɥi.zi.ne/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -40685,6 +41808,13 @@
         "zh": "我丈夫做饭做得很好。",
         "en": "My husband cooks very well."
        }
+      },
+      {
+       "text": "Elle aime cuisiner pour ses amis le week-end.",
+       "translations": {
+        "zh": "她喜欢周末给朋友们做饭。"
+       },
+       "cloze": "Elle aime {{cuisiner}} pour ses amis le week-end."
       }
      ],
      "usageNote": "也常说 faire la cuisine。"
@@ -40696,6 +41826,9 @@
    "phonetic": "/dʁa/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "draps"
@@ -40716,6 +41849,13 @@
         "zh": "我每周换床单。",
         "en": "I change the sheets every week."
        }
+      },
+      {
+       "text": "Les draps de l'hôtel sentent bon.",
+       "translations": {
+        "zh": "酒店的床单闻起来很香。"
+       },
+       "cloze": "Les {{draps}} de l'hôtel sentent bon."
       }
      ],
      "usageNote": "词尾 p 不发音。"
@@ -40727,6 +41867,9 @@
    "phonetic": "/de.kɔ.ʁa.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "décorations"
@@ -40741,12 +41884,18 @@
      },
      "examples": [
       {
-       "text": "Les enfants préparent les décorations de Noël.",
-       "cloze": "Les enfants préparent les {{décorations}} de Noël.",
+       "text": "Nous avons acheté des décorations de Noël au marché.",
        "translations": {
-        "zh": "孩子们在准备圣诞装饰。",
-        "en": "The children are making the Christmas decorations."
-       }
+        "zh": "我们在集市上买了圣诞装饰品。"
+       },
+       "cloze": "Nous avons acheté des {{décorations}} de Noël au marché."
+      },
+      {
+       "text": "La décoration du restaurant est très moderne.",
+       "translations": {
+        "zh": "这家餐厅的装饰很现代。"
+       },
+       "cloze": "La {{décoration}} du restaurant est très moderne."
       }
      ]
     }
@@ -40757,6 +41906,9 @@
    "phonetic": "/fa.ʃe/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -40772,6 +41924,13 @@
         "zh": "你在生我的气吗？",
         "en": "Are you angry with me?"
        }
+      },
+      {
+       "text": "Le client était fâché parce que sa chambre n'était pas prête.",
+       "translations": {
+        "zh": "那位客人很生气，因为他的房间还没准备好。"
+       },
+       "cloze": "Le client était {{fâché}} parce que sa chambre n'était pas prête."
       }
      ],
      "usageNote": "也可说 être en colère。"
@@ -40783,6 +41942,9 @@
    "phonetic": "/lɛ/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -40798,6 +41960,13 @@
         "zh": "这栋楼真难看。",
         "en": "This building is really ugly."
        }
+      },
+      {
+       "text": "Ils ont construit un hôtel très laid sur la plage.",
+       "translations": {
+        "zh": "他们在海滩上建了一座很难看的酒店。"
+       },
+       "cloze": "Ils ont construit un hôtel très {{laid}} sur la plage."
       }
      ],
      "usageNote": "口语里更常说 moche。"
@@ -40809,6 +41978,9 @@
    "phonetic": "/mi.ɲɔ̃/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 mignonne；复数 mignons, mignonnes"
    },
@@ -40827,6 +41999,13 @@
         "zh": "你的狗太可爱了！",
         "en": "Your dog is so cute!"
        }
+      },
+      {
+       "text": "Ils ont un petit appartement très mignon.",
+       "translations": {
+        "zh": "他们有一套小巧可爱的公寓。"
+       },
+       "cloze": "Ils ont un petit appartement très {{mignon}}."
       }
      ]
     }
@@ -40837,6 +42016,9 @@
    "phonetic": "/mu.je/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "science-nature"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -40853,6 +42035,13 @@
         "zh": "我的鞋湿了。",
         "en": "My shoes are wet."
        }
+      },
+      {
+       "text": "Le sol est mouillé, attention !",
+       "translations": {
+        "zh": "地是湿的，小心！"
+       },
+       "cloze": "Le sol est {{mouillé}}, attention !"
       }
      ]
     }
@@ -40863,6 +42052,9 @@
    "phonetic": "/pa.nje/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "paniers"
@@ -40882,6 +42074,13 @@
         "zh": "在入口拿个购物篮。",
         "en": "Take a basket at the entrance."
        }
+      },
+      {
+       "text": "On a rempli le panier de légumes au marché.",
+       "translations": {
+        "zh": "我们在集市上把篮子装满了蔬菜。"
+       },
+       "cloze": "On a rempli le {{panier}} de légumes au marché."
       }
      ],
      "usageNote": "网购的“购物车”也叫 panier。"
@@ -40893,6 +42092,9 @@
    "phonetic": "/pid.za/",
    "cefr": "A1",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "pizzas"
@@ -40912,6 +42114,13 @@
         "zh": "今晚我们点个比萨？",
         "en": "Shall we order a pizza tonight?"
        }
+      },
+      {
+       "text": "Cette pizza est cuite au feu de bois.",
+       "translations": {
+        "zh": "这个披萨是用柴火烤的。"
+       },
+       "cloze": "Cette {{pizza}} est cuite au feu de bois."
       }
      ]
     }
@@ -40922,6 +42131,9 @@
    "phonetic": "/ka.tʁə.vɛ̃/",
    "cefr": "A1",
    "frequencyRank": 6000,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "number",
@@ -40938,6 +42150,13 @@
         "zh": "我爷爷八十岁。",
         "en": "My grandfather is eighty."
        }
+      },
+      {
+       "text": "Il y a quatre-vingts chambres dans l'hôtel.",
+       "translations": {
+        "zh": "这家酒店有八十个房间。"
+       },
+       "cloze": "Il y a {{quatre-vingts}} chambres dans l'hôtel."
       }
      ],
      "usageNote": "80 = 4 × 20。后面再跟数字时去掉 s：quatre-vingt-un（81）。"
@@ -40949,6 +42168,9 @@
    "phonetic": "/sɑ̃d.witʃ/",
    "cefr": "A1",
    "frequencyRank": 6000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "sandwichs"
@@ -40968,6 +42190,13 @@
         "zh": "我吃一个火腿三明治。",
         "en": "I'm eating a ham sandwich."
        }
+      },
+      {
+       "text": "Je mange un sandwich au bureau à midi.",
+       "translations": {
+        "zh": "我中午在办公室吃三明治。"
+       },
+       "cloze": "Je mange un {{sandwich}} au bureau à midi."
       }
      ]
     }
@@ -40978,6 +42207,9 @@
    "phonetic": "/sa.mɛ.te.ɡal/",
    "cefr": "A2",
    "frequencyRank": 6000,
+   "tags": [
+    "function-words"
+   ],
    "senses": [
     {
      "partOfSpeech": "phrase",
@@ -40994,6 +42226,13 @@
         "zh": "茶还是咖啡？——都行。",
         "en": "Tea or coffee? — I don't mind."
        }
+      },
+      {
+       "text": "On part à huit ou à neuf heures ? — Ça m'est égal.",
+       "translations": {
+        "zh": "我们八点还是九点出发？——我无所谓。"
+       },
+       "cloze": "On part à huit ou à neuf heures ? — {{Ça m'est égal}}."
       }
      ]
     }
@@ -41004,6 +42243,9 @@
    "phonetic": "/ti.ʁwaʁ/",
    "cefr": "A2",
    "frequencyRank": 6100,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "tiroirs"
@@ -41023,6 +42265,13 @@
         "zh": "刀在抽屉里。",
         "en": "The knives are in the drawer."
        }
+      },
+      {
+       "text": "Les clés sont dans le tiroir du bureau.",
+       "translations": {
+        "zh": "钥匙在办公桌的抽屉里。"
+       },
+       "cloze": "Les clés sont dans le {{tiroir}} du bureau."
       }
      ]
     }
@@ -41033,6 +42282,9 @@
    "phonetic": "/tʁɔ.twaʁ/",
    "cefr": "A2",
    "frequencyRank": 6100,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "trottoirs"
@@ -41047,11 +42299,18 @@
      },
      "examples": [
       {
-       "text": "Marche sur le trottoir !",
+       "text": "Les cafés ont installé leurs tables sur le trottoir.",
        "translations": {
-        "zh": "走人行道！",
-        "en": "Walk on the pavement!"
-       }
+        "zh": "咖啡馆把桌子摆在了人行道上。"
+       },
+       "cloze": "Les cafés ont installé leurs tables sur le {{trottoir}}."
+      },
+      {
+       "text": "Les voitures se garent sur le trottoir.",
+       "translations": {
+        "zh": "车子停在人行道上。"
+       },
+       "cloze": "Les voitures se garent sur le {{trottoir}}."
       }
      ]
     }
@@ -41062,6 +42321,9 @@
    "phonetic": "/kɑ̃.piŋ/",
    "cefr": "A2",
    "frequencyRank": 6200,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "campings"
@@ -41081,6 +42343,13 @@
         "zh": "我们今晚睡在露营地。",
         "en": "We're sleeping at the campsite tonight."
        }
+      },
+      {
+       "text": "Le camping est au bord de la mer.",
+       "translations": {
+        "zh": "露营地在海边。"
+       },
+       "cloze": "Le {{camping}} est au bord de la mer."
       }
      ],
      "usageNote": "读音结尾 -ing 发 /iŋ/。"
@@ -41092,6 +42361,9 @@
    "phonetic": "/ʃi.mi/",
    "cefr": "A2",
    "frequencyRank": 6200,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "chimies"
@@ -41111,6 +42383,13 @@
         "zh": "她在大学学化学。",
         "en": "She studies chemistry at university."
        }
+      },
+      {
+       "text": "Il travaille dans l'industrie de la chimie.",
+       "translations": {
+        "zh": "他在化工行业工作。"
+       },
+       "cloze": "Il travaille dans l'industrie de la {{chimie}}."
       }
      ]
     }
@@ -41121,6 +42400,9 @@
    "phonetic": "/sɔld/",
    "cefr": "A2",
    "frequencyRank": 6200,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "通常只用复数"
@@ -41140,6 +42422,13 @@
         "zh": "打折季一月开始。",
         "en": "The sales start in January."
        }
+      },
+      {
+       "text": "Pendant les soldes, les magasins sont pleins.",
+       "translations": {
+        "zh": "打折季期间，商店里挤满了人。"
+       },
+       "cloze": "Pendant les {{soldes}}, les magasins sont pleins."
       }
      ],
      "usageNote": "法国冬夏各一次官方打折季。en solde = 打折中。"
@@ -41151,6 +42440,9 @@
    "phonetic": "/ʃo.faʒ/",
    "cefr": "A2",
    "frequencyRank": 6300,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "chauffages"
@@ -41170,6 +42462,13 @@
         "zh": "开暖气吧，好冷。",
         "en": "Turn on the heating, it's cold."
        }
+      },
+      {
+       "text": "Le chauffage ne marche pas dans ma chambre.",
+       "translations": {
+        "zh": "我房间的暖气坏了。"
+       },
+       "cloze": "Le {{chauffage}} ne marche pas dans ma chambre."
       }
      ]
     }
@@ -41180,6 +42479,9 @@
    "phonetic": "/ɔʁ.dɔ.nɑ̃s/",
    "cefr": "A2",
    "frequencyRank": 6300,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "ordonnances"
@@ -41199,6 +42501,13 @@
         "zh": "医生给我开了处方。",
         "en": "The doctor gave me a prescription."
        }
+      },
+      {
+       "text": "Ce médicament est vendu sans ordonnance.",
+       "translations": {
+        "zh": "这种药无需处方即可购买。"
+       },
+       "cloze": "Ce médicament est vendu sans {{ordonnance}}."
       }
      ]
     }
@@ -41209,6 +42518,9 @@
    "phonetic": "/ʃɛk/",
    "cefr": "A2",
    "frequencyRank": 6400,
+   "tags": [
+    "finance"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "chèques"
@@ -41228,6 +42540,13 @@
         "zh": "他用支票付房租。",
         "en": "He pays the rent by cheque."
        }
+      },
+      {
+       "text": "Les commerçants acceptent de moins en moins les chèques.",
+       "translations": {
+        "zh": "商家越来越不愿意收支票了。"
+       },
+       "cloze": "Les commerçants acceptent de moins en moins les {{chèques}}."
       }
      ]
     }
@@ -41238,6 +42557,9 @@
    "phonetic": "/me.te.o/",
    "cefr": "A2",
    "frequencyRank": 6400,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "météos"
@@ -41257,6 +42579,13 @@
         "zh": "天气预报说有雨。",
         "en": "The forecast says rain."
        }
+      },
+      {
+       "text": "Selon la météo, il fera beau ce week-end.",
+       "translations": {
+        "zh": "根据天气预报，这个周末天气晴好。"
+       },
+       "cloze": "Selon la {{météo}}, il fera beau ce week-end."
       }
      ]
     }
@@ -41267,6 +42596,9 @@
    "phonetic": "/ʃo.sɛt/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "chaussettes"
@@ -41286,6 +42618,13 @@
         "zh": "我少了一只袜子。",
         "en": "I'm missing a sock."
        }
+      },
+      {
+       "text": "Il porte des chaussettes de couleurs différentes.",
+       "translations": {
+        "zh": "他穿着两只颜色不同的袜子。"
+       },
+       "cloze": "Il porte des {{chaussettes}} de couleurs différentes."
       }
      ]
     }
@@ -41296,6 +42635,9 @@
    "phonetic": "/kɔ̃.fi.tyʁ/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "confitures"
@@ -41315,6 +42657,13 @@
         "zh": "我喜欢草莓酱。",
         "en": "I like strawberry jam."
        }
+      },
+      {
+       "text": "L'hôtel sert de la confiture faite maison au petit-déjeuner.",
+       "translations": {
+        "zh": "酒店早餐供应自制果酱。"
+       },
+       "cloze": "L'hôtel sert de la {{confiture}} faite maison au petit-déjeuner."
       }
      ]
     }
@@ -41325,6 +42674,9 @@
    "phonetic": "/kɥi.jɛʁ/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "cuillères"
@@ -41344,6 +42696,13 @@
         "zh": "请给我一把勺子。",
         "en": "Give me a spoon, please."
        }
+      },
+      {
+       "text": "Ajoutez une cuillère de sucre.",
+       "translations": {
+        "zh": "加一勺糖。"
+       },
+       "cloze": "Ajoutez une {{cuillère}} de sucre."
       }
      ],
      "usageNote": "也写作 cuiller，发音相同。"
@@ -41355,6 +42714,9 @@
    "phonetic": "/kɥi.zi.nje/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "cuisiniers"
@@ -41374,6 +42736,13 @@
         "zh": "厨师在做汤。",
         "en": "The cook is making soup."
        }
+      },
+      {
+       "text": "Le restaurant cherche un cuisinier pour l'été.",
+       "translations": {
+        "zh": "这家餐厅在招一名夏季厨师。"
+       },
+       "cloze": "Le restaurant cherche un {{cuisinier}} pour l'été."
       }
      ],
      "usageNote": "女厨师是 cuisinière；cuisinière 也指“炉灶”。"
@@ -41385,6 +42754,9 @@
    "phonetic": "/de.me.na.ʒe/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "conjugation": "拼写变化：nous déménageons；过去分词 déménagé"
    },
@@ -41404,6 +42776,13 @@
         "zh": "我们要搬到马赛去。",
         "en": "We're moving to Marseille."
        }
+      },
+      {
+       "text": "Ils ont déménagé à cause du bruit.",
+       "translations": {
+        "zh": "他们因为噪音搬了家。"
+       },
+       "cloze": "Ils ont {{déménagé}} à cause du bruit."
       }
      ]
     }
@@ -41414,6 +42793,9 @@
    "phonetic": "/fi.ʃje/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "fichiers"
@@ -41433,6 +42815,13 @@
         "zh": "把文件用邮件发给我。",
         "en": "Send me the file by email."
        }
+      },
+      {
+       "text": "Le fichier est trop lourd pour être envoyé par mail.",
+       "translations": {
+        "zh": "文件太大，无法通过邮件发送。"
+       },
+       "cloze": "Le {{fichier}} est trop lourd pour être envoyé par mail."
       }
      ]
     }
@@ -41443,6 +42832,9 @@
    "phonetic": "/paʁ.kiŋ/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "parkings"
@@ -41462,6 +42854,13 @@
         "zh": "停车场满了。",
         "en": "The car park is full."
        }
+      },
+      {
+       "text": "Le parking de l'hôtel est gratuit.",
+       "translations": {
+        "zh": "酒店停车场免费。"
+       },
+       "cloze": "Le {{parking}} de l'hôtel est gratuit."
       }
      ],
      "usageNote": "英语借词，但意思是“停车场”，不是“停车”。"
@@ -41473,6 +42872,9 @@
    "phonetic": "/ʁym/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "rhumes"
@@ -41492,6 +42894,13 @@
         "zh": "我得了重感冒。",
         "en": "I have a bad cold."
        }
+      },
+      {
+       "text": "Avec ce rhume, je ne sens plus le goût du vin.",
+       "translations": {
+        "zh": "得了这场感冒，我都尝不出酒味了。"
+       },
+       "cloze": "Avec ce {{rhume}}, je ne sens plus le goût du vin."
       }
      ]
     }
@@ -41502,6 +42911,9 @@
    "phonetic": "/sa.le/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "food-drink"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -41518,6 +42930,13 @@
         "zh": "汤太咸了。",
         "en": "The soup is too salty."
        }
+      },
+      {
+       "text": "Je préfère le beurre salé de Bretagne.",
+       "translations": {
+        "zh": "我更喜欢布列塔尼的咸黄油。"
+       },
+       "cloze": "Je préfère le beurre {{salé}} de Bretagne."
       }
      ]
     }
@@ -41529,6 +42948,9 @@
    "phonetic": "/sə.dis.py.te/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "conjugation": "je me dispute, nous nous disputons, ils se disputent"
    },
@@ -41542,12 +42964,18 @@
      },
      "examples": [
       {
-       "text": "Mes parents se disputent souvent.",
-       "cloze": "Mes parents {{se disputent}} souvent.",
+       "text": "Mes voisins se disputent souvent le soir.",
        "translations": {
-        "zh": "我父母经常吵架。",
-        "en": "My parents often argue."
-       }
+        "zh": "我的邻居晚上经常吵架。"
+       },
+       "cloze": "Mes voisins {{se disputent}} souvent le soir."
+      },
+      {
+       "text": "Les deux associés se disputent souvent sur l'argent.",
+       "translations": {
+        "zh": "两个合伙人经常为钱吵架。"
+       },
+       "cloze": "Les deux associés {{se disputent}} souvent sur l'argent."
       }
      ]
     }
@@ -41558,6 +42986,9 @@
    "phonetic": "/sy.kʁe/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "food-drink"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -41573,6 +43004,13 @@
         "zh": "这杯咖啡太甜了。",
         "en": "This coffee is too sweet."
        }
+      },
+      {
+       "text": "Ce vin blanc est un peu trop sucré pour moi.",
+       "translations": {
+        "zh": "这款白葡萄酒对我来说有点太甜了。"
+       },
+       "cloze": "Ce vin blanc est un peu trop {{sucré}} pour moi."
       }
      ]
     }
@@ -41584,6 +43022,9 @@
    "phonetic": "/e.ʃaʁp/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "écharpes"
@@ -41603,6 +43044,13 @@
         "zh": "这条围巾很暖和。",
         "en": "This scarf is very warm."
        }
+      },
+      {
+       "text": "Elle a oublié son écharpe au restaurant.",
+       "translations": {
+        "zh": "她把围巾忘在餐厅了。"
+       },
+       "cloze": "Elle a oublié son {{écharpe}} au restaurant."
       }
      ]
     }
@@ -41613,6 +43061,9 @@
    "phonetic": "/e.kɔ.nɔ.mi.ze/",
    "cefr": "A2",
    "frequencyRank": 6500,
+   "tags": [
+    "finance"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -41623,12 +43074,18 @@
      },
      "examples": [
       {
-       "text": "J'économise pour acheter un vélo.",
-       "cloze": "{{J'économise}} pour acheter un vélo.",
+       "text": "J'économise pour un voyage au Japon.",
        "translations": {
-        "zh": "我在攒钱买自行车。",
-        "en": "I'm saving up to buy a bike."
-       }
+        "zh": "我在攒钱去日本旅行。"
+       },
+       "cloze": "J'{{économise}} pour un voyage au Japon."
+      },
+      {
+       "text": "Ils économisent pour acheter un appartement.",
+       "translations": {
+        "zh": "他们在攒钱买公寓。"
+       },
+       "cloze": "Ils {{économisent}} pour acheter un appartement."
       }
      ]
     }
@@ -41639,6 +43096,9 @@
    "phonetic": "/dwan/",
    "cefr": "A2",
    "frequencyRank": 6600,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "douanes"
@@ -41658,6 +43118,13 @@
         "zh": "我们在机场过海关。",
         "en": "We go through customs at the airport."
        }
+      },
+      {
+       "text": "Les douanes ont saisi des faux sacs de luxe.",
+       "translations": {
+        "zh": "海关查获了一批假冒奢侈品包。"
+       },
+       "cloze": "Les {{douanes}} ont saisi des faux sacs de luxe."
       }
      ]
     }
@@ -41668,6 +43135,9 @@
    "phonetic": "/ɡʁa.mɛʁ/",
    "cefr": "A2",
    "frequencyRank": 6600,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "grammaires"
@@ -41687,6 +43157,13 @@
         "zh": "法语语法很难。",
         "en": "French grammar is difficult."
        }
+      },
+      {
+       "text": "Il fait encore des fautes de grammaire dans ses mails.",
+       "translations": {
+        "zh": "他的邮件里还有语法错误。"
+       },
+       "cloze": "Il fait encore des fautes de {{grammaire}} dans ses mails."
       }
      ],
      "usageNote": "以 -aire 结尾却是阴性。"
@@ -41698,6 +43175,9 @@
    "phonetic": "/bʁu.jaʁ/",
    "cefr": "A2",
    "frequencyRank": 6800,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "brouillards"
@@ -41717,6 +43197,13 @@
         "zh": "今天早上有雾。",
         "en": "It's foggy this morning."
        }
+      },
+      {
+       "text": "Les avions ne décollent pas à cause du brouillard.",
+       "translations": {
+        "zh": "因为大雾，飞机无法起飞。"
+       },
+       "cloze": "Les avions ne décollent pas à cause du {{brouillard}}."
       }
      ]
     }
@@ -41727,6 +43214,9 @@
    "phonetic": "/kwa.fœʁ/",
    "cefr": "A2",
    "frequencyRank": 6800,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "coiffeurs"
@@ -41746,6 +43236,13 @@
         "zh": "我星期六去理发。",
         "en": "I'm going to the hairdresser's on Saturday."
        }
+      },
+      {
+       "text": "Mon coiffeur m'a conseillé de couper court.",
+       "translations": {
+        "zh": "我的理发师建议我剪短发。"
+       },
+       "cloze": "Mon {{coiffeur}} m'a conseillé de couper court."
       }
      ],
      "usageNote": "阴性 coiffeuse；“去理发店”说 aller chez le coiffeur。"
@@ -41757,6 +43254,9 @@
    "phonetic": "/ʒe.ɔ.ɡʁa.fi/",
    "cefr": "A2",
    "frequencyRank": 6800,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "géographies"
@@ -41771,11 +43271,18 @@
      },
      "examples": [
       {
-       "text": "En géographie, on étudie les fleuves.",
+       "text": "Il enseigne la géographie dans un lycée de Lyon.",
        "translations": {
-        "zh": "地理课上我们学习河流。",
-        "en": "In geography, we study rivers."
-       }
+        "zh": "他在里昂的一所高中教地理。"
+       },
+       "cloze": "Il enseigne la {{géographie}} dans un lycée de Lyon."
+      },
+      {
+       "text": "Il connaît bien la géographie de la région.",
+       "translations": {
+        "zh": "他对这个地区的地理很熟悉。"
+       },
+       "cloze": "Il connaît bien la {{géographie}} de la région."
       }
      ]
     }
@@ -41786,6 +43293,9 @@
    "phonetic": "/vɛ.sɛl/",
    "cefr": "A2",
    "frequencyRank": 6800,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "无复数"
@@ -41805,6 +43315,13 @@
         "zh": "轮到你洗碗了。",
         "en": "It's your turn to do the dishes."
        }
+      },
+      {
+       "text": "Le lave-vaisselle fait la vaisselle pendant la nuit.",
+       "translations": {
+        "zh": "洗碗机夜里洗碗。"
+       },
+       "cloze": "Le lave-vaisselle fait la {{vaisselle}} pendant la nuit."
       }
      ],
      "usageNote": "faire la vaisselle = 洗碗。"
@@ -41816,6 +43333,9 @@
    "phonetic": "/a.ɡʁi.kyl.tœʁ/",
    "cefr": "A2",
    "frequencyRank": 6900,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "agriculteurs"
@@ -41835,6 +43355,13 @@
         "zh": "我祖父以前是农民。",
         "en": "My grandfather was a farmer."
        }
+      },
+      {
+       "text": "Les agriculteurs manifestent contre la baisse des prix.",
+       "translations": {
+        "zh": "农民们抗议价格下跌。"
+       },
+       "cloze": "Les {{agriculteurs}} manifestent contre la baisse des prix."
       }
      ],
      "usageNote": "阴性 agricultrice。"
@@ -41846,6 +43373,9 @@
    "phonetic": "/ɡʁip/",
    "cefr": "A2",
    "frequencyRank": 6900,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "grippes"
@@ -41865,6 +43395,13 @@
         "zh": "我从星期一开始得了流感。",
         "en": "I've had the flu since Monday."
        }
+      },
+      {
+       "text": "Beaucoup d'employés sont absents à cause de la grippe.",
+       "translations": {
+        "zh": "很多员工因患流感缺勤。"
+       },
+       "cloze": "Beaucoup d'employés sont absents à cause de la {{grippe}}."
       }
      ],
      "usageNote": "常说 avoir la grippe。"
@@ -41876,6 +43413,9 @@
    "phonetic": "/ba.tʁi/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "batteries"
@@ -41895,6 +43435,13 @@
         "zh": "我电池快没电了。",
         "en": "My battery is almost flat."
        }
+      },
+      {
+       "text": "La batterie de la voiture est à plat.",
+       "translations": {
+        "zh": "汽车电瓶没电了。"
+       },
+       "cloze": "La {{batterie}} de la voiture est à plat."
       }
      ],
      "usageNote": "也指乐器“架子鼓”。小电池是 pile。"
@@ -41906,6 +43453,9 @@
    "phonetic": "/bis.kɥi/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "biscuits"
@@ -41925,6 +43475,13 @@
         "zh": "你要一块饼干吗？",
         "en": "Do you want a biscuit?"
        }
+      },
+      {
+       "text": "On nous a servi des biscuits avec le café.",
+       "translations": {
+        "zh": "他们给我们上咖啡时配了饼干。"
+       },
+       "cloze": "On nous a servi des {{biscuits}} avec le café."
       }
      ],
      "usageNote": "t 不发音。"
@@ -41936,6 +43493,9 @@
    "phonetic": "/bɔ̃.vwa.jaʒ/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "travel"
+   ],
    "senses": [
     {
      "partOfSpeech": "phrase",
@@ -41952,6 +43512,13 @@
         "zh": "再见，一路顺风！",
         "en": "Goodbye and have a good trip!"
        }
+      },
+      {
+       "text": "Merci pour tout, et bon voyage !",
+       "translations": {
+        "zh": "谢谢你做的一切，一路顺风！"
+       },
+       "cloze": "Merci pour tout, et {{bon voyage}} !"
       }
      ]
     }
@@ -41962,6 +43529,9 @@
    "phonetic": "/bʁɥi.jɑ̃/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "home"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -41978,6 +43548,13 @@
         "zh": "我的邻居很吵。",
         "en": "My neighbours are noisy."
        }
+      },
+      {
+       "text": "La chambre donne sur une rue très bruyante.",
+       "translations": {
+        "zh": "房间临着一条很吵的街。"
+       },
+       "cloze": "La chambre donne sur une rue très {{bruyante}}."
       }
      ]
     }
@@ -41988,6 +43565,9 @@
    "phonetic": "/sɑ̃.tʁə.vil/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "centres-villes"
@@ -42008,6 +43588,13 @@
         "zh": "我们在市中心碰头？",
         "en": "Shall we meet in town?"
        }
+      },
+      {
+       "text": "L'hôtel est à dix minutes du centre-ville.",
+       "translations": {
+        "zh": "酒店离市中心十分钟。"
+       },
+       "cloze": "L'hôtel est à dix minutes du {{centre-ville}}."
       }
      ]
     }
@@ -42018,6 +43605,9 @@
    "phonetic": "/kʁwa.sɑ̃/",
    "cefr": "A1",
    "frequencyRank": 7000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "croissants"
@@ -42037,6 +43627,13 @@
         "zh": "我点一个可颂配咖啡。",
         "en": "I'll have a croissant with my coffee."
        }
+      },
+      {
+       "text": "Cette boulangerie fait les meilleurs croissants du quartier.",
+       "translations": {
+        "zh": "这家面包店做的可颂是街区里最好的。"
+       },
+       "cloze": "Cette boulangerie fait les meilleurs {{croissants}} du quartier."
       }
      ]
     }
@@ -42047,6 +43644,9 @@
    "phonetic": "/se.li.ba.tɛʁ/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -42062,6 +43662,13 @@
         "zh": "我哥哥还是单身。",
         "en": "My brother is still single."
        }
+      },
+      {
+       "text": "Elle est célibataire et vit seule à Paris.",
+       "translations": {
+        "zh": "她单身，一个人住在巴黎。"
+       },
+       "cloze": "Elle est {{célibataire}} et vit seule à Paris."
       }
      ]
     }
@@ -42072,6 +43679,9 @@
    "phonetic": "/fuʁ.ʃɛt/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "fourchettes"
@@ -42091,6 +43701,13 @@
         "zh": "我用叉子吃饭。",
         "en": "I eat with a fork."
        }
+      },
+      {
+       "text": "Il manque une fourchette à cette table.",
+       "translations": {
+        "zh": "这张桌子少了一把叉子。"
+       },
+       "cloze": "Il manque une {{fourchette}} à cette table."
       }
      ]
     }
@@ -42101,6 +43718,9 @@
    "phonetic": "/ka.tʁə.vɛ̃.dis/",
    "cefr": "A1",
    "frequencyRank": 7000,
+   "tags": [
+    "time-quantity"
+   ],
    "senses": [
     {
      "partOfSpeech": "number",
@@ -42117,6 +43737,13 @@
         "zh": "这本书要九十欧元。",
         "en": "This book costs ninety euros."
        }
+      },
+      {
+       "text": "Il a quatre-vingt-dix ans et il vit encore seul.",
+       "translations": {
+        "zh": "他九十岁了，还一个人生活。"
+       },
+       "cloze": "Il a {{quatre-vingt-dix}} ans et il vit encore seul."
       }
      ],
      "usageNote": "90 = 4 × 20 + 10。比利时和瑞士说 nonante。"
@@ -42128,6 +43755,9 @@
    "phonetic": "/ʁu/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 rousse；复数 roux, rousses"
    },
@@ -42146,6 +43776,13 @@
         "zh": "他头发是红棕色的。",
         "en": "He has red hair."
        }
+      },
+      {
+       "text": "Le serveur roux est irlandais.",
+       "translations": {
+        "zh": "那个红棕色头发的服务员是爱尔兰人。"
+       },
+       "cloze": "Le serveur {{roux}} est irlandais."
       }
      ]
     }
@@ -42156,6 +43793,9 @@
    "phonetic": "/sə.ble.se/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "conjugation": "je me blesse, nous nous blessons；复合过去时 il s'est blessé"
    },
@@ -42175,6 +43815,13 @@
         "zh": "他膝盖受伤了。",
         "en": "He hurt his knee."
        }
+      },
+      {
+       "text": "Elle s'est blessée en tombant dans l'escalier.",
+       "translations": {
+        "zh": "她在楼梯上摔倒受了伤。"
+       },
+       "cloze": "Elle {{s'est blessée}} en tombant dans l'escalier."
       }
      ]
     }
@@ -42185,6 +43832,9 @@
    "phonetic": "/vak.sɛ̃/",
    "cefr": "A2",
    "frequencyRank": 7000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "vaccins"
@@ -42204,6 +43854,13 @@
         "zh": "流感疫苗是免费的。",
         "en": "The flu vaccine is free."
        }
+      },
+      {
+       "text": "Ce vaccin est obligatoire pour voyager dans certains pays.",
+       "translations": {
+        "zh": "去某些国家旅行必须接种这种疫苗。"
+       },
+       "cloze": "Ce {{vaccin}} est obligatoire pour voyager dans certains pays."
       }
      ]
     }
@@ -42214,6 +43871,9 @@
    "phonetic": "/lɔ.ʒi.sjɛl/",
    "cefr": "A2",
    "frequencyRank": 7200,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "logiciels"
@@ -42233,6 +43893,13 @@
         "zh": "这个软件是免费的。",
         "en": "This software is free."
        }
+      },
+      {
+       "text": "L'entreprise utilise un nouveau logiciel de comptabilité.",
+       "translations": {
+        "zh": "公司使用一款新的会计软件。"
+       },
+       "cloze": "L'entreprise utilise un nouveau {{logiciel}} de comptabilité."
       }
      ]
     }
@@ -42243,6 +43910,9 @@
    "phonetic": "/pu.bɛl/",
    "cefr": "A2",
    "frequencyRank": 7300,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "poubelles"
@@ -42262,6 +43932,13 @@
         "zh": "把这个扔进垃圾桶。",
         "en": "Throw that in the bin."
        }
+      },
+      {
+       "text": "Les poubelles sont ramassées le mardi.",
+       "translations": {
+        "zh": "垃圾每周二收运。"
+       },
+       "cloze": "Les {{poubelles}} sont ramassées le mardi."
       }
      ],
      "usageNote": "sortir la poubelle = 倒垃圾。"
@@ -42273,6 +43950,9 @@
    "phonetic": "/ɡi.ʃɛ/",
    "cefr": "A2",
    "frequencyRank": 7400,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "guichets"
@@ -42292,6 +43972,13 @@
         "zh": "请在售票窗口买票。",
         "en": "Buy your ticket at the ticket office."
        }
+      },
+      {
+       "text": "Le guichet de la gare ferme à vingt heures.",
+       "translations": {
+        "zh": "火车站售票窗口晚上八点关门。"
+       },
+       "cloze": "Le {{guichet}} de la gare ferme à vingt heures."
       }
      ]
     }
@@ -42302,6 +43989,9 @@
    "phonetic": "/bjɔ.lɔ.ʒi/",
    "cefr": "A2",
    "frequencyRank": 7500,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "biologies"
@@ -42316,11 +44006,18 @@
      },
      "examples": [
       {
-       "text": "On a un examen de biologie demain.",
+       "text": "Il a fait des études de biologie avant de devenir vigneron.",
        "translations": {
-        "zh": "我们明天有生物考试。",
-        "en": "We have a biology exam tomorrow."
-       }
+        "zh": "他学过生物学，后来成了酿酒师。"
+       },
+       "cloze": "Il a fait des études de {{biologie}} avant de devenir vigneron."
+      },
+      {
+       "text": "Elle est chercheuse en biologie marine.",
+       "translations": {
+        "zh": "她是一名海洋生物学研究员。"
+       },
+       "cloze": "Elle est chercheuse en {{biologie}} marine."
       }
      ]
     }
@@ -42331,6 +44028,9 @@
    "phonetic": "/bɔ̃.bɔ̃/",
    "cefr": "A1",
    "frequencyRank": 7500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "bonbons"
@@ -42345,11 +44045,18 @@
      },
      "examples": [
       {
-       "text": "Je peux avoir un bonbon ?",
+       "text": "Cette petite boutique vend des bonbons à l'ancienne.",
        "translations": {
-        "zh": "我可以吃一颗糖吗？",
-        "en": "Can I have a sweet?"
-       }
+        "zh": "这家小店卖老式糖果。"
+       },
+       "cloze": "Cette petite boutique vend des {{bonbons}} à l'ancienne."
+      },
+      {
+       "text": "L'hôtesse de l'air nous a offert des bonbons avant l'atterrissage.",
+       "translations": {
+        "zh": "空姐在降落前给我们发了糖果。"
+       },
+       "cloze": "L'hôtesse de l'air nous a offert des {{bonbons}} avant l'atterrissage."
       }
      ]
     }
@@ -42360,6 +44067,9 @@
    "phonetic": "/dis.tʁi.by.tœʁ/",
    "cefr": "A2",
    "frequencyRank": 7500,
+   "tags": [
+    "finance"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "distributeurs"
@@ -42379,6 +44089,13 @@
         "zh": "邮局旁边有台取款机。",
         "en": "There's a cash machine near the post office."
        }
+      },
+      {
+       "text": "Le distributeur a avalé ma carte.",
+       "translations": {
+        "zh": "取款机吞了我的卡。"
+       },
+       "cloze": "Le {{distributeur}} a avalé ma carte."
       }
      ],
      "usageNote": "取款机全称 distributeur de billets。"
@@ -42390,6 +44107,9 @@
    "phonetic": "/mu/",
    "cefr": "A2",
    "frequencyRank": 7500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "irregularForms": "阳性元音前 mol；阴性 molle；复数 mous, molles"
    },
@@ -42408,6 +44128,13 @@
         "zh": "这张床太软了。",
         "en": "This bed is too soft."
        }
+      },
+      {
+       "text": "Le pain est mou, il n'est pas frais.",
+       "translations": {
+        "zh": "面包软塌塌的，不新鲜了。"
+       },
+       "cloze": "Le pain est {{mou}}, il n'est pas frais."
       }
      ]
     }
@@ -42418,6 +44145,9 @@
    "phonetic": "/pa.ʁɛ.sø/",
    "cefr": "A2",
    "frequencyRank": 7500,
+   "tags": [
+    "people-relationships"
+   ],
    "grammarNotes": {
     "irregularForms": "阴性 paresseuse；复数 paresseux, paresseuses"
    },
@@ -42436,6 +44166,13 @@
         "zh": "我的猫很懒。",
         "en": "My cat is very lazy."
        }
+      },
+      {
+       "text": "Le dimanche, je suis très paresseux.",
+       "translations": {
+        "zh": "星期天我特别懒。"
+       },
+       "cloze": "Le dimanche, je suis très {{paresseux}}."
       }
      ]
     }
@@ -42446,6 +44183,9 @@
    "phonetic": "/de.fi.le/",
    "cefr": "A2",
    "frequencyRank": 7600,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "défilés"
@@ -42465,6 +44205,13 @@
         "zh": "游行队伍经过香榭丽舍大街。",
         "en": "The parade goes along the Champs-Élysées."
        }
+      },
+      {
+       "text": "Le défilé de mode a lieu pendant la Fashion Week.",
+       "translations": {
+        "zh": "时装秀在时装周期间举行。"
+       },
+       "cloze": "Le {{défilé}} de mode a lieu pendant la Fashion Week."
       }
      ],
      "usageNote": "时装秀是 défilé de mode。"
@@ -42476,6 +44223,9 @@
    "phonetic": "/na.ta.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 7600,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "无复数"
@@ -42495,6 +44245,13 @@
         "zh": "我每周三游泳。",
         "en": "I go swimming on Wednesdays."
        }
+      },
+      {
+       "text": "La natation est très bonne pour le dos.",
+       "translations": {
+        "zh": "游泳对背部很有好处。"
+       },
+       "cloze": "La {{natation}} est très bonne pour le dos."
       }
      ]
     }
@@ -42505,6 +44262,9 @@
    "phonetic": "/tɛ̃bʁ/",
    "cefr": "A2",
    "frequencyRank": 7600,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "timbres"
@@ -42524,6 +44284,13 @@
         "zh": "我想要一张寄往中国的邮票。",
         "en": "I'd like a stamp for China."
        }
+      },
+      {
+       "text": "Il faut deux timbres pour envoyer cette lettre.",
+       "translations": {
+        "zh": "寄这封信需要两张邮票。"
+       },
+       "cloze": "Il faut deux {{timbres}} pour envoyer cette lettre."
       }
      ]
     }
@@ -42534,6 +44301,9 @@
    "phonetic": "/bu.lɑ̃.ʒe/",
    "cefr": "A2",
    "frequencyRank": 7800,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "boulangers"
@@ -42553,6 +44323,13 @@
         "zh": "面包师四点起床。",
         "en": "The baker gets up at four."
        }
+      },
+      {
+       "text": "Le boulanger a gagné le prix de la meilleure baguette de Paris.",
+       "translations": {
+        "zh": "这位面包师获得了巴黎最佳法棍奖。"
+       },
+       "cloze": "Le {{boulanger}} a gagné le prix de la meilleure baguette de Paris."
       }
      ],
      "usageNote": "阴性 boulangère；面包店是 boulangerie。"
@@ -42564,6 +44341,9 @@
    "phonetic": "/kɔ.li/",
    "cefr": "A2",
    "frequencyRank": 7800,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "colis"
@@ -42583,6 +44363,13 @@
         "zh": "我在等我妈妈寄来的包裹。",
         "en": "I'm waiting for a parcel from my mother."
        }
+      },
+      {
+       "text": "Le colis est arrivé abîmé.",
+       "translations": {
+        "zh": "包裹到的时候已经损坏了。"
+       },
+       "cloze": "Le {{colis}} est arrivé abîmé."
       }
      ],
      "usageNote": "复数不变。"
@@ -42594,6 +44381,9 @@
    "phonetic": "/a.lɛʁ.ʒi/",
    "cefr": "A2",
    "frequencyRank": 8000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "allergies"
@@ -42613,6 +44403,13 @@
         "zh": "我对花生过敏。",
         "en": "I have a peanut allergy."
        }
+      },
+      {
+       "text": "Prévenez le serveur si vous avez une allergie.",
+       "translations": {
+        "zh": "如果您有过敏，请告诉服务员。"
+       },
+       "cloze": "Prévenez le serveur si vous avez une {{allergie}}."
       }
      ],
      "usageNote": "说“对……过敏”用 allergie à。"
@@ -42624,6 +44421,9 @@
    "phonetic": "/fɔʁ.my.lɛʁ/",
    "cefr": "A2",
    "frequencyRank": 8000,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "formulaires"
@@ -42643,6 +44443,13 @@
         "zh": "请填写这张表格。",
         "en": "Please fill in this form."
        }
+      },
+      {
+       "text": "Le formulaire est disponible sur le site de la mairie.",
+       "translations": {
+        "zh": "表格可以在市政府网站上下载。"
+       },
+       "cloze": "Le {{formulaire}} est disponible sur le site de la mairie."
       }
      ]
     }
@@ -42653,6 +44460,9 @@
    "phonetic": "/fʁi.ɡo/",
    "cefr": "A2",
    "frequencyRank": 8000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "frigos"
@@ -42672,6 +44482,13 @@
         "zh": "牛奶在冰箱里。",
         "en": "The milk is in the fridge."
        }
+      },
+      {
+       "text": "Il n'y a plus rien dans le frigo.",
+       "translations": {
+        "zh": "冰箱里什么都没有了。"
+       },
+       "cloze": "Il n'y a plus rien dans le {{frigo}}."
       }
      ],
      "usageNote": "口语词；正式说法是 le réfrigérateur。"
@@ -42683,6 +44500,9 @@
    "phonetic": "/pje.tɔ̃/",
    "cefr": "A2",
    "frequencyRank": 8000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "piétons"
@@ -42703,6 +44523,13 @@
         "zh": "这条街只供行人通行。",
         "en": "This street is for pedestrians only."
        }
+      },
+      {
+       "text": "Les piétons doivent traverser au feu vert.",
+       "translations": {
+        "zh": "行人必须在绿灯时过马路。"
+       },
+       "cloze": "Les {{piétons}} doivent traverser au feu vert."
       }
      ],
      "usageNote": "人行横道是 passage piéton。"
@@ -42714,6 +44541,9 @@
    "phonetic": "/ʁɑ̃.dɔ.ne/",
    "cefr": "A2",
    "frequencyRank": 8000,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "randonnées"
@@ -42733,6 +44563,13 @@
         "zh": "我们去山里徒步。",
         "en": "We're going hiking in the mountains."
        }
+      },
+      {
+       "text": "La randonnée dure quatre heures aller-retour.",
+       "translations": {
+        "zh": "徒步往返需要四个小时。"
+       },
+       "cloze": "La {{randonnée}} dure quatre heures aller-retour."
       }
      ]
     }
@@ -42743,6 +44580,9 @@
    "phonetic": "/ti.ʃœʁt/",
    "cefr": "A1",
    "frequencyRank": 8000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "t-shirts"
@@ -42763,6 +44603,13 @@
         "zh": "夏天我穿T恤。",
         "en": "In summer I wear a T-shirt."
        }
+      },
+      {
+       "text": "Il a acheté un t-shirt souvenir à Londres.",
+       "translations": {
+        "zh": "他在伦敦买了一件纪念T恤。"
+       },
+       "cloze": "Il a acheté un {{t-shirt}} souvenir à Londres."
       }
      ],
      "usageNote": "也写作 tee-shirt。"
@@ -42774,6 +44621,9 @@
    "phonetic": "/e.pis.ʁi/",
    "cefr": "A2",
    "frequencyRank": 8000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "épiceries"
@@ -42794,6 +44644,13 @@
         "zh": "杂货店晚上八点关门。",
         "en": "The grocery shop closes at 8 p.m."
        }
+      },
+      {
+       "text": "Cette petite épicerie vend des produits italiens.",
+       "translations": {
+        "zh": "这家小杂货店卖意大利食品。"
+       },
+       "cloze": "Cette petite {{épicerie}} vend des produits italiens."
       }
      ]
     }
@@ -42804,6 +44661,9 @@
    "phonetic": "/me.ka.ni.sjɛ̃/",
    "cefr": "A2",
    "frequencyRank": 8200,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "mécaniciens"
@@ -42823,6 +44683,13 @@
         "zh": "修车师傅在修我的车。",
         "en": "The mechanic is fixing my car."
        }
+      },
+      {
+       "text": "Le mécanicien dit que la voiture sera prête demain.",
+       "translations": {
+        "zh": "修车师傅说车明天就能修好。"
+       },
+       "cloze": "Le {{mécanicien}} dit que la voiture sera prête demain."
       }
      ],
      "usageNote": "阴性 mécanicienne。"
@@ -42834,6 +44701,9 @@
    "phonetic": "/vjɔ.lɔ̃/",
    "cefr": "A2",
    "frequencyRank": 8200,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "violons"
@@ -42853,6 +44723,13 @@
         "zh": "她从六岁开始拉小提琴。",
         "en": "She's played the violin since she was six."
        }
+      },
+      {
+       "text": "Il joue du violon dans l'orchestre de la ville.",
+       "translations": {
+        "zh": "他在市乐团拉小提琴。"
+       },
+       "cloze": "Il joue du {{violon}} dans l'orchestre de la ville."
       }
      ],
      "usageNote": "乐器用 jouer du/de la + 乐器名。"
@@ -42864,6 +44741,9 @@
    "phonetic": "/bu.ʃe/",
    "cefr": "A2",
    "frequencyRank": 8500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "bouchers"
@@ -42883,6 +44763,13 @@
         "zh": "肉铺老板在切鸡肉。",
         "en": "The butcher is cutting the chicken."
        }
+      },
+      {
+       "text": "Le boucher m'a conseillé un morceau pour le pot-au-feu.",
+       "translations": {
+        "zh": "肉铺老板给我推荐了一块适合炖牛肉的肉。"
+       },
+       "cloze": "Le {{boucher}} m'a conseillé un morceau pour le pot-au-feu."
       }
      ],
      "usageNote": "阴性 bouchère；肉店是 boucherie。"
@@ -42894,6 +44781,9 @@
    "phonetic": "/ɛs.pɛs/",
    "cefr": "A2",
    "frequencyRank": 8500,
+   "tags": [
+    "finance"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "通常只用复数"
@@ -42913,6 +44803,13 @@
         "zh": "您付现金吗？",
         "en": "Are you paying cash?"
        }
+      },
+      {
+       "text": "Ce petit restaurant accepte seulement les espèces.",
+       "translations": {
+        "zh": "这家小餐馆只收现金。"
+       },
+       "cloze": "Ce petit restaurant accepte seulement les {{espèces}}."
       }
      ],
      "usageNote": "常说 payer en espèces；单数 espèce 意为“种类、物种”。"
@@ -42924,6 +44821,9 @@
    "phonetic": "/ʒø vi.de.o/",
    "cefr": "A2",
    "frequencyRank": 8500,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "jeux vidéo"
@@ -42944,6 +44844,13 @@
         "zh": "我儿子很喜欢这个电子游戏。",
         "en": "My son loves this video game."
        }
+      },
+      {
+       "text": "Il travaille comme graphiste dans le jeu vidéo.",
+       "translations": {
+        "zh": "他在电子游戏行业做美术设计。"
+       },
+       "cloze": "Il travaille comme graphiste dans le {{jeu vidéo}}."
       }
      ],
      "usageNote": "复数 jeux vidéo（vidéo 不变）。"
@@ -42955,6 +44862,9 @@
    "phonetic": "/sa.vɔ̃/",
    "cefr": "A2",
    "frequencyRank": 8500,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "savons"
@@ -42969,11 +44879,18 @@
      },
      "examples": [
       {
-       "text": "Lave-toi les mains avec du savon.",
+       "text": "Ce savon de Marseille est fait à l'huile d'olive.",
        "translations": {
-        "zh": "用肥皂洗手。",
-        "en": "Wash your hands with soap."
-       }
+        "zh": "这块马赛皂是用橄榄油做的。"
+       },
+       "cloze": "Ce {{savon}} de Marseille est fait à l'huile d'olive."
+      },
+      {
+       "text": "L'hôtel offre du savon et du shampoing.",
+       "translations": {
+        "zh": "酒店提供肥皂和洗发水。"
+       },
+       "cloze": "L'hôtel offre du {{savon}} et du shampoing."
       }
      ]
     }
@@ -42984,6 +44901,9 @@
    "phonetic": "/sə.be.ɲe/",
    "cefr": "A2",
    "frequencyRank": 8500,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "conjugation": "je me baigne, nous nous baignons, ils se baignent"
    },
@@ -43003,6 +44923,13 @@
         "zh": "今天下午我们去海里游泳吗？",
         "en": "Shall we go for a swim in the sea this afternoon?"
        }
+      },
+      {
+       "text": "Il est interdit de se baigner dans ce lac.",
+       "translations": {
+        "zh": "禁止在这个湖里游泳。"
+       },
+       "cloze": "Il est interdit de {{se baigner}} dans ce lac."
       }
      ]
     }
@@ -43013,6 +44940,9 @@
    "phonetic": "/pɑ.tis.ʁi/",
    "cefr": "A2",
    "frequencyRank": 8700,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "pâtisseries"
@@ -43032,6 +44962,13 @@
         "zh": "这家糕点店的闪电泡芙很好吃。",
         "en": "This cake shop makes very good éclairs."
        }
+      },
+      {
+       "text": "Elle a ouvert une pâtisserie à Tokyo.",
+       "translations": {
+        "zh": "她在东京开了一家糕点店。"
+       },
+       "cloze": "Elle a ouvert une {{pâtisserie}} à Tokyo."
       }
      ]
     }
@@ -43042,6 +44979,9 @@
    "phonetic": "/si.ʁo/",
    "cefr": "A2",
    "frequencyRank": 8800,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "sirops"
@@ -43056,11 +44996,18 @@
      },
      "examples": [
       {
-       "text": "Les enfants prennent du sirop contre la toux.",
+       "text": "On ajoute un peu de sirop d'érable dans le café.",
        "translations": {
-        "zh": "孩子们喝止咳糖浆。",
-        "en": "The children take cough syrup."
-       }
+        "zh": "我们在咖啡里加点枫糖浆。"
+       },
+       "cloze": "On ajoute un peu de {{sirop}} d'érable dans le café."
+      },
+      {
+       "text": "Le pharmacien m'a conseillé un sirop contre la toux.",
+       "translations": {
+        "zh": "药剂师给我推荐了一种止咳糖浆。"
+       },
+       "cloze": "Le pharmacien m'a conseillé un {{sirop}} contre la toux."
       }
      ],
      "usageNote": "也指兑水喝的果味糖浆：un sirop de menthe。"
@@ -43072,6 +45019,9 @@
    "phonetic": "/ba.vaʁ/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -43088,6 +45038,13 @@
         "zh": "我的邻居话很多。",
         "en": "My neighbour is very chatty."
        }
+      },
+      {
+       "text": "Le chauffeur de taxi était très bavard.",
+       "translations": {
+        "zh": "出租车司机话很多。"
+       },
+       "cloze": "Le chauffeur de taxi était très {{bavard}}."
       }
      ]
     }
@@ -43098,6 +45055,9 @@
    "phonetic": "/bu.ʒi/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "bougies"
@@ -43118,6 +45078,13 @@
         "zh": "吹蜡烛！",
         "en": "Blow out the candles!"
        }
+      },
+      {
+       "text": "On a dîné à la lumière des bougies.",
+       "translations": {
+        "zh": "我们在烛光下吃了晚饭。"
+       },
+       "cloze": "On a dîné à la lumière des {{bougies}}."
       }
      ]
     }
@@ -43128,6 +45095,9 @@
    "phonetic": "/kɑ̃.tin/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "cantines"
@@ -43142,11 +45112,18 @@
      },
      "examples": [
       {
-       "text": "Je mange à la cantine à midi.",
+       "text": "Je mange à la cantine du bureau, c'est moins cher.",
        "translations": {
-        "zh": "我中午在食堂吃饭。",
-        "en": "I eat in the canteen at lunchtime."
-       }
+        "zh": "我在单位食堂吃饭，便宜些。"
+       },
+       "cloze": "Je mange à la {{cantine}} du bureau, c'est moins cher."
+      },
+      {
+       "text": "La cantine de l'entreprise est ouverte de midi à quatorze heures.",
+       "translations": {
+        "zh": "公司食堂中午十二点到两点开放。"
+       },
+       "cloze": "La {{cantine}} de l'entreprise est ouverte de midi à quatorze heures."
       }
      ]
     }
@@ -43157,6 +45134,9 @@
    "phonetic": "/sɑ̃tʁ kɔ.mɛʁ.sjal/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "centres commerciaux"
@@ -43177,6 +45157,13 @@
         "zh": "星期六我们去购物中心吗？",
         "en": "Shall we go to the mall on Saturday?"
        }
+      },
+      {
+       "text": "Le centre commercial est ouvert jusqu'à vingt et une heures.",
+       "translations": {
+        "zh": "购物中心营业到晚上九点。"
+       },
+       "cloze": "Le {{centre commercial}} est ouvert jusqu'à vingt et une heures."
       }
      ]
     }
@@ -43187,6 +45174,9 @@
    "phonetic": "/ʃa.ʁjo/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "chariots"
@@ -43206,6 +45196,13 @@
         "zh": "购物车装满了东西。",
         "en": "The trolley is full of shopping."
        }
+      },
+      {
+       "text": "Il faut une pièce d'un euro pour prendre un chariot.",
+       "translations": {
+        "zh": "推购物车需要一枚一欧元硬币。"
+       },
+       "cloze": "Il faut une pièce d'un euro pour prendre un {{chariot}}."
       }
      ]
     }
@@ -43216,6 +45213,9 @@
    "phonetic": "/kla.vje/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "claviers"
@@ -43235,6 +45235,13 @@
         "zh": "这是法语键盘。",
         "en": "This keyboard is French."
        }
+      },
+      {
+       "text": "Le clavier de mon ordinateur ne marche plus.",
+       "translations": {
+        "zh": "我电脑的键盘坏了。"
+       },
+       "cloze": "Le {{clavier}} de mon ordinateur ne marche plus."
       }
      ]
     }
@@ -43245,6 +45252,9 @@
    "phonetic": "/kli.ma.ti.za.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "climatisations"
@@ -43264,6 +45274,13 @@
         "zh": "房间有空调吗？",
         "en": "Does the room have air conditioning?"
        }
+      },
+      {
+       "text": "La climatisation du bureau est trop forte.",
+       "translations": {
+        "zh": "办公室的空调开得太猛了。"
+       },
+       "cloze": "La {{climatisation}} du bureau est trop forte."
       }
      ],
      "usageNote": "口语简称 la clim。"
@@ -43275,6 +45292,9 @@
    "phonetic": "/kɔ.mi.sa.ʁja/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "law-politics"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "commissariats"
@@ -43294,6 +45314,13 @@
         "zh": "得去一趟警察局。",
         "en": "We have to go to the police station."
        }
+      },
+      {
+       "text": "J'ai porté plainte au commissariat pour le vol de mon sac.",
+       "translations": {
+        "zh": "我去警察局报案，说包被偷了。"
+       },
+       "cloze": "J'ai porté plainte au {{commissariat}} pour le vol de mon sac."
       }
      ]
     }
@@ -43304,6 +45331,9 @@
    "phonetic": "/kɔ̃.pʁi.me/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "comprimés"
@@ -43323,6 +45353,13 @@
         "zh": "早上吃一片。",
         "en": "Take one tablet in the morning."
        }
+      },
+      {
+       "text": "Ne prenez pas plus de trois comprimés par jour.",
+       "translations": {
+        "zh": "每天服用不要超过三片。"
+       },
+       "cloze": "Ne prenez pas plus de trois {{comprimés}} par jour."
       }
      ]
     }
@@ -43333,6 +45370,9 @@
    "phonetic": "/ɡa.ʁe/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "travel"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -43348,6 +45388,13 @@
         "zh": "我可以把车停在哪儿？",
         "en": "Where can I park the car?"
        }
+      },
+      {
+       "text": "Il est difficile de garer un camion en centre-ville.",
+       "translations": {
+        "zh": "在市中心很难停卡车。"
+       },
+       "cloze": "Il est difficile de {{garer}} un camion en centre-ville."
       }
      ],
      "usageNote": "也说 se garer：Je me gare devant la maison."
@@ -43359,6 +45406,9 @@
    "phonetic": "/me.ɡʁiʁ/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "conjugation": "第二组动词：je maigris, nous maigrissons；过去分词 maigri"
    },
@@ -43378,6 +45428,13 @@
         "zh": "他瘦了五公斤。",
         "en": "He lost five kilos."
        }
+      },
+      {
+       "text": "Le médecin lui a conseillé de maigrir.",
+       "translations": {
+        "zh": "医生建议他减肥。"
+       },
+       "cloze": "Le médecin lui a conseillé de {{maigrir}}."
       }
      ],
      "usageNote": "反义词 grossir（变胖）。"
@@ -43389,6 +45446,9 @@
    "phonetic": "/ɔ.ʁɛ.je/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "oreillers"
@@ -43408,6 +45468,13 @@
         "zh": "这个枕头太硬了。",
         "en": "This pillow is too hard."
        }
+      },
+      {
+       "text": "Vous voulez un oreiller supplémentaire ?",
+       "translations": {
+        "zh": "您要再加一个枕头吗？"
+       },
+       "cloze": "Vous voulez un {{oreiller}} supplémentaire ?"
       }
      ]
     }
@@ -43418,6 +45485,9 @@
    "phonetic": "/pɛʁ.mi də kɔ̃.dɥiʁ/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "permis de conduire"
@@ -43438,6 +45508,13 @@
         "zh": "她昨天拿到了驾照。",
         "en": "She got her driving licence yesterday."
        }
+      },
+      {
+       "text": "Il faut un permis de conduire international pour louer une voiture.",
+       "translations": {
+        "zh": "租车需要国际驾照。"
+       },
+       "cloze": "Il faut un {{permis de conduire}} international pour louer une voiture."
       }
      ],
      "usageNote": "口语常简称 le permis。"
@@ -43449,6 +45526,9 @@
    "phonetic": "/sə.bʁɔ.se/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "conjugation": "je me brosse, nous nous brossons, ils se brossent"
    },
@@ -43462,12 +45542,18 @@
      },
      "examples": [
       {
-       "text": "Les enfants se brossent les dents.",
-       "cloze": "Les enfants {{se brossent}} les dents.",
+       "text": "Je me brosse les dents avant de me coucher.",
        "translations": {
-        "zh": "孩子们在刷牙。",
-        "en": "The children are brushing their teeth."
-       }
+        "zh": "我睡前刷牙。"
+       },
+       "cloze": "Je {{me brosse}} les dents avant de me coucher."
+      },
+      {
+       "text": "Il faut se brosser les dents après chaque repas.",
+       "translations": {
+        "zh": "每顿饭后都应该刷牙。"
+       },
+       "cloze": "Il faut {{se brosser}} les dents après chaque repas."
       }
      ],
      "usageNote": "常用搭配：se brosser les dents（刷牙），se brosser les cheveux（梳头）。"
@@ -43479,6 +45565,9 @@
    "phonetic": "/stʁɛ.se/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "health"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -43494,6 +45583,13 @@
         "zh": "工作让我压力很大。",
         "en": "I'm stressed about work."
        }
+      },
+      {
+       "text": "Les employés sont stressés avant la fin de l'année.",
+       "translations": {
+        "zh": "年底前员工们压力很大。"
+       },
+       "cloze": "Les employés sont {{stressés}} avant la fin de l'année."
       }
      ]
     }
@@ -43504,6 +45600,9 @@
    "phonetic": "/zo/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "zoos"
@@ -43518,11 +45617,18 @@
      },
      "examples": [
       {
-       "text": "Les enfants veulent aller au zoo.",
+       "text": "On a emmené nos neveux au zoo dimanche.",
        "translations": {
-        "zh": "孩子们想去动物园。",
-        "en": "The children want to go to the zoo."
-       }
+        "zh": "星期天我们带侄子们去了动物园。"
+       },
+       "cloze": "On a emmené nos neveux au {{zoo}} dimanche."
+      },
+      {
+       "text": "Le zoo de Beauval est l'un des plus grands d'Europe.",
+       "translations": {
+        "zh": "博瓦尔动物园是欧洲最大的动物园之一。"
+       },
+       "cloze": "Le {{zoo}} de Beauval est l'un des plus grands d'Europe."
       }
      ],
      "usageNote": "也读 /zo.o/。"
@@ -43534,6 +45640,9 @@
    "phonetic": "/e.ʃɛk/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "通常只用复数"
@@ -43553,6 +45662,13 @@
         "zh": "你会下国际象棋吗？",
         "en": "Can you play chess?"
        }
+      },
+      {
+       "text": "Les deux collègues jouent aux échecs à midi.",
+       "translations": {
+        "zh": "两个同事中午下国际象棋。"
+       },
+       "cloze": "Les deux collègues jouent aux {{échecs}} à midi."
       }
      ],
      "usageNote": "单数 échec 意为“失败”。"
@@ -43564,6 +45680,9 @@
    "phonetic": "/e.pi.se/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "food-drink"
+   ],
    "senses": [
     {
      "partOfSpeech": "adjective",
@@ -43580,6 +45699,13 @@
         "zh": "我喜欢辣的菜。",
         "en": "I like spicy food."
        }
+      },
+      {
+       "text": "La cuisine du Sichuan est très épicée.",
+       "translations": {
+        "zh": "川菜很辣。"
+       },
+       "cloze": "La cuisine du Sichuan est très {{épicée}}."
       }
      ],
      "usageNote": "也常说 piquant（辣）。"
@@ -43592,6 +45718,9 @@
    "phonetic": "/e.ta.ʒɛʁ/",
    "cefr": "A2",
    "frequencyRank": 9000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "étagères"
@@ -43612,6 +45741,13 @@
         "zh": "书在架子上。",
         "en": "The books are on the shelf."
        }
+      },
+      {
+       "text": "Il a installé des étagères dans le salon.",
+       "translations": {
+        "zh": "他在客厅里装了几个架子。"
+       },
+       "cloze": "Il a installé des {{étagères}} dans le salon."
       }
      ]
     }
@@ -43622,6 +45758,9 @@
    "phonetic": "/ʁɔ.bi.nɛ/",
    "cefr": "A2",
    "frequencyRank": 9200,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "robinets"
@@ -43641,6 +45780,13 @@
         "zh": "请关上水龙头。",
         "en": "Turn off the tap, please."
        }
+      },
+      {
+       "text": "L'eau du robinet est potable à Paris.",
+       "translations": {
+        "zh": "巴黎的自来水可以直接饮用。"
+       },
+       "cloze": "L'eau du {{robinet}} est potable à Paris."
       }
      ]
     }
@@ -43651,6 +45797,9 @@
    "phonetic": "/bu.ʃʁi/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "boucheries"
@@ -43670,6 +45819,13 @@
         "zh": "我在肉店买牛肉。",
         "en": "I buy beef at the butcher's."
        }
+      },
+      {
+       "text": "La boucherie du village vend de la viande locale.",
+       "translations": {
+        "zh": "村里的肉店卖本地肉。"
+       },
+       "cloze": "La {{boucherie}} du village vend de la viande locale."
       }
      ]
     }
@@ -43680,6 +45836,9 @@
    "phonetic": "/ɑ̃.plwa dy tɑ̃/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "business"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "emplois du temps"
@@ -43694,12 +45853,18 @@
      },
      "examples": [
       {
-       "text": "Regarde ton emploi du temps pour demain.",
-       "cloze": "Regarde ton {{emploi du temps}} pour demain.",
+       "text": "La secrétaire m'a envoyé l'emploi du temps de la formation.",
        "translations": {
-        "zh": "看看你明天的课程表。",
-        "en": "Check your timetable for tomorrow."
-       }
+        "zh": "秘书把培训的日程表发给了我。"
+       },
+       "cloze": "La secrétaire m'a envoyé l'{{emploi du temps}} de la formation."
+      },
+      {
+       "text": "Mon emploi du temps est très chargé cette semaine.",
+       "translations": {
+        "zh": "我这周的日程安排很满。"
+       },
+       "cloze": "Mon {{emploi du temps}} est très chargé cette semaine."
       }
      ]
     }
@@ -43710,6 +45875,9 @@
    "phonetic": "/mo də pas/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "mots de passe"
@@ -43730,6 +45898,13 @@
         "zh": "我忘了密码。",
         "en": "I've forgotten my password."
        }
+      },
+      {
+       "text": "Il faut changer votre mot de passe tous les trois mois.",
+       "translations": {
+        "zh": "您必须每三个月更换一次密码。"
+       },
+       "cloze": "Il faut changer votre {{mot de passe}} tous les trois mois."
       }
      ]
     }
@@ -43740,6 +45915,9 @@
    "phonetic": "/sak a do/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "sacs à dos"
@@ -43760,6 +45938,13 @@
         "zh": "我的背包满了。",
         "en": "My backpack is full."
        }
+      },
+      {
+       "text": "Il a voyagé six mois en Asie avec un simple sac à dos.",
+       "translations": {
+        "zh": "他只背着一个双肩包就在亚洲旅行了六个月。"
+       },
+       "cloze": "Il a voyagé six mois en Asie avec un simple {{sac à dos}}."
       }
      ]
     }
@@ -43770,6 +45955,9 @@
    "phonetic": "/sə.du.ʃe/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "conjugation": "je me douche, nous nous douchons, ils se douchent"
    },
@@ -43789,6 +45977,13 @@
         "zh": "我每天晚上冲澡。",
         "en": "I shower every evening."
        }
+      },
+      {
+       "text": "Après le sport, je me douche au bureau.",
+       "translations": {
+        "zh": "运动完后我在办公室冲澡。"
+       },
+       "cloze": "Après le sport, je {{me douche}} au bureau."
       }
      ]
     }
@@ -43799,6 +45994,9 @@
    "phonetic": "/ta.blɛt/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "tablettes"
@@ -43818,6 +46016,13 @@
         "zh": "她在平板上看书。",
         "en": "She reads books on her tablet."
        }
+      },
+      {
+       "text": "Les passagers peuvent regarder des films sur une tablette.",
+       "translations": {
+        "zh": "乘客可以用平板电脑看电影。"
+       },
+       "cloze": "Les passagers peuvent regarder des films sur une {{tablette}}."
       }
      ],
      "usageNote": "也指“一板巧克力”：une tablette de chocolat。"
@@ -43829,6 +46034,9 @@
    "phonetic": "/tu/",
    "cefr": "A2",
    "frequencyRank": 9500,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "toux"
@@ -43848,6 +46056,13 @@
         "zh": "这种糖浆治咳嗽很有效。",
         "en": "This syrup is good for coughs."
        }
+      },
+      {
+       "text": "Cette toux dure depuis deux semaines.",
+       "translations": {
+        "zh": "咳嗽已经持续两个星期了。"
+       },
+       "cloze": "Cette {{toux}} dure depuis deux semaines."
       }
      ],
      "usageNote": "复数不变；动词是 tousser。"
@@ -43859,6 +46074,9 @@
    "phonetic": "/pi.kyʁ/",
    "cefr": "A2",
    "frequencyRank": 9600,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "piqûres"
@@ -43878,6 +46096,13 @@
         "zh": "护士给我打针。",
         "en": "The nurse gives me an injection."
        }
+      },
+      {
+       "text": "Ce vaccin se fait en une seule piqûre.",
+       "translations": {
+        "zh": "这种疫苗只需打一针。"
+       },
+       "cloze": "Ce vaccin se fait en une seule {{piqûre}}."
       }
      ],
      "usageNote": "也指蚊虫叮咬：une piqûre de moustique。"
@@ -43889,6 +46114,9 @@
    "phonetic": "/ɛ̃.fɔʁ.ma.ti.sjɛ̃/",
    "cefr": "A2",
    "frequencyRank": 9800,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "informaticiens"
@@ -43908,6 +46136,13 @@
         "zh": "我哥哥是搞IT的。",
         "en": "My brother works in IT."
        }
+      },
+      {
+       "text": "L'informaticien a réparé mon ordinateur en dix minutes.",
+       "translations": {
+        "zh": "IT人员十分钟就修好了我的电脑。"
+       },
+       "cloze": "L'{{informaticien}} a réparé mon ordinateur en dix minutes."
       }
      ],
      "usageNote": "阴性 informaticienne。"
@@ -43919,6 +46154,9 @@
    "phonetic": "/a.pa.ʁɛj fɔ.to/",
    "cefr": "A2",
    "frequencyRank": 10000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "appareils photo"
@@ -43939,6 +46177,13 @@
         "zh": "我有一台新相机。",
         "en": "I have a new camera."
        }
+      },
+      {
+       "text": "J'ai oublié mon appareil photo dans le taxi.",
+       "translations": {
+        "zh": "我把相机忘在出租车上了。"
+       },
+       "cloze": "J'ai oublié mon {{appareil photo}} dans le taxi."
       }
      ]
     }
@@ -43949,6 +46194,9 @@
    "phonetic": "/kas.ʁɔl/",
    "cefr": "A2",
    "frequencyRank": 10000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "casseroles"
@@ -43968,6 +46216,13 @@
         "zh": "用小锅烧水。",
         "en": "Heat the water in a saucepan."
        }
+      },
+      {
+       "text": "Faites cuire les pâtes dans une grande casserole.",
+       "translations": {
+        "zh": "用一口大锅煮意大利面。"
+       },
+       "cloze": "Faites cuire les pâtes dans une grande {{casserole}}."
       }
      ]
     }
@@ -43978,6 +46233,9 @@
    "phonetic": "/pɑ̃s.mɑ̃/",
    "cefr": "A2",
    "frequencyRank": 10000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "pansements"
@@ -43997,6 +46255,13 @@
         "zh": "在你手指上贴个创可贴。",
         "en": "Put a plaster on your finger."
        }
+      },
+      {
+       "text": "L'infirmière a changé mon pansement.",
+       "translations": {
+        "zh": "护士给我换了绷带。"
+       },
+       "cloze": "L'infirmière a changé mon {{pansement}}."
       }
      ]
     }
@@ -44007,6 +46272,9 @@
    "phonetic": "/a.le.ʁə.tuʁ/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "allers-retours"
@@ -44027,6 +46295,13 @@
         "zh": "请给我一张去尼斯的往返票。",
         "en": "A return ticket to Nice, please."
        }
+      },
+      {
+       "text": "L'aller-retour Paris-Lyon coûte cent euros.",
+       "translations": {
+        "zh": "巴黎—里昂往返票一百欧元。"
+       },
+       "cloze": "L'{{aller-retour}} Paris-Lyon coûte cent euros."
       }
      ],
      "usageNote": "单程票是 aller simple。"
@@ -44038,6 +46313,9 @@
    "phonetic": "/ɑ̃.pul/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "ampoules"
@@ -44058,6 +46336,13 @@
         "zh": "得换灯泡了。",
         "en": "The bulb needs changing."
        }
+      },
+      {
+       "text": "L'ampoule de la salle de bains a grillé.",
+       "translations": {
+        "zh": "浴室的灯泡烧坏了。"
+       },
+       "cloze": "L'{{ampoule}} de la salle de bains a grillé."
       }
      ],
      "usageNote": "也指脚上磨出的“水泡”。"
@@ -44069,6 +46354,9 @@
    "phonetic": "/baʁ.bə.kju/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "barbecues"
@@ -44088,6 +46376,13 @@
         "zh": "我们在花园里烧烤。",
         "en": "We're having a barbecue in the garden."
        }
+      },
+      {
+       "text": "Les barbecues sont interdits dans le parc.",
+       "translations": {
+        "zh": "公园里禁止烧烤。"
+       },
+       "cloze": "Les {{barbecues}} sont interdits dans le parc."
       }
      ]
     }
@@ -44098,6 +46393,9 @@
    "phonetic": "/kɛ.sje/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "caissiers"
@@ -44117,6 +46415,13 @@
         "zh": "收银员找给我零钱。",
         "en": "The cashier gives me my change."
        }
+      },
+      {
+       "text": "Le caissier s'est trompé en me rendant la monnaie.",
+       "translations": {
+        "zh": "收银员找零时找错了。"
+       },
+       "cloze": "Le {{caissier}} s'est trompé en me rendant la monnaie."
       }
      ],
      "usageNote": "阴性 caissière。"
@@ -44128,6 +46433,9 @@
    "phonetic": "/kaʁt bɑ̃.kɛʁ/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "finance"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "cartes bancaires"
@@ -44148,6 +46456,13 @@
         "zh": "我可以刷卡吗？",
         "en": "Can I pay by card?"
        }
+      },
+      {
+       "text": "Ma carte bancaire ne marche pas à l'étranger.",
+       "translations": {
+        "zh": "我的银行卡在国外不能用。"
+       },
+       "cloze": "Ma {{carte bancaire}} ne marche pas à l'étranger."
       }
      ],
      "usageNote": "口语常说 la carte bleue 或 la CB。"
@@ -44159,6 +46474,9 @@
    "phonetic": "/ɛ̃.pʁi.mɑ̃t/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "imprimantes"
@@ -44179,6 +46497,13 @@
         "zh": "打印机没纸了。",
         "en": "The printer is out of paper."
        }
+      },
+      {
+       "text": "L'imprimante du bureau est encore en panne.",
+       "translations": {
+        "zh": "办公室的打印机又坏了。"
+       },
+       "cloze": "L'{{imprimante}} du bureau est encore en panne."
       }
      ]
     }
@@ -44189,6 +46514,9 @@
    "phonetic": "/pwal/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "poêles"
@@ -44208,6 +46536,13 @@
         "zh": "我用平底锅煎蛋。",
         "en": "I cook the eggs in the frying pan."
        }
+      },
+      {
+       "text": "Faites revenir les oignons dans une poêle.",
+       "translations": {
+        "zh": "把洋葱放进平底锅里煸炒。"
+       },
+       "cloze": "Faites revenir les oignons dans une {{poêle}}."
       }
      ],
      "usageNote": "读 /pwal/。阳性 un poêle 指“火炉”。"
@@ -44219,6 +46554,9 @@
    "phonetic": "/ʁə.si.klaʒ/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "science-nature"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "无复数"
@@ -44238,6 +46576,13 @@
         "zh": "回收利用对地球很重要。",
         "en": "Recycling is important for the planet."
        }
+      },
+      {
+       "text": "Le recyclage du verre est obligatoire dans cette ville.",
+       "translations": {
+        "zh": "这座城市强制回收玻璃。"
+       },
+       "cloze": "Le {{recyclage}} du verre est obligatoire dans cette ville."
       }
      ]
     }
@@ -44248,6 +46593,9 @@
    "phonetic": "/sə.ʁa.ze/",
    "cefr": "A2",
    "frequencyRank": 11000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "conjugation": "je me rase, nous nous rasons, ils se rasent"
    },
@@ -44267,6 +46615,13 @@
         "zh": "我爸爸每天早上刮胡子。",
         "en": "My father shaves every morning."
        }
+      },
+      {
+       "text": "Il ne se rase plus depuis ses vacances.",
+       "translations": {
+        "zh": "自从度假以来他就不刮胡子了。"
+       },
+       "cloze": "Il ne {{se rase}} plus depuis ses vacances."
       }
      ]
     }
@@ -44277,6 +46632,9 @@
    "phonetic": "/as.pi.ʁa.tœʁ/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "aspirateurs"
@@ -44297,6 +46655,13 @@
         "zh": "我星期六用吸尘器打扫。",
         "en": "I vacuum on Saturdays."
        }
+      },
+      {
+       "text": "L'aspirateur fait trop de bruit.",
+       "translations": {
+        "zh": "吸尘器噪音太大了。"
+       },
+       "cloze": "L'{{aspirateur}} fait trop de bruit."
       }
      ],
      "usageNote": "吸地说 passer l'aspirateur。"
@@ -44308,6 +46673,9 @@
    "phonetic": "/ba.vaʁ.de/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "people-relationships"
+   ],
    "senses": [
     {
      "partOfSpeech": "verb",
@@ -44324,6 +46692,13 @@
         "zh": "她们在咖啡馆闲聊。",
         "en": "They're chatting at the café."
        }
+      },
+      {
+       "text": "Les collègues bavardent devant la machine à café.",
+       "translations": {
+        "zh": "同事们在咖啡机前闲聊。"
+       },
+       "cloze": "Les collègues {{bavardent}} devant la machine à café."
       }
      ]
     }
@@ -44334,6 +46709,9 @@
    "phonetic": "/kɔd pɔs.tal/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "codes postaux"
@@ -44354,6 +46732,13 @@
         "zh": "您的邮编是多少？",
         "en": "What's your postcode?"
        }
+      },
+      {
+       "text": "Vous avez oublié le code postal sur l'enveloppe.",
+       "translations": {
+        "zh": "您忘了在信封上写邮编。"
+       },
+       "cloze": "Vous avez oublié le {{code postal}} sur l'enveloppe."
       }
      ]
     }
@@ -44364,6 +46749,9 @@
    "phonetic": "/fø daʁ.ti.fis/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "culture-arts"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "feux d'artifice"
@@ -44384,6 +46772,13 @@
         "zh": "我们7月14日看烟花。",
         "en": "We watch the fireworks on 14 July."
        }
+      },
+      {
+       "text": "Le feu d'artifice a été annulé à cause du vent.",
+       "translations": {
+        "zh": "烟花因为风大被取消了。"
+       },
+       "cloze": "Le {{feu d'artifice}} a été annulé à cause du vent."
       }
      ],
      "usageNote": "复数 feux d'artifice。"
@@ -44395,6 +46790,9 @@
    "phonetic": "/le.siv/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "lessives"
@@ -44414,6 +46812,13 @@
         "zh": "我今晚洗衣服。",
         "en": "I'm doing the laundry tonight."
        }
+      },
+      {
+       "text": "La lessive sèche sur le balcon.",
+       "translations": {
+        "zh": "洗好的衣服在阳台上晾着。"
+       },
+       "cloze": "La {{lessive}} sèche sur le balcon."
       }
      ],
      "usageNote": "faire la lessive = 洗衣服。"
@@ -44425,6 +46830,9 @@
    "phonetic": "/mal də tɛt/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "maux de tête"
@@ -44445,6 +46853,13 @@
         "zh": "我头疼得厉害。",
         "en": "I have a terrible headache."
        }
+      },
+      {
+       "text": "Le bruit du bureau me donne des maux de tête.",
+       "translations": {
+        "zh": "办公室的噪音让我头疼。"
+       },
+       "cloze": "Le bruit du bureau me donne des {{maux de tête}}."
       }
      ],
      "usageNote": "也说 avoir mal à la tête。复数 maux de tête。"
@@ -44456,6 +46871,9 @@
    "phonetic": "/pik.nik/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "pique-niques"
@@ -44476,6 +46894,13 @@
         "zh": "我们星期天去公园野餐。",
         "en": "We're having a picnic in the park on Sunday."
        }
+      },
+      {
+       "text": "Nous avons fait un pique-nique au bord de la rivière.",
+       "translations": {
+        "zh": "我们在河边野餐。"
+       },
+       "cloze": "Nous avons fait un {{pique-nique}} au bord de la rivière."
       }
      ]
     }
@@ -44486,6 +46911,9 @@
    "phonetic": "/ʁe.kʁe.a.sjɔ̃/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "récréations"
@@ -44500,11 +46928,18 @@
      },
      "examples": [
       {
-       "text": "Les élèves jouent dans la cour pendant la récréation.",
+       "text": "La récréation dure quinze minutes dans les écoles primaires.",
        "translations": {
-        "zh": "课间学生们在操场上玩。",
-        "en": "The pupils play in the yard at break."
-       }
+        "zh": "小学的课间休息是十五分钟。"
+       },
+       "cloze": "La {{récréation}} dure quinze minutes dans les écoles primaires."
+      },
+      {
+       "text": "Pendant la récréation, les enseignants prennent un café.",
+       "translations": {
+        "zh": "课间休息时，老师们喝杯咖啡。"
+       },
+       "cloze": "Pendant la {{récréation}}, les enseignants prennent un café."
       }
      ],
      "usageNote": "口语简称 la récré。"
@@ -44516,6 +46951,9 @@
    "phonetic": "/sə.kwa.fe/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "conjugation": "je me coiffe, nous nous coiffons, ils se coiffent"
    },
@@ -44535,6 +46973,13 @@
         "zh": "她对着镜子梳头。",
         "en": "She does her hair in front of the mirror."
        }
+      },
+      {
+       "text": "Elle n'a pas eu le temps de se coiffer ce matin.",
+       "translations": {
+        "zh": "她今天早上没来得及梳头。"
+       },
+       "cloze": "Elle n'a pas eu le temps de {{se coiffer}} ce matin."
       }
      ]
     }
@@ -44545,6 +46990,9 @@
    "phonetic": "/wi.fi/",
    "cefr": "A2",
    "frequencyRank": 12000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "wifis"
@@ -44564,6 +47012,13 @@
         "zh": "Wi-Fi密码是多少？",
         "en": "What's the Wi-Fi password?"
        }
+      },
+      {
+       "text": "Le wifi est gratuit dans le train.",
+       "translations": {
+        "zh": "火车上的无线网络免费。"
+       },
+       "cloze": "Le {{wifi}} est gratuit dans le train."
       }
      ],
      "usageNote": "法国也有人说 la wifi，阳性更常见。"
@@ -44575,6 +47030,9 @@
    "phonetic": "/ba.lɛ/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "balais"
@@ -44594,6 +47052,13 @@
         "zh": "拿扫帚把厨房扫一下。",
         "en": "Take the broom and clean the kitchen."
        }
+      },
+      {
+       "text": "Le balai est dans le placard de la cuisine.",
+       "translations": {
+        "zh": "扫帚在厨房的柜子里。"
+       },
+       "cloze": "Le {{balai}} est dans le placard de la cuisine."
       }
      ]
     }
@@ -44604,6 +47069,9 @@
    "phonetic": "/ɑ̃.bu.tɛ.jaʒ/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "embouteillages"
@@ -44623,6 +47091,13 @@
         "zh": "我堵在路上了。",
         "en": "I'm stuck in a traffic jam."
        }
+      },
+      {
+       "text": "Il y a des embouteillages tous les soirs sur le périphérique.",
+       "translations": {
+        "zh": "环城公路每天晚上都堵车。"
+       },
+       "cloze": "Il y a des {{embouteillages}} tous les soirs sur le périphérique."
       }
      ],
      "usageNote": "口语也说 un bouchon。"
@@ -44634,6 +47109,9 @@
    "phonetic": "/ʒaʁ.di.naʒ/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "无复数"
@@ -44653,6 +47131,13 @@
         "zh": "我爷爷很喜欢园艺。",
         "en": "My grandfather loves gardening."
        }
+      },
+      {
+       "text": "Depuis sa retraite, elle se passionne pour le jardinage.",
+       "translations": {
+        "zh": "退休以后，她迷上了园艺。"
+       },
+       "cloze": "Depuis sa retraite, elle se passionne pour le {{jardinage}}."
       }
      ]
     }
@@ -44663,6 +47148,9 @@
    "phonetic": "/ʒuʁ fe.ʁje/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "time-quantity"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "jours fériés"
@@ -44683,6 +47171,13 @@
         "zh": "五月一日是法定假日。",
         "en": "May 1st is a public holiday."
        }
+      },
+      {
+       "text": "Les banques sont fermées les jours fériés.",
+       "translations": {
+        "zh": "银行在法定节假日不营业。"
+       },
+       "cloze": "Les banques sont fermées les {{jours fériés}}."
       }
      ]
     }
@@ -44693,6 +47188,9 @@
    "phonetic": "/ma.ʃin a la.ve/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "machines à laver"
@@ -44713,6 +47211,13 @@
         "zh": "洗衣机坏了。",
         "en": "The washing machine is broken."
        }
+      },
+      {
+       "text": "L'appartement est équipé d'une machine à laver.",
+       "translations": {
+        "zh": "这套公寓配有洗衣机。"
+       },
+       "cloze": "L'appartement est équipé d'une {{machine à laver}}."
       }
      ]
     }
@@ -44723,6 +47228,9 @@
    "phonetic": "/mi.kʁo.ɔ̃d/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "micro-ondes"
@@ -44743,6 +47251,13 @@
         "zh": "用微波炉热一下汤。",
         "en": "Heat the soup in the microwave."
        }
+      },
+      {
+       "text": "Il y a un micro-ondes dans la cuisine du bureau.",
+       "translations": {
+        "zh": "办公室的厨房里有一台微波炉。"
+       },
+       "cloze": "Il y a un {{micro-ondes}} dans la cuisine du bureau."
       }
      ],
      "usageNote": "复数不变。"
@@ -44754,6 +47269,9 @@
    "phonetic": "/sal də spɔʁ/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "sport-leisure"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "salles de sport"
@@ -44774,6 +47292,13 @@
         "zh": "我一周去三次健身房。",
         "en": "I go to the gym three times a week."
        }
+      },
+      {
+       "text": "L'hôtel a une salle de sport ouverte jour et nuit.",
+       "translations": {
+        "zh": "酒店有一间日夜开放的健身房。"
+       },
+       "cloze": "L'hôtel a une {{salle de sport}} ouverte jour et nuit."
       }
      ]
     }
@@ -44784,6 +47309,9 @@
    "phonetic": "/sta.sjɔ̃.sɛʁ.vis/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "stations-service"
@@ -44804,6 +47332,13 @@
         "zh": "高速上有个加油站。",
         "en": "There's a petrol station on the motorway."
        }
+      },
+      {
+       "text": "La station-service est fermée la nuit.",
+       "translations": {
+        "zh": "加油站夜里关门。"
+       },
+       "cloze": "La {{station-service}} est fermée la nuit."
       }
      ]
     }
@@ -44814,6 +47349,9 @@
    "phonetic": "/tʁus/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "trousses"
@@ -44828,11 +47366,18 @@
      },
      "examples": [
       {
-       "text": "J'ai oublié ma trousse à la maison.",
+       "text": "J'ai oublié ma trousse au bureau, tu as un stylo ?",
        "translations": {
-        "zh": "我把笔袋忘在家里了。",
-        "en": "I left my pencil case at home."
-       }
+        "zh": "我把笔袋忘在办公室了，你有笔吗？"
+       },
+       "cloze": "J'ai oublié ma {{trousse}} au bureau, tu as un stylo ?"
+      },
+      {
+       "text": "Elle range ses stylos dans une trousse en cuir.",
+       "translations": {
+        "zh": "她把笔放在一个皮笔袋里。"
+       },
+       "cloze": "Elle range ses stylos dans une {{trousse}} en cuir."
       }
      ]
     }
@@ -44843,6 +47388,9 @@
    "phonetic": "/e.vje/",
    "cefr": "A2",
    "frequencyRank": 13000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "éviers"
@@ -44863,6 +47411,13 @@
         "zh": "盘子在水槽里。",
         "en": "The plates are in the sink."
        }
+      },
+      {
+       "text": "L'évier de la cuisine est bouché.",
+       "translations": {
+        "zh": "厨房的水槽堵了。"
+       },
+       "cloze": "L'{{évier}} de la cuisine est bouché."
       }
      ],
      "usageNote": "浴室洗手池是 lavabo。"
@@ -44874,6 +47429,9 @@
    "phonetic": "/bʁɔs a dɑ̃/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "brosses à dents"
@@ -44894,6 +47452,13 @@
         "zh": "我忘带牙刷了。",
         "en": "I forgot my toothbrush."
        }
+      },
+      {
+       "text": "L'hôtel peut vous donner une brosse à dents.",
+       "translations": {
+        "zh": "酒店可以给您一支牙刷。"
+       },
+       "cloze": "L'hôtel peut vous donner une {{brosse à dents}}."
       }
      ]
     }
@@ -44904,6 +47469,9 @@
    "phonetic": "/kaʁ.tabl/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "cartables"
@@ -44918,11 +47486,18 @@
      },
      "examples": [
       {
-       "text": "Ton cartable est trop lourd.",
+       "text": "Il va au bureau avec un vieux cartable en cuir.",
        "translations": {
-        "zh": "你的书包太重了。",
-        "en": "Your schoolbag is too heavy."
-       }
+        "zh": "他背着一个旧皮书包去上班。"
+       },
+       "cloze": "Il va au bureau avec un vieux {{cartable}} en cuir."
+      },
+      {
+       "text": "Selon les médecins, les cartables des écoliers sont souvent trop lourds.",
+       "translations": {
+        "zh": "据医生说，小学生的书包往往太重。"
+       },
+       "cloze": "Selon les médecins, les {{cartables}} des écoliers sont souvent trop lourds."
       }
      ]
     }
@@ -44933,6 +47508,9 @@
    "phonetic": "/ʃaʁ.ʒœʁ/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "chargeurs"
@@ -44952,6 +47530,13 @@
         "zh": "能借我你的充电器吗？",
         "en": "Can you lend me your charger?"
        }
+      },
+      {
+       "text": "J'ai oublié mon chargeur à l'hôtel.",
+       "translations": {
+        "zh": "我把充电器忘在酒店了。"
+       },
+       "cloze": "J'ai oublié mon {{chargeur}} à l'hôtel."
       }
      ]
     }
@@ -44962,6 +47547,9 @@
    "phonetic": "/fil da.tɑ̃t/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "files d'attente"
@@ -44982,6 +47570,13 @@
         "zh": "排的队很长。",
         "en": "The queue is very long."
        }
+      },
+      {
+       "text": "La file d'attente devant le musée fait cent mètres.",
+       "translations": {
+        "zh": "博物馆门前的队伍排了一百米长。"
+       },
+       "cloze": "La {{file d'attente}} devant le musée fait cent mètres."
       }
      ],
      "usageNote": "口语常说 faire la queue（排队）。"
@@ -44993,6 +47588,9 @@
    "phonetic": "/ɡɔm/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "education"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "gommes"
@@ -45007,11 +47605,18 @@
      },
      "examples": [
       {
-       "text": "Tu peux me prêter ta gomme ?",
+       "text": "Tu peux me prêter ta gomme ? J'ai fait une erreur sur le formulaire.",
        "translations": {
-        "zh": "能借我你的橡皮吗？",
-        "en": "Can you lend me your eraser?"
-       }
+        "zh": "能借我用下橡皮吗？我表格填错了。"
+       },
+       "cloze": "Tu peux me prêter ta {{gomme}} ? J'ai fait une erreur sur le formulaire."
+      },
+      {
+       "text": "L'architecte efface un trait avec sa gomme.",
+       "translations": {
+        "zh": "建筑师用橡皮擦掉一条线。"
+       },
+       "cloze": "L'architecte efface un trait avec sa {{gomme}}."
       }
      ]
     }
@@ -45022,6 +47627,9 @@
    "phonetic": "/ɔ.fis də tu.ʁism/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "offices de tourisme"
@@ -45042,6 +47650,13 @@
         "zh": "旅游咨询处在火车站附近。",
         "en": "The tourist office is near the station."
        }
+      },
+      {
+       "text": "L'office de tourisme propose des visites guidées en chinois.",
+       "translations": {
+        "zh": "旅游咨询处提供中文导览。"
+       },
+       "cloze": "L'{{office de tourisme}} propose des visites guidées en chinois."
       }
      ]
     }
@@ -45052,6 +47667,9 @@
    "phonetic": "/pwɛ̃.tyʁ/",
    "cefr": "A2",
    "frequencyRank": 14000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "pointures"
@@ -45071,6 +47689,13 @@
         "zh": "您穿多大码的鞋？",
         "en": "What's your shoe size?"
        }
+      },
+      {
+       "text": "Vous avez ces chaussures en pointure 42 ?",
+       "translations": {
+        "zh": "这双鞋有42码的吗？"
+       },
+       "cloze": "Vous avez ces chaussures en {{pointure}} 42 ?"
       }
      ],
      "usageNote": "衣服尺码用 taille。"
@@ -45082,6 +47707,9 @@
    "phonetic": "/kaʁt dɑ̃.baʁ.kə.mɑ̃/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "cartes d'embarquement"
@@ -45102,6 +47730,13 @@
         "zh": "这是我的登机牌。",
         "en": "Here's my boarding pass."
        }
+      },
+      {
+       "text": "Vous pouvez imprimer votre carte d'embarquement à la maison.",
+       "translations": {
+        "zh": "您可以在家打印登机牌。"
+       },
+       "cloze": "Vous pouvez imprimer votre {{carte d'embarquement}} à la maison."
       }
      ],
      "usageNote": "登机口是 porte d'embarquement。"
@@ -45113,6 +47748,9 @@
    "phonetic": "/kʁɛm sɔ.lɛʁ/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "crèmes solaires"
@@ -45133,6 +47771,13 @@
         "zh": "去海滩别忘了防晒霜。",
         "en": "Don't forget sunscreen at the beach."
        }
+      },
+      {
+       "text": "Mettez de la crème solaire toutes les deux heures.",
+       "translations": {
+        "zh": "每两个小时涂一次防晒霜。"
+       },
+       "cloze": "Mettez de la {{crème solaire}} toutes les deux heures."
       }
      ]
     }
@@ -45143,6 +47788,9 @@
    "phonetic": "/dɑ̃.ti.fʁis/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "health"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "dentifrices"
@@ -45162,6 +47810,13 @@
         "zh": "牙膏用完了。",
         "en": "There's no toothpaste left."
        }
+      },
+      {
+       "text": "J'ai acheté du dentifrice à la pharmacie de l'aéroport.",
+       "translations": {
+        "zh": "我在机场药店买了牙膏。"
+       },
+       "cloze": "J'ai acheté du {{dentifrice}} à la pharmacie de l'aéroport."
       }
      ]
     }
@@ -45172,6 +47827,9 @@
    "phonetic": "/lav.vɛ.sɛl/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "lave-vaisselle"
@@ -45192,6 +47850,13 @@
         "zh": "把杯子放进洗碗机。",
         "en": "Put the glasses in the dishwasher."
        }
+      },
+      {
+       "text": "Le lave-vaisselle est en panne depuis lundi.",
+       "translations": {
+        "zh": "洗碗机从星期一起就坏了。"
+       },
+       "cloze": "Le {{lave-vaisselle}} est en panne depuis lundi."
       }
      ],
      "usageNote": "复数不变。"
@@ -45203,6 +47868,9 @@
    "phonetic": "/ʁe.vɛ.jɔ̃/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "food-drink"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "réveillons"
@@ -45222,6 +47890,13 @@
         "zh": "我们在我父母家吃年夜饭。",
         "en": "We're having the Christmas Eve dinner at my parents'."
        }
+      },
+      {
+       "text": "Nous avons réservé une table pour le réveillon du Nouvel An.",
+       "translations": {
+        "zh": "我们为跨年夜晚宴订了位子。"
+       },
+       "cloze": "Nous avons réservé une table pour le {{réveillon}} du Nouvel An."
       }
      ],
      "usageNote": "圣诞前夜和新年前夜的晚宴都叫 réveillon。"
@@ -45233,6 +47908,9 @@
    "phonetic": "/sə.ma.ki.je/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "conjugation": "je me maquille, nous nous maquillons, ils se maquillent"
    },
@@ -45252,6 +47930,13 @@
         "zh": "我姐姐在浴室里化妆。",
         "en": "My sister puts on make-up in the bathroom."
        }
+      },
+      {
+       "text": "Elle se maquille dans le train pour gagner du temps.",
+       "translations": {
+        "zh": "为了节省时间，她在火车上化妆。"
+       },
+       "cloze": "Elle {{se maquille}} dans le train pour gagner du temps."
       }
      ]
     }
@@ -45262,6 +47947,9 @@
    "phonetic": "/te.le.kɔ.mɑ̃d/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "télécommandes"
@@ -45281,6 +47969,13 @@
         "zh": "遥控器在哪儿？",
         "en": "Where's the remote?"
        }
+      },
+      {
+       "text": "La télécommande de la télé ne marche pas.",
+       "translations": {
+        "zh": "电视遥控器坏了。"
+       },
+       "cloze": "La {{télécommande}} de la télé ne marche pas."
       }
      ]
     }
@@ -45291,6 +47986,9 @@
    "phonetic": "/e.ku.tœʁ/",
    "cefr": "A2",
    "frequencyRank": 15000,
+   "tags": [
+    "tech"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "通常用复数"
@@ -45310,6 +48008,13 @@
         "zh": "我用耳机听音乐。",
         "en": "I listen to music with my earphones."
        }
+      },
+      {
+       "text": "Il porte toujours ses écouteurs dans le métro.",
+       "translations": {
+        "zh": "他在地铁里总戴着耳机。"
+       },
+       "cloze": "Il porte toujours ses {{écouteurs}} dans le métro."
       }
      ],
      "usageNote": "头戴式耳机是 casque。"
@@ -45321,6 +48026,9 @@
    "phonetic": "/o.bɛʁʒ də ʒœ.nɛs/",
    "cefr": "A2",
    "frequencyRank": 16000,
+   "tags": [
+    "travel"
+   ],
    "grammarNotes": {
     "gender": "阴性",
     "plural": "auberges de jeunesse"
@@ -45341,6 +48049,13 @@
         "zh": "我们住在一家青年旅舍。",
         "en": "We slept in a youth hostel."
        }
+      },
+      {
+       "text": "Une nuit en auberge de jeunesse coûte vingt-cinq euros.",
+       "translations": {
+        "zh": "青年旅舍住一晚二十五欧元。"
+       },
+       "cloze": "Une nuit en {{auberge de jeunesse}} coûte vingt-cinq euros."
       }
      ]
     }
@@ -45351,6 +48066,9 @@
    "phonetic": "/fɛʁ a ʁə.pa.se/",
    "cefr": "A2",
    "frequencyRank": 16000,
+   "tags": [
+    "home"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "fers à repasser"
@@ -45371,6 +48089,13 @@
         "zh": "熨斗还热着。",
         "en": "The iron is still hot."
        }
+      },
+      {
+       "text": "Il y a un fer à repasser dans l'armoire de la chambre.",
+       "translations": {
+        "zh": "房间的衣柜里有一个熨斗。"
+       },
+       "cloze": "Il y a un {{fer à repasser}} dans l'armoire de la chambre."
       }
      ]
     }
@@ -45381,6 +48106,9 @@
    "phonetic": "/pʁɛ.siŋ/",
    "cefr": "A2",
    "frequencyRank": 16000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "pressings"
@@ -45400,6 +48128,13 @@
         "zh": "我把外套送去干洗店。",
         "en": "I'm taking my jacket to the dry cleaner's."
        }
+      },
+      {
+       "text": "Le pressing rend les chemises le lendemain.",
+       "translations": {
+        "zh": "干洗店第二天就能取衬衫。"
+       },
+       "cloze": "Le {{pressing}} rend les chemises le lendemain."
       }
      ]
     }
@@ -45410,6 +48145,9 @@
    "phonetic": "/sa.lɔ̃ də kwa.fyʁ/",
    "cefr": "A2",
    "frequencyRank": 16000,
+   "tags": [
+    "shopping-style"
+   ],
    "grammarNotes": {
     "gender": "阳性",
     "plural": "salons de coiffure"
@@ -45430,6 +48168,13 @@
         "zh": "对面有家理发店。",
         "en": "There's a hair salon opposite."
        }
+      },
+      {
+       "text": "Elle a ouvert son propre salon de coiffure.",
+       "translations": {
+        "zh": "她开了自己的理发店。"
+       },
+       "cloze": "Elle a ouvert son propre {{salon de coiffure}}."
       }
      ],
      "usageNote": "口语常说 aller chez le coiffeur。"
@@ -45441,6 +48186,9 @@
    "phonetic": "/e.ple/",
    "cefr": "A2",
    "frequencyRank": 18000,
+   "tags": [
+    "ideas-communication"
+   ],
    "grammarNotes": {
     "conjugation": "拼写变化：j'épelle, nous épelons, ils épellent"
    },
@@ -45459,6 +48207,13 @@
         "zh": "您能拼一下您的名字吗？",
         "en": "Can you spell your name?"
        }
+      },
+      {
+       "text": "Pouvez-vous épeler le nom de la rue ?",
+       "translations": {
+        "zh": "您能把街名拼一下吗？"
+       },
+       "cloze": "Pouvez-vous {{épeler}} le nom de la rue ?"
       }
      ]
     }

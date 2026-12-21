@@ -1323,9 +1323,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Le trajet dure quarante minutes.",
-     "zh": "路上要四十分钟。",
-     "cloze": "Le trajet dure {{quarante}} minutes."
+     "text": "Le bureau compte quarante employés.",
+     "zh": "办公室有四十名员工。",
+     "cloze": "Le bureau compte {{quarante}} employés."
     },
     {
      "sense": 1,
@@ -1882,9 +1882,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Laissez la clé à la réception.",
-     "zh": "请把钥匙留在前台。",
-     "cloze": "Laissez la {{clé}} à la réception."
+     "text": "J'ai oublié ma clé dans la chambre.",
+     "zh": "我把钥匙忘在房间里了。",
+     "cloze": "J'ai oublié ma {{clé}} dans la chambre."
     }
    ]
   },
