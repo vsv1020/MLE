@@ -6316,11 +6316,11 @@
        }
       },
       {
-       "text": "Je ne crois pas qu'il viendra.",
+       "text": "Je ne crois pas qu'il vienne ce soir.",
        "translations": {
-        "zh": "我不认为他会来。"
+        "zh": "我觉得他今晚不会来。"
        },
-       "cloze": "Je ne {{crois}} pas qu'il viendra."
+       "cloze": "Je ne {{crois}} pas qu'il vienne ce soir."
       }
      ]
     }
@@ -12297,11 +12297,11 @@
        }
       },
       {
-       "text": "Les murs de l'hôtel sont très fins.",
+       "text": "Les murs de l'hôtel sont très minces.",
        "translations": {
         "zh": "酒店的墙很薄。"
        },
-       "cloze": "Les {{murs}} de l'hôtel sont très fins."
+       "cloze": "Les {{murs}} de l'hôtel sont très minces."
       }
      ]
     }
@@ -29602,11 +29602,11 @@
        }
       },
       {
-       "text": "Il a été transporté aux urgences.",
+       "text": "Le médecin a dû partir pour une urgence.",
        "translations": {
-        "zh": "他被送到了急诊室。"
+        "zh": "医生有急事不得不离开。"
        },
-       "cloze": "Il a été transporté aux {{urgences}}."
+       "cloze": "Le médecin a dû partir pour une {{urgence}}."
       }
      ],
      "usageNote": "les urgences 指医院的“急诊室”。"

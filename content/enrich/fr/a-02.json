@@ -85,9 +85,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Je ne crois pas qu'il viendra.",
-     "zh": "我不认为他会来。",
-     "cloze": "Je ne {{crois}} pas qu'il viendra."
+     "text": "Je ne crois pas qu'il vienne ce soir.",
+     "zh": "我觉得他今晚不会来。",
+     "cloze": "Je ne {{crois}} pas qu'il vienne ce soir."
     }
    ]
   },
@@ -2397,9 +2397,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Les murs de l'hôtel sont très fins.",
+     "text": "Les murs de l'hôtel sont très minces.",
      "zh": "酒店的墙很薄。",
-     "cloze": "Les {{murs}} de l'hôtel sont très fins."
+     "cloze": "Les {{murs}} de l'hôtel sont très minces."
     }
    ]
   },

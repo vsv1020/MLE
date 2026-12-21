@@ -1282,9 +1282,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Le remboursement est possible sous réserve de présenter le ticket de caisse.",
+     "text": "Le remboursement est possible sous réserve de présentation du ticket de caisse.",
      "zh": "凭收银小票可以退款。",
-     "cloze": "Le remboursement est possible {{sous réserve de}} présenter le ticket de caisse."
+     "cloze": "Le remboursement est possible {{sous réserve de}} présentation du ticket de caisse."
     }
    ]
   },

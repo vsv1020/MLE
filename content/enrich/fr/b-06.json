@@ -1014,9 +1014,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Il a refusé de monter en haut de la tour Eiffel à cause du vertige.",
+     "text": "Il a refusé de monter au sommet de la tour Eiffel à cause du vertige.",
      "zh": "他因为恐高，不肯登上埃菲尔铁塔顶。",
-     "cloze": "Il a refusé de monter en haut de la tour Eiffel à cause du {{vertige}}."
+     "cloze": "Il a refusé de monter au sommet de la tour Eiffel à cause du {{vertige}}."
     }
    ]
   },
@@ -1042,9 +1042,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Un nouveau supermarché s'est ouvert dans le voisinage.",
+     "text": "Un nouveau supermarché a ouvert dans le voisinage.",
      "zh": "附近新开了一家超市。",
-     "cloze": "Un nouveau supermarché s'est ouvert dans le {{voisinage}}."
+     "cloze": "Un nouveau supermarché a ouvert dans le {{voisinage}}."
     }
    ]
   },

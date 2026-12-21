@@ -1742,9 +1742,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Il a été transporté aux urgences.",
-     "zh": "他被送到了急诊室。",
-     "cloze": "Il a été transporté aux {{urgences}}."
+     "text": "Le médecin a dû partir pour une urgence.",
+     "zh": "医生有急事不得不离开。",
+     "cloze": "Le médecin a dû partir pour une {{urgence}}."
     }
    ]
   },

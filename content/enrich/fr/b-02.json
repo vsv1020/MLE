@@ -1634,9 +1634,9 @@
    "examples": [
     {
      "sense": 1,
-     "text": "Le restaurant compte sur les touristes pour survivre l'été.",
-     "zh": "这家餐厅夏季要靠游客才能维持经营。",
-     "cloze": "Le restaurant {{compte sur}} les touristes pour survivre l'été."
+     "text": "Le restaurant compte sur les touristes pour tenir pendant l'été.",
+     "zh": "这家餐厅夏季要靠游客才能撑下去。",
+     "cloze": "Le restaurant {{compte sur}} les touristes pour tenir pendant l'été."
     }
    ]
   },

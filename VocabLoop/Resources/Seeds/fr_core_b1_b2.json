@@ -10725,11 +10725,11 @@
        }
       },
       {
-       "text": "Le restaurant compte sur les touristes pour survivre l'été.",
+       "text": "Le restaurant compte sur les touristes pour tenir pendant l'été.",
        "translations": {
-        "zh": "这家餐厅夏季要靠游客才能维持经营。"
+        "zh": "这家餐厅夏季要靠游客才能撑下去。"
        },
-       "cloze": "Le restaurant {{compte sur}} les touristes pour survivre l'été."
+       "cloze": "Le restaurant {{compte sur}} les touristes pour tenir pendant l'été."
       }
      ]
     }
@@ -32539,11 +32539,11 @@
        }
       },
       {
-       "text": "Il a refusé de monter en haut de la tour Eiffel à cause du vertige.",
+       "text": "Il a refusé de monter au sommet de la tour Eiffel à cause du vertige.",
        "translations": {
         "zh": "他因为恐高，不肯登上埃菲尔铁塔顶。"
        },
-       "cloze": "Il a refusé de monter en haut de la tour Eiffel à cause du {{vertige}}."
+       "cloze": "Il a refusé de monter au sommet de la tour Eiffel à cause du {{vertige}}."
       }
      ],
      "usageNote": "avoir le vertige：头晕、恐高。"
@@ -32617,11 +32617,11 @@
        }
       },
       {
-       "text": "Un nouveau supermarché s'est ouvert dans le voisinage.",
+       "text": "Un nouveau supermarché a ouvert dans le voisinage.",
        "translations": {
         "zh": "附近新开了一家超市。"
        },
-       "cloze": "Un nouveau supermarché s'est ouvert dans le {{voisinage}}."
+       "cloze": "Un nouveau supermarché a ouvert dans le {{voisinage}}."
       }
      ]
     }
