@@ -298,7 +298,7 @@ struct SchedulerSettingsView: View {
                 }
 
                 if preferences.scheduler == .fsrs5 {
-                    if dependencies.entitlements.isPlus {
+                    if dependencies.entitlements.has(.memoryTuning) {
                         NavigationLink("按我的记忆调节") { OptimizerSettingsView() }
                     } else {
                         NavigationLink {

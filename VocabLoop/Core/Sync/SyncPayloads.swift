@@ -121,6 +121,13 @@ public struct PreferencesSyncPayload: Codable, Sendable {
     public var reminderMinute: Int
     public var timeZoneIdentifier: String
     public var dayStartHour: Int
+    // Optional, so a payload queued by 1.0.x — still sitting in the outbox after the update —
+    // decodes instead of being dropped.
+    public var studyStyle: String?
+    public var setSize: Int?
+    public var newPerSet: Int?
+    public var showsMochiOnStudyScreen: Bool?
+    public var studyTopic: String?
     public var updatedAt: Date
 
     public init(preferences: StudyPreferences) {
@@ -145,6 +152,11 @@ public struct PreferencesSyncPayload: Codable, Sendable {
         self.reminderMinute = preferences.reminderMinute
         self.timeZoneIdentifier = preferences.timeZoneIdentifier
         self.dayStartHour = preferences.dayStartHour
+        self.studyStyle = preferences.studyStyleRaw
+        self.setSize = preferences.setSize
+        self.newPerSet = preferences.newPerSet
+        self.showsMochiOnStudyScreen = preferences.showsMochiOnStudyScreen
+        self.studyTopic = preferences.studyTopic
         self.updatedAt = preferences.updatedAt
     }
 }

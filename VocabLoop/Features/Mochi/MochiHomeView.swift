@@ -114,7 +114,7 @@ private struct MochiWardrobeTab: View {
 
                 WardrobeView(
                     snapshot: snapshot,
-                    isPlus: dependencies.entitlements.isPlus,
+                    isPlus: dependencies.entitlements.has(.closet),
                     onToggle: toggle,
                     onColor: choose
                 )

@@ -13,6 +13,8 @@ final class StudyViewModelQuestionTests: XCTestCase {
         let container = try PersistenceController.makeInMemoryContainer()
         let dependencies = AppDependencies(container: container)
         _ = try dependencies.context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         preferences.dailyGoal = 0
         // Quizzes on, so a flip card here is the rule for new cards and not the setting.

@@ -1,0 +1,661 @@
+import Foundation
+import SwiftData
+import Observation
+
+/// What the screen shows after an answer.
+public struct GuidedFeedback: Equatable, Sendable {
+    public var isCorrect: Bool
+    /// The grade sent to the scheduler; `nil` for a retest, which is practice only.
+    public var rating: Rating?
+    /// The option tapped, for red/green. `nil` for typed, tiles, "不知道" and self-grading.
+    public var chosenIndex: Int?
+    /// What was typed, for a `typed` question.
+    public var typedAnswer: String?
+    /// A typo one edit away from a long word: accepted, graded `hard`.
+    public var wasNearMiss: Bool
+    public var hintsUsed: Int
+
+    /// Right answers move on by themselves after ``GuidedSetSession/autoAdvanceDelay`` (the
+    /// screen may hold while touched); wrong ones wait for "继续" under the word panel.
+    public var autoAdvances: Bool { isCorrect }
+}
+
+/// The numbers on the set summary (docs/STUDY-LOOP-1.1.md §5).
+public struct SetSummary: Equatable, Sendable {
+    public var itemCount: Int
+    /// New words met in this set, not counting ones marked known.
+    public var newWords: Int
+    public var wordsMarkedKnown: Int
+    public var correctCount: Int
+    public var answeredCount: Int
+    public var durationSeconds: Int
+    /// `nil` when the set had no speed round or it was skipped.
+    public var speedScore: Int?
+    /// The language's best, including this round. `nil` without a round.
+    public var speedBest: Int?
+    public var isNewSpeedBest: Bool
+    public var vocabularyEstimate: Int
+    public var vocabularyChangeToday: Int
+    /// The band bar: "B1 已掌握 37%".
+    public var currentBand: BandProgress?
+    /// This set was today's first: the day's goal, and what keeps the streak.
+    public var isFirstSetToday: Bool
+    public var streak: Int
+
+    public var accuracy: Double? {
+        answeredCount > 0 ? Double(correctCount) / Double(answeredCount) : nil
+    }
+}
+
+/// One guided set: intro line → items → speed round → summary (docs/STUDY-LOOP-1.1.md §4).
+///
+/// Owned by ``StudyViewModel`` while the study style is guided. Every answer is graded the moment
+/// it is given — nothing waits on a Continue tap — so leaving mid-feedback loses nothing. The
+/// plan is fixed up front; the only change mid-set is "我认识", which swaps the word for the next
+/// new one. There is no undo: a set is short, and every grade is the app's, not the learner's.
+@MainActor
+@Observable
+final class GuidedSetSession {
+    enum Stage: Equatable {
+        case loading
+        /// "这一组 12 题 · 约 4 分钟". Wait for a tap only when ``introRequiresTap``.
+        case intro
+        /// An item, unanswered or showing ``feedback``.
+        case item
+        /// The speed round: ready (``speedRoundEndsAt`` is `nil`) or running.
+        case speedRound
+        case summary
+        /// Nothing due, no new word left, nothing to re-test.
+        case nothingToStudy
+    }
+
+    /// How long a right answer stays on screen before the set moves on.
+    static let autoAdvanceDelay: TimeInterval = 0.8
+
+    private(set) var stage: Stage = .loading
+    var errorMessage: String?
+
+    // MARK: Plan
+
+    private(set) var plan: SetPlan = .empty
+    /// The plan's items as they now stand ("我认识" can swap one).
+    private(set) var items: [SetItem] = []
+    private(set) var index = 0
+    /// "这一组 12 题 · 约 4 分钟".
+    private(set) var introLine = ""
+    /// `true` for the first set of the day. Later sets go straight from the line into the first
+    /// item.
+    private(set) var introRequiresTap = true
+    /// The topic new words came from, when the learner studies by topic and may.
+    private(set) var topic: String?
+    /// The language the set was built for.
+    private(set) var languageCode: String?
+
+    /// A set is under way or finished and on its summary: reopening the screen (closing the
+    /// library, returning from a sheet) must not throw it away. ``StudyViewModel`` keeps it.
+    var shouldResume: Bool {
+        switch stage {
+        case .intro, .item, .speedRound, .summary: return true
+        case .loading, .nothingToStudy: return false
+        }
+    }
+
+    var itemCount: Int { items.count }
+    /// 1-based, for "3 / 12".
+    var itemNumber: Int { min(index + 1, items.count) }
+
+    // MARK: Current item
+
+    private(set) var currentItem: SetItem?
+    private(set) var currentCard: Card?
+    private(set) var currentQuestion: Question?
+    private(set) var questionShownAt: Date?
+    private(set) var feedback: GuidedFeedback?
+    /// `typed`: hints shown so far, `0…TypedHint.maxLevel`.
+    private(set) var hintLevel = 0
+    /// `sentenceBuild`: tiles placed, in order.
+    private(set) var placedTiles: [SentenceTile] = []
+
+    var isAnswered: Bool { feedback != nil }
+    /// "我认识" is offered on a new word's first appearance, until it is answered.
+    var canMarkKnown: Bool { currentItem?.role == .newWord && feedback == nil }
+    /// `true` when the card is a new word — show "新词" and the band.
+    var isNewWord: Bool { currentItem?.role == .newWord }
+    var hintText: String {
+        guard let question = currentQuestion, question.kind == .typed else { return "" }
+        return TypedHint.text(for: question.answerText, level: hintLevel)
+    }
+    var canRequestHint: Bool {
+        currentQuestion?.kind == .typed && feedback == nil && hintLevel < TypedHint.maxLevel
+    }
+    /// `sentenceBuild`: tiles not yet placed, in their shuffled order.
+    var remainingTiles: [SentenceTile] {
+        let placed = Set(placedTiles.map(\.id))
+        return (currentQuestion?.tiles ?? []).filter { !placed.contains($0.id) }
+    }
+
+    // MARK: Speed round
+
+    private(set) var speedRound: SpeedRound?
+    /// `nil` until ``beginSpeedRound(now:)``.
+    private(set) var speedRoundEndsAt: Date?
+    private(set) var lastSpeedAnswerWasRight: Bool?
+
+    // MARK: Results
+
+    private(set) var results: [SetItemResult] = []
+    private(set) var wordsMarkedKnown = 0
+    private(set) var summary: SetSummary?
+    private(set) var setStartedAt: Date?
+
+    // MARK: Internals
+
+    private let dependencies: AppDependencies
+    @ObservationIgnored private var cardsByID: [String: Card] = [:]
+    /// Enrolled never-answered cards the plan did not use: the first stand-ins for "我认识".
+    @ObservationIgnored private var spareNewCards: [Card] = []
+    @ObservationIgnored private var previousKind: QuestionKind?
+    @ObservationIgnored private var hasSpeech = true
+    @ObservationIgnored private var setRecord: SetRecord?
+    @ObservationIgnored private var speedBestAfterRound: Int?
+    @ObservationIgnored private var isNewSpeedBest = false
+
+    init(dependencies: AppDependencies) {
+        self.dependencies = dependencies
+    }
+
+    // MARK: - Starting
+
+    /// Build a set and show its intro line, or ``Stage/nothingToStudy``.
+    ///
+    /// - Parameter topic: The topic the learner chose. Applied only with
+    ///   ``PlusFeature/topicStudy``; ignored otherwise.
+    func start(topic: String? = nil, now: Date = Date()) {
+        reset()
+        guard let preferences = dependencies.preferences else {
+            stage = .nothingToStudy
+            return
+        }
+        self.topic = dependencies.entitlements.has(.topicStudy) ? topic : nil
+        languageCode = preferences.activeLanguageCode
+        hasSpeech = dependencies.speech.isSupported(preferences.activeLanguage)
+        do {
+            let snapshot = try dependencies.progress.beginDay(preferences: preferences, now: now)
+            introRequiresTap = snapshot.setsCompleted == 0
+            // One fetch for the set; a failure only narrows the formats to typed and flip.
+            try? dependencies.questions.prepare(
+                languageCode: preferences.activeLanguageCode,
+                nativeCodes: preferences.readingLanguageCodes
+            )
+            plan = try buildPlan(preferences: preferences, now: now)
+        } catch {
+            errorMessage = error.localizedDescription
+            plan = .empty
+        }
+        items = plan.items
+        guard !items.isEmpty else {
+            stage = .nothingToStudy
+            return
+        }
+        introLine = "这一组 \(items.count) 题 · 约 \(plan.estimatedMinutes) 分钟"
+        stage = .intro
+    }
+
+    /// Leave the intro line for the first item.
+    func beginItems(now: Date = Date()) {
+        guard stage == .intro else { return }
+        setStartedAt = now
+        stage = .item
+        showCurrentItem(now: now)
+    }
+
+    /// "再来一组".
+    func startNextSet(now: Date = Date()) {
+        start(topic: topic ?? dependencies.preferences?.studyTopic, now: now)
+    }
+
+    private func reset() {
+        stage = .loading
+        errorMessage = nil
+        plan = .empty
+        items = []
+        index = 0
+        introLine = ""
+        currentItem = nil
+        currentCard = nil
+        currentQuestion = nil
+        questionShownAt = nil
+        feedback = nil
+        hintLevel = 0
+        placedTiles = []
+        speedRound = nil
+        speedRoundEndsAt = nil
+        lastSpeedAnswerWasRight = nil
+        results = []
+        wordsMarkedKnown = 0
+        summary = nil
+        setStartedAt = nil
+        cardsByID = [:]
+        spareNewCards = []
+        previousKind = nil
+        setRecord = nil
+        speedBestAfterRound = nil
+        isNewSpeedBest = false
+    }
+
+    private func buildPlan(preferences: StudyPreferences, now: Date) throws -> SetPlan {
+        let context = dependencies.context
+        let languageCode = preferences.activeLanguageCode
+        let scheduler = preferences.makeScheduler()
+        let known = try context.knownWords(languageCode: languageCode)
+        let dayStart = StudyCalendar(preferences: preferences).dayStart(for: now)
+        let size = preferences.effectiveSetSize
+
+        var cards = try context.fetch(
+            FetchDescriptor<Card>(predicate: #Predicate { $0.languageCode == languageCode })
+        ).filter(\.isAvailable)
+
+        func candidate(_ card: Card) -> SetCandidate {
+            SetCandidate(
+                cardID: card.cardID,
+                entryStableID: card.entry?.stableID ?? card.cardID,
+                phase: card.phase,
+                retrievability: scheduler.retrievability(of: card.schedulingState, at: now),
+                tags: card.entry?.tags ?? []
+            )
+        }
+        func isKnownNew(_ card: Card) -> Bool {
+            guard card.phase == .new, let entry = card.entry else { return false }
+            return known.contains(entryStableID: entry.stableID, cefr: entry.cefr)
+        }
+
+        let due = cards.filter { $0.phase != .new && $0.isDue(at: now) }
+        var newCards = cards.filter { $0.phase == .new && !isKnownNew($0) }
+        if let topic = self.topic { newCards = newCards.filter { $0.entry?.tags.contains(topic) ?? false } }
+
+        // Enrol more words only when the cards already waiting cannot fill the set's allowance.
+        let allowance = SetBuilder.newWordAllowance(
+            setSize: size, newPerSet: preferences.effectiveNewPerSet, dueCount: due.count
+        )
+        let waitingWords = Set(newCards.compactMap { $0.entry?.stableID }).count
+        if waitingWords < allowance {
+            let account = try context.activeAccount()
+            let entries = try dependencies.dailyWords.nextEntriesToIntroduce(
+                for: account, preferences: preferences, limit: allowance - waitingWords, topic: topic
+            )
+            for entry in entries {
+                let created = try dependencies.review.enroll(entry: entry, preferences: preferences, now: now)
+                newCards += created
+                cards += created
+            }
+        }
+        // Most useful first; a word's recognition card before its other directions.
+        newCards.sort { lhs, rhs in
+            let a = lhs.entry?.frequencyRank ?? Int.max
+            let b = rhs.entry?.frequencyRank ?? Int.max
+            if a != b { return a < b }
+            if (lhs.direction == .recognition) != (rhs.direction == .recognition) {
+                return lhs.direction == .recognition
+            }
+            return lhs.cardID < rhs.cardID
+        }
+
+        let retests = cards.filter { card in
+            guard card.phase != .new, !card.isDue(at: now), let last = card.lastReviewedAt else { return false }
+            return last >= dayStart
+        }
+        let learned = try dependencies.progress.learnedEntryIDs(languageCode: languageCode)
+
+        let plan = SetBuilder.build(SetBuilder.Input(
+            setSize: size,
+            newPerSet: preferences.effectiveNewPerSet,
+            due: due.map(candidate),
+            newWords: newCards.map(candidate),
+            retests: retests.map(candidate),
+            learnedWordCount: learned.count,
+            topic: topic
+        ))
+        cardsByID = Dictionary(cards.map { ($0.cardID, $0) }, uniquingKeysWith: { first, _ in first })
+        let plannedEntries = Set(plan.items.map(\.entryStableID))
+        spareNewCards = newCards.filter { !plannedEntries.contains($0.entry?.stableID ?? $0.cardID) }
+        return plan
+    }
+
+    // MARK: - Items
+
+    private func showCurrentItem(now: Date) {
+        feedback = nil
+        hintLevel = 0
+        placedTiles = []
+        while items.indices.contains(index) {
+            let item = items[index]
+            if let card = cardsByID[item.cardID], card.entry != nil {
+                currentItem = item
+                currentCard = card
+                currentQuestion = dependencies.questions.makeGuided(
+                    for: card, previous: previousKind, hasSpeech: hasSpeech
+                )
+                questionShownAt = now
+                return
+            }
+            // The card went away (deleted from the library mid-set): skip it.
+            items.remove(at: index)
+        }
+        currentItem = nil
+        currentCard = nil
+        currentQuestion = nil
+        questionShownAt = nil
+        finishItems(now: now)
+    }
+
+    /// A choice question's option.
+    func choose(optionIndex: Int, now: Date = Date()) {
+        guard let question = currentQuestion, question.kind.isChoice, feedback == nil,
+              question.options.indices.contains(optionIndex) else { return }
+        answer(quality: optionIndex == question.correctIndex ? .exact : .wrong, chosenIndex: optionIndex, now: now)
+    }
+
+    /// A `typed` question's answer.
+    func submitTyped(_ text: String, now: Date = Date()) {
+        guard let question = currentQuestion, question.kind == .typed, feedback == nil else { return }
+        answer(
+            quality: TypedAnswerMatcher.match(typed: text, answer: question.answerText),
+            typedAnswer: text, now: now
+        )
+    }
+
+    /// The next hint for a `typed` question. Each one lowers the grade.
+    func requestHint() {
+        guard canRequestHint else { return }
+        hintLevel += 1
+    }
+
+    /// Place a tile. The last one submits the sentence.
+    func placeTile(id: Int, now: Date = Date()) {
+        guard let question = currentQuestion, question.kind == .sentenceBuild, feedback == nil,
+              let tile = remainingTiles.first(where: { $0.id == id }) else { return }
+        placedTiles.append(tile)
+        if placedTiles.count == question.tiles.count {
+            let correct = QuestionGenerator.isSentenceCorrect(placed: placedTiles, answer: question.answerText)
+            answer(quality: correct ? .exact : .wrong, now: now)
+        }
+    }
+
+    /// Take a placed tile back.
+    func removeTile(id: Int) {
+        guard feedback == nil else { return }
+        placedTiles.removeAll { $0.id == id }
+    }
+
+    /// "不知道": graded as a miss.
+    func giveUp(now: Date = Date()) {
+        guard currentQuestion != nil, feedback == nil else { return }
+        answer(quality: .wrong, now: now)
+    }
+
+    /// The flip fallback (a word with too few distractors and nothing else to ask): the learner
+    /// says whether they remembered.
+    func selfGrade(remembered: Bool, now: Date = Date()) {
+        guard currentQuestion?.kind == .flip, feedback == nil else { return }
+        answer(quality: remembered ? .exact : .wrong, now: now)
+    }
+
+    private func answer(quality: MatchQuality, chosenIndex: Int? = nil, typedAnswer: String? = nil, now: Date) {
+        guard let question = currentQuestion, let card = currentCard, let item = currentItem,
+              let preferences = dependencies.preferences else { return }
+        let responseMS = questionShownAt.map { max(0, Int(now.timeIntervalSince($0) * 1000)) } ?? 0
+        let phaseBefore = card.phase
+        let maturityBefore = card.maturity
+        let rating = AutoGrader.guidedRating(
+            kind: question.kind, quality: quality, responseMS: responseMS,
+            hintsUsed: hintLevel, isIntroduction: phaseBefore == .new
+        )
+        let isCorrect = quality != .wrong && rating != .again
+
+        var sent: Rating?
+        if item.role.isGraded {
+            do {
+                try dependencies.review.grade(
+                    card: card, rating: rating, preferences: preferences,
+                    durationMS: responseMS, inGuidedSet: true, now: now
+                )
+                sent = rating
+                // Candy, levels, stickers and badges keep working; nothing is shown here.
+                _ = try? dependencies.engagement.record(
+                    ReviewOutcomeEvent(
+                        cardID: card.cardID,
+                        entryStableID: card.entry?.stableID ?? "",
+                        rating: rating,
+                        questionKind: question.kind,
+                        wasAutoGraded: question.kind.isAutoGraded,
+                        responseMS: responseMS,
+                        phaseBefore: phaseBefore,
+                        maturityBefore: maturityBefore,
+                        maturityAfter: card.maturity,
+                        comboAfter: 0,
+                        justReachedGoal: false,
+                        reviewsToday: 0
+                    ),
+                    preferences: preferences, now: now
+                )
+            } catch {
+                errorMessage = error.localizedDescription
+            }
+        }
+
+        results.append(SetItemResult(
+            cardID: card.cardID, role: item.role, kind: question.kind,
+            isCorrect: isCorrect, responseMS: responseMS, rating: sent
+        ))
+        feedback = GuidedFeedback(
+            isCorrect: isCorrect, rating: sent, chosenIndex: chosenIndex, typedAnswer: typedAnswer,
+            wasNearMiss: quality == .nearMiss, hintsUsed: hintLevel
+        )
+        previousKind = question.kind
+        // The spec's feedback: a light tap for right, the error haptic for wrong.
+        if isCorrect { Haptics.tap() } else { Haptics.error() }
+    }
+
+    /// Move on from an answered item: by itself after ``autoAdvanceDelay`` when right, on
+    /// "继续" when wrong.
+    func advance(now: Date = Date()) {
+        guard stage == .item, feedback != nil else { return }
+        index += 1
+        showCurrentItem(now: now)
+    }
+
+    /// "我认识" on a new word: it leaves the set at no cost and the next new word takes its place.
+    func markKnown(now: Date = Date()) {
+        guard canMarkKnown, let card = currentCard, let entry = card.entry,
+              let preferences = dependencies.preferences else { return }
+        do {
+            try dependencies.placement.markKnown(entry: entry, review: dependencies.review, now: now)
+            wordsMarkedKnown += 1
+            let replacement = try nextNewWord(preferences: preferences, excluding: entry.stableID, now: now)
+            let candidate = replacement.map {
+                SetCandidate(
+                    cardID: $0.cardID, entryStableID: $0.entry?.stableID ?? $0.cardID,
+                    phase: $0.phase, retrievability: 1
+                )
+            }
+            if let replacement { cardsByID[replacement.cardID] = replacement }
+            cardsByID[card.cardID] = nil
+            items = SetBuilder.replacingNewWord(in: items, at: index, with: candidate)
+        } catch {
+            errorMessage = error.localizedDescription
+            return
+        }
+        showCurrentItem(now: now)
+    }
+
+    private func nextNewWord(preferences: StudyPreferences, excluding stableID: String, now: Date) throws -> Card? {
+        let planned = Set(items.map(\.entryStableID))
+        while let spare = spareNewCards.first {
+            spareNewCards.removeFirst()
+            guard let entry = spare.entry, entry.stableID != stableID, !planned.contains(entry.stableID),
+                  spare.phase == .new, !dependencies.placement.isKnown(entry)
+            else { continue }
+            return spare
+        }
+        let account = try dependencies.context.activeAccount()
+        guard let entry = try dependencies.dailyWords.nextEntriesToIntroduce(
+            for: account, preferences: preferences, limit: 1, topic: topic
+        ).first else { return nil }
+        let created = try dependencies.review.enroll(entry: entry, preferences: preferences, now: now)
+        return created.first { $0.direction == .recognition } ?? created.first
+    }
+
+    /// Time away from the question (a sheet, another app) is not recall time.
+    func restartQuestionClock(now: Date = Date()) {
+        guard stage == .item, feedback == nil, currentQuestion != nil else { return }
+        questionShownAt = now
+    }
+
+    // MARK: - End of items
+
+    private func finishItems(now: Date) {
+        guard let preferences = dependencies.preferences else { return }
+        do {
+            setRecord = try dependencies.progress.recordSet(results: results, preferences: preferences, now: now)
+        } catch {
+            errorMessage = error.localizedDescription
+        }
+        dependencies.engagement.writeWidgetSnapshot(preferences: preferences, now: now)
+        Haptics.success()
+
+        if plan.hasSpeedRound, let round = makeSpeedRound(preferences: preferences, now: now) {
+            speedRound = round
+            stage = .speedRound
+        } else {
+            makeSummary(now: now)
+        }
+    }
+
+    private func makeSpeedRound(preferences: StudyPreferences, now: Date) -> SpeedRound? {
+        let languageCode = preferences.activeLanguageCode
+        let reviewPhase = LearningPhase.review.rawValue
+        let relearningPhase = LearningPhase.relearning.rawValue
+        guard let cards = try? dependencies.context.fetch(
+            FetchDescriptor<Card>(predicate: #Predicate {
+                $0.languageCode == languageCode && ($0.phaseRaw == reviewPhase || $0.phaseRaw == relearningPhase)
+            })
+        ) else { return nil }
+        let reading = preferences.readingLanguageCodes
+        var words: [SpeedWord] = []
+        for card in cards {
+            guard let entry = card.entry, let sense = entry.primarySense else { continue }
+            words.append(SpeedWord(
+                entryStableID: entry.stableID, headword: entry.headword,
+                meaning: QuestionGenerator.optionText(for: sense, nativeCodes: reading),
+                partOfSpeech: sense.partOfSpeech
+            ))
+        }
+        guard Set(words.map(\.entryStableID)).count >= SpeedRound.minimumLearnedWords else { return nil }
+        let seed = UInt64(bitPattern: Int64(now.timeIntervalSince1970 * 1000))
+        let round = SpeedRound(words: words, seed: seed)
+        return round.items.isEmpty ? nil : round
+    }
+
+    /// Start the 45-second clock.
+    func beginSpeedRound(now: Date = Date()) {
+        guard stage == .speedRound, speedRoundEndsAt == nil else { return }
+        speedRoundEndsAt = now.addingTimeInterval(SpeedRound.duration)
+    }
+
+    /// "对" (`true`) or "不对". After the clock runs out the round finishes instead.
+    func answerSpeed(saysMatch: Bool, now: Date = Date()) {
+        guard stage == .speedRound, let endsAt = speedRoundEndsAt else { return }
+        guard now < endsAt else {
+            finishSpeedRound(now: now)
+            return
+        }
+        lastSpeedAnswerWasRight = speedRound?.answer(saysMatch: saysMatch)
+        if speedRound?.current == nil { finishSpeedRound(now: now) }
+    }
+
+    /// The clock ran out (the screen calls this from its timer), or every item was answered.
+    /// Records the score and shows the summary. Never touches scheduling.
+    func finishSpeedRound(now: Date = Date()) {
+        guard stage == .speedRound else { return }
+        if speedRoundEndsAt != nil, let round = speedRound, let preferences = dependencies.preferences {
+            if let outcome = try? dependencies.progress.recordSpeedRound(
+                score: round.score, preferences: preferences, now: now
+            ) {
+                speedBestAfterRound = outcome.best
+                isNewSpeedBest = outcome.isNewBest
+            }
+        }
+        makeSummary(now: now)
+    }
+
+    /// Skip the speed round before it starts.
+    func skipSpeedRound(now: Date = Date()) {
+        guard stage == .speedRound, speedRoundEndsAt == nil else { return }
+        speedRound = nil
+        makeSummary(now: now)
+    }
+
+    private func makeSummary(now: Date) {
+        let preferences = dependencies.preferences
+        let estimate = preferences.flatMap {
+            try? dependencies.progress.vocabularyEstimate(languageCode: $0.activeLanguageCode, preferences: $0)
+        }
+        let streak = preferences.flatMap { try? dependencies.engagement.streak(preferences: $0, now: now) }
+        let snapshot = setRecord?.snapshot
+        let total = estimate?.total ?? snapshot?.vocabularyEstimate ?? 0
+        let ranRound = speedRoundEndsAt != nil && speedRound != nil
+        summary = SetSummary(
+            itemCount: results.count,
+            newWords: results.filter { $0.role == .newWord }.count,
+            wordsMarkedKnown: wordsMarkedKnown,
+            correctCount: results.filter(\.isCorrect).count,
+            answeredCount: results.count,
+            durationSeconds: setStartedAt.map { max(0, Int(now.timeIntervalSince($0))) } ?? 0,
+            speedScore: ranRound ? speedRound?.score : nil,
+            speedBest: ranRound ? speedBestAfterRound : nil,
+            isNewSpeedBest: ranRound && isNewSpeedBest,
+            vocabularyEstimate: total,
+            vocabularyChangeToday: total - (snapshot?.estimateAtDayStart ?? total),
+            currentBand: estimate?.currentBand,
+            isFirstSetToday: setRecord?.isFirstSetToday ?? false,
+            streak: streak?.current ?? 0
+        )
+        stage = .summary
+    }
+}
+
+/// Plain, adult copy for the guided screens (docs/STUDY-LOOP-1.1.md §6): numbers over adjectives,
+/// no 啦 / 哦, no exclamation marks.
+enum GuidedCopy {
+    /// "新学 4 个词 · 正确率 83% · 用时 4 分 12 秒 · 快答 18（最好 21）".
+    static func summaryLine(_ summary: SetSummary) -> String {
+        var parts = ["新学 \(summary.newWords) 个词"]
+        if let accuracy = summary.accuracy {
+            parts.append("正确率 \(Int((accuracy * 100).rounded()))%")
+        }
+        parts.append("用时 \(duration(summary.durationSeconds))")
+        if let score = summary.speedScore {
+            parts.append("快答 \(score)（最好 \(summary.speedBest ?? score)）")
+        }
+        return parts.joined(separator: " · ")
+    }
+
+    /// "词汇量估计 2,340（今天 +12）".
+    static func estimateLine(_ summary: SetSummary) -> String {
+        let change = summary.vocabularyChangeToday
+        let sign = change >= 0 ? "+" : "−"
+        return "词汇量估计 \(summary.vocabularyEstimate.formatted())（今天 \(sign)\(abs(change))）"
+    }
+
+    /// "B1 已掌握 37%".
+    static func bandLine(_ band: BandProgress) -> String {
+        "\(band.band.rawValue) 已掌握 \(Int((band.masteredShare * 100).rounded()))%"
+    }
+
+    static func duration(_ seconds: Int) -> String {
+        let minutes = seconds / 60
+        let rest = seconds % 60
+        if minutes == 0 { return "\(rest) 秒" }
+        return rest == 0 ? "\(minutes) 分钟" : "\(minutes) 分 \(rest) 秒"
+    }
+}

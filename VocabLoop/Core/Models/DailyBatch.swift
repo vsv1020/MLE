@@ -96,6 +96,17 @@ public final class StudyDay {
     /// take them away.
     public var goalMet: Bool
 
+    // MARK: Guided sets (1.1)
+    //
+    // Declaration defaults, so a store written before 1.1 migrates lightly. Every day recorded
+    // before 1.1 reads `0` for both, which is exactly what keeps its streak status unchanged —
+    // see ``countsForStreak``.
+
+    /// Guided sets finished on this day.
+    public var setsCompleted: Int = 0
+    /// Of ``reviewsCompleted``, the reviews graded inside a guided set.
+    public var setReviewsCompleted: Int = 0
+
     public init(userID: String, dayKey: String, dayStart: Date) {
         self.key = StudyDay.makeKey(userID: userID, dayKey: dayKey)
         self.userID = userID
@@ -106,10 +117,21 @@ public final class StudyDay {
         self.correctCount = 0
         self.studySeconds = 0
         self.goalMet = false
+        self.setsCompleted = 0
+        self.setReviewsCompleted = 0
     }
 
     public static func makeKey(userID: String, dayKey: String) -> String {
         "\(userID)|\(dayKey)"
+    }
+
+    /// Whether this day keeps a streak alive.
+    ///
+    /// A finished guided set counts (docs/STUDY-LOOP-1.1.md §4), and so does any review made
+    /// outside a set — a classic session, or any day before 1.1. Reviews from a set that was
+    /// abandoned part-way do not: in guided style, showing up means finishing one set.
+    public var countsForStreak: Bool {
+        setsCompleted > 0 || reviewsCompleted - setReviewsCompleted > 0
     }
 
     public var accuracy: Double? {

@@ -4,7 +4,6 @@ import SwiftData
 /// One sticker-book page: twelve words in a 3×4 grid, with `7 / 12` shining in the header.
 struct AlbumGridView: View {
     let album: Album
-    let isPlusAlbum: Bool
 
     @Environment(\.appDependencies) private var dependencies
     @State private var progress: AlbumProgress?
@@ -15,9 +14,8 @@ struct AlbumGridView: View {
 
     private let columns = Array(repeating: GridItem(.flexible(), spacing: Spacing.sm), count: 3)
 
-    init(album: Album, isPlusAlbum: Bool = false) {
+    init(album: Album) {
         self.album = album
-        self.isPlusAlbum = isPlusAlbum
     }
 
     var body: some View {
@@ -61,9 +59,6 @@ struct AlbumGridView: View {
                 HStack(spacing: Spacing.xs) {
                     Chip(album.level.rawValue, color: Palette.brandSecondary)
                     Chip(album.family.title, color: album.family.tint)
-                    if isPlusAlbum {
-                        Chip("Plus", color: Palette.brandSecondary, systemImage: "sparkles")
-                    }
                 }
             }
             Spacer(minLength: Spacing.sm)

@@ -281,6 +281,8 @@ final class RegressionTests: XCTestCase {
         let context = dependencies.context
 
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         // This test is about the no-goal case; the default is now a goal of 30.
         try XCTUnwrap(dependencies.preferences).dailyGoal = 0
 
@@ -332,6 +334,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         preferences.dailyGoal = 2
 
@@ -370,6 +374,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         XCTAssertEqual(preferences.dailyGoal, 30, "a fresh install starts with a goal of 30")
         preferences.dailyGoal = 0
@@ -408,6 +414,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         preferences.dailyGoal = 2
 
@@ -445,6 +453,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         preferences.dailyGoal = 1
 
@@ -476,6 +486,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
         let preferences = try XCTUnwrap(dependencies.preferences)
         preferences.dailyGoal = 2
 
@@ -520,6 +532,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
 
         for index in 0..<6 {
             let entry = try TestStore.makeEntry(
@@ -560,6 +574,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
 
         let entry = try TestStore.makeEntry(in: context, headword: "onlyone", frequencyRank: 1)
         try TestStore.makeCard(
@@ -592,6 +608,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
 
         for index in 0..<20 {
             _ = try TestStore.makeEntry(
@@ -614,6 +632,8 @@ final class RegressionTests: XCTestCase {
         let dependencies = AppDependencies(container: container)
         let context = dependencies.context
         _ = try context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
 
         let own = try TestStore.makeEntry(in: context, headword: "own", frequencyRank: 1)
         try TestStore.makeCard(in: context, for: own, phase: .new, due: referenceDate, intervalDays: 0)

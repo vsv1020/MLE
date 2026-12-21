@@ -23,35 +23,38 @@ final class PlusTests: XCTestCase {
         return (context, account, preferences, freeWord, premiumWord)
     }
 
-    func testPremiumPacksOfferNoNewWordsWithoutPlus() throws {
+    /// Since 1.1 every pack is free: placement puts many learners at B1 or above, and a paywall
+    /// there would leave them nothing to learn.
+    func testEveryPackOffersNewWordsWithoutPlus() throws {
         let (context, account, preferences, freeWord, premiumWord) = try fixture()
         let service = DailyWordService(context: context, entitlements: Entitlements(defaults: nil))
 
         let next = try service.nextEntriesToIntroduce(for: account, preferences: preferences, limit: 10)
-        XCTAssertTrue(next.contains { $0.stableID == freeWord.stableID }, "the free pack is always offered")
-        XCTAssertFalse(next.contains { $0.stableID == premiumWord.stableID }, "a Plus pack waits for Plus")
+        XCTAssertTrue(next.contains { $0.stableID == freeWord.stableID })
+        XCTAssertTrue(next.contains { $0.stableID == premiumWord.stableID }, "B1–B2 is no longer behind Plus")
     }
 
-    func testPlusUnlocksPremiumPacks() throws {
-        let (context, account, preferences, _, premiumWord) = try fixture()
+    func testPlusChangesNothingAboutWhichWordsAreOffered() throws {
+        let (context, account, preferences, _, _) = try fixture()
+        let free = Entitlements(defaults: nil)
+        let plus = Entitlements(defaults: nil)
+        plus.setPlus(true)
+        let withoutPlus = try DailyWordService(context: context, entitlements: free)
+            .nextEntriesToIntroduce(for: account, preferences: preferences, limit: 10).map(\.stableID)
+        let withPlus = try DailyWordService(context: context, entitlements: plus)
+            .nextEntriesToIntroduce(for: account, preferences: preferences, limit: 10).map(\.stableID)
+        XCTAssertEqual(withoutPlus, withPlus)
+    }
+
+    func testEveryFeatureComesWithPlusAndNoneWithout() {
         let entitlements = Entitlements(defaults: nil)
+        for feature in PlusFeature.allCases {
+            XCTAssertFalse(entitlements.has(feature), feature.rawValue)
+        }
         entitlements.setPlus(true)
-        let service = DailyWordService(context: context, entitlements: entitlements)
-
-        let next = try service.nextEntriesToIntroduce(for: account, preferences: preferences, limit: 10)
-        XCTAssertTrue(next.contains { $0.stableID == premiumWord.stableID })
-    }
-
-    /// A word in both a free and a Plus pack is free — the free pack offers it.
-    func testAWordInAFreePackStaysFree() throws {
-        let (context, account, preferences, _, premiumWord) = try fixture()
-        let free = try XCTUnwrap(try context.deck(slug: "en_core_a1_a2"))
-        premiumWord.decks.append(free)
-        try context.save()
-
-        let service = DailyWordService(context: context, entitlements: Entitlements(defaults: nil))
-        let next = try service.nextEntriesToIntroduce(for: account, preferences: preferences, limit: 10)
-        XCTAssertTrue(next.contains { $0.stableID == premiumWord.stableID })
+        for feature in PlusFeature.allCases {
+            XCTAssertTrue(entitlements.has(feature), "an existing purchaser keeps everything: \(feature.rawValue)")
+        }
     }
 
     func testUnlockIsRememberedAcrossLaunches() throws {
@@ -61,28 +64,5 @@ final class PlusTests: XCTestCase {
 
         Entitlements(defaults: defaults).setPlus(true)
         XCTAssertTrue(Entitlements(defaults: defaults).isPlus, "a cold start offline must not lock a paying user out")
-    }
-
-    func testOnlyTheBiggerPacksRequirePlus() {
-        XCTAssertFalse(PlusCatalog.requiresPlus(deckSlug: "en_core_a1_a2"))
-        XCTAssertFalse(PlusCatalog.requiresPlus(deckSlug: "fr_starter"))
-        XCTAssertTrue(PlusCatalog.requiresPlus(deckSlug: "en_core_b1_b2"))
-        XCTAssertTrue(PlusCatalog.requiresPlus(deckSlug: "en_core_c1"))
-        XCTAssertFalse(PlusCatalog.requiresPlus(deckSlug: "th_starter"))
-        for slug in ["fr_core_b1_b2", "fr_core_c1", "th_core_b1_b2", "th_core_c1"] {
-            XCTAssertTrue(PlusCatalog.requiresPlus(deckSlug: slug), slug)
-        }
-    }
-
-    /// Every bundled pack except each language's A1–A2 core is a Plus pack.
-    func testEveryLanguagesAdvancedPacksAreTheOnesBehindPlus() {
-        for language in LearningLanguage.allCases {
-            let packs = language.seedPackNames
-            XCTAssertEqual(packs.count, 3, "\(language)")
-            XCTAssertFalse(PlusCatalog.requiresPlus(deckSlug: packs[0]), packs[0])
-            for slug in packs.dropFirst() {
-                XCTAssertTrue(PlusCatalog.requiresPlus(deckSlug: slug), slug)
-            }
-        }
     }
 }

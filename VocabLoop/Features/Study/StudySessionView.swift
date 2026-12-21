@@ -215,6 +215,15 @@ struct StudySessionView: View {
                 isResting: isRestingForToday
             )
 
+        case .guided:
+            // UI AGENT: placeholder so the app builds. Replace with the guided set screens driven
+            // by `model.guided` (GuidedSetSession): intro line, items, speed round, summary.
+            Spacer()
+            Text(model.guided?.introLine ?? "")
+                .font(Typography.body)
+                .foregroundStyle(Palette.textSecondary)
+            Spacer()
+
         case .finished:
             SessionSummaryView(model: model) {
                 switch presentation {

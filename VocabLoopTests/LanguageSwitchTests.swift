@@ -13,6 +13,8 @@ final class LanguageSwitchTests: XCTestCase {
         let container = try PersistenceController.makeInMemoryContainer()
         dependencies = AppDependencies(container: container)
         _ = try dependencies.context.activeAccount()
+        // These tests describe the classic queue; guided sets have their own suite.
+        try XCTUnwrap(dependencies.preferences).studyStyle = .classic
     }
 
     override func tearDown() {

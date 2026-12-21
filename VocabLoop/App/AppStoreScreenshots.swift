@@ -120,6 +120,8 @@ enum AppStoreScreenshots {
         preferences.dailyGoal = dailyGoal
         preferences.quizModesEnabled = true
         preferences.enabledDirections = [.recognition]
+        // The scripted shots are of the classic card screen. UI AGENT: retake for guided sets.
+        preferences.studyStyle = .classic
         preferences.touch(now)
         try context.save()
 
