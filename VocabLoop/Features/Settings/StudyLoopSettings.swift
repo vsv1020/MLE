@@ -18,11 +18,13 @@ struct StudyLoopSettingsSections: View {
                 if preferences.studyStyle == .guided {
                     setSection(preferences)
                 }
+                // The loading and the cover hang off one section: modifiers on a `Group` are
+                // applied to each of its children, which would present the cover three times.
                 placementSection
-            }
-            .onAppear { load() }
-            .fullScreenCover(isPresented: $isPlacing, onDismiss: load) {
-                PlacementView { _ in isPlacing = false }
+                    .onAppear { load() }
+                    .fullScreenCover(isPresented: $isPlacing, onDismiss: load) {
+                        PlacementView { _ in isPlacing = false }
+                    }
             }
         }
     }
