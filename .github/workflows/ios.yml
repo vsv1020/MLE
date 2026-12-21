@@ -101,6 +101,11 @@ jobs:
               sys.exit(1)
           PY
 
+      - name: Content pipeline tests
+        # scripts/seeds.py enrich: patch validation, idempotence, and that the bundled packs
+        # already contain every committed patch under content/enrich.
+        run: python3 scripts/test_seeds.py
+
       - name: Validate asset catalog
         run: |
           python3 - <<'PY'

@@ -160,6 +160,10 @@ an account reaches a working app and can search the bundled dictionary.
 - **Content packs** (Ubuntu, seconds) — validates every seed pack: JSON, `packName`
   matching its file name, no duplicate headwords after case/diacritic folding, no empty
   definitions, valid CEFR levels. Cheap signal, no macOS minutes spent.
+- **Content pipeline tests** — `python3 scripts/test_seeds.py`: the `seeds.py enrich` command
+  (topic tags and example sentences applied from `content/enrich/<lang>/*.json`, vocabulary in
+  `content/enrich/topics.json`) and a check that the bundled packs contain every committed patch.
+  Usage is in the docstring of `scripts/seeds.py`.
 - **Build and test** (macOS) — `xcodebuild test` on an iPhone 16 simulator, with the
   `.xcresult` bundle uploaded as an artifact whether it passes or fails.
 
