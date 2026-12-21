@@ -425,7 +425,7 @@ struct GuidedItemView: View {
         }
     }
 
-    private func optionState(_ index: Int) -> GuidedOptionButton.State {
+    private func optionState(_ index: Int) -> GuidedOptionButton.Appearance {
         guard let feedback else { return .idle }
         if index == question.correctIndex { return .correct }
         if index == feedback.chosenIndex { return .wrongPick }

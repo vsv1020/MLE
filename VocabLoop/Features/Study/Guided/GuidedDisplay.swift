@@ -203,7 +203,13 @@ struct BandShareRow: View {
             }
         }
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel("\(band.rawValue)，\(GuidedDisplay.percent(share))\(note.map { "，\($0)" } ?? "")")
+        .accessibilityLabel(accessibilityText)
+    }
+
+    private var accessibilityText: String {
+        let base = "\(band.rawValue)，\(GuidedDisplay.percent(share))"
+        guard let note else { return base }
+        return base + "，" + note
     }
 }
 
@@ -211,7 +217,7 @@ struct BandShareRow: View {
 /// edge, green when right, red when picked wrong. No wobble and no squish — this is the screen an
 /// adult taps a hundred times a week.
 struct GuidedOptionButton: View {
-    enum State {
+    enum Appearance {
         case idle
         case correct
         case wrongPick
@@ -219,7 +225,7 @@ struct GuidedOptionButton: View {
     }
 
     let text: String
-    let state: State
+    let state: Appearance
     let action: () -> Void
 
     var body: some View {
