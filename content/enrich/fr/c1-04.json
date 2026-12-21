@@ -1,0 +1,1852 @@
+{
+ "entries": [
+  {
+   "headword": "pérenne",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après des années de contrats courts, elle a enfin trouvé un emploi pérenne.",
+     "zh": "做了多年短期合同之后，她终于找到了一份长期稳定的工作。",
+     "cloze": "Après des années de contrats courts, elle a enfin trouvé un emploi {{pérenne}}."
+    }
+   ]
+  },
+  {
+   "headword": "sous-tendre",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une vraie philosophie du terroir sous-tend le travail de ce vigneron.",
+     "zh": "这位酿酒师的工作背后是一套真正的风土理念。",
+     "cloze": "Une vraie philosophie du terroir {{sous-tend}} le travail de ce vigneron."
+    }
+   ]
+  },
+  {
+   "headword": "succinct",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef a envoyé un message succinct : « Réunion annulée. »",
+     "zh": "老板发来一条简短的消息：“会议取消。”",
+     "cloze": "Le chef a envoyé un message {{succinct}} : « Réunion annulée. »"
+    }
+   ]
+  },
+  {
+   "headword": "tirer les vers du nez",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le journaliste a réussi à tirer les vers du nez au conseiller du ministre.",
+     "zh": "记者成功地从部长顾问那里套出了话。",
+     "cloze": "Le journaliste a réussi à {{tirer les vers du nez}} au conseiller du ministre."
+    }
+   ]
+  },
+  {
+   "headword": "viabilité",
+   "tags": [
+    "business",
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La viabilité économique de cette petite librairie dépend des touristes.",
+     "zh": "这家小书店能否维持下去取决于游客。",
+     "cloze": "La {{viabilité}} économique de cette petite librairie dépend des touristes."
+    }
+   ]
+  },
+  {
+   "headword": "éluder",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Interrogé sur son salaire, le PDG a habilement éludé la question.",
+     "zh": "被问及薪水时，首席执行官巧妙地回避了这个问题。",
+     "cloze": "Interrogé sur son salaire, le PDG a habilement {{éludé}} la question."
+    }
+   ]
+  },
+  {
+   "headword": "avoir un poil dans la main",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le nouveau stagiaire a un poil dans la main : il part à 17 h pile tous les jours.",
+     "zh": "新来的实习生懒得出奇：每天五点整准时下班。",
+     "cloze": "Le nouveau stagiaire {{a un poil dans la main}} : il part à 17 h pile tous les jours."
+    },
+    {
+     "sense": 1,
+     "replace": "Ton frère n'a jamais rien fait, il a un poil dans la main.",
+     "text": "Mon colocataire n'a jamais fait la vaisselle, il a un poil dans la main.",
+     "zh": "我室友从来不洗碗，懒到家了。",
+     "cloze": "Mon colocataire n'a jamais fait la vaisselle, il {{a un poil dans la main}}."
+    }
+   ]
+  },
+  {
+   "headword": "cassation",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La Cour de cassation a annulé la condamnation pour un vice de procédure.",
+     "zh": "最高法院以程序瑕疵为由撤销了原判。",
+     "cloze": "La Cour de {{cassation}} a annulé la condamnation pour un vice de procédure."
+    }
+   ]
+  },
+  {
+   "headword": "donner sa langue au chat",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Alors, tu as deviné l'âge de ce vin ou tu donnes ta langue au chat ?",
+     "zh": "怎么样，你猜出这瓶酒的年份了，还是认输让我揭晓？",
+     "cloze": "Alors, tu as deviné l'âge de ce vin ou tu {{donnes ta langue au chat}} ?"
+    }
+   ]
+  },
+  {
+   "headword": "détention provisoire",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après huit mois de détention provisoire, il a finalement été innocenté.",
+     "zh": "在被审前羁押八个月后，他最终被判无罪。",
+     "cloze": "Après huit mois de {{détention provisoire}}, il a finalement été innocenté."
+    }
+   ]
+  },
+  {
+   "headword": "expert-comptable",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour créer sa société, elle s'est fait conseiller par un expert-comptable.",
+     "zh": "为了创办公司，她请了一位注册会计师做顾问。",
+     "cloze": "Pour créer sa société, elle s'est fait conseiller par un {{expert-comptable}}."
+    }
+   ]
+  },
+  {
+   "headword": "lanceur d'alerte",
+   "tags": [
+    "law-politics",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le scandale a éclaté grâce à une lanceuse d'alerte du laboratoire.",
+     "zh": "多亏了实验室里的一名女吹哨人，丑闻才被曝光。",
+     "cloze": "Le scandale a éclaté grâce à une {{lanceuse d'alerte}} du laboratoire."
+    }
+   ]
+  },
+  {
+   "headword": "langue de bois",
+   "tags": [
+    "law-politics",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le directeur a parlé une heure sans dire grand-chose : de la pure langue de bois.",
+     "zh": "主任讲了一个小时却没说什么实质内容，纯粹是套话。",
+     "cloze": "Le directeur a parlé une heure sans dire grand-chose : de la pure {{langue de bois}}."
+    }
+   ]
+  },
+  {
+   "headword": "mettre les pieds dans le plat",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Au dîner, elle a mis les pieds dans le plat en demandant à son beau-père combien il gagnait.",
+     "zh": "晚饭时，她问公公挣多少钱，真是哪壶不开提哪壶。",
+     "cloze": "Au dîner, elle {{a mis les pieds dans le plat}} en demandant à son beau-père combien il gagnait."
+    }
+   ]
+  },
+  {
+   "headword": "ne pas y aller par quatre chemins",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le médecin n'y est pas allé par quatre chemins : il faut arrêter de fumer.",
+     "zh": "医生开门见山地说：必须戒烟。",
+     "cloze": "Le médecin {{n'y est pas allé par quatre chemins}} : il faut arrêter de fumer."
+    }
+   ]
+  },
+  {
+   "headword": "thune",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec le prix des loyers, il ne me reste plus de thune à la fin du mois.",
+     "zh": "房租这么贵，到月底我就一分钱都不剩了。",
+     "cloze": "Avec le prix des loyers, il ne me reste plus de {{thune}} à la fin du mois."
+    }
+   ]
+  },
+  {
+   "headword": "trou de mémoire",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Devant cent personnes, j'ai eu un trou de mémoire au milieu de mon discours.",
+     "zh": "在一百个人面前，我讲到一半突然忘词了。",
+     "cloze": "Devant cent personnes, j'ai eu un {{trou de mémoire}} au milieu de mon discours."
+    },
+    {
+     "sense": 1,
+     "replace": "Pendant l'oral, j'ai eu un trou de mémoire.",
+     "text": "Au moment de présenter mon voisin, j'ai eu un trou de mémoire sur son prénom.",
+     "zh": "介绍邻居时，我一下子想不起他的名字了。",
+     "cloze": "Au moment de présenter mon voisin, j'ai eu un {{trou de mémoire}} sur son prénom."
+    }
+   ]
+  },
+  {
+   "headword": "être sur la même longueur d'onde",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Dès notre premier rendez-vous, nous étions sur la même longueur d'onde.",
+     "zh": "从第一次约会起，我们就心有灵犀。",
+     "cloze": "Dès notre premier rendez-vous, nous {{étions sur la même longueur d'onde}}."
+    }
+   ]
+  },
+  {
+   "headword": "a contrario",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vin blanc se boit frais ; a contrario, la plupart des rouges gagnent à être servis plus chauds.",
+     "zh": "白葡萄酒宜冰镇饮用；反过来，大多数红葡萄酒温度稍高些更好喝。",
+     "cloze": "Le vin blanc se boit frais ; {{a contrario}}, la plupart des rouges gagnent à être servis plus chauds."
+    }
+   ]
+  },
+  {
+   "headword": "abroger",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le décret a été abrogé six mois seulement après sa publication.",
+     "zh": "这项政令颁布仅半年就被废除了。",
+     "cloze": "Le décret a été {{abrogé}} six mois seulement après sa publication."
+    }
+   ]
+  },
+  {
+   "headword": "accréditer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son départ soudain a accrédité les rumeurs de conflit avec la direction.",
+     "zh": "他的突然离职让与管理层不和的传言更显可信。",
+     "cloze": "Son départ soudain a {{accrédité}} les rumeurs de conflit avec la direction."
+    }
+   ]
+  },
+  {
+   "headword": "ambivalence",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Beaucoup d'expatriés ressentent une certaine ambivalence envers leur pays d'origine.",
+     "zh": "许多旅居海外的人对自己的祖国怀有一种矛盾的感情。",
+     "cloze": "Beaucoup d'expatriés ressentent une certaine {{ambivalence}} envers leur pays d'origine."
+    }
+   ]
+  },
+  {
+   "headword": "attendu que",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Attendu que le locataire n'a pas payé depuis six mois, le bail est résilié.",
+     "zh": "鉴于租户已六个月未付房租，租约予以解除。",
+     "cloze": "{{Attendu que}} le locataire n'a pas payé depuis six mois, le bail est résilié."
+    }
+   ]
+  },
+  {
+   "headword": "audimat",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La finale de la Coupe du monde a battu tous les records d'audimat.",
+     "zh": "世界杯决赛打破了所有收视纪录。",
+     "cloze": "La finale de la Coupe du monde a battu tous les records d'{{audimat}}."
+    }
+   ]
+  },
+  {
+   "headword": "avoir le cœur sur la main",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le patron du café a le cœur sur la main : il offre le repas aux sans-abri le dimanche.",
+     "zh": "咖啡馆老板乐善好施，每周日都请无家可归的人吃饭。",
+     "cloze": "Le patron du café {{a le cœur sur la main}} : il offre le repas aux sans-abri le dimanche."
+    }
+   ]
+  },
+  {
+   "headword": "avoir les dents longues",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette jeune avocate a les dents longues et vise déjà un poste d'associée.",
+     "zh": "这位年轻女律师野心勃勃，已经瞄准了合伙人的位置。",
+     "cloze": "Cette jeune avocate {{a les dents longues}} et vise déjà un poste d'associée."
+    }
+   ]
+  },
+  {
+   "headword": "bled",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On s'est arrêtés dans un bled où il n'y avait même pas de boulangerie.",
+     "zh": "我们停在了一个连面包店都没有的偏僻小地方。",
+     "cloze": "On s'est arrêtés dans un {{bled}} où il n'y avait même pas de boulangerie."
+    }
+   ]
+  },
+  {
+   "headword": "chercher la petite bête",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le contrôleur fiscal a cherché la petite bête dans nos comptes.",
+     "zh": "税务稽查员在我们的账目里鸡蛋里挑骨头。",
+     "cloze": "Le contrôleur fiscal a {{cherché la petite bête}} dans nos comptes."
+    }
+   ]
+  },
+  {
+   "headword": "chômage partiel",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'usine a mis trois cents ouvriers au chômage partiel faute de commandes.",
+     "zh": "由于缺少订单，工厂让三百名工人减时停工。",
+     "cloze": "L'usine a mis trois cents ouvriers au {{chômage partiel}} faute de commandes."
+    }
+   ]
+  },
+  {
+   "headword": "coûter un bras",
+   "tags": [
+    "finance",
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un appartement avec vue sur la Seine, ça coûte un bras.",
+     "zh": "能看到塞纳河的公寓贵得离谱。",
+     "cloze": "Un appartement avec vue sur la Seine, ça {{coûte un bras}}."
+    }
+   ]
+  },
+  {
+   "headword": "digression",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après une longue digression sur son enfance, l'orateur est revenu à son sujet.",
+     "zh": "演讲者对自己的童年扯了好长一段题外话之后，才回到正题。",
+     "cloze": "Après une longue {{digression}} sur son enfance, l'orateur est revenu à son sujet."
+    }
+   ]
+  },
+  {
+   "headword": "fallacieux",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vendeur m'a attiré avec une promotion fallacieuse.",
+     "zh": "卖家用一个骗人的促销把我吸引过去。",
+     "cloze": "Le vendeur m'a attiré avec une promotion {{fallacieuse}}."
+    }
+   ]
+  },
+  {
+   "headword": "foncièrement",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce n'est pas un mauvais patron, il est juste foncièrement désorganisé.",
+     "zh": "他不是个坏老板，只是骨子里缺乏条理。",
+     "cloze": "Ce n'est pas un mauvais patron, il est juste {{foncièrement}} désorganisé."
+    }
+   ]
+  },
+  {
+   "headword": "fustiger",
+   "tags": [
+    "law-politics",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les critiques ont fustigé la mise en scène de l'opéra.",
+     "zh": "评论家们猛烈抨击这部歌剧的导演手法。",
+     "cloze": "Les critiques ont {{fustigé}} la mise en scène de l'opéra."
+    }
+   ]
+  },
+  {
+   "headword": "groupe de pression",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le groupe de pression du tabac a tenté de bloquer la loi.",
+     "zh": "烟草游说团体曾试图阻挠这项法律。",
+     "cloze": "Le {{groupe de pression}} du tabac a tenté de bloquer la loi."
+    }
+   ]
+  },
+  {
+   "headword": "hypothéquer",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils ont hypothéqué leur maison pour financer le restaurant de leur fils.",
+     "zh": "他们把房子抵押了，为儿子的餐馆筹钱。",
+     "cloze": "Ils ont {{hypothéqué}} leur maison pour financer le restaurant de leur fils."
+    }
+   ]
+  },
+  {
+   "headword": "indéniablement",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "C'est indéniablement le meilleur couscous de Marseille.",
+     "zh": "这无疑是马赛最好吃的古斯古斯。",
+     "cloze": "C'est {{indéniablement}} le meilleur couscous de Marseille."
+    }
+   ]
+  },
+  {
+   "headword": "infirmer",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La cour d'appel a infirmé le jugement de première instance.",
+     "zh": "上诉法院推翻了一审判决。",
+     "cloze": "La cour d'appel a {{infirmé}} le jugement de première instance."
+    }
+   ]
+  },
+  {
+   "headword": "inférer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "De son silence, j'ai inféré qu'il n'était pas d'accord.",
+     "zh": "从他的沉默中，我推断出他并不同意。",
+     "cloze": "De son silence, j'ai {{inféré}} qu'il n'était pas d'accord."
+    }
+   ]
+  },
+  {
+   "headword": "interdépendance",
+   "tags": [
+    "finance",
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La crise sanitaire a révélé notre interdépendance avec les usines asiatiques.",
+     "zh": "新冠危机暴露了我们对亚洲工厂的相互依存关系。",
+     "cloze": "La crise sanitaire a révélé notre {{interdépendance}} avec les usines asiatiques."
+    }
+   ]
+  },
+  {
+   "headword": "mettre de l'eau dans son vin",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour sauver leur mariage, ils ont tous les deux mis de l'eau dans leur vin.",
+     "zh": "为了挽救婚姻，他们俩都各让了一步。",
+     "cloze": "Pour sauver leur mariage, ils ont tous les deux {{mis de l'eau dans leur vin}}."
+    }
+   ]
+  },
+  {
+   "headword": "mettre l'eau à la bouche",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La carte de ce bistrot met l'eau à la bouche.",
+     "zh": "这家小酒馆的菜单让人垂涎欲滴。",
+     "cloze": "La carte de ce bistrot {{met l'eau à la bouche}}."
+    }
+   ]
+  },
+  {
+   "headword": "motion de censure",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La motion de censure a été rejetée à une dizaine de voix près.",
+     "zh": "不信任动议以十来票之差被否决。",
+     "cloze": "La {{motion de censure}} a été rejetée à une dizaine de voix près."
+    }
+   ]
+  },
+  {
+   "headword": "passer l'éponge",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a oublié notre anniversaire de mariage, mais j'ai passé l'éponge.",
+     "zh": "她忘了我们的结婚纪念日，不过我没跟她计较。",
+     "cloze": "Elle a oublié notre anniversaire de mariage, mais j'ai {{passé l'éponge}}."
+    }
+   ]
+  },
+  {
+   "headword": "prendre la mouche",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef a pris la mouche quand un client a demandé du ketchup.",
+     "zh": "有位客人要番茄酱，主厨当场就恼了。",
+     "cloze": "Le chef {{a pris la mouche}} quand un client a demandé du ketchup."
+    }
+   ]
+  },
+  {
+   "headword": "prendre le taureau par les cornes",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Face à ses dettes, il a décidé de prendre le taureau par les cornes et d'appeler sa banque.",
+     "zh": "面对债务，他决定迎难而上，给银行打电话。",
+     "cloze": "Face à ses dettes, il a décidé de {{prendre le taureau par les cornes}} et d'appeler sa banque."
+    }
+   ]
+  },
+  {
+   "headword": "primauté",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour ce chef, la primauté du produit sur la technique est une évidence.",
+     "zh": "对这位厨师来说，食材重于技巧是不言而喻的。",
+     "cloze": "Pour ce chef, la {{primauté}} du produit sur la technique est une évidence."
+    }
+   ]
+  },
+  {
+   "headword": "probant",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Faute de preuves probantes, l'enquête a été classée.",
+     "zh": "由于缺乏确凿证据，调查被搁置了。",
+     "cloze": "Faute de preuves {{probantes}}, l'enquête a été classée."
+    }
+   ]
+  },
+  {
+   "headword": "prémices",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les prémices du printemps se font sentir dans les vignes.",
+     "zh": "葡萄园里已能感觉到春天的初步迹象。",
+     "cloze": "Les {{prémices}} du printemps se font sentir dans les vignes."
+    }
+   ]
+  },
+  {
+   "headword": "présupposé",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette publicité repose sur un présupposé sexiste : ce sont les femmes qui cuisinent.",
+     "zh": "这则广告建立在一个性别歧视的预设之上：做饭的是女人。",
+     "cloze": "Cette publicité repose sur un {{présupposé}} sexiste : ce sont les femmes qui cuisinent."
+    }
+   ]
+  },
+  {
+   "headword": "récuser",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'avocat a récusé deux jurés pour manque d'impartialité.",
+     "zh": "律师以不够公正为由要求两名陪审员回避。",
+     "cloze": "L'avocat a {{récusé}} deux jurés pour manque d'impartialité."
+    }
+   ]
+  },
+  {
+   "headword": "se mettre le doigt dans l'œil",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Si tu crois trouver un studio à Paris pour 500 euros, tu te mets le doigt dans l'œil.",
+     "zh": "你要是以为在巴黎能花五百欧租到单间，那就大错特错了。",
+     "cloze": "Si tu crois trouver un studio à Paris pour 500 euros, tu {{te mets le doigt dans l'œil}}."
+    }
+   ]
+  },
+  {
+   "headword": "se tourner les pouces",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Depuis la fermeture des pistes, les moniteurs de ski se tournent les pouces.",
+     "zh": "雪道关闭以后，滑雪教练们闲得发慌。",
+     "cloze": "Depuis la fermeture des pistes, les moniteurs de ski {{se tournent les pouces}}."
+    }
+   ]
+  },
+  {
+   "headword": "sporadique",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Des averses sporadiques sont prévues dans l'après-midi.",
+     "zh": "预计下午会有零星阵雨。",
+     "cloze": "Des averses {{sporadiques}} sont prévues dans l'après-midi."
+    }
+   ]
+  },
+  {
+   "headword": "tacite",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le contrat d'abonnement se renouvelle par reconduction tacite.",
+     "zh": "订阅合同会默认自动续约。",
+     "cloze": "Le contrat d'abonnement se renouvelle par reconduction {{tacite}}."
+    }
+   ]
+  },
+  {
+   "headword": "tollé",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'annonce de la hausse du prix du métro a provoqué un tollé.",
+     "zh": "地铁涨价的消息引发了一片抗议声。",
+     "cloze": "L'annonce de la hausse du prix du métro a provoqué un {{tollé}}."
+    }
+   ]
+  },
+  {
+   "headword": "tributaire",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le tourisme de la région est très tributaire de l'enneigement.",
+     "zh": "该地区的旅游业非常依赖降雪情况。",
+     "cloze": "Le tourisme de la région est très {{tributaire}} de l'enneigement."
+    }
+   ]
+  },
+  {
+   "headword": "ténu",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il reste un espoir ténu de retrouver des survivants.",
+     "zh": "找到幸存者的希望仍很渺茫。",
+     "cloze": "Il reste un espoir {{ténu}} de retrouver des survivants."
+    }
+   ]
+  },
+  {
+   "headword": "urgentiste",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'urgentiste de garde a vu plus de quatre-vingts patients cette nuit.",
+     "zh": "值班的急诊医生今晚看了八十多个病人。",
+     "cloze": "L'{{urgentiste}} de garde a vu plus de quatre-vingts patients cette nuit."
+    }
+   ]
+  },
+  {
+   "headword": "véracité",
+   "tags": [
+    "law-politics",
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le journal a vérifié la véracité de chaque témoignage avant de publier.",
+     "zh": "报纸在发表前核实了每一份证词的真实性。",
+     "cloze": "Le journal a vérifié la {{véracité}} de chaque témoignage avant de publier."
+    }
+   ]
+  },
+  {
+   "headword": "à tout bout de champ",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon chef m'interrompt à tout bout de champ pendant les réunions.",
+     "zh": "开会时我老板动不动就打断我。",
+     "cloze": "Mon chef m'interrompt {{à tout bout de champ}} pendant les réunions."
+    }
+   ]
+  },
+  {
+   "headword": "être au pied du mur",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le bail se termine dans un mois : nous sommes au pied du mur.",
+     "zh": "租约一个月后就到期了，我们已经没有退路了。",
+     "cloze": "Le bail se termine dans un mois : nous {{sommes au pied du mur}}."
+    }
+   ]
+  },
+  {
+   "headword": "au pied levé",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef étant malade, son second a assuré le service au pied levé.",
+     "zh": "主厨病了，副厨临时顶上去负责出餐。",
+     "cloze": "Le chef étant malade, son second a assuré le service {{au pied levé}}."
+    }
+   ]
+  },
+  {
+   "headword": "avoir le bras long",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ne vous fâchez pas avec lui, il a le bras long à la mairie.",
+     "zh": "别跟他闹翻，他在市政府很有门路。",
+     "cloze": "Ne vous fâchez pas avec lui, il {{a le bras long}} à la mairie."
+    }
+   ]
+  },
+  {
+   "headword": "avoir le vent en poupe",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les vins nature ont le vent en poupe dans les bars parisiens.",
+     "zh": "自然酒在巴黎的酒吧里势头正旺。",
+     "cloze": "Les vins nature {{ont le vent en poupe}} dans les bars parisiens."
+    }
+   ]
+  },
+  {
+   "headword": "hémicycle",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Des cris ont éclaté dans l'hémicycle au moment du vote.",
+     "zh": "投票时议会大厅里爆发出一片喊叫声。",
+     "cloze": "Des cris ont éclaté dans l'{{hémicycle}} au moment du vote."
+    }
+   ]
+  },
+  {
+   "headword": "levée de fonds",
+   "tags": [
+    "business",
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Grâce à cette levée de fonds, l'entreprise va ouvrir un bureau à Singapour.",
+     "zh": "有了这笔融资，公司将在新加坡开设办事处。",
+     "cloze": "Grâce à cette {{levée de fonds}}, l'entreprise va ouvrir un bureau à Singapour."
+    }
+   ]
+  },
+  {
+   "headword": "mettre les bouchées doubles",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chantier a pris du retard, les ouvriers doivent mettre les bouchées doubles.",
+     "zh": "工程进度落后了，工人们得加紧干。",
+     "cloze": "Le chantier a pris du retard, les ouvriers doivent {{mettre les bouchées doubles}}."
+    }
+   ]
+  },
+  {
+   "headword": "non-lieu",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le juge a prononcé un non-lieu faute de preuves suffisantes.",
+     "zh": "由于证据不足，法官作出了不起诉决定。",
+     "cloze": "Le juge a prononcé un {{non-lieu}} faute de preuves suffisantes."
+    }
+   ]
+  },
+  {
+   "headword": "noyer le poisson",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Quand je lui ai demandé où était passé l'argent, il a noyé le poisson.",
+     "zh": "我问他钱到哪儿去了，他就转移话题。",
+     "cloze": "Quand je lui ai demandé où était passé l'argent, il a {{noyé le poisson}}."
+    }
+   ]
+  },
+  {
+   "headword": "amalgamer",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les médias ont tendance à amalgamer immigration et délinquance.",
+     "zh": "媒体往往把移民和犯罪混为一谈。",
+     "cloze": "Les médias ont tendance à {{amalgamer}} immigration et délinquance."
+    }
+   ]
+  },
+  {
+   "headword": "appeler un chat un chat",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut appeler un chat un chat : ce n'est pas une restructuration, ce sont des licenciements.",
+     "zh": "我们得实话实说：这不是重组，而是裁员。",
+     "cloze": "Il faut {{appeler un chat un chat}} : ce n'est pas une restructuration, ce sont des licenciements."
+    }
+   ]
+  },
+  {
+   "headword": "au demeurant",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel, au demeurant très confortable, manque un peu de charme.",
+     "zh": "这家酒店虽说很舒适，却缺了点情调。",
+     "cloze": "L'hôtel, {{au demeurant}} très confortable, manque un peu de charme."
+    }
+   ]
+  },
+  {
+   "headword": "avoir d'autres chats à fouetter",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le ministre a d'autres chats à fouetter que cette petite polémique.",
+     "zh": "部长有比这场小争论更要紧的事要处理。",
+     "cloze": "Le ministre {{a d'autres chats à fouetter}} que cette petite polémique."
+    }
+   ]
+  },
+  {
+   "headword": "avoir la langue bien pendue",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Notre guide avait la langue bien pendue et nous a raconté mille anecdotes.",
+     "zh": "我们的导游能说会道，给我们讲了无数趣闻。",
+     "cloze": "Notre guide {{avait la langue bien pendue}} et nous a raconté mille anecdotes."
+    },
+    {
+     "sense": 1,
+     "replace": "Ta fille a la langue bien pendue pour son âge !",
+     "text": "Ce commercial a la langue bien pendue, il vendrait n'importe quoi.",
+     "zh": "这个推销员能说会道，什么都卖得出去。",
+     "cloze": "Ce commercial {{a la langue bien pendue}}, il vendrait n'importe quoi."
+    }
+   ]
+  },
+  {
+   "headword": "avoir un coup de barre",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vers seize heures, au bureau, tout le monde a un coup de barre.",
+     "zh": "下午四点左右，办公室里所有人都会突然犯困。",
+     "cloze": "Vers seize heures, au bureau, tout le monde {{a un coup de barre}}."
+    }
+   ]
+  },
+  {
+   "headword": "caduc",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Avec le télétravail, l'ancien règlement intérieur est devenu caduc.",
+     "zh": "有了远程办公，原来的内部规章已经过时了。",
+     "cloze": "Avec le télétravail, l'ancien règlement intérieur est devenu {{caduc}}."
+    }
+   ]
+  },
+  {
+   "headword": "dichotomie",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La dichotomie entre vie privée et vie professionnelle s'efface avec le télétravail.",
+     "zh": "远程办公让私人生活和职业生活之间的界限渐渐消失。",
+     "cloze": "La {{dichotomie}} entre vie privée et vie professionnelle s'efface avec le télétravail."
+    }
+   ]
+  },
+  {
+   "headword": "en faire tout un fromage",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur a oublié le pain, il ne faut pas en faire tout un fromage.",
+     "zh": "服务员忘了上面包而已，不必小题大做。",
+     "cloze": "Le serveur a oublié le pain, il ne faut pas {{en faire tout un fromage}}."
+    }
+   ]
+  },
+  {
+   "headword": "galvauder",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le mot « artisanal » est tellement galvaudé qu'il ne veut plus rien dire.",
+     "zh": "“手工”这个词被用得太滥，已经没什么意义了。",
+     "cloze": "Le mot « artisanal » est tellement {{galvaudé}} qu'il ne veut plus rien dire."
+    }
+   ]
+  },
+  {
+   "headword": "inculper",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef d'entreprise a été inculpé pour homicide involontaire après l'accident.",
+     "zh": "事故之后，这位企业主被控过失杀人。",
+     "cloze": "Le chef d'entreprise a été {{inculpé}} pour homicide involontaire après l'accident."
+    }
+   ]
+  },
+  {
+   "headword": "juguler",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les autorités ont réussi à juguler l'épidémie de grippe aviaire.",
+     "zh": "当局成功遏制住了禽流感疫情。",
+     "cloze": "Les autorités ont réussi à {{juguler}} l'épidémie de grippe aviaire."
+    }
+   ]
+  },
+  {
+   "headword": "lapidaire",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le communiqué de la direction était lapidaire : trois lignes, aucune explication.",
+     "zh": "管理层的公告简短生硬：只有三行，没有任何解释。",
+     "cloze": "Le communiqué de la direction était {{lapidaire}} : trois lignes, aucune explication."
+    }
+   ]
+  },
+  {
+   "headword": "mettre la charrue avant les bœufs",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Recruter avant d'avoir trouvé des clients, c'est mettre la charrue avant les bœufs.",
+     "zh": "还没找到客户就招人，这是本末倒置。",
+     "cloze": "Recruter avant d'avoir trouvé des clients, c'est {{mettre la charrue avant les bœufs}}."
+    }
+   ]
+  },
+  {
+   "headword": "promulguer",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La loi sur la fin de vie a été promulguée au Journal officiel.",
+     "zh": "关于临终的法律已在《政府公报》上颁布。",
+     "cloze": "La loi sur la fin de vie a été {{promulguée}} au Journal officiel."
+    }
+   ]
+  },
+  {
+   "headword": "préjuger",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je ne veux pas préjuger du résultat, mais les premiers chiffres sont bons.",
+     "zh": "我不想预先下定论，不过初步数据还不错。",
+     "cloze": "Je ne veux pas {{préjuger}} du résultat, mais les premiers chiffres sont bons."
+    }
+   ]
+  },
+  {
+   "headword": "revenir à ses moutons",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après avoir parlé du match, le directeur est revenu à ses moutons.",
+     "zh": "聊完球赛之后，主任言归正传。",
+     "cloze": "Après avoir parlé du match, le directeur est {{revenu à ses moutons}}."
+    }
+   ]
+  },
+  {
+   "headword": "rouler sur l'or",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les grands négociants bordelais roulent sur l'or, pas les petits vignerons.",
+     "zh": "波尔多的大酒商富得流油，小酒农可不是。",
+     "cloze": "Les grands négociants bordelais {{roulent sur l'or}}, pas les petits vignerons."
+    }
+   ]
+  },
+  {
+   "headword": "taf",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce taf est mal payé, mais l'ambiance est géniale.",
+     "zh": "这活儿工资不高，但氛围特别好。",
+     "cloze": "Ce {{taf}} est mal payé, mais l'ambiance est géniale."
+    }
+   ]
+  },
+  {
+   "headword": "tendancieux",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le titre de l'article est tendancieux et ne reflète pas l'étude.",
+     "zh": "这篇文章的标题带有倾向性，没有如实反映研究内容。",
+     "cloze": "Le titre de l'article est {{tendancieux}} et ne reflète pas l'étude."
+    }
+   ]
+  },
+  {
+   "headword": "tirer son épingle du jeu",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Au milieu de cette dispute familiale, la cadette a su tirer son épingle du jeu.",
+     "zh": "在这场家庭纷争中，小女儿巧妙地全身而退。",
+     "cloze": "Au milieu de cette dispute familiale, la cadette a su {{tirer son épingle du jeu}}."
+    }
+   ]
+  },
+  {
+   "headword": "toubib",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le toubib m'a dit de rester au lit trois jours.",
+     "zh": "大夫让我卧床三天。",
+     "cloze": "Le {{toubib}} m'a dit de rester au lit trois jours."
+    }
+   ]
+  },
+  {
+   "headword": "vice de forme",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Son avocat espère faire annuler l'amende pour vice de forme.",
+     "zh": "他的律师希望以程序瑕疵为由撤销罚款。",
+     "cloze": "Son avocat espère faire annuler l'amende pour {{vice de forme}}."
+    }
+   ]
+  },
+  {
+   "headword": "être à côté de la plaque",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le consultant était à côté de la plaque : il n'avait même pas lu notre dossier.",
+     "zh": "那个顾问完全不着边际：他连我们的资料都没读。",
+     "cloze": "Le consultant {{était à côté de la plaque}} : il n'avait même pas lu notre dossier."
+    }
+   ]
+  },
+  {
+   "headword": "avoir la tête dans le guidon",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a la tête dans le guidon depuis l'ouverture de son restaurant.",
+     "zh": "自从餐厅开张以来，她就忙得抬不起头。",
+     "cloze": "Elle {{a la tête dans le guidon}} depuis l'ouverture de son restaurant."
+    }
+   ]
+  },
+  {
+   "headword": "battre le fer pendant qu'il est chaud",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le livre se vend bien ; l'éditeur veut battre le fer pendant qu'il est chaud avec une suite.",
+     "zh": "这本书卖得很好，出版商想趁热打铁推出续集。",
+     "cloze": "Le livre se vend bien ; l'éditeur veut {{battre le fer pendant qu'il est chaud}} avec une suite."
+    }
+   ]
+  },
+  {
+   "headword": "droit de réponse",
+   "tags": [
+    "society-media",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'entreprise mise en cause a obtenu un droit de réponse dans le magazine.",
+     "zh": "被点名的公司获得了在杂志上回应的权利。",
+     "cloze": "L'entreprise mise en cause a obtenu un {{droit de réponse}} dans le magazine."
+    }
+   ]
+  },
+  {
+   "headword": "il n'y a pas de quoi fouetter un chat",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le train a dix minutes de retard, il n'y a pas de quoi fouetter un chat.",
+     "zh": "火车晚点十分钟而已，没什么大不了的。",
+     "cloze": "Le train a dix minutes de retard, {{il n'y a pas de quoi fouetter un chat}}."
+    }
+   ]
+  },
+  {
+   "headword": "légiférer",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le gouvernement préfère légiférer plutôt que de laisser les entreprises s'autoréguler.",
+     "zh": "政府宁愿立法，也不愿让企业自我监管。",
+     "cloze": "Le gouvernement préfère {{légiférer}} plutôt que de laisser les entreprises s'autoréguler."
+    }
+   ]
+  },
+  {
+   "headword": "mettre sa main au feu",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce vin vient de Bourgogne, j'en mettrais ma main au feu.",
+     "zh": "这款酒产自勃艮第，我敢打包票。",
+     "cloze": "Ce vin vient de Bourgogne, j'en {{mettrais ma main au feu}}."
+    }
+   ]
+  },
+  {
+   "headword": "ne pas être sorti de l'auberge",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le moteur est réparé, mais avec cette carrosserie, on n'est pas sortis de l'auberge.",
+     "zh": "发动机修好了，可车身这个样子，麻烦还多着呢。",
+     "cloze": "Le moteur est réparé, mais avec cette carrosserie, on {{n'est pas sortis de l'auberge}}."
+    }
+   ]
+  },
+  {
+   "headword": "redressement judiciaire",
+   "tags": [
+    "business",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Placée en redressement judiciaire, la compagnie aérienne cherche un repreneur.",
+     "zh": "这家航空公司被置于司法重整之下，正在寻找接手方。",
+     "cloze": "Placée en {{redressement judiciaire}}, la compagnie aérienne cherche un repreneur."
+    }
+   ]
+  },
+  {
+   "headword": "relou",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Remplir ces papiers pour la banque, c'est vraiment relou.",
+     "zh": "给银行填这些表格真烦人。",
+     "cloze": "Remplir ces papiers pour la banque, c'est vraiment {{relou}}."
+    }
+   ]
+  },
+  {
+   "headword": "rencard",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon rencard avec le client a été déplacé à jeudi.",
+     "zh": "我和客户的碰头改到周四了。",
+     "cloze": "Mon {{rencard}} avec le client a été déplacé à jeudi."
+    }
+   ]
+  },
+  {
+   "headword": "sauter du coq à l'âne",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La réunion était épuisante, le directeur sautait du coq à l'âne sans arrêt.",
+     "zh": "这个会开得让人筋疲力尽，主任不停地东拉西扯。",
+     "cloze": "La réunion était épuisante, le directeur {{sautait du coq à l'âne}} sans arrêt."
+    }
+   ]
+  },
+  {
+   "headword": "se faire rouler dans la farine",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Beaucoup de touristes se font rouler dans la farine par les faux taxis de l'aéroport.",
+     "zh": "许多游客被机场的黑车骗得团团转。",
+     "cloze": "Beaucoup de touristes {{se font rouler dans la farine}} par les faux taxis de l'aéroport."
+    }
+   ]
+  },
+  {
+   "headword": "se mettre sur son trente et un",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pour le dîner chez son patron, il s'est mis sur son trente et un.",
+     "zh": "去老板家吃饭，他穿得整整齐齐。",
+     "cloze": "Pour le dîner chez son patron, il {{s'est mis sur son trente et un}}."
+    }
+   ]
+  },
+  {
+   "headword": "tomber des nues",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le patron du bar est tombé des nues en découvrant le montant de l'amende.",
+     "zh": "酒吧老板看到罚款金额时目瞪口呆。",
+     "cloze": "Le patron du bar {{est tombé des nues}} en découvrant le montant de l'amende."
+    }
+   ]
+  },
+  {
+   "headword": "a minima",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le gouvernement a répondu a minima aux demandes des agriculteurs.",
+     "zh": "政府只是最低限度地回应了农民的诉求。",
+     "cloze": "Le gouvernement a répondu {{a minima}} aux demandes des agriculteurs."
+    }
+   ]
+  },
+  {
+   "headword": "démarcher",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Des escrocs démarchent les retraités en se faisant passer pour des banquiers.",
+     "zh": "骗子冒充银行职员上门向退休老人推销。",
+     "cloze": "Des escrocs {{démarchent}} les retraités en se faisant passer pour des banquiers."
+    }
+   ]
+  },
+  {
+   "headword": "exhaustivité",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce guide des vins vise l'exhaustivité : plus de dix mille bouteilles notées.",
+     "zh": "这本葡萄酒指南力求详尽：评鉴了一万多款酒。",
+     "cloze": "Ce guide des vins vise l'{{exhaustivité}} : plus de dix mille bouteilles notées."
+    }
+   ]
+  },
+  {
+   "headword": "faire chou blanc",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai cherché des cèpes toute la matinée, mais j'ai fait chou blanc.",
+     "zh": "我找了一上午牛肝菌，却一无所获。",
+     "cloze": "J'ai cherché des cèpes toute la matinée, mais j'{{ai fait chou blanc}}."
+    }
+   ]
+  },
+  {
+   "headword": "gageure",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Trouver un hôtel à Avignon pendant le festival relève de la gageure.",
+     "zh": "在戏剧节期间在阿维尼翁找到酒店几乎是不可能的。",
+     "cloze": "Trouver un hôtel à Avignon pendant le festival relève de la {{gageure}}."
+    }
+   ]
+  },
+  {
+   "headword": "intrinsèquement",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vin n'est pas intrinsèquement mauvais pour la santé, c'est l'excès qui l'est.",
+     "zh": "葡萄酒本身并不伤身，伤身的是过量。",
+     "cloze": "Le vin n'est pas {{intrinsèquement}} mauvais pour la santé, c'est l'excès qui l'est."
+    }
+   ]
+  },
+  {
+   "headword": "nonobstant",
+   "tags": [
+    "function-words",
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nonobstant toute clause contraire, le locataire peut résilier le bail à tout moment.",
+     "zh": "尽管有任何相反条款，承租人仍可随时解除租约。",
+     "cloze": "{{Nonobstant}} toute clause contraire, le locataire peut résilier le bail à tout moment."
+    }
+   ]
+  },
+  {
+   "headword": "obérer",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les frais de santé obèrent lourdement le budget de nombreux retraités.",
+     "zh": "医疗费用让许多退休人员的预算不堪重负。",
+     "cloze": "Les frais de santé {{obèrent}} lourdement le budget de nombreux retraités."
+    }
+   ]
+  },
+  {
+   "headword": "tergiverser",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le propriétaire a tergiversé pendant des semaines avant d'accepter notre offre.",
+     "zh": "房主拖了好几个星期才接受我们的报价。",
+     "cloze": "Le propriétaire a {{tergiversé}} pendant des semaines avant d'accepter notre offre."
+    }
+   ]
+  },
+  {
+   "headword": "vendre la peau de l'ours avant de l'avoir tué",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le contrat n'est pas signé : ne vendons pas la peau de l'ours avant de l'avoir tué.",
+     "zh": "合同还没签，别高兴得太早。",
+     "cloze": "Le contrat n'est pas signé : ne {{vendons pas la peau de l'ours avant de l'avoir tué}}."
+    }
+   ]
+  },
+  {
+   "headword": "chelou",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette annonce de location est un peu chelou : pas de photos, et le prix est trop bas.",
+     "zh": "这条租房广告有点可疑：没有照片，价格又低得离谱。",
+     "cloze": "Cette annonce de location est un peu {{chelou}} : pas de photos, et le prix est trop bas."
+    }
+   ]
+  },
+  {
+   "headword": "fastoche",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le permis de conduire ? Fastoche, je l'ai eu du premier coup.",
+     "zh": "驾照？超简单，我一次就过了。",
+     "cloze": "Le permis de conduire ? {{Fastoche}}, je l'ai eu du premier coup."
+    },
+    {
+     "sense": 1,
+     "replace": "Le test était fastoche.",
+     "text": "La recette de cette tarte est fastoche, même pour un débutant.",
+     "zh": "这款挞的做法超简单，新手也能学会。",
+     "cloze": "La recette de cette tarte est {{fastoche}}, même pour un débutant."
+    }
+   ]
+  },
+  {
+   "headword": "langue de vipère",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette langue de vipère raconte à tout le bureau que je vais être licencié.",
+     "zh": "那个毒舌在整个办公室散布说我要被裁了。",
+     "cloze": "Cette {{langue de vipère}} raconte à tout le bureau que je vais être licencié."
+    }
+   ]
+  },
+  {
+   "headword": "pigiste",
+   "tags": [
+    "society-media",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Être pigiste, c'est la liberté, mais aussi des revenus très irréguliers.",
+     "zh": "做自由撰稿记者意味着自由，但收入也很不稳定。",
+     "cloze": "Être {{pigiste}}, c'est la liberté, mais aussi des revenus très irréguliers."
+    }
+   ]
+  },
+  {
+   "headword": "posologie",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le pharmacien m'a rappelé la posologie : deux comprimés matin et soir.",
+     "zh": "药剂师提醒我用法用量：早晚各两片。",
+     "cloze": "Le pharmacien m'a rappelé la {{posologie}} : deux comprimés matin et soir."
+    }
+   ]
+  },
+  {
+   "headword": "corréler",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les chercheurs ont corrélé la consommation d'alcool et les risques cardiaques.",
+     "zh": "研究人员把饮酒量与心脏病风险联系了起来。",
+     "cloze": "Les chercheurs ont {{corrélé}} la consommation d'alcool et les risques cardiaques."
+    }
+   ]
+  },
+  {
+   "headword": "délibéré",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après un délibéré de plusieurs heures, les juges ont relaxé la prévenue.",
+     "zh": "法官们经过几个小时的合议，判决女被告无罪。",
+     "cloze": "Après un {{délibéré}} de plusieurs heures, les juges ont relaxé la prévenue."
+    }
+   ]
+  },
+  {
+   "headword": "infox",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette infox sur les vaccins a été partagée des millions de fois.",
+     "zh": "这条关于疫苗的假新闻被转发了数百万次。",
+     "cloze": "Cette {{infox}} sur les vaccins a été partagée des millions de fois."
+    }
+   ]
+  },
+  {
+   "headword": "porte-à-faux",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Coincé entre son patron et ses collègues, il se retrouve en porte-à-faux.",
+     "zh": "夹在老板和同事之间，他处境十分尴尬。",
+     "cloze": "Coincé entre son patron et ses collègues, il se retrouve en {{porte-à-faux}}."
+    }
+   ]
+  },
+  {
+   "headword": "spécieux",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'assureur a refusé de payer sous un prétexte spécieux.",
+     "zh": "保险公司以一个似是而非的借口拒绝赔付。",
+     "cloze": "L'assureur a refusé de payer sous un prétexte {{spécieux}}."
+    }
+   ]
+  },
+  {
+   "headword": "actionnariat",
+   "tags": [
+    "finance",
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'entreprise veut développer l'actionnariat salarié.",
+     "zh": "公司希望推行员工持股。",
+     "cloze": "L'entreprise veut développer l'{{actionnariat}} salarié."
+    }
+   ]
+  }
+ ]
+}
