@@ -131,6 +131,8 @@ public final class DailyWordService {
         for entry in all {
             for tag in Set(entry.tags) where !tag.isEmpty { totals[tag, default: 0] += 1 }
         }
+        // Grammar words are tagged for completeness, not offered as something to study by.
+        totals["function-words"] = nil
         guard !totals.isEmpty else { return [] }
         var remaining: [String: Int] = [:]
         for entry in try rankedEligibleEntries(for: account, preferences: preferences, topic: nil) {

@@ -37,22 +37,7 @@ enum GuidedDisplay {
     /// Chinese names for the content's topic tags. A tag not listed here is shown as the content
     /// spells it, so a new tag never disappears from the picker.
     static func topicName(_ tag: String) -> String {
-        switch tag.lowercased() {
-        case "business": return "商务"
-        case "finance": return "金融"
-        case "travel": return "旅行"
-        case "food", "dining", "food-drink", "wine": return "餐酒"
-        case "academic": return "学术"
-        case "legal", "law": return "法律"
-        case "technology", "tech": return "科技"
-        case "health", "medical": return "健康医疗"
-        case "science": return "科学"
-        case "politics": return "时政"
-        case "culture", "arts": return "文化艺术"
-        case "sport", "sports": return "体育"
-        case "work", "office": return "职场"
-        default: return tag
-        }
+        TopicTag.displayName(tag)
     }
 
     /// "剩 120 个 · 共 340 个".

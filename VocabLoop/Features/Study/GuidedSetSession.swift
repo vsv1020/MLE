@@ -94,9 +94,18 @@ final class GuidedSetSession {
     /// A set is under way or finished and on its summary: reopening the screen (closing the
     /// library, returning from a sheet) must not throw it away. ``StudyViewModel`` keeps it.
     var shouldResume: Bool {
+        shouldResume(now: Date())
+    }
+
+    /// An intro has cost the learner nothing, so it is rebuilt (placement or a topic change may
+    /// have moved what the set should hold). A summary is kept only for the day it was earned.
+    func shouldResume(now: Date) -> Bool {
         switch stage {
-        case .intro, .item, .speedRound, .summary: return true
-        case .loading, .nothingToStudy: return false
+        case .item, .speedRound: return true
+        case .summary:
+            guard let started = setStartedAt else { return false }
+            return Calendar.current.isDate(started, inSameDayAs: now)
+        case .intro, .loading, .nothingToStudy: return false
         }
     }
 
@@ -188,6 +197,12 @@ final class GuidedSetSession {
                 nativeCodes: preferences.readingLanguageCodes
             )
             plan = try buildPlan(preferences: preferences, now: now)
+            // A topic with no words left must not starve the set of new words.
+            if self.topic != nil, plan.newWordCount == 0, !plan.isBacklogLarge,
+               preferences.effectiveNewPerSet > 0 {
+                self.topic = nil
+                plan = try buildPlan(preferences: preferences, now: now)
+            }
         } catch {
             errorMessage = error.localizedDescription
             plan = .empty
@@ -211,7 +226,7 @@ final class GuidedSetSession {
 
     /// "再来一组".
     func startNextSet(now: Date = Date()) {
-        start(topic: topic ?? dependencies.preferences?.studyTopic, now: now)
+        start(topic: dependencies.preferences?.studyTopic, now: now)
     }
 
     private func reset() {

@@ -26,8 +26,8 @@ final class GuidedDisplayTests: XCTestCase {
     }
 
     func testTopicNamesFallBackToTheTag() {
-        XCTAssertEqual(GuidedDisplay.topicName("business"), "商务")
-        XCTAssertEqual(GuidedDisplay.topicName("Finance"), "金融")
+        XCTAssertEqual(GuidedDisplay.topicName("business"), "职场商务")
+        XCTAssertEqual(GuidedDisplay.topicName("finance"), "金融理财")
         XCTAssertEqual(GuidedDisplay.topicName("astronomy"), "astronomy")
     }
 

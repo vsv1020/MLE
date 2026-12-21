@@ -209,7 +209,7 @@ final class StudyViewModel {
             // `start` also runs when the library sheet closes or the language chip is used. A set
             // in progress (or on its summary) in the same language is kept; "再来一组" is
             // `GuidedSetSession.startNextSet`.
-            if let guided, guided.shouldResume, guided.languageCode == preferences.activeLanguageCode {
+            if let guided, guided.shouldResume(now: now), guided.languageCode == preferences.activeLanguageCode {
                 return
             }
             let session = guided ?? GuidedSetSession(dependencies: dependencies)
