@@ -86,8 +86,7 @@ struct MultipleChoiceView: View {
         case .multipleChoice, .flip, .typed, .contextGuess, .sentenceBuild:
             // `flip`, `typed` and `sentenceBuild` never reach this view; they get the headword
             // prompt so the switch stays exhaustive without a `default` that would hide a new kind.
-            // UI AGENT: `contextGuess` lands here for now — give it the emphasised example sentence
-            // (`question.contextPrompt`) instead of the bare headword.
+            // `contextGuess` is guided-only and drawn by `GuidedItemView`; classic never asks it.
             VStack(spacing: Spacing.xs) {
                 instruction("这个词是什么意思？", systemImage: "questionmark.bubble")
                 HStack(alignment: .firstTextBaseline, spacing: Spacing.xs) {

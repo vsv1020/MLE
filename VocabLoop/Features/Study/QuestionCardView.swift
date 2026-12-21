@@ -52,8 +52,8 @@ struct QuestionCardView: View {
     private func quizBody(_ question: Question) -> some View {
         switch question.kind {
         case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess:
-            // UI AGENT: `contextGuess` renders as a plain headword question until the guided
-            // screens show `question.contextPrompt` with the headword emphasised.
+            // `contextGuess` is guided-only (`GuidedItemView` shows the emphasised sentence);
+            // classic never asks it, so the plain headword question here is only a fallback.
             MultipleChoiceView(
                 card: card,
                 question: question,
@@ -71,8 +71,7 @@ struct QuestionCardView: View {
                 onGiveUp: onGiveUp
             )
         case .sentenceBuild:
-            // UI AGENT: placeholder. Classic style never asks `sentenceBuild`; the guided screens
-            // need a tile view over `question.tiles` and `question.prompt`.
+            // Classic style never asks `sentenceBuild`; `GuidedItemView` draws its tiles.
             FlashcardView(card: card, isAnswerRevealed: isAnswerRevealed, reduceMotion: reduceMotion)
         case .flip:
             // Never reached — `body` only routes auto-graded kinds here — but spelled out rather
