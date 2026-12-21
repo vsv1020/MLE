@@ -1,0 +1,2402 @@
+{
+ "entries": [
+  {
+   "headword": "sac",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vous voulez un sac pour vos courses ?",
+     "zh": "您买的东西要不要袋子？",
+     "cloze": "Vous voulez un {{sac}} pour vos courses ?"
+    }
+   ]
+  },
+  {
+   "headword": "samedi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le marché a lieu le samedi matin.",
+     "zh": "集市在星期六上午。",
+     "cloze": "Le marché a lieu le {{samedi}} matin."
+    }
+   ]
+  },
+  {
+   "headword": "sang",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'infirmière m'a fait une prise de sang.",
+     "zh": "护士给我抽了血。",
+     "cloze": "L'infirmière m'a fait une prise de {{sang}}."
+    }
+   ]
+  },
+  {
+   "headword": "toucher",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ne touchez pas les tableaux, s'il vous plaît.",
+     "zh": "请勿触摸画作。",
+     "cloze": "Ne {{touchez}} pas les tableaux, s'il vous plaît."
+    },
+    {
+     "sense": 1,
+     "replace": "Ne touche pas, c'est chaud !",
+     "text": "Ne touche pas le plat, il sort du four !",
+     "zh": "别碰那个盘子，它刚从烤箱里拿出来！",
+     "cloze": "Ne {{touche}} pas le plat, il sort du four !"
+    }
+   ]
+  },
+  {
+   "headword": "village",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous avons loué une maison dans un village de Provence.",
+     "zh": "我们在普罗旺斯的一个村子里租了一栋房子。",
+     "cloze": "Nous avons loué une maison dans un {{village}} de Provence."
+    }
+   ]
+  },
+  {
+   "headword": "annoncer",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le pilote annonce un retard de vingt minutes.",
+     "zh": "机长宣布延误二十分钟。",
+     "cloze": "Le pilote {{annonce}} un retard de vingt minutes."
+    }
+   ]
+  },
+  {
+   "headword": "apporter",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur nous apporte la carte.",
+     "zh": "服务员给我们拿来菜单。",
+     "cloze": "Le serveur nous {{apporte}} la carte."
+    }
+   ]
+  },
+  {
+   "headword": "avion",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'avion atterrit à Pékin à six heures.",
+     "zh": "飞机六点在北京降落。",
+     "cloze": "L'{{avion}} atterrit à Pékin à six heures."
+    }
+   ]
+  },
+  {
+   "headword": "c'est ça",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vous partez le 12 ? — Oui, c'est ça.",
+     "zh": "您是12号走吗？——对。",
+     "cloze": "Vous partez le 12 ? — Oui, {{c'est ça}}."
+    }
+   ]
+  },
+  {
+   "headword": "c'est-à-dire",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant ouvre à midi, c'est-à-dire dans dix minutes.",
+     "zh": "餐厅中午开门，也就是十分钟以后。",
+     "cloze": "Le restaurant ouvre à midi, {{c'est-à-dire}} dans dix minutes."
+    }
+   ]
+  },
+  {
+   "headword": "complètement",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant est complètement plein.",
+     "zh": "餐厅完全客满了。",
+     "cloze": "Le restaurant est {{complètement}} plein."
+    }
+   ]
+  },
+  {
+   "headword": "conduire",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle conduit une heure pour aller au travail.",
+     "zh": "她开一个小时的车去上班。",
+     "cloze": "Elle {{conduit}} une heure pour aller au travail."
+    },
+    {
+     "sense": 1,
+     "replace": "Mon père conduit très bien.",
+     "text": "Mon mari conduit très bien, même sur la neige.",
+     "zh": "我丈夫车开得很好，雪地里也一样。",
+     "cloze": "Mon mari {{conduit}} très bien, même sur la neige."
+    }
+   ]
+  },
+  {
+   "headword": "danser",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On est allés danser après le dîner.",
+     "zh": "晚饭后我们去跳舞了。",
+     "cloze": "On est allés {{danser}} après le dîner."
+    }
+   ]
+  },
+  {
+   "headword": "dehors",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On mange dehors ce soir, il fait beau.",
+     "zh": "今晚天气好，我们在外面吃。",
+     "cloze": "On mange {{dehors}} ce soir, il fait beau."
+    },
+    {
+     "sense": 1,
+     "replace": "Les enfants jouent dehors.",
+     "text": "Les fumeurs fument dehors, devant la porte.",
+     "zh": "吸烟的人在外面门口抽烟。",
+     "cloze": "Les fumeurs fument {{dehors}}, devant la porte."
+    }
+   ]
+  },
+  {
+   "headword": "directeur",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le directeur de l'hôtel est venu nous saluer.",
+     "zh": "酒店经理过来跟我们打招呼。",
+     "cloze": "Le {{directeur}} de l'hôtel est venu nous saluer."
+    }
+   ]
+  },
+  {
+   "headword": "entier",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a plu la journée entière.",
+     "zh": "下了一整天的雨。",
+     "cloze": "Il a plu la journée {{entière}}."
+    }
+   ]
+  },
+  {
+   "headword": "excusez-moi",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Excusez-moi, cette place est libre ?",
+     "zh": "打扰一下，这个座位有人吗？",
+     "cloze": "{{Excusez-moi}}, cette place est libre ?"
+    }
+   ]
+  },
+  {
+   "headword": "faire attention",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Faites attention, la marche est haute.",
+     "zh": "小心，台阶很高。",
+     "cloze": "{{Faites attention}}, la marche est haute."
+    }
+   ]
+  },
+  {
+   "headword": "grâce à",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Grâce à son aide, j'ai trouvé un appartement.",
+     "zh": "多亏他的帮忙，我找到了公寓。",
+     "cloze": "{{Grâce à}} son aide, j'ai trouvé un appartement."
+    }
+   ]
+  },
+  {
+   "headword": "habitant",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les habitants du quartier se plaignent du bruit.",
+     "zh": "街区的居民抱怨噪音。",
+     "cloze": "Les {{habitants}} du quartier se plaignent du bruit."
+    }
+   ]
+  },
+  {
+   "headword": "lundi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le musée est fermé le lundi.",
+     "zh": "博物馆周一闭馆。",
+     "cloze": "Le musée est fermé le {{lundi}}."
+    }
+   ]
+  },
+  {
+   "headword": "maman",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle vient d'être maman pour la deuxième fois.",
+     "zh": "她刚刚第二次当妈妈。",
+     "cloze": "Elle vient d'être {{maman}} pour la deuxième fois."
+    },
+    {
+     "sense": 1,
+     "replace": "Maman, j'ai faim !",
+     "text": "J'appelle maman tous les dimanches.",
+     "zh": "我每个星期天给妈妈打电话。",
+     "cloze": "J'appelle {{maman}} tous les dimanches."
+    }
+   ]
+  },
+  {
+   "headword": "moderne",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils habitent dans un immeuble très moderne.",
+     "zh": "他们住在一栋非常现代的楼里。",
+     "cloze": "Ils habitent dans un immeuble très {{moderne}}."
+    }
+   ]
+  },
+  {
+   "headword": "naître",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Leur fille est née à Paris.",
+     "zh": "他们的女儿出生在巴黎。",
+     "cloze": "Leur fille est {{née}} à Paris."
+    }
+   ]
+  },
+  {
+   "headword": "onze",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le magasin ouvre à onze heures le dimanche.",
+     "zh": "这家店星期天十一点开门。",
+     "cloze": "Le magasin ouvre à {{onze}} heures le dimanche."
+    }
+   ]
+  },
+  {
+   "headword": "ouvert",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le supermarché est ouvert jusqu'à vingt-deux heures.",
+     "zh": "超市营业到晚上十点。",
+     "cloze": "Le supermarché est {{ouvert}} jusqu'à vingt-deux heures."
+    }
+   ]
+  },
+  {
+   "headword": "parfait",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel était parfait, je le recommande.",
+     "zh": "酒店完美无缺，我推荐。",
+     "cloze": "L'hôtel était {{parfait}}, je le recommande."
+    }
+   ]
+  },
+  {
+   "headword": "partout",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il y a des touristes partout en août.",
+     "zh": "八月到处都是游客。",
+     "cloze": "Il y a des touristes {{partout}} en août."
+    }
+   ]
+  },
+  {
+   "headword": "pauvre",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il vient d'une famille très pauvre.",
+     "zh": "他出身于一个很穷的家庭。",
+     "cloze": "Il vient d'une famille très {{pauvre}}."
+    }
+   ]
+  },
+  {
+   "headword": "pierre",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vieux pont est en pierre.",
+     "zh": "这座老桥是石头建的。",
+     "cloze": "Le vieux pont est en {{pierre}}."
+    }
+   ]
+  },
+  {
+   "headword": "plaire",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant nous a beaucoup plu.",
+     "zh": "我们很喜欢这家餐厅。",
+     "cloze": "Le restaurant nous a beaucoup {{plu}}."
+    }
+   ]
+  },
+  {
+   "headword": "plus tard",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je vous rappelle plus tard, je suis en réunion.",
+     "zh": "我晚点给您回电话，我在开会。",
+     "cloze": "Je vous rappelle {{plus tard}}, je suis en réunion."
+    }
+   ]
+  },
+  {
+   "headword": "poisson",
+   "tags": [
+    "food-drink",
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "poste",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La poste ferme à midi le samedi.",
+     "zh": "邮局星期六中午关门。",
+     "cloze": "La {{poste}} ferme à midi le samedi."
+    }
+   ]
+  },
+  {
+   "headword": "pousser",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut pousser la voiture, elle ne démarre plus.",
+     "zh": "车发动不了了，得推一推。",
+     "cloze": "Il faut {{pousser}} la voiture, elle ne démarre plus."
+    }
+   ]
+  },
+  {
+   "headword": "quand même",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vol était long, mais on a quand même bien dormi.",
+     "zh": "航程很长，不过我们还是睡得不错。",
+     "cloze": "Le vol était long, mais on a {{quand même}} bien dormi."
+    }
+   ]
+  },
+  {
+   "headword": "quartier",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "C'est un quartier très animé le soir.",
+     "zh": "这个街区晚上很热闹。",
+     "cloze": "C'est un {{quartier}} très animé le soir."
+    }
+   ]
+  },
+  {
+   "headword": "retourner",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous retournons à Lisbonne chaque année.",
+     "zh": "我们每年都回里斯本。",
+     "cloze": "Nous {{retournons}} à Lisbonne chaque année."
+    }
+   ]
+  },
+  {
+   "headword": "sale",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La chambre était sale, on a demandé à changer.",
+     "zh": "房间很脏，我们要求换一间。",
+     "cloze": "La chambre était {{sale}}, on a demandé à changer."
+    },
+    {
+     "sense": 1,
+     "replace": "Ton pantalon est sale.",
+     "text": "Mettez les assiettes sales dans l'évier.",
+     "zh": "把脏盘子放到水槽里。",
+     "cloze": "Mettez les assiettes {{sales}} dans l'évier."
+    }
+   ]
+  },
+  {
+   "headword": "sans doute",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le train sera sans doute en retard.",
+     "zh": "火车大概会晚点。",
+     "cloze": "Le train sera {{sans doute}} en retard."
+    }
+   ]
+  },
+  {
+   "headword": "sauf",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Tout le monde est venu sauf le directeur.",
+     "zh": "除了经理，大家都来了。",
+     "cloze": "Tout le monde est venu {{sauf}} le directeur."
+    }
+   ]
+  },
+  {
+   "headword": "se passer",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Comment s'est passé ton entretien ?",
+     "zh": "你的面试怎么样？",
+     "cloze": "Comment {{s'est passé}} ton entretien ?"
+    }
+   ]
+  },
+  {
+   "headword": "sinon",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Réservez tôt, sinon il n'y aura plus de chambres.",
+     "zh": "早点预订，不然就没房间了。",
+     "cloze": "Réservez tôt, {{sinon}} il n'y aura plus de chambres."
+    }
+   ]
+  },
+  {
+   "headword": "taille",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vous avez cette veste dans une autre taille ?",
+     "zh": "这件外套有别的尺码吗？",
+     "cloze": "Vous avez cette veste dans une autre {{taille}} ?"
+    },
+    {
+     "sense": 2,
+     "text": "Ce pantalon est trop serré à la taille.",
+     "zh": "这条裤子腰太紧了。",
+     "cloze": "Ce pantalon est trop serré à la {{taille}}."
+    }
+   ]
+  },
+  {
+   "headword": "terminer",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La réunion s'est terminée à midi.",
+     "zh": "会议中午结束了。",
+     "cloze": "La réunion s'est {{terminée}} à midi."
+    }
+   ]
+  },
+  {
+   "headword": "tirer",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut tirer fort, la porte est lourde.",
+     "zh": "门很重，得用力拉。",
+     "cloze": "Il faut {{tirer}} fort, la porte est lourde."
+    }
+   ]
+  },
+  {
+   "headword": "tous les jours",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le marché est ouvert tous les jours sauf le lundi.",
+     "zh": "除了周一，集市每天都开。",
+     "cloze": "Le marché est ouvert {{tous les jours}} sauf le lundi."
+    }
+   ]
+  },
+  {
+   "headword": "tout à fait",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "C'est tout à fait possible.",
+     "zh": "这完全有可能。",
+     "cloze": "C'est {{tout à fait}} possible."
+    }
+   ]
+  },
+  {
+   "headword": "ventre",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai trop mangé, j'ai mal au ventre.",
+     "zh": "我吃多了，肚子疼。",
+     "cloze": "J'ai trop mangé, j'ai mal au {{ventre}}."
+    }
+   ]
+  },
+  {
+   "headword": "visite",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous avons fait une visite guidée de la ville.",
+     "zh": "我们参加了城市导览游。",
+     "cloze": "Nous avons fait une {{visite}} guidée de la ville."
+    }
+   ]
+  },
+  {
+   "headword": "élève",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce professeur a trente élèves par classe.",
+     "zh": "这位老师每个班有三十名学生。",
+     "cloze": "Ce professeur a trente {{élèves}} par classe."
+    },
+    {
+     "sense": 1,
+     "replace": "Cet élève travaille bien.",
+     "text": "Cet ancien élève est devenu un grand chef.",
+     "zh": "这名昔日的学生成了一位大厨。",
+     "cloze": "Cet ancien {{élève}} est devenu un grand chef."
+    }
+   ]
+  },
+  {
+   "headword": "être en train de",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le directeur est en train de lire votre dossier.",
+     "zh": "经理正在看您的材料。",
+     "cloze": "Le directeur {{est en train de}} lire votre dossier."
+    }
+   ]
+  },
+  {
+   "headword": "adresse",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Envoyez la facture à cette adresse, s'il vous plaît.",
+     "zh": "请把发票寄到这个地址。",
+     "cloze": "Envoyez la facture à cette {{adresse}}, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "headword": "après-midi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le magasin est fermé l'après-midi.",
+     "zh": "这家店下午关门。",
+     "cloze": "Le magasin est fermé l'{{après-midi}}."
+    }
+   ]
+  },
+  {
+   "headword": "avancer",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La file d'attente n'avance pas.",
+     "zh": "排队的队伍一动不动。",
+     "cloze": "La file d'attente n'{{avance}} pas."
+    }
+   ]
+  },
+  {
+   "headword": "bateau",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous allons sur l'île en bateau.",
+     "zh": "我们坐船去岛上。",
+     "cloze": "Nous allons sur l'île en {{bateau}}."
+    }
+   ]
+  },
+  {
+   "headword": "boîte",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Gardez la boîte, au cas où il faudrait le rendre.",
+     "zh": "把盒子留着，万一要退货呢。",
+     "cloze": "Gardez la {{boîte}}, au cas où il faudrait le rendre."
+    },
+    {
+     "sense": 1,
+     "replace": "Il y a des crayons dans cette boîte.",
+     "text": "Il y a des vieilles photos dans cette boîte.",
+     "zh": "这个盒子里有些旧照片。",
+     "cloze": "Il y a des vieilles photos dans cette {{boîte}}."
+    }
+   ]
+  },
+  {
+   "headword": "couper",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le serveur coupe la viande devant nous.",
+     "zh": "服务员当着我们的面切肉。",
+     "cloze": "Le serveur {{coupe}} la viande devant nous."
+    }
+   ]
+  },
+  {
+   "headword": "dur",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le travail de nuit est très dur.",
+     "zh": "夜班工作很辛苦。",
+     "cloze": "Le travail de nuit est très {{dur}}."
+    }
+   ]
+  },
+  {
+   "headword": "entrée",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'entrée de l'hôtel est derrière la gare.",
+     "zh": "酒店入口在火车站后面。",
+     "cloze": "L'{{entrée}} de l'hôtel est derrière la gare."
+    }
+   ]
+  },
+  {
+   "headword": "environnement",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le train est meilleur pour l'environnement que l'avion.",
+     "zh": "火车比飞机更环保。",
+     "cloze": "Le train est meilleur pour l'{{environnement}} que l'avion."
+    }
+   ]
+  },
+  {
+   "headword": "gris",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il porte un costume gris.",
+     "zh": "他穿着一套灰色西装。",
+     "cloze": "Il porte un costume {{gris}}."
+    }
+   ]
+  },
+  {
+   "headword": "impossible",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "C'est impossible de trouver un taxi sous la pluie.",
+     "zh": "下雨时根本打不到出租车。",
+     "cloze": "C'est {{impossible}} de trouver un taxi sous la pluie."
+    }
+   ]
+  },
+  {
+   "headword": "lait",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Un café au lait, s'il vous plaît.",
+     "zh": "请来一杯牛奶咖啡。",
+     "cloze": "Un café au {{lait}}, s'il vous plaît."
+    },
+    {
+     "sense": 1,
+     "replace": "Les enfants boivent du lait.",
+     "text": "Il n'y a plus de lait dans le frigo.",
+     "zh": "冰箱里没有牛奶了。",
+     "cloze": "Il n'y a plus de {{lait}} dans le frigo."
+    }
+   ]
+  },
+  {
+   "headword": "note",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce restaurant a une note de quatre sur cinq.",
+     "zh": "这家餐厅的评分是四分（满分五分）。",
+     "cloze": "Ce restaurant a une {{note}} de quatre sur cinq."
+    },
+    {
+     "sense": 1,
+     "replace": "J'ai eu une bonne note en anglais.",
+     "text": "Il a eu une très bonne note à son examen de comptabilité.",
+     "zh": "他的会计考试考了很高的分数。",
+     "cloze": "Il a eu une très bonne {{note}} à son examen de comptabilité."
+    }
+   ]
+  },
+  {
+   "headword": "oreille",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La musique est trop forte, j'ai mal aux oreilles.",
+     "zh": "音乐太吵了，我耳朵疼。",
+     "cloze": "La musique est trop forte, j'ai mal aux {{oreilles}}."
+    }
+   ]
+  },
+  {
+   "headword": "poche",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mettez votre passeport dans une poche fermée.",
+     "zh": "把护照放在一个能扣上的口袋里。",
+     "cloze": "Mettez votre passeport dans une {{poche}} fermée."
+    }
+   ]
+  },
+  {
+   "headword": "printemps",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le printemps est la meilleure saison pour visiter Kyoto.",
+     "zh": "春天是游览京都的最佳季节。",
+     "cloze": "Le {{printemps}} est la meilleure saison pour visiter Kyoto."
+    }
+   ]
+  },
+  {
+   "headword": "promettre",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le directeur nous a promis une augmentation.",
+     "zh": "经理答应给我们加薪。",
+     "cloze": "Le directeur nous a {{promis}} une augmentation."
+    }
+   ]
+  },
+  {
+   "headword": "réunion",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai une réunion avec un client à quinze heures.",
+     "zh": "我下午三点和一位客户开会。",
+     "cloze": "J'ai une {{réunion}} avec un client à quinze heures."
+    }
+   ]
+  },
+  {
+   "headword": "tableau",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le formateur écrit les chiffres au tableau.",
+     "zh": "培训师把数字写在白板上。",
+     "cloze": "Le formateur écrit les chiffres au {{tableau}}."
+    },
+    {
+     "sense": 1,
+     "replace": "Le professeur écrit au tableau.",
+     "text": "Il y a un tableau blanc dans la salle de réunion.",
+     "zh": "会议室里有一块白板。",
+     "cloze": "Il y a un {{tableau}} blanc dans la salle de réunion."
+    }
+   ]
+  },
+  {
+   "headword": "vendredi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vendredi, on travaille de la maison.",
+     "zh": "我们星期五在家办公。",
+     "cloze": "Le {{vendredi}}, on travaille de la maison."
+    }
+   ]
+  },
+  {
+   "headword": "champ",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La maison est au milieu des champs.",
+     "zh": "房子在田野中间。",
+     "cloze": "La maison est au milieu des {{champs}}."
+    }
+   ]
+  },
+  {
+   "headword": "chanson",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cette chanson passe partout à la radio.",
+     "zh": "这首歌在电台里到处都在放。",
+     "cloze": "Cette {{chanson}} passe partout à la radio."
+    }
+   ]
+  },
+  {
+   "headword": "dent",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai rendez-vous chez le dentiste pour une dent cassée.",
+     "zh": "我约了牙医看一颗断牙。",
+     "cloze": "J'ai rendez-vous chez le dentiste pour une {{dent}} cassée."
+    }
+   ]
+  },
+  {
+   "headword": "discuter",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On a discuté toute la soirée au restaurant.",
+     "zh": "我们在餐厅聊了一整晚。",
+     "cloze": "On a {{discuté}} toute la soirée au restaurant."
+    }
+   ]
+  },
+  {
+   "headword": "escalier",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'ascenseur est en panne, prenez l'escalier.",
+     "zh": "电梯坏了，请走楼梯。",
+     "cloze": "L'ascenseur est en panne, prenez l'{{escalier}}."
+    }
+   ]
+  },
+  {
+   "headword": "faim",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On mange quelque chose ? J'ai faim.",
+     "zh": "我们吃点东西吧？我饿了。",
+     "cloze": "On mange quelque chose ? J'ai {{faim}}."
+    }
+   ]
+  },
+  {
+   "headword": "frais",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le soir, l'air est plus frais.",
+     "zh": "晚上空气凉爽一些。",
+     "cloze": "Le soir, l'air est plus {{frais}}."
+    }
+   ]
+  },
+  {
+   "headword": "fruit",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le petit-déjeuner comprend des fruits frais.",
+     "zh": "早餐包括新鲜水果。",
+     "cloze": "Le petit-déjeuner comprend des {{fruits}} frais."
+    }
+   ]
+  },
+  {
+   "headword": "internet",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel n'a pas d'internet dans les chambres.",
+     "zh": "酒店房间里没有网络。",
+     "cloze": "L'hôtel n'a pas d'{{internet}} dans les chambres."
+    }
+   ]
+  },
+  {
+   "headword": "jeudi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La réunion est déplacée à jeudi.",
+     "zh": "会议改到星期四了。",
+     "cloze": "La réunion est déplacée à {{jeudi}}."
+    }
+   ]
+  },
+  {
+   "headword": "laver",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je lave la vaisselle après le dîner.",
+     "zh": "晚饭后我洗碗。",
+     "cloze": "Je {{lave}} la vaisselle après le dîner."
+    }
+   ]
+  },
+  {
+   "headword": "mardi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le restaurant est fermé le mardi.",
+     "zh": "这家餐厅周二不营业。",
+     "cloze": "Le restaurant est fermé le {{mardi}}."
+    }
+   ]
+  },
+  {
+   "headword": "mariage",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils fêtent dix ans de mariage.",
+     "zh": "他们在庆祝结婚十周年。",
+     "cloze": "Ils fêtent dix ans de {{mariage}}."
+    }
+   ]
+  },
+  {
+   "headword": "matière",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "À l'université, sa matière préférée était l'économie.",
+     "zh": "上大学时，她最喜欢的科目是经济学。",
+     "cloze": "À l'université, sa {{matière}} préférée était l'économie."
+    },
+    {
+     "sense": 1,
+     "replace": "Ta matière préférée, c'est quoi ?",
+     "text": "Il enseigne deux matières : l'histoire et la géographie.",
+     "zh": "他教两门课：历史和地理。",
+     "cloze": "Il enseigne deux {{matières}} : l'histoire et la géographie."
+    }
+   ]
+  },
+  {
+   "headword": "message",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vous avez un message de votre banque.",
+     "zh": "您有一条银行发来的消息。",
+     "cloze": "Vous avez un {{message}} de votre banque."
+    }
+   ]
+  },
+  {
+   "headword": "méchant",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le chef n'est pas méchant, il est juste stressé.",
+     "zh": "主厨不坏，只是压力大。",
+     "cloze": "Le chef n'est pas {{méchant}}, il est juste stressé."
+    }
+   ]
+  },
+  {
+   "headword": "peau",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mettez de la crème, vous avez la peau très sèche.",
+     "zh": "抹点乳霜吧，您的皮肤很干。",
+     "cloze": "Mettez de la crème, vous avez la {{peau}} très sèche."
+    }
+   ]
+  },
+  {
+   "headword": "robe",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle a acheté une robe pour le mariage de son frère.",
+     "zh": "她为哥哥的婚礼买了一条连衣裙。",
+     "cloze": "Elle a acheté une {{robe}} pour le mariage de son frère."
+    }
+   ]
+  },
+  {
+   "headword": "télévision",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il y a une télévision dans chaque chambre.",
+     "zh": "每个房间都有一台电视。",
+     "cloze": "Il y a une {{télévision}} dans chaque chambre."
+    }
+   ]
+  },
+  {
+   "headword": "vol",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le vol pour Shanghai dure douze heures.",
+     "zh": "飞往上海的航班要十二个小时。",
+     "cloze": "Le {{vol}} pour Shanghai dure douze heures."
+    }
+   ]
+  },
+  {
+   "headword": "étage",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'ascenseur s'arrête à chaque étage.",
+     "zh": "电梯每层都停。",
+     "cloze": "L'ascenseur s'arrête à chaque {{étage}}."
+    }
+   ]
+  },
+  {
+   "headword": "billet",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai réservé les billets d'avion sur internet.",
+     "zh": "我在网上订了机票。",
+     "cloze": "J'ai réservé les {{billets}} d'avion sur internet."
+    }
+   ]
+  },
+  {
+   "headword": "bébé",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils attendent un bébé pour le mois de mai.",
+     "zh": "他们的宝宝预产期在五月。",
+     "cloze": "Ils attendent un {{bébé}} pour le mois de mai."
+    }
+   ]
+  },
+  {
+   "headword": "château",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce château est devenu un hôtel de luxe.",
+     "zh": "这座城堡变成了一家豪华酒店。",
+     "cloze": "Ce {{château}} est devenu un hôtel de luxe."
+    }
+   ]
+  },
+  {
+   "headword": "douleur",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le médecin m'a donné quelque chose contre la douleur.",
+     "zh": "医生给我开了止痛药。",
+     "cloze": "Le médecin m'a donné quelque chose contre la {{douleur}}."
+    }
+   ]
+  },
+  {
+   "headword": "examen",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le médecin m'a prescrit un examen du cœur.",
+     "zh": "医生给我开了心脏检查。",
+     "cloze": "Le médecin m'a prescrit un {{examen}} du cœur."
+    },
+    {
+     "sense": 1,
+     "replace": "Demain, j'ai un examen de maths.",
+     "text": "Demain, il passe l'examen du permis de conduire.",
+     "zh": "他明天考驾照。",
+     "cloze": "Demain, il passe l'{{examen}} du permis de conduire."
+    }
+   ]
+  },
+  {
+   "headword": "finalement",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Finalement, nous avons pris le train de nuit.",
+     "zh": "最后我们坐了夜车。",
+     "cloze": "{{Finalement}}, nous avons pris le train de nuit."
+    }
+   ]
+  },
+  {
+   "headword": "heureusement",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Heureusement, j'avais une copie de mon passeport.",
+     "zh": "幸好我有一份护照复印件。",
+     "cloze": "{{Heureusement}}, j'avais une copie de mon passeport."
+    }
+   ]
+  },
+  {
+   "headword": "jaune",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les taxis de New York sont jaunes.",
+     "zh": "纽约的出租车是黄色的。",
+     "cloze": "Les taxis de New York sont {{jaunes}}."
+    }
+   ]
+  },
+  {
+   "headword": "large",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le lit est très large.",
+     "zh": "这张床很宽。",
+     "cloze": "Le lit est très {{large}}."
+    }
+   ]
+  },
+  {
+   "headword": "mercredi",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je suis en télétravail le mercredi.",
+     "zh": "我星期三远程办公。",
+     "cloze": "Je suis en télétravail le {{mercredi}}."
+    }
+   ]
+  },
+  {
+   "headword": "métier",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cuisinier, c'est un métier difficile.",
+     "zh": "厨师是一份辛苦的职业。",
+     "cloze": "Cuisinier, c'est un {{métier}} difficile."
+    }
+   ]
+  },
+  {
+   "headword": "pont",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le pont est fermé pour travaux.",
+     "zh": "这座桥因施工而封闭。",
+     "cloze": "Le {{pont}} est fermé pour travaux."
+    }
+   ]
+  },
+  {
+   "headword": "pratique",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le métro est très pratique pour aller au bureau.",
+     "zh": "坐地铁去办公室很方便。",
+     "cloze": "Le métro est très {{pratique}} pour aller au bureau."
+    }
+   ]
+  },
+  {
+   "headword": "rejoindre",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon collègue va nous rejoindre au restaurant.",
+     "zh": "我同事会到餐厅和我们会合。",
+     "cloze": "Mon collègue va nous {{rejoindre}} au restaurant."
+    }
+   ]
+  },
+  {
+   "headword": "riche",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il est devenu riche grâce à l'immobilier.",
+     "zh": "他靠房地产发了财。",
+     "cloze": "Il est devenu {{riche}} grâce à l'immobilier."
+    }
+   ]
+  },
+  {
+   "headword": "règle",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La règle est simple : pas de téléphone pendant la réunion.",
+     "zh": "规矩很简单：开会时不许看手机。",
+     "cloze": "La {{règle}} est simple : pas de téléphone pendant la réunion."
+    },
+    {
+     "sense": 2,
+     "replace": "Trace une ligne avec ta règle.",
+     "text": "L'architecte a mesuré le plan avec une règle.",
+     "zh": "建筑师用尺子量了图纸。",
+     "cloze": "L'architecte a mesuré le plan avec une {{règle}}."
+    }
+   ]
+  },
+  {
+   "headword": "répéter",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le guide répète les consignes en anglais.",
+     "zh": "导游用英语重复了一遍注意事项。",
+     "cloze": "Le guide {{répète}} les consignes en anglais."
+    }
+   ]
+  },
+  {
+   "headword": "septembre",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les prix des hôtels baissent en septembre.",
+     "zh": "九月酒店价格会下降。",
+     "cloze": "Les prix des hôtels baissent en {{septembre}}."
+    }
+   ]
+  },
+  {
+   "headword": "site",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le site de la compagnie aérienne ne marche pas.",
+     "zh": "航空公司的网站打不开。",
+     "cloze": "Le {{site}} de la compagnie aérienne ne marche pas."
+    }
+   ]
+  },
+  {
+   "headword": "soixante",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il a pris sa retraite à soixante ans.",
+     "zh": "他六十岁退休了。",
+     "cloze": "Il a pris sa retraite à {{soixante}} ans."
+    }
+   ]
+  },
+  {
+   "headword": "sortie",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Prenez la sortie numéro quatre de l'autoroute.",
+     "zh": "从高速公路四号出口出去。",
+     "cloze": "Prenez la {{sortie}} numéro quatre de l'autoroute."
+    }
+   ]
+  },
+  {
+   "headword": "théâtre",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ce soir, nous avons des places au théâtre.",
+     "zh": "今晚我们有剧院的票。",
+     "cloze": "Ce soir, nous avons des places au {{théâtre}}."
+    }
+   ]
+  },
+  {
+   "headword": "voyager",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle voyage beaucoup pour son travail.",
+     "zh": "她因工作经常出差。",
+     "cloze": "Elle {{voyage}} beaucoup pour son travail."
+    }
+   ]
+  },
+  {
+   "headword": "vêtement",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les vêtements sont en solde en janvier.",
+     "zh": "一月份衣服打折。",
+     "cloze": "Les {{vêtements}} sont en solde en janvier."
+    }
+   ]
+  },
+  {
+   "headword": "énorme",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les portions sont énormes dans ce restaurant.",
+     "zh": "这家餐厅的分量很大。",
+     "cloze": "Les portions sont {{énormes}} dans ce restaurant."
+    }
+   ]
+  },
+  {
+   "headword": "cadeau",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je cherche un cadeau pour ma collègue.",
+     "zh": "我在给同事找一份礼物。",
+     "cloze": "Je cherche un {{cadeau}} pour ma collègue."
+    }
+   ]
+  },
+  {
+   "headword": "dossier",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Votre dossier est complet, merci.",
+     "zh": "您的材料齐全了，谢谢。",
+     "cloze": "Votre {{dossier}} est complet, merci."
+    }
+   ]
+  },
+  {
+   "headword": "décembre",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les marchés de Noël ouvrent en décembre.",
+     "zh": "圣诞市集在十二月开放。",
+     "cloze": "Les marchés de Noël ouvrent en {{décembre}}."
+    }
+   ]
+  },
+  {
+   "headword": "exercice",
+   "tags": [
+    "health",
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Faire un peu d'exercice chaque jour est bon pour la santé.",
+     "zh": "每天做点运动有益健康。",
+     "cloze": "Faire un peu d'{{exercice}} chaque jour est bon pour la santé."
+    },
+    {
+     "sense": 1,
+     "replace": "Faites l'exercice numéro trois.",
+     "text": "Le kiné m'a montré un exercice pour le dos.",
+     "zh": "理疗师教了我一个练背的动作。",
+     "cloze": "Le kiné m'a montré un {{exercice}} pour le dos."
+    }
+   ]
+  },
+  {
+   "headword": "faible",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Après la grippe, il est encore faible.",
+     "zh": "得了流感之后，他身体还很虚弱。",
+     "cloze": "Après la grippe, il est encore {{faible}}."
+    }
+   ]
+  },
+  {
+   "headword": "fou",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il est fou de conduire aussi vite sous la pluie.",
+     "zh": "下雨天开这么快，他真是疯了。",
+     "cloze": "Il est {{fou}} de conduire aussi vite sous la pluie."
+    }
+   ]
+  },
+  {
+   "headword": "glace",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Une glace au chocolat, s'il vous plaît.",
+     "zh": "请来一个巧克力冰淇淋。",
+     "cloze": "Une {{glace}} au chocolat, s'il vous plaît."
+    },
+    {
+     "sense": 2,
+     "text": "Je voudrais un verre d'eau avec de la glace.",
+     "zh": "我想要一杯加冰的水。",
+     "cloze": "Je voudrais un verre d'eau avec de la {{glace}}."
+    },
+    {
+     "sense": 3,
+     "text": "Elle se regarde dans la glace avant de sortir.",
+     "zh": "她出门前照了照镜子。",
+     "cloze": "Elle se regarde dans la {{glace}} avant de sortir."
+    }
+   ]
+  },
+  {
+   "headword": "jeter",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut jeter ce lait, il n'est plus bon.",
+     "zh": "这牛奶得扔了，已经坏了。",
+     "cloze": "Il faut {{jeter}} ce lait, il n'est plus bon."
+    },
+    {
+     "sense": 1,
+     "replace": "Ne jette pas tes papiers par terre.",
+     "text": "Ne jetez pas vos déchets par terre.",
+     "zh": "请勿乱扔垃圾。",
+     "cloze": "Ne {{jetez}} pas vos déchets par terre."
+    }
+   ]
+  },
+  {
+   "headword": "juillet",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le festival a lieu en juillet.",
+     "zh": "音乐节在七月举行。",
+     "cloze": "Le festival a lieu en {{juillet}}."
+    }
+   ]
+  },
+  {
+   "headword": "manteau",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Vous pouvez laisser votre manteau au vestiaire.",
+     "zh": "您可以把大衣存放在衣帽间。",
+     "cloze": "Vous pouvez laisser votre {{manteau}} au vestiaire."
+    },
+    {
+     "sense": 1,
+     "replace": "Mets ton manteau, il fait froid.",
+     "text": "Prends ton manteau, il fait froid ce soir.",
+     "zh": "带上大衣，今晚很冷。",
+     "cloze": "Prends ton {{manteau}}, il fait froid ce soir."
+    }
+   ]
+  },
+  {
+   "headword": "marque",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il porte toujours des vêtements de marque.",
+     "zh": "他总穿名牌衣服。",
+     "cloze": "Il porte toujours des vêtements de {{marque}}."
+    }
+   ]
+  },
+  {
+   "headword": "mars",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les prix de l'énergie augmentent en mars.",
+     "zh": "能源价格三月上涨。",
+     "cloze": "Les prix de l'énergie augmentent en {{mars}}."
+    }
+   ]
+  },
+  {
+   "headword": "pluie",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La pluie est prévue pour demain.",
+     "zh": "预计明天下雨。",
+     "cloze": "La {{pluie}} est prévue pour demain."
+    }
+   ]
+  },
+  {
+   "headword": "radio",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "J'ai entendu la nouvelle à la radio.",
+     "zh": "我在广播里听到了这个消息。",
+     "cloze": "J'ai entendu la nouvelle à la {{radio}}."
+    }
+   ]
+  },
+  {
+   "headword": "regretter",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je regrette d'avoir vendu cet appartement.",
+     "zh": "我后悔卖了那套公寓。",
+     "cloze": "Je {{regrette}} d'avoir vendu cet appartement."
+    }
+   ]
+  },
+  {
+   "headword": "se lever",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le dimanche, je me lève tard.",
+     "zh": "星期天我起得晚。",
+     "cloze": "Le dimanche, je {{me lève}} tard."
+    }
+   ]
+  },
+  {
+   "headword": "traverser",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut traverser la place pour aller à la gare.",
+     "zh": "去火车站得穿过广场。",
+     "cloze": "Il faut {{traverser}} la place pour aller à la gare."
+    },
+    {
+     "sense": 1,
+     "replace": "Attention quand tu traverses la rue !",
+     "text": "Attention quand vous traversez la rue, les voitures roulent vite.",
+     "zh": "过马路时要小心，车开得很快。",
+     "cloze": "Attention quand vous {{traversez}} la rue, les voitures roulent vite."
+    }
+   ]
+  },
+  {
+   "headword": "île",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous passons une semaine sur une île grecque.",
+     "zh": "我们在一个希腊岛上待一个星期。",
+     "cloze": "Nous passons une semaine sur une {{île}} grecque."
+    }
+   ]
+  },
+  {
+   "headword": "agréable",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le personnel est très agréable.",
+     "zh": "员工都很和气。",
+     "cloze": "Le personnel est très {{agréable}}."
+    }
+   ]
+  },
+  {
+   "headword": "avoir de la chance",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous avons eu de la chance : il a fait beau toute la semaine.",
+     "zh": "我们运气很好：整个星期天气都很好。",
+     "cloze": "Nous {{avons eu de la chance}} : il a fait beau toute la semaine."
+    }
+   ]
+  },
+  {
+   "headword": "bouteille",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "On prend une bouteille de vin pour la table ?",
+     "zh": "我们来一瓶酒一起喝吧？",
+     "cloze": "On prend une {{bouteille}} de vin pour la table ?"
+    }
+   ]
+  },
+  {
+   "headword": "bâtiment",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le bâtiment date du dix-huitième siècle.",
+     "zh": "这栋建筑建于十八世纪。",
+     "cloze": "Le {{bâtiment}} date du dix-huitième siècle."
+    }
+   ]
+  },
+  {
+   "headword": "chaise",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il manque une chaise à notre table.",
+     "zh": "我们桌少了一把椅子。",
+     "cloze": "Il manque une {{chaise}} à notre table."
+    }
+   ]
+  },
+  {
+   "headword": "chemise",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il faut repasser ma chemise pour demain.",
+     "zh": "我的衬衫得熨好明天穿。",
+     "cloze": "Il faut repasser ma {{chemise}} pour demain."
+    }
+   ]
+  },
+  {
+   "headword": "cinéma",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le cinéma est moins cher le mercredi.",
+     "zh": "星期三看电影便宜些。",
+     "cloze": "Le {{cinéma}} est moins cher le mercredi."
+    }
+   ]
+  },
+  {
+   "headword": "de rien",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Merci pour le dîner ! — De rien, c'était un plaisir.",
+     "zh": "谢谢你的晚餐！——不客气，我很乐意。",
+     "cloze": "Merci pour le dîner ! — {{De rien}}, c'était un plaisir."
+    }
+   ]
+  },
+  {
+   "headword": "durer",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "La réunion a duré trois heures.",
+     "zh": "会议开了三个小时。",
+     "cloze": "La réunion a {{duré}} trois heures."
+    }
+   ]
+  },
+  {
+   "headword": "décrire",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Pouvez-vous décrire votre valise ?",
+     "zh": "您能描述一下您的行李箱吗？",
+     "cloze": "Pouvez-vous {{décrire}} votre valise ?"
+    },
+    {
+     "sense": 1,
+     "replace": "Décris-moi ta maison.",
+     "text": "Le témoin a décrit la voiture à la police.",
+     "zh": "目击者向警察描述了那辆车。",
+     "cloze": "Le témoin a {{décrit}} la voiture à la police."
+    }
+   ]
+  },
+  {
+   "headword": "déjeuner",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le déjeuner est servi de midi à quatorze heures.",
+     "zh": "午餐供应时间是十二点到两点。",
+     "cloze": "Le {{déjeuner}} est servi de midi à quatorze heures."
+    }
+   ]
+  },
+  {
+   "headword": "désolé",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Désolé, le restaurant est complet ce soir.",
+     "zh": "抱歉，餐厅今晚客满。",
+     "cloze": "{{Désolé}}, le restaurant est complet ce soir."
+    }
+   ]
+  },
+  {
+   "headword": "en plus",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "L'hôtel est bon marché, et en plus il est très bien situé.",
+     "zh": "这家酒店便宜，而且位置很好。",
+     "cloze": "L'hôtel est bon marché, et {{en plus}} il est très bien situé."
+    }
+   ]
+  },
+  {
+   "headword": "en retard",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Le train est en retard de vingt minutes.",
+     "zh": "火车晚点二十分钟。",
+     "cloze": "Le train est {{en retard}} de vingt minutes."
+    }
+   ]
+  },
+  {
+   "headword": "espagnol",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Elle parle espagnol avec ses clients d'Amérique du Sud.",
+     "zh": "她和南美客户说西班牙语。",
+     "cloze": "Elle parle {{espagnol}} avec ses clients d'Amérique du Sud."
+    },
+    {
+     "sense": 2,
+     "text": "Nous avons mangé dans un restaurant espagnol.",
+     "zh": "我们在一家西班牙餐厅吃了饭。",
+     "cloze": "Nous avons mangé dans un restaurant {{espagnol}}."
+    }
+   ]
+  },
+  {
+   "headword": "feuille",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les feuilles de vigne deviennent rouges en octobre.",
+     "zh": "葡萄叶在十月变红。",
+     "cloze": "Les {{feuilles}} de vigne deviennent rouges en octobre."
+    },
+    {
+     "sense": 2,
+     "replace": "Prenez une feuille et un stylo.",
+     "text": "Signez la feuille de présence, s'il vous plaît.",
+     "zh": "请在签到表上签名。",
+     "cloze": "Signez la {{feuille}} de présence, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "headword": "inviter",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Mon patron m'a invité à déjeuner.",
+     "zh": "我老板请我吃午饭。",
+     "cloze": "Mon patron m'a {{invité}} à déjeuner."
+    }
+   ]
+  },
+  {
+   "headword": "juin",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Il fait déjà chaud en juin à Rome.",
+     "zh": "罗马六月已经很热了。",
+     "cloze": "Il fait déjà chaud en {{juin}} à Rome."
+    },
+    {
+     "sense": 1,
+     "replace": "L'école finit en juin.",
+     "text": "Le festival de jazz a lieu en juin.",
+     "zh": "爵士音乐节在六月举行。",
+     "cloze": "Le festival de jazz a lieu en {{juin}}."
+    }
+   ]
+  },
+  {
+   "headword": "léger",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Je voudrais un repas léger, une salade par exemple.",
+     "zh": "我想吃点清淡的，比如沙拉。",
+     "cloze": "Je voudrais un repas {{léger}}, une salade par exemple."
+    }
+   ]
+  },
+  {
+   "headword": "malheureusement",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Malheureusement, le musée est fermé aujourd'hui.",
+     "zh": "可惜博物馆今天闭馆。",
+     "cloze": "{{Malheureusement}}, le musée est fermé aujourd'hui."
+    }
+   ]
+  },
+  {
+   "headword": "monnaie",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Gardez la monnaie.",
+     "zh": "不用找零了。",
+     "cloze": "Gardez la {{monnaie}}."
+    }
+   ]
+  },
+  {
+   "headword": "naissance",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ils ont annoncé la naissance de leur fils.",
+     "zh": "他们宣布了儿子出生的消息。",
+     "cloze": "Ils ont annoncé la {{naissance}} de leur fils."
+    }
+   ]
+  },
+  {
+   "headword": "octobre",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Les vendanges finissent en octobre.",
+     "zh": "葡萄采收在十月结束。",
+     "cloze": "Les vendanges finissent en {{octobre}}."
+    }
+   ]
+  },
+  {
+   "headword": "partager",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Nous partageons un appartement avec deux collègues.",
+     "zh": "我们和两个同事合住一套公寓。",
+     "cloze": "Nous {{partageons}} un appartement avec deux collègues."
+    }
+   ]
+  }
+ ]
+}
