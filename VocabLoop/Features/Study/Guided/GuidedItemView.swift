@@ -164,16 +164,18 @@ struct GuidedItemView: View {
             }
             instruction("这个词在这里的意思是")
             options
-            HStack {
-                QuietButton("不知道") { session.giveUp() }
-                    .opacity(isAnswered ? 0 : 1)
-                    .disabled(isAnswered)
-                    .accessibilityIdentifier("guided.dontKnow")
-                Spacer()
-                if session.canMarkKnown {
-                    QuietButton("我认识") { session.markKnown() }
-                        .accessibilityHint("跳过这个词，计入已认识，换下一个新词")
-                        .accessibilityIdentifier("guided.markKnown")
+            if !isWrongAnswered {
+                HStack {
+                    QuietButton("不知道") { session.giveUp() }
+                        .opacity(isAnswered ? 0 : 1)
+                        .disabled(isAnswered)
+                        .accessibilityIdentifier("guided.dontKnow")
+                    Spacer()
+                    if session.canMarkKnown {
+                        QuietButton("我认识") { session.markKnown() }
+                            .accessibilityHint("跳过这个词，计入已认识，换下一个新词")
+                            .accessibilityIdentifier("guided.markKnown")
+                    }
                 }
             }
         }
@@ -427,6 +429,9 @@ struct GuidedItemView: View {
     private var options: some View {
         VStack(spacing: Spacing.xs) {
             ForEach(Array(question.options.enumerated()), id: \.element.id) { index, option in
+                // After a wrong answer only the pick and the right option stay, so the word's
+                // explanation below fits on screen without scrolling.
+                if !isWrongAnswered || optionState(index) != .dimmed {
                 GuidedOptionButton(text: option.text, state: optionState(index)) {
                     session.choose(optionIndex: index)
                 }
@@ -434,8 +439,14 @@ struct GuidedItemView: View {
                 .accessibilityLabel("选项 \(index + 1)：\(option.text)")
                 .accessibilityIdentifier("guided.option.\(index)")
                 .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: [])
+                }
             }
         }
+    }
+
+    private var isWrongAnswered: Bool {
+        guard let feedback else { return false }
+        return !feedback.isCorrect
     }
 
     private func optionState(_ index: Int) -> GuidedOptionButton.Appearance {
