@@ -1,0 +1,1637 @@
+{
+ "entries": [
+  {
+   "headword": "welcome",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Welcome to our school!",
+     "text": "Welcome to our hotel!",
+     "zh": "欢迎光临本酒店！"
+    }
+   ]
+  },
+  {
+   "headword": "winter",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "arrive",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our guests arrive from Tokyo on Friday evening.",
+     "zh": "我们的客人周五晚上从东京抵达。"
+    }
+   ]
+  },
+  {
+   "headword": "ball",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Kick the ball to me!",
+     "text": "Throw the ball to the dog.",
+     "zh": "把球扔给狗。"
+    }
+   ]
+  },
+  {
+   "headword": "below",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "dollar",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The dollar fell against the yen this week.",
+     "zh": "本周美元兑日元汇率下跌。"
+    }
+   ]
+  },
+  {
+   "headword": "eight",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "School starts at eight o'clock.",
+     "text": "The office opens at eight o'clock.",
+     "zh": "办公室八点开门。"
+    }
+   ]
+  },
+  {
+   "headword": "email",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I got an email from my cousin.",
+     "text": "I got an email from my manager.",
+     "zh": "我收到了经理的一封电子邮件。"
+    }
+   ]
+  },
+  {
+   "headword": "feeling",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "fly",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "fun",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "hotel",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel has a spa and two restaurants.",
+     "zh": "这家酒店有一个水疗中心和两家餐厅。"
+    }
+   ]
+  },
+  {
+   "headword": "interesting",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She has an interesting job at a museum.",
+     "zh": "她在一家博物馆有份有趣的工作。"
+    }
+   ]
+  },
+  {
+   "headword": "introduce",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Let me introduce my friend Lily.",
+     "text": "Let me introduce my colleague Lily.",
+     "zh": "我来介绍一下我的同事莉莉。"
+    }
+   ]
+  },
+  {
+   "headword": "kitchen",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Mum is cooking in the kitchen.",
+     "text": "My husband is cooking in the kitchen.",
+     "zh": "我丈夫在厨房做饭。"
+    },
+    {
+     "sense": 1,
+     "text": "The flat has a big kitchen with a view of the park.",
+     "zh": "这套公寓的厨房很大，能看到公园。"
+    }
+   ]
+  },
+  {
+   "headword": "popular",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "This restaurant is very popular with business people.",
+     "zh": "这家餐厅很受商务人士欢迎。"
+    }
+   ]
+  },
+  {
+   "headword": "push",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "seat",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "sport",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "spring",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "text",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "headword": "touch",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "village",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My grandparents live in a quiet village.",
+     "text": "My parents live in a quiet village.",
+     "zh": "我父母住在一个安静的村子里。"
+    }
+   ]
+  },
+  {
+   "headword": "yesterday",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "quickly",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "afternoon",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I have a piano lesson this afternoon.",
+     "text": "I have a meeting this afternoon.",
+     "zh": "我今天下午有个会。"
+    }
+   ]
+  },
+  {
+   "headword": "alone",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "artist",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "bird",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "copy",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Copy the words into your notebook.",
+     "text": "Copy the address into your phone.",
+     "zh": "把地址存到你的手机里。"
+    }
+   ]
+  },
+  {
+   "headword": "dinner",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We had dinner at a small restaurant by the river.",
+     "zh": "我们在河边一家小餐馆吃了晚饭。"
+    }
+   ]
+  },
+  {
+   "headword": "driver",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "dry",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "extra",
+   "tags": [
+    "time-quantity"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Bring an extra jumper in case it's cold.",
+     "text": "Bring an extra jumper in case it's cold.",
+     "zh": "多带一件毛衣，以防天冷。"
+    }
+   ]
+  },
+  {
+   "headword": "fair",
+   "tags": [
+    "law-politics"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "That's not fair! It's my turn.",
+     "text": "That's not fair; we booked this table first.",
+     "zh": "这不公平，这张桌子是我们先订的。"
+    }
+   ]
+  },
+  {
+   "headword": "fit",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "hall",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The concert is in the school hall.",
+     "text": "The concert is in the city hall.",
+     "zh": "音乐会在市政厅举行。"
+    }
+   ]
+  },
+  {
+   "headword": "heavy",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "hurt",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "internet",
+   "tags": [
+    "tech"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I found the answer on the internet.",
+     "text": "I found the restaurant on the internet.",
+     "zh": "我是在网上找到这家餐厅的。"
+    }
+   ]
+  },
+  {
+   "headword": "laugh",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The children laughed at the clown.",
+     "text": "Everyone laughed at the chairman's joke.",
+     "zh": "大家都被董事长的笑话逗笑了。"
+    }
+   ]
+  },
+  {
+   "headword": "married",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My aunt is married with two children.",
+     "text": "My sister is married with two children.",
+     "zh": "我姐姐已经结婚了，有两个孩子。"
+    }
+   ]
+  },
+  {
+   "headword": "mountain",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "partner",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Work with a partner and ask these questions.",
+     "text": "My business partner lives in Shanghai.",
+     "zh": "我的生意伙伴住在上海。"
+    }
+   ]
+  },
+  {
+   "headword": "pound",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "strange",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "wake up",
+   "tags": [
+    "health"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Please don't wake up the baby.",
+     "text": "Please don't wake up the other guests.",
+     "zh": "请不要吵醒其他客人。",
+     "cloze": "Please don't {{wake up}} the other guests."
+    }
+   ]
+  },
+  {
+   "headword": "pain",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "address",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "anywhere",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I can't find my pen anywhere.",
+     "text": "I can't find my passport anywhere.",
+     "zh": "我哪儿都找不到我的护照。"
+    }
+   ]
+  },
+  {
+   "headword": "bag",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Put your books in your bag.",
+     "text": "Put your laptop in your bag.",
+     "zh": "把笔记本电脑放进包里。"
+    }
+   ]
+  },
+  {
+   "headword": "band",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My brother plays the guitar in a band.",
+     "text": "My colleague plays the guitar in a band.",
+     "zh": "我同事在一个乐队里弹吉他。"
+    }
+   ]
+  },
+  {
+   "headword": "boat",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "bottom",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Write your name at the bottom of the page.",
+     "text": "Sign your name at the bottom of the page.",
+     "zh": "在这页底部签名。"
+    }
+   ]
+  },
+  {
+   "headword": "brown",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "bus",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I go to school by bus.",
+     "text": "I go to work by bus.",
+     "zh": "我坐公交车上班。"
+    }
+   ]
+  },
+  {
+   "headword": "chair",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "collect",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Mum collects me from school at four.",
+     "text": "I collect my car from the garage at four.",
+     "zh": "我四点去修车厂取车。"
+    }
+   ]
+  },
+  {
+   "headword": "competition",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "conversation",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "cool",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Your new trainers are really cool!",
+     "text": "Your new car is really cool!",
+     "zh": "你的新车真酷！"
+    }
+   ]
+  },
+  {
+   "headword": "cross",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Put a cross next to the wrong answers.",
+     "text": "Put a cross next to the dates you can't come.",
+     "zh": "在你来不了的日期旁打个叉。"
+    }
+   ]
+  },
+  {
+   "headword": "dad",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My dad is a bus driver.",
+     "text": "My dad was a bus driver for thirty years.",
+     "zh": "我爸爸当了三十年公交车司机。"
+    }
+   ]
+  },
+  {
+   "headword": "dance",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "We learned a new dance today.",
+     "text": "We learned a new dance at the wedding.",
+     "zh": "我们在婚礼上学了一支新舞。"
+    }
+   ]
+  },
+  {
+   "headword": "fill",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "guide",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "hate",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "horse",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "lady",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "mistake",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I made a mistake in my spelling.",
+     "text": "I made a mistake on the form.",
+     "zh": "我填表时出了个错。"
+    }
+   ]
+  },
+  {
+   "headword": "mouth",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "mum",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Mum, can I have a biscuit?",
+     "text": "My mum calls me every Sunday.",
+     "zh": "我妈妈每个星期天都给我打电话。"
+    }
+   ]
+  },
+  {
+   "headword": "nobody",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "online",
+   "tags": [
+    "tech"
+   ]
+  },
+  {
+   "headword": "perfect",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The weather was perfect for a picnic.",
+     "text": "The weather was perfect for lunch on the terrace.",
+     "zh": "天气很适合在露台上吃午饭。"
+    }
+   ]
+  },
+  {
+   "headword": "quick",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "ride",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I ride my bike to school.",
+     "text": "I ride my bike to work.",
+     "zh": "我骑自行车上班。"
+    }
+   ]
+  },
+  {
+   "headword": "tea",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "throw",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Throw the ball to me!",
+     "text": "Throw me the car keys!",
+     "zh": "把车钥匙扔给我！"
+    }
+   ]
+  },
+  {
+   "headword": "busy",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "weather",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "active",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "afraid",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My little brother is afraid of dogs.",
+     "text": "My wife is afraid of dogs.",
+     "zh": "我妻子怕狗。"
+    }
+   ]
+  },
+  {
+   "headword": "anybody",
+   "tags": [
+    "function-words"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Does anybody have a pencil?",
+     "text": "Does anybody have a pen?",
+     "zh": "有人有笔吗？"
+    }
+   ]
+  },
+  {
+   "headword": "beginning",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "burn",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "corner",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "cry",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "dangerous",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "earn",
+   "tags": [
+    "finance"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She earns pocket money by washing the car.",
+     "text": "She earns extra money by renting out a room.",
+     "zh": "她靠出租一个房间赚外快。"
+    }
+   ]
+  },
+  {
+   "headword": "excellent",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "famous",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She wants to be a famous singer.",
+     "text": "She wants to be a famous chef.",
+     "zh": "她想成为一名著名的厨师。"
+    }
+   ]
+  },
+  {
+   "headword": "female",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "flat",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "fresh",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "guess",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Guess what's in the box.",
+     "text": "Guess how much this bottle of wine cost.",
+     "zh": "猜猜这瓶葡萄酒多少钱。"
+    }
+   ]
+  },
+  {
+   "headword": "hill",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "interested",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I'm interested in science.",
+     "text": "I'm interested in art.",
+     "zh": "我对艺术感兴趣。"
+    }
+   ]
+  },
+  {
+   "headword": "lake",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "lesson",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I have a piano lesson on Friday.",
+     "text": "I have a piano lesson on Friday evening.",
+     "zh": "我周五晚上有钢琴课。"
+    }
+   ]
+  },
+  {
+   "headword": "lift",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "look for",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Can you help me look for my glasses?",
+     "text": "Can you help me look for my glasses?",
+     "zh": "你能帮我找找眼镜吗？",
+     "cloze": "Can you help me {{look for}} my glasses?"
+    }
+   ]
+  },
+  {
+   "headword": "lunch",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "male",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "newspaper",
+   "tags": [
+    "society-media"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Grandpa reads the newspaper every morning.",
+     "text": "My grandfather reads the newspaper every morning.",
+     "zh": "我祖父每天早上看报纸。"
+    }
+   ]
+  },
+  {
+   "headword": "photo",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "quarter",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "rich",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "ring",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "ship",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "sing",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The children sing a song every morning.",
+     "text": "The choir sings at the cathedral every Sunday.",
+     "zh": "合唱团每个星期天在大教堂演唱。"
+    }
+   ]
+  },
+  {
+   "headword": "smile",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "tonight",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "useful",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "This app is very useful for learning words.",
+     "text": "This app is very useful for booking trains.",
+     "zh": "这个应用订火车票很方便。"
+    }
+   ]
+  },
+  {
+   "headword": "wind",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "pair",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "tired",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "adult",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "advice",
+   "tags": [
+    "ideas-communication"
+   ]
+  },
+  {
+   "headword": "bridge",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "cash",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "clothes",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "coffee",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My parents drink coffee every morning.",
+     "text": "My wife and I drink coffee every morning.",
+     "zh": "我和妻子每天早上都喝咖啡。"
+    }
+   ]
+  },
+  {
+   "headword": "cook",
+   "tags": [
+    "food-drink"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad cooks dinner on Fridays.",
+     "text": "My husband cooks dinner on Fridays.",
+     "zh": "每周五我丈夫做晚饭。"
+    }
+   ]
+  },
+  {
+   "headword": "correct",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "All your answers are correct.",
+     "text": "All the figures in your report are correct.",
+     "zh": "你报告里的数字全都正确。"
+    }
+   ]
+  },
+  {
+   "headword": "daily",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "dear",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "double",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "engine",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "everywhere",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "excuse",
+   "tags": [
+    "people-relationships"
+   ]
+  },
+  {
+   "headword": "farm",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "finger",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "football",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The boys play football after school.",
+     "text": "My colleagues play football on Thursday nights.",
+     "zh": "我的同事们每周四晚上踢足球。"
+    }
+   ]
+  },
+  {
+   "headword": "gold",
+   "tags": [
+    "finance"
+   ]
+  },
+  {
+   "headword": "hole",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "library",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "meal",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "museum",
+   "tags": [
+    "culture-arts"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We visited the science museum.",
+     "text": "We visited the art museum.",
+     "zh": "我们参观了艺术博物馆。"
+    }
+   ]
+  },
+  {
+   "headword": "nurse",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "quiet",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "restaurant",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "rock",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "sky",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "slow",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "straight",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "surprise",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We made a surprise cake for Mum.",
+     "text": "We made a surprise dinner for my wife.",
+     "zh": "我们给我妻子准备了一顿惊喜晚餐。"
+    }
+   ]
+  },
+  {
+   "headword": "temperature",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "The baby has a temperature.",
+     "text": "My husband has a temperature.",
+     "zh": "我丈夫发烧了。"
+    }
+   ]
+  },
+  {
+   "headword": "theatre",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "warm",
+   "tags": [
+    "science-nature"
+   ]
+  },
+  {
+   "headword": "weak",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "wonderful",
+   "tags": [
+    "ideas-communication"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We had a wonderful time at the beach.",
+     "text": "We had a wonderful time in Lisbon.",
+     "zh": "我们在里斯本玩得非常开心。"
+    }
+   ]
+  },
+  {
+   "headword": "practise",
+   "tags": [
+    "education"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "He practises the piano every evening.",
+     "text": "He practises his French every evening.",
+     "zh": "他每天晚上练习法语。"
+    }
+   ]
+  },
+  {
+   "headword": "bright",
+   "tags": [
+    "shopping-style"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "He is a bright boy.",
+     "text": "She is a bright young lawyer.",
+     "zh": "她是一位聪明的年轻律师。"
+    }
+   ]
+  },
+  {
+   "headword": "capital",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 2,
+     "replace": "Start a sentence with a capital letter.",
+     "text": "Write your name in capital letters.",
+     "zh": "用大写字母写你的名字。"
+    }
+   ]
+  },
+  {
+   "headword": "cat",
+   "tags": [
+    "home"
+   ]
+  },
+  {
+   "headword": "fan",
+   "tags": [
+    "sport-leisure"
+   ]
+  },
+  {
+   "headword": "flight",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "fruit",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "invite",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She invited me to her birthday party.",
+     "text": "She invited me to her wedding.",
+     "zh": "她邀请我参加她的婚礼。"
+    }
+   ]
+  },
+  {
+   "headword": "journey",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "The journey to school takes twenty minutes.",
+     "text": "The journey to work takes twenty minutes.",
+     "zh": "上班路上要二十分钟。"
+    }
+   ]
+  },
+  {
+   "headword": "plane",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "shoulder",
+   "tags": [
+    "health"
+   ]
+  },
+  {
+   "headword": "yellow",
+   "tags": [
+    "shopping-style"
+   ]
+  },
+  {
+   "headword": "holiday",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "angry",
+   "tags": [
+    "people-relationships"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad was angry about the broken window.",
+     "text": "My husband was angry about the broken window.",
+     "zh": "我丈夫因为窗户被打破而生气。"
+    }
+   ]
+  },
+  {
+   "headword": "beach",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "We played on the beach all day.",
+     "text": "We spent all day on the beach.",
+     "zh": "我们在海滩上待了一整天。"
+    }
+   ]
+  },
+  {
+   "headword": "boss",
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "headword": "camera",
+   "tags": [
+    "culture-arts"
+   ]
+  },
+  {
+   "headword": "camp",
+   "tags": [
+    "travel"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I went to summer camp last year.",
+     "text": "We stayed at a camp in the mountains.",
+     "zh": "我们住在山里的一个营地。"
+    }
+   ]
+  },
+  {
+   "headword": "cycle",
+   "tags": [
+    "sport-leisure"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "I cycle to school when it's sunny.",
+     "text": "I cycle to work when it's sunny.",
+     "zh": "天晴时我骑车上班。"
+    }
+   ]
+  },
+  {
+   "headword": "desk",
+   "tags": [
+    "business"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "My books are on my desk.",
+     "text": "My laptop is on my desk.",
+     "zh": "我的笔记本电脑在办公桌上。"
+    }
+   ]
+  },
+  {
+   "headword": "egg",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "empty",
+   "tags": [
+    "function-words"
+   ]
+  },
+  {
+   "headword": "fix",
+   "tags": [
+    "home"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "Dad fixed my bike.",
+     "text": "The engineer fixed my laptop.",
+     "zh": "工程师修好了我的笔记本电脑。"
+    }
+   ]
+  },
+  {
+   "headword": "flower",
+   "tags": [
+    "science-nature"
+   ],
+   "examples": [
+    {
+     "sense": 1,
+     "replace": "She gave her mum some flowers.",
+     "text": "She gave her mother some flowers.",
+     "zh": "她送了她母亲一些花。"
+    }
+   ]
+  },
+  {
+   "headword": "get up",
+   "tags": [
+    "time-quantity"
+   ]
+  },
+  {
+   "headword": "guest",
+   "tags": [
+    "travel"
+   ]
+  },
+  {
+   "headword": "ice",
+   "tags": [
+    "food-drink"
+   ]
+  },
+  {
+   "headword": "jump",
+   "tags": [
+    "sport-leisure"
+   ]
+  }
+ ]
+}

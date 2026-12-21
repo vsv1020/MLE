@@ -3,6 +3,8 @@
 
     python3 scripts/seeds.py check [--lang en|fr|th] FILE...    # validate chunk files (JSON arrays)
     python3 scripts/seeds.py merge [--lang en|fr|th] CHUNK_DIR  # merge chunks into VocabLoop/Resources/Seeds
+    python3 scripts/seeds.py enrich [--lang en|fr|th] [--dry-run] [PATCH...]
+                                     # apply enrichment patches (default: content/enrich/<lang>/*.json)
 
 --lang defaults to en.
 
@@ -10,9 +12,30 @@ A chunk file is a JSON array of entries in the SeedEntry shape (see SeedPack.swi
 taken from each entry's "cefr". Merge keeps every entry already in the packs, drops invalid or
 duplicate entries (a word judged at two levels goes to the lower one), sorts by frequency rank and
 bumps each pack's version so installed apps re-import it.
+
+Enrich edits entries that are already in the packs: it sets topic tags (from TOPICS, the fixed
+vocabulary in content/enrich/topics.json), adds examples to a sense and replaces examples. A patch
+file is a JSON object:
+
+    {"entries": [
+      {"headword": "mandate", "homograph": 1,            # homograph optional, defaults to 1
+       "tags": ["law-politics", "business"],             # optional; sets the entry's tags exactly
+       "examples": [                                     # optional
+         {"sense": 1, "text": "...", "zh": "..."},                     # add (appended to the sense)
+         {"sense": 1, "text": "...", "zh": "...", "cloze": "... {{form}} ..."},
+         {"sense": 1, "replace": "old example text", "text": "...", "zh": "..."}   # replace in place
+       ]}
+    ]}
+
+Entries are found the way merge identifies them (folded headword + homograph) in any pack of the
+language. Every patch is validated before anything is written: unknown entries, unknown tags,
+missing translations and examples the app cannot blank are errors, and nothing is written if any
+patch has one. Re-running a patch changes nothing; a pack's version is bumped only when its
+content changed, and untouched entries keep their bytes, so diffs stay reviewable.
 """
 import glob
 import json
+import unicodedata
 import os
 import re
 import sys
@@ -71,7 +94,6 @@ def surface_forms(headword):
 
 def fold(text):
     """Mirror of ClozeMasker.fold: case- and diacritic-insensitive."""
-    import unicodedata
     decomposed = unicodedata.normalize("NFD", text.lower())
     return "".join(c for c in decomposed if not unicodedata.combining(c)).strip()
 
@@ -242,17 +264,242 @@ def cmd_merge(chunk_dir, lang="en"):
     print(f"rejected {rejected} invalid entries")
 
 
+ENRICH = os.path.join(ROOT, "content", "enrich")
+
+
+def load_topics():
+    """The fixed topic vocabulary shared by every language: {tag: Chinese display name}."""
+    with open(os.path.join(ENRICH, "topics.json"), encoding="utf-8") as f:
+        return json.load(f)["topics"]
+
+
+MAX_TAGS = 2
+
+
+def entry_key(headword, homograph, lang):
+    return (headword if lang == "th" else fold(headword), homograph or 1)
+
+
+def word_count(text, lang):
+    if lang == "th":
+        return None
+    return len(re.findall(r"[\w'\u2019-]+", text))
+
+
+def _example_obj(op):
+    ex = {"text": op["text"], "translations": {"zh": op["zh"]}}
+    if op.get("cloze"):
+        ex["cloze"] = op["cloze"]
+    return ex
+
+
+def _with_tags(entry, tags):
+    """The entry with its tags set, keeping key order (tags go after frequencyRank, as in the
+    hand-written entries)."""
+    if "tags" in entry:
+        out = dict(entry)
+        out["tags"] = list(tags)
+        return out
+    out = {}
+    placed = False
+    for k, v in entry.items():
+        if k in ("grammarNotes", "senses") and not placed:
+            out["tags"] = list(tags)
+            placed = True
+        out[k] = v
+    if not placed:
+        out["tags"] = list(tags)
+    return out
+
+
+def enrich_packs(packs, patches, lang, topics):
+    """Apply patches to packs ({name: pack dict}) in place.
+
+    patches: [(source name, patch dict)]. Returns (errors, warnings, stats). When errors is
+    non-empty the packs may be partly modified and must not be written.
+    """
+    errors, warnings = [], []
+    stats = {"tags": 0, "added": 0, "replaced": 0, "updated": 0}
+    index = {}
+    for name, pack in packs.items():
+        for i, e in enumerate(pack["entries"]):
+            index[entry_key(e["headword"], e.get("homograph", 1), lang)] = (name, i)
+    all_texts = {}
+    for name, pack in packs.items():
+        for e in pack["entries"]:
+            for s in e["senses"]:
+                for ex in s.get("examples") or []:
+                    all_texts.setdefault(ex["text"], e["headword"])
+
+    for src, patch in patches:
+        items = patch.get("entries") if isinstance(patch, dict) else None
+        if not isinstance(items, list):
+            errors.append(f"{src}: a patch is an object with an \"entries\" array")
+            continue
+        for item in items:
+            hw = item.get("headword")
+            where = f"{src}: {hw!r}"
+            if not isinstance(hw, str):
+                errors.append(f"{src}: entry without a headword")
+                continue
+            hom = item.get("homograph", 1)
+            loc = index.get(entry_key(hw, hom, lang))
+            if loc is None:
+                errors.append(f"{where}: no such entry (homograph {hom}) in the {lang} packs")
+                continue
+            unknown = set(item) - {"headword", "homograph", "tags", "examples", "note"}
+            if unknown:
+                errors.append(f"{where}: unknown keys {sorted(unknown)}")
+            name, i = loc
+            entry = packs[name]["entries"][i]
+            before = json.dumps(entry, ensure_ascii=False, sort_keys=True)
+
+            if "tags" in item:
+                tags = item["tags"]
+                if (not isinstance(tags, list) or not tags or len(tags) > MAX_TAGS
+                        or len(set(tags)) != len(tags)):
+                    errors.append(f"{where}: tags must be 1–{MAX_TAGS} distinct topics")
+                else:
+                    bad = [t for t in tags if t not in topics]
+                    if bad:
+                        errors.append(f"{where}: unknown tags {bad}; use one of {sorted(topics)}")
+                    elif entry.get("tags") != tags:
+                        entry = _with_tags(entry, tags)
+                        stats["tags"] += 1
+
+            for op in item.get("examples") or []:
+                n = op.get("sense", 1)
+                if not isinstance(n, int) or not 1 <= n <= len(entry["senses"]):
+                    errors.append(f"{where}: sense {n!r} does not exist")
+                    continue
+                text, zh = op.get("text"), op.get("zh")
+                if not isinstance(text, str) or not text.strip() or text != text.strip():
+                    errors.append(f"{where}: example text missing or untrimmed")
+                    continue
+                if not isinstance(zh, str) or not zh.strip():
+                    errors.append(f"{where}: {text!r}: zh translation missing")
+                    continue
+                cloze = op.get("cloze")
+                if cloze is not None:
+                    if (not isinstance(cloze, str) or cloze.count("{{") != 1
+                            or cloze.replace("{{", "").replace("}}", "") != text):
+                        errors.append(f"{where}: {text!r}: cloze must equal text with exactly one {{{{…}}}}")
+                        continue
+                new_ex = _example_obj(op)
+                if not example_has_target(entry["headword"], new_ex, lang):
+                    errors.append(f"{where}: {text!r}: the app cannot blank the headword here "
+                                  "(rephrase, or add \"cloze\" marking the form used)")
+                    continue
+                wc = word_count(text, lang)
+                if wc is not None and not 4 <= wc <= 20:
+                    warnings.append(f"{where}: {text!r}: {wc} words")
+                sense = dict(entry["senses"][n - 1])
+                exs = list(sense.get("examples") or [])
+                texts = [x["text"] for x in exs]
+                if "replace" in op:
+                    old = op["replace"]
+                    if old in texts:
+                        if text in texts and text != old:
+                            errors.append(f"{where}: {text!r} is already an example of sense {n}")
+                            continue
+                        j = texts.index(old)
+                        if exs[j] != new_ex:
+                            exs[j] = new_ex
+                            stats["replaced" if text != old else "updated"] += 1
+                    elif text in texts:
+                        j = texts.index(text)
+                        if exs[j] != new_ex:
+                            exs[j] = new_ex
+                            stats["updated"] += 1
+                    else:
+                        errors.append(f"{where}: sense {n} has no example {old!r} to replace")
+                        continue
+                else:
+                    if text in texts:
+                        j = texts.index(text)
+                        if exs[j] != new_ex:
+                            exs[j] = new_ex
+                            stats["updated"] += 1
+                    else:
+                        owner = all_texts.get(text)
+                        if owner is not None and owner != entry["headword"]:
+                            warnings.append(f"{where}: {text!r} is also an example of {owner!r}")
+                        exs.append(new_ex)
+                        all_texts.setdefault(text, entry["headword"])
+                        stats["added"] += 1
+                sense["examples"] = exs
+                senses = list(entry["senses"])
+                senses[n - 1] = sense
+                entry = dict(entry)
+                entry["senses"] = senses
+
+            if json.dumps(entry, ensure_ascii=False, sort_keys=True) != before:
+                for problem in check_entry(entry, lang):
+                    errors.append(f"{where}: {problem}")
+                packs[name]["entries"][i] = entry
+    return errors, warnings, stats
+
+
+def cmd_enrich(paths, lang="en", dry_run=False, seeds_dir=None):
+    seeds_dir = seeds_dir or SEEDS
+    if not paths:
+        paths = [os.path.join(ENRICH, lang)]
+    files = []
+    for path in paths:
+        if os.path.isdir(path):
+            files += sorted(glob.glob(os.path.join(path, "*.json")))
+        else:
+            files.append(path)
+    patches = []
+    for path in files:
+        with open(path, encoding="utf-8") as f:
+            patches.append((os.path.basename(path), json.load(f)))
+    topics = load_topics()
+    packs, originals = {}, {}
+    for name in PACKS_BY_LANG[lang]:
+        with open(os.path.join(seeds_dir, name + ".json"), encoding="utf-8") as f:
+            originals[name] = f.read()
+        packs[name] = json.loads(originals[name])
+    errors, warnings, stats = enrich_packs(packs, patches, lang, topics)
+    for w in warnings:
+        print("warning: " + w)
+    if errors:
+        for e in errors:
+            print("error: " + e)
+        print(f"{len(errors)} errors in {len(files)} patch files; nothing written")
+        return 1
+    for name, pack in packs.items():
+        body = json.loads(originals[name])
+        body["version"] = pack["version"]
+        if json.dumps(body, ensure_ascii=False) == json.dumps(pack, ensure_ascii=False):
+            print(f"{name}: unchanged (v{pack['version']})")
+            continue
+        pack["version"] += 1
+        if not dry_run:
+            with open(os.path.join(seeds_dir, name + ".json"), "w", encoding="utf-8") as f:
+                json.dump(pack, f, ensure_ascii=False, indent=1)
+                f.write("\n")
+        print(f"{name}: changed → v{pack['version']}" + (" (dry run)" if dry_run else ""))
+    print(f"{len(files)} patch files: {stats['tags']} entries retagged, {stats['added']} examples added, "
+          f"{stats['replaced']} replaced, {stats['updated']} updated")
+    return 0
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
     lang = "en"
     if len(args) >= 2 and args[1] == "--lang":
         lang = args[2] if len(args) > 2 else ""
         args = [args[0]] + args[3:]
+    dry_run = "--dry-run" in args
+    args = [a for a in args if a != "--dry-run"]
     if lang not in PACKS_BY_LANG:
         print(f"unknown --lang {lang!r}; use one of {sorted(PACKS_BY_LANG)}")
         sys.exit(2)
     if len(args) >= 2 and args[0] == "check":
         sys.exit(cmd_check(args[1:], lang))
+    if len(args) >= 1 and args[0] == "enrich":
+        sys.exit(cmd_enrich(args[1:], lang, dry_run))
     if len(args) == 2 and args[0] == "merge":
         cmd_merge(args[1], lang)
     else:

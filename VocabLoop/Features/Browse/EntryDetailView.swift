@@ -156,7 +156,7 @@ struct EntryDetailView: View {
                     Chip(pos.displayName)
                 }
                 ForEach(entry.tags, id: \.self) { tag in
-                    Chip(tag, color: Palette.brandPrimary)
+                    Chip(TopicTag.displayName(tag), color: Palette.brandPrimary)
                 }
             }
         }
