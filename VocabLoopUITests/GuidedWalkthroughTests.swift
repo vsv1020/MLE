@@ -92,7 +92,8 @@ final class GuidedWalkthroughTests: XCTestCase {
         if tapIfHittable("guided.speed.start", shotName: "speed-ready") { return "speed-start" }
         if app.buttons["guided.speed.yes"].exists, app.buttons["guided.speed.yes"].isHittable {
             if Int.random(in: 0..<6) == 0 { shot("speed") }
-            app.buttons["guided.speed.yes"].tap()
+            let yes: XCUIElement = app.buttons["guided.speed.yes"]
+            if yes.exists, yes.isHittable { yes.tap() }
             return "speed"
         }
         if tapIfHittable("guided.flip.remembered", shotName: "flip-back") { return "flip-grade" }
@@ -103,6 +104,9 @@ final class GuidedWalkthroughTests: XCTestCase {
             option.tap()
             // Catch the right-answer state before it moves on.
             shot("answered")
+            // A right answer moves on by itself after 0.8 s; let it, so the next look at the
+            // screen sees one item and not the handover between two.
+            Thread.sleep(forTimeInterval: 1.2)
             return "option"
         }
         let tile: XCUIElement = app.buttons.matching(
