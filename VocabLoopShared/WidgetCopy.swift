@@ -34,6 +34,23 @@ public enum WidgetCopy {
         "今天 \(max(0, reviewsToday))/\(dailyGoal)"
     }
 
+    /// The goal in full, in whichever terms the snapshot's study style counts in: cards against
+    /// the daily goal, or guided sets against one set.
+    public static func goalCaption(_ snapshot: WidgetSnapshot) -> String {
+        guard let sets = snapshot.setsToday else {
+            return goal(reviewsToday: snapshot.reviewsToday, dailyGoal: snapshot.dailyGoal)
+        }
+        return sets > 0 ? "今天完成 \(sets) 组" : "今天的目标：一组"
+    }
+
+    /// ``goalCaption(_:)`` for a narrow line.
+    public static func goalCaptionShort(_ snapshot: WidgetSnapshot) -> String {
+        guard let sets = snapshot.setsToday else {
+            return goalShort(reviewsToday: snapshot.reviewsToday, dailyGoal: snapshot.dailyGoal)
+        }
+        return sets > 0 ? "今天 \(sets) 组" : "今天 0/1 组"
+    }
+
     /// "7-day streak".
     public static func streak(_ streak: Int) -> String { "连续打卡 \(streak) 天" }
 
@@ -56,8 +73,8 @@ public enum WidgetCopy {
         guard let snapshot = state.snapshot else { return emptyTitle }
         if state.kind == .stale { return staleTitle }
         let head = snapshot.dueNow == 0 ? caughtUp : due(snapshot.dueNow)
-        guard snapshot.dailyGoal > 0 else { return head }
-        return "\(head) · \(goalShort(reviewsToday: snapshot.reviewsToday, dailyGoal: snapshot.dailyGoal))"
+        guard snapshot.hasGoal else { return head }
+        return "\(head) · \(goalCaptionShort(snapshot))"
     }
 
     /// One sentence for VoiceOver, for every family.
@@ -68,8 +85,8 @@ public enum WidgetCopy {
         case .current:
             guard let snapshot = state.snapshot else { return emptyTitle }
             var parts: [String] = [state.isCaughtUp ? caughtUp : dueWords(snapshot.dueNow)]
-            if snapshot.dailyGoal > 0 {
-                parts.append(goal(reviewsToday: snapshot.reviewsToday, dailyGoal: snapshot.dailyGoal))
+            if snapshot.hasGoal {
+                parts.append(goalCaption(snapshot))
             }
             if snapshot.streak > 0 { parts.append(streak(snapshot.streak)) }
             return parts.joined(separator: "，")

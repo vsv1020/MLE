@@ -79,7 +79,7 @@ public final class NotificationService {
 
         await scheduleDailyReminder(preferences: preferences, dueCount: dueCount)
         if preferences.dailyWordNotificationEnabled {
-            await scheduleDailyWordNudge(preferences: preferences)
+            await scheduleDailyWordNudge(preferences: preferences, dueCount: dueCount)
         }
         await refreshStreakReminder(
             preferences: preferences, streak: streak, studiedToday: studiedToday, now: Date()
@@ -214,10 +214,42 @@ public final class NotificationService {
         )
     }
 
-    private func scheduleDailyWordNudge(preferences: StudyPreferences) async {
+    /// Rewrite the pending morning reminder with today's text. Schedules nothing when it is
+    /// switched off or not permitted. Same identifier, so it replaces rather than adds.
+    public func refreshDailyWordNudge(preferences: StudyPreferences, dueCount: Int) async {
+        guard preferences.remindersEnabled, preferences.dailyWordNotificationEnabled else { return }
+        let generation = streakReminderGeneration
+        guard await authorizationStatus() == .authorized else { return }
+        // Reminders may have been cancelled or rewritten while this waited.
+        guard generation == streakReminderGeneration else { return }
+        await scheduleDailyWordNudge(preferences: preferences, dueCount: dueCount)
+    }
+
+    /// The morning reminder's words. Classic style counts the day's new words. Guided style has
+    /// no daily new-word number (a set picks its own), so it gives the reviews due and how long a
+    /// set takes; "至少" because the reminder repeats and the pile only grows until it is studied.
+    static func dailyWordContent(preferences: StudyPreferences, dueCount: Int) -> (title: String, body: String) {
+        guard preferences.studyStyle == .guided else {
+            return (
+                "今天的新词准备好了",
+                "\(preferences.newWordsPerDay) 个\(preferences.activeLanguage.displayName)新词在等你。"
+            )
+        }
+        let minutes = SetBuilder.estimatedMinutes(itemCount: preferences.effectiveSetSize)
+        let length = "一组约 \(minutes) 分钟。"
+        return ("今天的一组准备好了", dueCount > 0 ? "至少 \(dueCount) 个复习到期。\(length)" : length)
+    }
+
+    /// 9am, or 8am when the daily reminder is set for 9am.
+    static func dailyWordNudgeHour(preferences: StudyPreferences) -> Int {
+        (preferences.reminderHour == 9 && preferences.reminderMinute == 0) ? 8 : 9
+    }
+
+    private func scheduleDailyWordNudge(preferences: StudyPreferences, dueCount: Int) async {
         let content = UNMutableNotificationContent()
-        content.title = "今天的新词准备好了"
-        content.body = "\(preferences.newWordsPerDay) 个\(preferences.activeLanguage.displayName)新词在等你。"
+        let text = Self.dailyWordContent(preferences: preferences, dueCount: dueCount)
+        content.title = text.title
+        content.body = text.body
         content.sound = nil
         content.interruptionLevel = .passive
 
@@ -225,8 +257,7 @@ public final class NotificationService {
         // notifications in the same minute read as a bug. The reminder time is the user's to
         // choose, though, and 9am is a perfectly ordinary choice, so the collision has to be
         // checked rather than assumed away.
-        let nudgeHour = (preferences.reminderHour == 9 && preferences.reminderMinute == 0) ? 8 : 9
-        var components = DateComponents(hour: nudgeHour, minute: 0)
+        var components = DateComponents(hour: Self.dailyWordNudgeHour(preferences: preferences), minute: 0)
         components.timeZone = preferences.timeZone
         let trigger = UNCalendarNotificationTrigger(dateMatching: components, repeats: true)
 

@@ -96,9 +96,9 @@ struct TodayNumbers: View {
                     .foregroundStyle(Palette.textSecondary)
             }
             Spacer(minLength: 0)
-            if snapshot.dailyGoal > 0, let progress = state.goalProgress {
+            if let progress = state.goalProgress {
                 GoalBar(progress: progress)
-                Text(WidgetCopy.goal(reviewsToday: snapshot.reviewsToday, dailyGoal: snapshot.dailyGoal))
+                Text(WidgetCopy.goalCaption(snapshot))
                     .font(Typography.chip)
                     .foregroundStyle(Palette.textSecondary)
                     .monospacedDigit()
@@ -126,7 +126,7 @@ struct TodaySmallView: View {
                         width: 44
                     )
                     // Above the goal caption, not on top of it.
-                    .padding(.bottom, snapshot.dailyGoal > 0 ? 26 : 0)
+                    .padding(.bottom, snapshot.hasGoal ? 26 : 0)
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(WidgetCopy.accessibilityLabel(state))

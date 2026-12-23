@@ -402,6 +402,24 @@ public final class EngagementService {
         await notifications.refreshStreakReminder(
             preferences: preferences, streak: streak, studiedToday: studiedToday, now: now
         )
+        // The morning reminder repeats with the text it was scheduled with, and in guided style
+        // that text counts due reviews, so it is rewritten here as well as from Settings.
+        await notifications.refreshDailyWordNudge(
+            preferences: preferences,
+            dueCount: dueAtNextDailyWordNudge(preferences: preferences, now: now)
+        )
+    }
+
+    /// Reviews of the active language that will be due when the morning reminder next fires.
+    private func dueAtNextDailyWordNudge(preferences: StudyPreferences, now: Date) -> Int {
+        let fireDate = StudyCalendar(preferences: preferences).nextOccurrence(
+            hour: NotificationService.dailyWordNudgeHour(preferences: preferences), minute: 0, after: now
+        ) ?? now
+        let languageCode = preferences.activeLanguageCode
+        let cards = (try? context.fetch(
+            FetchDescriptor<Card>(predicate: #Predicate { $0.languageCode == languageCode })
+        )) ?? []
+        return cards.filter { $0.phase != .new && $0.isDue(at: fireDate) }.count
     }
 
     /// Write the widget snapshot file. Never throws: a stale widget is not worth an error.
@@ -441,7 +459,9 @@ public final class EngagementService {
                     accessories: look.accessories.map(\.rawValue),
                     updatedAt: now,
                     dayEndsAt: dayEndsAt,
-                    dueTomorrow: dueTomorrow
+                    dueTomorrow: dueTomorrow,
+                    // Guided style counts its day in sets, so the widget does too.
+                    setsToday: preferences.studyStyle == .guided ? (today?.setsCompleted ?? 0) : nil
                 )
             )
             // The one place the file changes, so the one place the widgets are told to re-read
