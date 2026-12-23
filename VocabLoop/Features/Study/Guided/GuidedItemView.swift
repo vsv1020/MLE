@@ -1,10 +1,12 @@
 import SwiftUI
+import UIKit
 
 /// One item of a guided set: the question in its format, then the feedback.
 ///
 /// Right answers turn green and move on by themselves after
-/// ``GuidedSetSession/autoAdvanceDelay``; a tap during that moment holds the item so it can be
-/// read, and "继续" moves on. Wrong answers show the word panel and wait for "继续". The engine
+/// ``GuidedSetSession/autoAdvanceDelay``; a tap during that moment holds the item, shows the
+/// word panel, and "继续" moves on. Wrong answers show the word panel and wait for "继续"; a near
+/// miss and VoiceOver wait for it too. The engine
 /// grades and plays the haptic the moment an answer is given; nothing here grades.
 ///
 /// Identity is keyed on the item by the caller (`.id`), so the typed text, the hold and the
@@ -24,6 +26,9 @@ struct GuidedItemView: View {
     /// `typed`: the text field.
     @State private var typedText = ""
     @FocusState private var isFieldFocused: Bool
+    /// `false` for the first moment of an item, so a second tap meant for the last one lands on
+    /// nothing.
+    @State private var acceptsInput = false
 
     private var entry: Entry? { card.entry }
     private var feedback: GuidedFeedback? { session.feedback }
@@ -37,9 +42,10 @@ struct GuidedItemView: View {
         dependencies.preferences?.showPhonetics ?? true
     }
 
-    /// The right answer is on screen and the set is about to move on.
+    /// The right answer is on screen and the set is about to move on. Never with VoiceOver,
+    /// which needs longer than a moment to read it out.
     private var isAutoAdvancing: Bool {
-        (feedback?.autoAdvances ?? false) && !isHolding
+        (feedback?.autoAdvances ?? false) && !isHolding && !UIAccessibility.isVoiceOverRunning
     }
 
     var body: some View {
@@ -50,12 +56,15 @@ struct GuidedItemView: View {
                     metaRow
                     formatBody
                     if let feedback {
-                        resultLine(feedback)
-                            .id("guided.resultAnchor")
-                        if !feedback.isCorrect {
-                            GuidedWordPanel(card: card, question: question, language: language)
-                                .transition(.opacity)
+                        VStack(alignment: .leading, spacing: Spacing.lg) {
+                            resultLine(feedback)
+                            // A wrong answer always teaches; a right one when it is held.
+                            if !feedback.isCorrect || isHolding {
+                                GuidedWordPanel(card: card, question: question, language: language)
+                                    .transition(.opacity)
+                            }
                         }
+                        .id("guided.resultAnchor")
                     }
                 }
                 .padding(.horizontal, Spacing.md)
@@ -66,12 +75,13 @@ struct GuidedItemView: View {
             // A wrong answer's explanation sits below the options; bring it into view rather
             // than leave it under the "继续" button.
             .onChange(of: session.feedback) { (_: GuidedFeedback?, newValue: GuidedFeedback?) in
-                guard let newValue, !newValue.isCorrect else { return }
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
-                    withAnimation(.easeOut(duration: 0.25)) {
-                        proxy.scrollTo("guided.resultAnchor", anchor: .top)
-                    }
-                }
+                guard let newValue else { return }
+                announce(newValue)
+                guard !newValue.isCorrect else { return }
+                scrollToResult(proxy)
+            }
+            .onChange(of: isHolding) { (_: Bool, holding: Bool) in
+                if holding { scrollToResult(proxy) }
             }
             }
             // Only while the right answer is showing: a tap holds the item. Added after the
@@ -88,8 +98,35 @@ struct GuidedItemView: View {
             bottomBar
         }
         .animation(Motion.reveal(reduceMotion), value: isAnswered)
+        .animation(Motion.reveal(reduceMotion), value: isHolding)
         .task(id: isAnswered) {
             await autoAdvanceIfRight()
+        }
+        .task {
+            try? await Task.sleep(for: .milliseconds(300))
+            guard !Task.isCancelled else { return }
+            acceptsInput = true
+        }
+    }
+
+    private func scrollToResult(_ proxy: ScrollViewProxy) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) {
+            withAnimation(.easeOut(duration: 0.25)) {
+                proxy.scrollTo("guided.resultAnchor", anchor: .top)
+            }
+        }
+    }
+
+    private func announce(_ feedback: GuidedFeedback) {
+        guard UIAccessibility.isVoiceOverRunning else { return }
+        // A self-graded card's answer is its meaning, not the word on screen.
+        let answer = question.kind == .flip ? (entry?.primarySense?.meaning ?? question.answerText) : question.answerText
+        let text = GuidedCopy.announcement(
+            isCorrect: feedback.isCorrect, wasNearMiss: feedback.wasNearMiss, answer: answer
+        )
+        // After the screen has changed, or the change talks over it.
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.1) {
+            UIAccessibility.post(notification: .announcement, argument: text)
         }
     }
 
@@ -162,7 +199,7 @@ struct GuidedItemView: View {
             } else {
                 headwordBlock
             }
-            instruction("这个词在这里的意思是")
+            instruction(question.contextPrompt != nil ? "这个词在这里的意思是" : "这个词的意思是")
             options
             if !isWrongAnswered {
                 HStack {
@@ -172,11 +209,16 @@ struct GuidedItemView: View {
                         .accessibilityIdentifier("guided.dontKnow")
                     Spacer()
                     if session.canMarkKnown {
-                        QuietButton("我认识") { session.markKnown() }
-                            .accessibilityHint("跳过这个词，计入已认识，换下一个新词")
-                            .accessibilityIdentifier("guided.markKnown")
+                        QuietButton("我认识") {
+                            guard acceptsInput else { return }
+                            session.markKnown()
+                        }
+                        .accessibilityHint("跳过这个词，计入已认识，换下一个新词")
+                        .accessibilityIdentifier("guided.markKnown")
                     }
                 }
+                // The button's own padding would set its text in from the options' edge.
+                .padding(.leading, -Spacing.sm)
             }
         }
     }
@@ -209,7 +251,20 @@ struct GuidedItemView: View {
             .accessibilityIdentifier("guided.listen")
             .task(id: question.cardID) { speak(question.answerText) }
             options
-            dontKnowRow
+            if !isAnswered {
+                HStack {
+                    QuietButton("不知道") { session.giveUp() }
+                        .accessibilityIdentifier("guided.dontKnow")
+                    Spacer()
+                    QuietButton("现在不方便听") {
+                        guard acceptsInput else { return }
+                        session.optOutOfListening()
+                    }
+                    .accessibilityHint("这个词改为看词选义，本组不再出听音题")
+                    .accessibilityIdentifier("guided.listen.optOut")
+                }
+                .padding(.leading, -Spacing.sm)
+            }
         }
     }
 
@@ -217,11 +272,7 @@ struct GuidedItemView: View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             instruction("选出空缺的词")
             if let cloze = question.clozePrompt {
-                Text(isAnswered ? cloze.revealed : cloze.masked)
-                    .font(sentenceFont)
-                    .foregroundStyle(Palette.textPrimary)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityLabel(isAnswered ? cloze.revealed : cloze.accessibleMasked)
+                clozeSentence(cloze)
             }
             options
             dontKnowRow
@@ -232,11 +283,7 @@ struct GuidedItemView: View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             instruction("写出这个词")
             if let cloze = question.clozePrompt {
-                Text(isAnswered ? cloze.revealed : cloze.masked)
-                    .font(sentenceFont)
-                    .foregroundStyle(Palette.textPrimary)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityLabel(isAnswered ? cloze.revealed : cloze.accessibleMasked)
+                clozeSentence(cloze)
                 Text(question.prompt ?? entry?.primarySense?.meaning ?? "")
                     .font(Typography.body)
                     .foregroundStyle(Palette.textSecondary)
@@ -259,6 +306,7 @@ struct GuidedItemView: View {
             if !isAnswered {
                 TextField("输入单词", text: $typedText)
                     .font(Typography.wordTitle)
+                    .keyboardType(.asciiCapable)
                     .textInputAutocapitalization(.never)
                     .autocorrectionDisabled()
                     .submitLabel(.done)
@@ -281,8 +329,8 @@ struct GuidedItemView: View {
 
                 HStack(spacing: Spacing.sm) {
                     if session.canRequestHint {
-                        QuietButton("提示") { session.requestHint() }
-                            .accessibilityHint("每用一次提示，这一题的评分降一档")
+                        QuietButton("提示（降一档）") { session.requestHint() }
+                            .accessibilityHint("用过提示，这一题的评分降一档")
                             .accessibilityIdentifier("guided.hint")
                     }
                     QuietButton("不知道") {
@@ -295,6 +343,7 @@ struct GuidedItemView: View {
                         .frame(maxWidth: 140)
                         .accessibilityIdentifier("guided.submit")
                 }
+                .padding(.leading, -Spacing.sm)
             }
         }
     }
@@ -304,7 +353,12 @@ struct GuidedItemView: View {
     }
 
     private func submitTyped() {
-        guard !trimmedTyped.isEmpty else { return }
+        guard !trimmedTyped.isEmpty else {
+            // Return on an empty field keeps the keyboard up. Set after the submit, which
+            // takes the focus away first.
+            DispatchQueue.main.async { isFieldFocused = true }
+            return
+        }
         isFieldFocused = false
         session.submitTyped(trimmedTyped)
     }
@@ -340,7 +394,10 @@ struct GuidedItemView: View {
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                dontKnowRow
+                // With every tile placed, "确定" below is the way on.
+                if !session.canSubmitTiles {
+                    dontKnowRow
+                }
             }
         }
     }
@@ -357,7 +414,7 @@ struct GuidedItemView: View {
                 .foregroundStyle(Palette.textPrimary)
                 .padding(.horizontal, Spacing.sm)
                 .padding(.vertical, Spacing.xs)
-                .frame(minHeight: 40)
+                .frame(minWidth: LayoutMetrics.minimumTapTarget, minHeight: LayoutMetrics.minimumTapTarget)
                 .background(Palette.surface, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
                 .overlay(
                     RoundedRectangle(cornerRadius: 10, style: .continuous)
@@ -416,6 +473,20 @@ struct GuidedItemView: View {
             .accessibilityLabel(prompt.revealed)
     }
 
+    /// The blank until answered, then the sentence with the right word filled in and emphasised.
+    @ViewBuilder
+    private func clozeSentence(_ cloze: ClozePrompt) -> some View {
+        if isAnswered {
+            emphasisedSentence(cloze)
+        } else {
+            Text(cloze.masked)
+                .font(sentenceFont)
+                .foregroundStyle(Palette.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityLabel(cloze.accessibleMasked)
+        }
+    }
+
     private var sentenceFont: Font {
         .system(.title3, design: .serif)
     }
@@ -433,8 +504,11 @@ struct GuidedItemView: View {
                 // explanation below fits on screen without scrolling.
                 if !isWrongAnswered || optionState(index) != .dimmed {
                 GuidedOptionButton(text: option.text, state: optionState(index)) {
+                    guard acceptsInput else { return }
                     session.choose(optionIndex: index)
                 }
+                // The others go at once: sliding them out draws the eye away from the answer.
+                .transition(.identity)
                 .disabled(isAnswered)
                 .accessibilityLabel("选项 \(index + 1)：\(option.text)")
                 .accessibilityIdentifier("guided.option.\(index)")
@@ -442,6 +516,7 @@ struct GuidedItemView: View {
                 }
             }
         }
+        .animation(nil, value: isAnswered)
     }
 
     private var isWrongAnswered: Bool {
@@ -464,6 +539,7 @@ struct GuidedItemView: View {
                     .accessibilityIdentifier("guided.dontKnow")
                 Spacer()
             }
+            .padding(.leading, -Spacing.sm)
         }
     }
 
@@ -507,11 +583,10 @@ struct GuidedItemView: View {
         return "正确"
     }
 
-    /// What the learner answered, so a wrong answer is seen against the right one.
+    /// What the learner answered, so a wrong answer is seen against the right one. Nothing for
+    /// a picked option: it is already marked red.
     private func wrongAnswerText(_ feedback: GuidedFeedback) -> String? {
-        if let index = feedback.chosenIndex, question.options.indices.contains(index) {
-            return "你选的是：\(question.options[index].text)"
-        }
+        if feedback.chosenIndex != nil { return nil }
         if let typed = feedback.typedAnswer, !typed.isEmpty {
             return "你写的是：\(typed)"
         }
@@ -529,13 +604,19 @@ struct GuidedItemView: View {
 
     @ViewBuilder
     private var bottomBar: some View {
-        if let feedback {
-            if !feedback.isCorrect || isHolding {
+        if feedback != nil {
+            if !isAutoAdvancing {
                 controlBar {
                     PrimaryButton("继续") { session.advance() }
                         .keyboardShortcut(.defaultAction)
                         .accessibilityIdentifier("guided.continue")
                 }
+            }
+        } else if session.canSubmitTiles {
+            controlBar {
+                PrimaryButton("确定") { session.submitTiles() }
+                    .keyboardShortcut(.defaultAction)
+                    .accessibilityIdentifier("guided.tiles.submit")
             }
         } else if question.kind == .flip {
             controlBar {
@@ -573,7 +654,8 @@ struct GuidedItemView: View {
     /// Wait out the engine's delay, then move on — unless the learner held the item, or it has
     /// already moved on some other way.
     private func autoAdvanceIfRight() async {
-        guard let feedback = session.feedback, feedback.autoAdvances else { return }
+        guard let feedback = session.feedback, feedback.autoAdvances,
+              !UIAccessibility.isVoiceOverRunning else { return }
         let nanoseconds = UInt64(GuidedSetSession.autoAdvanceDelay * 1_000_000_000)
         try? await Task.sleep(nanoseconds: nanoseconds)
         guard !Task.isCancelled, !isHolding, session.feedback != nil else { return }
@@ -581,8 +663,8 @@ struct GuidedItemView: View {
     }
 }
 
-/// The compact word panel after a wrong answer: the word, its reading, the Chinese meaning, the
-/// example the question used and a speak button (docs/STUDY-LOOP-1.1.md §4).
+/// The compact word panel after a wrong answer (or a held right one): the word, its reading,
+/// the Chinese meaning, the example the question used and a speak button (docs/STUDY-LOOP-1.1.md §4).
 struct GuidedWordPanel: View {
     let card: Card
     let question: Question
@@ -616,7 +698,8 @@ struct GuidedWordPanel: View {
                         .foregroundStyle(Palette.textTertiary)
                 }
             }
-            if let phonetic = entry?.phonetic, !phonetic.isEmpty {
+            if dependencies.preferences?.showPhonetics ?? true,
+               let phonetic = entry?.phonetic, !phonetic.isEmpty {
                 Text(phonetic)
                     .font(Typography.phonetic)
                     .foregroundStyle(Palette.textSecondary)

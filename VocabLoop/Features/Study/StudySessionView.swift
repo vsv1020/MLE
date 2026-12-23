@@ -51,8 +51,8 @@ struct StudySessionView: View {
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
             .overlay(alignment: .top) {
-                // No toasts in a guided set (docs/STUDY-LOOP-1.1.md §6).
-                if let toast, model.phase != .guided {
+                // No toasts in guided style (docs/STUDY-LOOP-1.1.md §6).
+                if let toast, model.phase != .guided, !hidesRewardChrome {
                     RewardToast(event: toast.event) { showNextToast() }
                         .id(toast.id)
                         .padding(.horizontal, Spacing.md)
@@ -110,6 +110,12 @@ struct StudySessionView: View {
                 // A Lock Screen activity that went stale while the app was away is ended rather
                 // than revived; the next grade starts a fresh one.
                 model.liveActivityDidBecomeActive()
+                // An intro, summary or resting screen left from an earlier study day is
+                // replaced with today's set.
+                if model.phase == .guided, model.guided?.isFromEarlierStudyDay(now: Date()) == true {
+                    isGuidedResting = false
+                    startSession()
+                }
                 // Time spent in another app is not recall time; the quiz on screen starts its
                 // response clock again rather than grading the answer "slow".
                 model.restartQuestionClock()
@@ -130,11 +136,17 @@ struct StudySessionView: View {
             // rebuilt rather than resumed. Reviews already graded are in the store, not in
             // this queue, so nothing is lost by starting again.
             startSession()
+            // A set in progress is kept as it was; the time in the library is not thinking time.
+            model.restartQuestionClock()
+            model.guided?.restartQuestionClock()
         }) {
             MainTabView()
                 .environment(\.guidedSetStatus, guidedStatus)
         }
-        .sheet(isPresented: $isShowingLanguages) {
+        .sheet(isPresented: $isShowingLanguages, onDismiss: {
+            model.restartQuestionClock()
+            model.guided?.restartQuestionClock()
+        }) {
             LanguageSwitcherSheet {
                 // The queue on screen was built for the old language. Same rebuild as closing
                 // the library after a switch in Settings: graded reviews are already stored.
@@ -197,8 +209,10 @@ struct StudySessionView: View {
                 // Trailing, because the direction badge and headword are centred and the
                 // leading corner is under the library button.
                 .overlay(alignment: .topTrailing) {
-                    mochiButton
-                        .offset(x: -18, y: -12)
+                    if !hidesRewardChrome {
+                        mochiButton
+                            .offset(x: -18, y: -12)
+                    }
                 }
                 // Identity keyed on the card so SwiftUI treats each card as a new view.
                 .id(card.cardID)
@@ -247,8 +261,11 @@ struct StudySessionView: View {
                     onMochi: { isShowingMochi = true },
                     onNextSet: {
                         isGuidedResting = false
-                        // Read the topic afresh rather than `startNextSet()`, which keeps the
-                        // previous set's topic and so would ignore a switch to 不限主题.
+                        // `startNextSet` reads the topic afresh, so a switch to 不限主题 counts.
+                        guided.startNextSet()
+                    },
+                    onRetry: {
+                        isGuidedResting = false
                         guided.start(topic: dependencies.preferences?.studyTopic)
                     },
                     onRest: {
@@ -352,6 +369,17 @@ struct StudySessionView: View {
             itemCount: guided?.itemCount ?? 0,
             setSize: dependencies.preferences?.effectiveSetSize ?? StudyPreferences.defaultSetSize
         )
+    }
+
+    /// Guided style keeps its quiet screen in the sessions that still run on the classic queue
+    /// (a deck, study-ahead): no candy, combo, toasts, flame or Mochi.
+    static func hidesRewardChrome(style: StudyStyle, phase: StudyViewModel.Phase) -> Bool {
+        style == .guided && phase != .guided
+    }
+
+    private var hidesRewardChrome: Bool {
+        guard let preferences = dependencies.preferences else { return false }
+        return Self.hidesRewardChrome(style: dependencies.studyStyle(for: preferences), phase: model.phase)
     }
 
     /// The chip naming the language being studied. Root only: a deck session is one deck in one
@@ -559,7 +587,9 @@ struct StudySessionView: View {
 
                 // On every phase, goal screen included: the flame is how today's effort shows up
                 // after the session as well as during it.
-                StreakFlame(streak: model.streak.current, isLit: model.studiedToday)
+                if !hidesRewardChrome {
+                    StreakFlame(streak: model.streak.current, isLit: model.studiedToday)
+                }
 
                 Menu {
                     if model.canUndo {
@@ -602,12 +632,12 @@ struct StudySessionView: View {
             // 375pt phone it has no room left. The combo and candy are reviewing only: the goal
             // and summary screens show their own numbers. The language chip stays on every phase,
             // because "nothing to study" in the wrong language is exactly when it is needed.
-            if model.phase == .reviewing || activeLanguage != nil {
+            if (model.phase == .reviewing && !hidesRewardChrome) || activeLanguage != nil {
                 HStack(spacing: Spacing.xs) {
                     if let activeLanguage {
                         LanguageChip(language: activeLanguage) { isShowingLanguages = true }
                     }
-                    if model.phase == .reviewing {
+                    if model.phase == .reviewing && !hidesRewardChrome {
                         ComboBanner(combo: model.combo, candy: model.candyTotal)
                     } else {
                         Spacer(minLength: 0)

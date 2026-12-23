@@ -113,10 +113,12 @@ final class GuidedWalkthroughTests: XCTestCase {
             Thread.sleep(forTimeInterval: 1.2)
             return "option"
         }
-        let tile: XCUIElement = app.buttons.matching(
+        if tapIfHittable("guided.tiles.submit", shotName: "tiles-ready") { return "tiles-submit" }
+        // Placed tiles come first on screen, so the last match is one still to be placed.
+        let tiles: [XCUIElement] = app.buttons.matching(
             NSPredicate(format: "identifier BEGINSWITH 'guided.tile.'")
-        ).firstMatch
-        if tile.exists, tile.isHittable {
+        ).allElementsBoundByIndex
+        if let tile = tiles.last, tile.exists, tile.isHittable {
             shot("tiles")
             tile.tap()
             return "tile"

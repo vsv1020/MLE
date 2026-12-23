@@ -90,6 +90,37 @@ final class GuidedDisplayTests: XCTestCase {
         XCTAssertEqual(nothing.actionTitle, "开始一组")
     }
 
+    private func summary(estimate: Int, change: Int, learning: Int) -> SetSummary {
+        SetSummary(
+            itemCount: 12, newWords: 0, wordsMarkedKnown: 0, correctCount: 0, answeredCount: 0,
+            durationSeconds: 60, speedScore: nil, speedBest: nil, isNewSpeedBest: false,
+            vocabularyEstimate: estimate, vocabularyChangeToday: change, wordsInLearning: learning,
+            currentBand: nil, isFirstSetToday: true, streak: 1
+        )
+    }
+
+    func testAZeroIsReplacedByTheWordsInLearning() {
+        XCTAssertEqual(GuidedCopy.estimateLine(summary(estimate: 40, change: 3, learning: 4)), "词汇量估计 40（今天 +3）")
+        XCTAssertEqual(GuidedCopy.estimateLine(summary(estimate: 40, change: 0, learning: 4)), "词汇量估计 40（4 个词学习中）")
+        XCTAssertEqual(GuidedCopy.estimateLine(summary(estimate: 40, change: 0, learning: 0)), "词汇量估计 40")
+        XCTAssertEqual(GuidedCopy.estimateLine(summary(estimate: 0, change: 0, learning: 6)), "6 个词学习中")
+        XCTAssertNil(summary(estimate: 0, change: 0, learning: 6).accuracy)
+    }
+
+    func testSpokenResultsAndTheEndOfTheClock() {
+        XCTAssertEqual(GuidedCopy.announcement(isCorrect: true, wasNearMiss: false, answer: "apple"), "答对")
+        XCTAssertEqual(GuidedCopy.announcement(isCorrect: false, wasNearMiss: false, answer: "apple"), "答错，正确答案是 apple")
+        XCTAssertEqual(GuidedCopy.announcement(isCorrect: true, wasNearMiss: true, answer: "apple"), "答对，拼写接近，正确拼写是 apple")
+        XCTAssertEqual(GuidedCopy.timeUpLine(score: 12), "时间到 · 得分 12")
+    }
+
+    func testGuidedStyleHidesTheRewardChromeOutsideASet() {
+        XCTAssertTrue(StudySessionView.hidesRewardChrome(style: .guided, phase: .reviewing))
+        XCTAssertTrue(StudySessionView.hidesRewardChrome(style: .guided, phase: .finished))
+        XCTAssertFalse(StudySessionView.hidesRewardChrome(style: .guided, phase: .guided), "a set draws its own chrome")
+        XCTAssertFalse(StudySessionView.hidesRewardChrome(style: .classic, phase: .reviewing))
+    }
+
     /// The adult tone, checked where it is cheapest to check: no exclamation marks and no 啦 / 哦
     /// in the copy these helpers produce.
     func testCopyIsPlain() {
