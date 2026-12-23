@@ -76,7 +76,7 @@ public struct SetPlan: Hashable, Sendable {
 
     public var isEmpty: Bool { items.isEmpty }
 
-    /// For the intro line: "这一组 12 题 · 约 4 分钟".
+    /// For the intro line: "这一组 12 题 · 约 2 分钟".
     public var estimatedMinutes: Int {
         SetBuilder.estimatedMinutes(itemCount: items.count)
     }
@@ -90,8 +90,8 @@ public enum SetBuilder {
     public static let largeBacklogSets = 2
     /// A new word's second appearance comes at least this many positions after its first.
     public static let minimumRecallGap = 4
-    /// Seconds an item takes, for the intro line's estimate. 12 items ≈ 4 minutes.
-    public static let secondsPerItem = 20.0
+    /// Seconds an item takes, for the intro line's estimate. 12 items ≈ 2 minutes.
+    public static let secondsPerItem = 12.0
 
     public struct Input: Sendable {
         public var setSize: Int
@@ -132,9 +132,14 @@ public enum SetBuilder {
         dueCount > largeBacklogSets * max(1, setSize)
     }
 
-    /// How many new words a set of this size takes, given what is due.
+    /// How many new words a set of this size takes, given what is due. With nothing due a set
+    /// would be thin, so it takes up to half its size, but never more than two over `newPerSet`
+    /// (and none when `newPerSet` is zero).
     public static func newWordAllowance(setSize: Int, newPerSet: Int, dueCount: Int) -> Int {
-        isBacklogLarge(dueCount: dueCount, setSize: setSize) ? 0 : max(0, newPerSet)
+        guard !isBacklogLarge(dueCount: dueCount, setSize: setSize) else { return 0 }
+        let usual = max(0, newPerSet)
+        guard dueCount == 0, usual > 0 else { return usual }
+        return min(max(1, setSize) / 2, usual + 2)
     }
 
     public static func estimatedMinutes(itemCount: Int) -> Int {
@@ -145,7 +150,8 @@ public enum SetBuilder {
     /// The plan:
     ///
     /// 1. warm-up — the two or three due reviews with the highest retrievability;
-    /// 2. new words — up to `newPerSet` (none when the backlog is large), each appearing twice;
+    /// 2. new words — up to ``newWordAllowance(setSize:newPerSet:dueCount:)``, each appearing
+    ///    twice;
     /// 3. the rest — learning steps that are due, then due reviews, lowest retrievability first;
     ///    then, when too little is due, re-tests of today's words;
     /// 4. a speed round when at least eight words are learned.
@@ -224,7 +230,8 @@ public enum SetBuilder {
     }
 
     /// First appearances spread evenly through the first `n + r` positions, the rest filling the
-    /// gaps in order, second appearances after them in the same order as the first.
+    /// gaps in order, second appearances after them in a different order from the first
+    /// (``recallOrder(introPositions:firstRecallPosition:)``).
     ///
     /// With `n` new words and `r` other items, the shortest gap between a word's two appearances
     /// is at least `n + r/n - 1`, which is ``minimumRecallGap`` or more whenever the set has room
@@ -247,7 +254,28 @@ public enum SetBuilder {
                 nextRest += 1
             }
         }
-        return head + recalls
+        let order = recallOrder(introPositions: (0..<n).map { $0 * m / n }, firstRecallPosition: m)
+        return head + order.map { recalls[$0] }
+    }
+
+    /// The order the second appearances come in, as indices into the words: reversed, or else
+    /// rotated, taking the first order in which every word still waits ``minimumRecallGap``
+    /// items. The first appearances' own order when no other one does (four new words and
+    /// nothing else leave no room to move).
+    static func recallOrder(introPositions: [Int], firstRecallPosition: Int) -> [Int] {
+        let n = introPositions.count
+        let same = Array(0..<n)
+        guard n > 1 else { return same }
+        var candidates: [[Int]] = [Array(same.reversed())]
+        for shift in 1..<n {
+            candidates.append(same.map { ($0 + shift) % n })
+        }
+        let fits = candidates.first { order in
+            order.enumerated().allSatisfy { slot, word in
+                firstRecallPosition + slot - introPositions[word] >= minimumRecallGap
+            }
+        }
+        return fits ?? same
     }
 
     /// The set after the new word at `index` was marked known: that word's two appearances go,
