@@ -42,8 +42,13 @@ Append to `QuestionKind` (raw values are append-only):
 - `sentenceBuild` — the example's Chinese translation; rebuild the sentence from word tiles.
   English and French only (split on whitespace, 4–9 tokens, punctuation attached to its word).
   Never offered for Thai.
-- `typed` gains progressive hints: first letter → length → every other letter. Each hint lowers the
-  grade one step.
+- `typed` gains progressive hints: first letter → length, at most two. A right answer given with a
+  hint is graded Hard. The keyboard is ASCII with no autocorrection; a near miss (one letter off) is
+  accepted as Hard and waits for "继续" so the right spelling can be read.
+- `sentenceBuild` is submitted with "确定"; placing the last tile does not submit, and tiles stay
+  removable until then.
+- A listening item offers "现在不方便听": the item becomes a plain `multipleChoice`, nothing is
+  graded, and the rest of the set has no listening items.
 
 Selection in `guided` (no flips at all):
 
@@ -60,7 +65,7 @@ When a sense has two examples, alternate between them by repetition count.
 
 Grading (auto, never self-graded): wrong → Again. Choice formats: right → Good, right but slow
 (> 8 s) → Hard; never Easy. `typed` / `sentenceBuild`: right, no hints, fast → Easy; right → Good;
-with hints or slow → Hard. A new word answered right in `contextGuess` goes to the learning step
+with a hint or slow → Hard. A new word answered right in `contextGuess` goes to the learning step
 like Good does today.
 
 ## 4. Sets
@@ -69,20 +74,30 @@ A session is a **set**, not an endless queue.
 
 - 12 items by default (`setSize` 8 / 12 / 16 in settings), built up front:
   1. warm-up: the 2–3 due reviews with the highest retrievability;
-  2. new words: up to `newPerSet` (default 4; 0 when the review backlog is large). Each new word
-     appears twice: `contextGuess`, then at least 4 items later in a learning format;
+  2. new words: up to `newPerSet` (default 4; 0 when the review backlog is large). With nothing
+     due, up to half the set (floor(`setSize` / 2)), never more than `newPerSet` + 2. Each new word
+     appears twice: `contextGuess`, then at least 4 items later in a learning format. Second
+     appearances come in a different order from the first whenever the gap allows it;
   3. the rest: due reviews, lowest retrievability first;
   4. finish: a **speed round** when at least 8 learned words exist.
 - With nothing due, a set is new words plus re-tests of today's words. A backlog never shows as a
   number on the study screen; sets take the most at-risk cards and leave the rest.
-- Before the first item: one line, "这一组 12 题 · 约 4 分钟", then straight into it (no extra tap
-  after the first set of the day).
+- Before the first item: one line, "这一组 12 题 · 约 2 分钟" (12 seconds an item). It waits for
+  "开始", except after "再来一组", which goes straight in. A set built on launch or on coming back to
+  the screen always waits.
+- An intro, summary or resting screen from an earlier study day (the learner's day-start hour, not
+  midnight) is replaced when the app comes back.
+- The language cannot be switched while items or the speed round are on screen.
 - Speed round: 45 seconds, "这个词是这个意思吗？" — a headword with a meaning that is right half the
-  time, 对 / 不对. Learned words only. Score = right answers; the personal best per language is
-  stored and shown. It never changes scheduling.
+  time, 对 / 不对 (equal in weight). Learned words only. Score = right answers − wrong answers,
+  never below 0; the personal best per language is stored and shown. Each answer shows ✓ or ✗
+  briefly. At the end, "时间到 · 得分 n" for a second. The first round waits on a "开始" screen; once
+  a learner has started one, later rounds start by themselves with "跳过" still offered. It never
+  changes scheduling.
 - Feedback: right → the option turns green with a light haptic and the set advances by itself after
-  ~0.8 s (tap to hold and read). Wrong → error haptic, the right answer and a compact word panel
-  (meaning, example, pronunciation), and "继续" to go on.
+  ~0.8 s (tap to hold: the word panel shows and "继续" goes on). Wrong → error haptic (none for
+  "不知道"), the right answer and a compact word panel (meaning, example, pronunciation), and "继续"
+  to go on. With VoiceOver nothing advances by itself and the result is announced.
 - End of set → summary (§5). "再来一组" starts another; "今天到这里" rests. A day counts for the
   streak when one set is finished. `dailyGoal` in reviews stays in the model for classic and for
   widgets; in guided the goal is one set.
@@ -90,7 +105,9 @@ A session is a **set**, not an endless queue.
 ## 5. Proof of progress
 
 - Set summary: 新学 n 个词 · 正确率 · 用时 · 快答 n（最好 m）, then 词汇量估计 with today's change,
-  and a bar for the current band ("B1 已掌握 37%").
+  and a bar for the current band ("B1 已掌握 37%"). 正确率 leaves out new words' first appearances
+  ("—" when nothing else was answered). When today's change is 0, "n 个词学习中" takes its place;
+  when the estimate is 0, the words in learning lead. The buttons wait 0.6 s before taking taps.
 - A daily `ProgressSnapshot` (date, language, vocabulary estimate, learned count, accuracy per
   format, speed best). Day 7 and day 14 after the first guided set: a report comparing with day 1,
   reachable later from 进度.
