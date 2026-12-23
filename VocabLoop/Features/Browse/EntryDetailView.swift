@@ -45,6 +45,8 @@ struct EntryDetailView: View {
     @State private var actionError: String?
     /// Mochi on the word's share card.
     @State private var shareLook: MochiLook = .default
+    /// `true` when the learner marked this word "我认识".
+    @State private var isMarkedKnown = false
 
     private var language: LearningLanguage {
         entry.language ?? dependencies.preferences?.activeLanguage ?? .english
@@ -59,6 +61,9 @@ struct EntryDetailView: View {
             VStack(alignment: .leading, spacing: Spacing.lg) {
                 header
                 enrolmentControls
+                if isMarkedKnown {
+                    knownMarkRow
+                }
                 ForEach(entry.orderedSenses) { sense in
                     senseCard(sense)
                 }
@@ -86,6 +91,7 @@ struct EntryDetailView: View {
             }
         }
         .task { shareLook = dependencies.engagement.currentLook() }
+        .onAppear { loadKnownMark() }
         .confirmationDialog(
             "重置“\(entry.headword)”的学习进度？",
             isPresented: $isShowingResetConfirmation,
@@ -198,6 +204,47 @@ struct EntryDetailView: View {
 
     private var isSuspended: Bool {
         !entry.cards.isEmpty && entry.cards.allSatisfy(\.isSuspended)
+    }
+
+    // MARK: - Known mark
+
+    /// Quiet: the mark is rarely wrong, so undoing it should not compete with the word.
+    private var knownMarkRow: some View {
+        HStack(spacing: Spacing.sm) {
+            Text("已标为认识，不再作为新词出现。")
+                .font(Typography.caption)
+                .foregroundStyle(Palette.textSecondary)
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 0)
+            Button("取消“认识”标记") { unmarkKnown() }
+                .font(Typography.caption)
+                .foregroundStyle(Palette.brandPrimary)
+                .frame(minHeight: LayoutMetrics.minimumTapTarget)
+        }
+    }
+
+    private func loadKnownMark() {
+        guard let account = dependencies.account,
+              let profile = try? dependencies.context.languageProfile(
+                  userID: account.userID, languageCode: entry.languageCode, create: false
+              )
+        else {
+            isMarkedKnown = false
+            return
+        }
+        isMarkedKnown = profile.knownEntryStableIDs.contains(entry.stableID)
+    }
+
+    private func unmarkKnown() {
+        do {
+            try dependencies.placement.unmarkKnown(
+                entryStableID: entry.stableID, languageCode: entry.languageCode
+            )
+            Haptics.tap()
+        } catch {
+            actionError = error.localizedDescription
+        }
+        loadKnownMark()
     }
 
     // MARK: - Senses
