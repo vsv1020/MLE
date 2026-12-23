@@ -60,7 +60,7 @@ struct OnboardingView: View {
         HStack(spacing: Spacing.xxs) {
             ForEach(0..<stepCount, id: \.self) { index in
                 Capsule()
-                    .fill(index <= step ? Palette.brandPrimary : Palette.surfaceRaised)
+                    .fill(index <= step ? Palette.brandPrimary : Palette.barTrack)
                     .frame(height: 4)
             }
         }

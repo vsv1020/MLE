@@ -27,7 +27,7 @@ struct PlusView: View {
                         benefit("brain.head.profile", "记忆调节",
                                 "根据你自己的复习记录调整复习间隔。")
                         benefit("tshirt", "麻薯 Plus 衣橱",
-                                "巫师帽、光环、彩虹围巾和宇航员头盔，还有薰衣草、薄荷、可可和星空四种颜色。")
+                                "麻薯的 Plus 外观。")
                         benefit("doc.text", "家长报告历史",
                                 "12 周的记录，可以导出 PDF。")
                     }
@@ -62,9 +62,6 @@ struct PlusView: View {
 
     private var header: some View {
         VStack(spacing: Spacing.sm) {
-            Mascot(mood: .happy)
-                .still()
-                .frame(width: 72, height: 60)
             Text(isPlus ? "你已拥有麻薯 Plus" : "麻薯 Plus")
                 .accessibilityIdentifier("plus.title")
                 .font(Typography.screenTitle)

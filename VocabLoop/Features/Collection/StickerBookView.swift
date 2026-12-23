@@ -78,7 +78,7 @@ struct StickerBookView: View {
             }
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("图例：虚线，还没开始。铅笔稿，正在学。上了色，认识了。闪亮，记得很牢。")
+        .accessibilityLabel("图例：虚线，还没开始。铅笔稿，学习中。上了色，巩固中。闪亮，已记牢。")
     }
 
     private struct LegendItem: Identifiable {
@@ -90,7 +90,7 @@ struct StickerBookView: View {
     private static let legendItems: [LegendItem] = [
         LegendItem(state: .locked, label: "未开始"),
         LegendItem(state: .sketch, label: "学习中"),
-        LegendItem(state: .coloured, label: "认识了"),
+        LegendItem(state: .coloured, label: "巩固中"),
         LegendItem(state: .shiny, label: "闪亮"),
     ]
 

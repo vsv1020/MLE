@@ -50,7 +50,7 @@ final class SetBuilderTests: XCTestCase {
         let reviews = plan.items.filter { $0.role == .review }.map(\.entryStableID)
         XCTAssertEqual(reviews, ["d0"], "the rest: most at risk first")
         XCTAssertTrue(plan.hasSpeedRound)
-        XCTAssertEqual(plan.estimatedMinutes, 4)
+        XCTAssertEqual(plan.estimatedMinutes, 2, "12 seconds an item")
     }
 
     func testSetSizeAndNewPerSetAreHonoured() {
@@ -91,6 +91,38 @@ final class SetBuilderTests: XCTestCase {
             XCTAssertGreaterThanOrEqual(pair.second - pair.first, SetBuilder.minimumRecallGap, word)
         }
         XCTAssertFalse(plan.hasSpeedRound, "fewer than eight learned words")
+    }
+
+    func testWithNothingDueASetTakesMoreNewWords() {
+        XCTAssertEqual(SetBuilder.newWordAllowance(setSize: 12, newPerSet: 4, dueCount: 0), 6)
+        XCTAssertEqual(SetBuilder.newWordAllowance(setSize: 8, newPerSet: 4, dueCount: 0), 4, "half the set")
+        XCTAssertEqual(SetBuilder.newWordAllowance(setSize: 16, newPerSet: 4, dueCount: 0), 6, "two over newPerSet")
+        XCTAssertEqual(SetBuilder.newWordAllowance(setSize: 12, newPerSet: 2, dueCount: 0), 4)
+        XCTAssertEqual(SetBuilder.newWordAllowance(setSize: 12, newPerSet: 0, dueCount: 0), 0, "none asked for")
+        XCTAssertEqual(SetBuilder.newWordAllowance(setSize: 12, newPerSet: 4, dueCount: 1), 4)
+
+        let plan = SetBuilder.build(input(new: (0..<8).map { fresh("n\($0)") }))
+        XCTAssertEqual(plan.newWordCount, 6)
+        XCTAssertEqual(plan.items.count, 12)
+    }
+
+    func testRecallsDoNotFollowTheOrderOfFirstAppearances() {
+        let due = (0..<10).map { review("d\($0)", r: Double($0) / 10) }
+        let withReviews = SetBuilder.build(input(due: due, new: (0..<4).map { fresh("n\($0)") }))
+        let onlyNew = SetBuilder.build(input(new: (0..<6).map { fresh("n\($0)") }))
+        for plan in [withReviews, onlyNew] {
+            let firsts = plan.items.filter { $0.role == .newWord }.map(\.entryStableID)
+            let recalls = plan.items.filter { $0.role == .newWordRecall }.map(\.entryStableID)
+            XCTAssertNotEqual(firsts, recalls)
+            XCTAssertEqual(Set(firsts), Set(recalls))
+            for (word, pair) in appearances(plan) {
+                XCTAssertGreaterThanOrEqual(pair.second - pair.first, SetBuilder.minimumRecallGap, word)
+            }
+        }
+        XCTAssertEqual(
+            SetBuilder.recallOrder(introPositions: [0, 1, 2, 3], firstRecallPosition: 4), [0, 1, 2, 3],
+            "four words and nothing else: any other order breaks the gap"
+        )
     }
 
     func testNothingAtAllIsAnEmptyPlan() {
@@ -175,17 +207,17 @@ final class SetBuilderTests: XCTestCase {
         XCTAssertEqual(items, SpeedRound.makeItems(words: words(10), seed: 3, count: 40), "seeded")
     }
 
-    func testSpeedRoundScoresRightAnswers() {
+    func testSpeedRoundScoresRightMinusWrongAndNeverBelowZero() {
         var round = SpeedRound(words: words(8), seed: 11, count: 6)
-        var expected = 0
-        var toggle = false
-        while let item = round.current {
-            let says = toggle ? item.isMatch : !item.isMatch
-            if says == item.isMatch { expected += 1 }
-            XCTAssertEqual(round.answer(saysMatch: says), says == item.isMatch)
-            toggle.toggle()
+        var scores: [Int] = []
+        // Wrong, right, right, right, wrong, wrong.
+        for isRight in [false, true, true, true, false, false] {
+            let item = round.current!
+            XCTAssertEqual(round.answer(saysMatch: isRight ? item.isMatch : !item.isMatch), isRight)
+            scores.append(round.score)
         }
-        XCTAssertEqual(round.score, expected)
+        XCTAssertEqual(scores, [0, 0, 1, 2, 1, 0])
+        XCTAssertEqual(round.rightCount, 3)
         XCTAssertEqual(round.answeredCount, 6)
         XCTAssertNil(round.answer(saysMatch: true), "nothing left to answer")
     }

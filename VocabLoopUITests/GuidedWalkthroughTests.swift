@@ -59,6 +59,10 @@ final class GuidedWalkthroughTests: XCTestCase {
                         shot(label == "进度" ? "progress" : "settings")
                         app.swipeUp()
                         shot(label == "进度" ? "progress-2" : "settings-2")
+                        if label == "进度" {
+                            app.swipeUp()
+                            shot("progress-3")
+                        }
                     }
                 }
             }
@@ -109,10 +113,12 @@ final class GuidedWalkthroughTests: XCTestCase {
             Thread.sleep(forTimeInterval: 1.2)
             return "option"
         }
-        let tile: XCUIElement = app.buttons.matching(
+        if tapIfHittable("guided.tiles.submit", shotName: "tiles-ready") { return "tiles-submit" }
+        // Placed tiles come first on screen, so the last match is one still to be placed.
+        let tiles: [XCUIElement] = app.buttons.matching(
             NSPredicate(format: "identifier BEGINSWITH 'guided.tile.'")
-        ).firstMatch
-        if tile.exists, tile.isHittable {
+        ).allElementsBoundByIndex
+        if let tile = tiles.last, tile.exists, tile.isHittable {
             shot("tiles")
             tile.tap()
             return "tile"

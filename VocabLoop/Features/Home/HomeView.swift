@@ -50,7 +50,11 @@ struct HomeView: View {
                         dailyWordsSection
                     }
                     statsRow
-                    mochiRow
+                    if isGuided {
+                        guidedMochiRow
+                    } else {
+                        mochiRow
+                    }
                     // Study-ahead is about the due pile, which guided style never shows.
                     if !isGuided {
                         studyAheadFooter
@@ -64,7 +68,11 @@ struct HomeView: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
-                    streakChip
+                    if isGuided {
+                        streakText
+                    } else {
+                        streakChip
+                    }
                 }
             }
             .refreshable { reload() }
@@ -121,11 +129,19 @@ struct HomeView: View {
         .accessibilityLabel(streakAccessibilityLabel)
     }
 
+    private var streakText: some View {
+        Text("连续 \(model.statistics.currentStreak) 天")
+            .font(Typography.caption)
+            .monospacedDigit()
+            .foregroundStyle(Palette.textSecondary)
+            .accessibilityLabel(streakAccessibilityLabel)
+    }
+
     private var streakAccessibilityLabel: String {
         let days = model.statistics.currentStreak
-        guard days > 0 else { return "还没有开始连续打卡" }
+        guard days > 0 else { return "还没有开始连续学习" }
         let suffix = model.statistics.reviewsToday == 0 ? "。今天还没学习。" : ""
-        return "连续打卡 \(days) 天\(suffix)"
+        return "连续 \(days) 天\(suffix)"
     }
 
     // MARK: - Guided status
@@ -138,23 +154,11 @@ struct HomeView: View {
             stage: nil, introLine: "", itemNumber: 0, itemCount: 0,
             setSize: dependencies.preferences?.effectiveSetSize ?? StudyPreferences.defaultSetSize
         )
-        return CardContainer(style: .crayon, wobbleSeed: 0x60E0_0001) {
+        return CardContainer(style: .plain) {
             VStack(alignment: .leading, spacing: Spacing.md) {
-                VStack(alignment: .leading, spacing: Spacing.xxs) {
-                    Text(setsToday == 0 ? "今天还没有完成一组" : "今天完成了 \(setsToday) 组")
-                        .font(Typography.sectionHeader)
-                        .foregroundStyle(Palette.textPrimary)
-                    Text(status.line)
-                        .font(Typography.caption)
-                        .foregroundStyle(Palette.textSecondary)
-                    if let vocabularyEstimate {
-                        Text("词汇量估计 \(vocabularyEstimate.formatted())")
-                            .font(Typography.caption)
-                            .monospacedDigit()
-                            .foregroundStyle(Palette.textTertiary)
-                    }
-                }
-                .accessibilityElement(children: .combine)
+                Text(setsToday == 0 ? "今天还没有完成一组" : "今天完成了 \(setsToday) 组")
+                    .font(Typography.sectionHeader)
+                    .foregroundStyle(Palette.textPrimary)
 
                 // Dismisses: the set lives in the root session behind this sheet.
                 PrimaryButton(status.actionTitle, systemImage: "arrow.uturn.backward") {
@@ -316,7 +320,7 @@ struct HomeView: View {
 
     private var statsRow: some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            SectionHeader("你的单词")
+            SectionHeader("你的单词", subtitle: estimateSubtitle)
             HStack(spacing: Spacing.xs) {
                 StatTile(
                     value: "\(model.statistics.countsByMaturity[.learning] ?? 0)",
@@ -325,19 +329,49 @@ struct HomeView: View {
                 )
                 StatTile(
                     value: "\(model.statistics.countsByMaturity[.young] ?? 0)",
-                    label: "认识了",
+                    label: "巩固中",
                     tint: Palette.maturity(.young)
                 )
                 StatTile(
                     value: "\(model.statistics.countsByMaturity[.mature] ?? 0)",
-                    label: "记得很牢",
+                    label: "已记牢",
                     tint: Palette.maturity(.mature)
                 )
             }
         }
     }
 
+    /// Guided style only, and only once there is something to estimate: "0" says nothing.
+    private var estimateSubtitle: String? {
+        guard isGuided, let vocabularyEstimate, vocabularyEstimate > 0 else { return nil }
+        return "词汇量估计 \(vocabularyEstimate.formatted())"
+    }
+
     // MARK: - Mochi
+
+    /// Guided style: a plain row into Mochi's room, at the bottom of the page.
+    private var guidedMochiRow: some View {
+        Button {
+            isShowingMochi = true
+        } label: {
+            CardContainer(style: .plain) {
+                HStack(spacing: Spacing.sm) {
+                    Text("麻薯 · \(model.mochiLevel) 级")
+                        .font(Typography.bodyEmphasis)
+                        .foregroundStyle(Palette.textPrimary)
+                    Spacer(minLength: 0)
+                    Image(systemName: "chevron.right")
+                        .font(.caption)
+                        .foregroundStyle(Palette.textTertiary)
+                }
+            }
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("麻薯，\(model.mochiLevel) 级")
+        .accessibilityHint("打开麻薯的衣橱、贴纸和徽章")
+        .accessibilityAddTraits(.isButton)
+    }
 
     /// Mochi's level and star candy, and the door to the wardrobe, stickers and badges.
     private var mochiRow: some View {

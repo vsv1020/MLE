@@ -41,6 +41,8 @@ final class VocabLoopUITests: XCTestCase {
         let skip = app.buttons["不注册，直接使用"]
         XCTAssertTrue(skip.waitForExistence(timeout: 20), "guest mode must be offered, not buried")
         skip.tap()
+        // Onboarding follows the account options; walk through it to the app.
+        advanceThroughFirstRun()
 
         // The app's root is a study session now, not the tab bar — so "landed on the app" means
         // the session's library button is there, and the tabs are one tap behind it.

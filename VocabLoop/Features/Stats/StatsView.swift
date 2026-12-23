@@ -52,9 +52,12 @@ struct StatsView: View {
                         )
                     } else {
                         if let recap {
-                            WeeklyRecapCard(recap: recap)
+                            weekCard(recap)
                         }
-                        retentionCard
+                        // A percentage of a handful of answers says nothing yet.
+                        if statistics.reviewsLast30Days >= Self.retentionMinimumReviews {
+                            retentionCard
+                        }
                         streakCard
                         forecastCard
                         heatmapCard
@@ -77,10 +80,77 @@ struct StatsView: View {
         }
     }
 
+    /// Reviews in the last 30 days before 记忆正确率 is shown.
+    static let retentionMinimumReviews = 50
+
+    // MARK: - This week
+
+    /// The last seven days as numbers: days studied, reviews, minutes, and a strip of which days.
+    /// Same quiet surface as the estimate card above; the illustrated recap is one tap away.
+    private func weekCard(_ recap: WeeklyRecap) -> some View {
+        let studied: Int = recap.studiedDays.filter { $0 }.count
+        return StatsCard {
+            VStack(alignment: .leading, spacing: Spacing.md) {
+                Text("最近 7 天")
+                    .font(Typography.sectionHeader)
+                    .foregroundStyle(Palette.textPrimary)
+                HStack(alignment: .top, spacing: Spacing.md) {
+                    weekFigure("\(studied)", "学习天数")
+                    weekFigure("\(recap.reviews)", "复习次数")
+                    weekFigure(
+                        "\(RecapCopy.displayMinutes(recap.minutes, reviews: recap.reviews))", "分钟"
+                    )
+                    weekFigure(RecapCopy.percent(recap.accuracy), "正确率")
+                }
+                HStack(spacing: Spacing.xxs) {
+                    ForEach(Array(recap.dayKeys.enumerated()), id: \.offset) { index, key in
+                        let didStudy: Bool = index < recap.studiedDays.count && recap.studiedDays[index]
+                        VStack(spacing: Spacing.xxs) {
+                            RoundedRectangle(cornerRadius: 3, style: .continuous)
+                                .fill(didStudy ? Palette.brandPrimary : Palette.barTrack)
+                                .frame(height: 6)
+                            Text(RecapCopy.weekdayInitial(dayKey: key))
+                                .font(Typography.chip)
+                                .foregroundStyle(didStudy ? Palette.textSecondary : Palette.textTertiary)
+                        }
+                        .frame(maxWidth: .infinity)
+                    }
+                }
+                .accessibilityElement(children: .ignore)
+                .accessibilityLabel(RecapCopy.daysStudied(recap.studiedDays))
+                NavigationLink {
+                    WeeklyRecapView(recap: recap)
+                } label: {
+                    HStack(spacing: Spacing.xxs) {
+                        Text("本周详情")
+                        Image(systemName: "chevron.right")
+                    }
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.brandPrimary)
+                    .frame(minHeight: LayoutMetrics.minimumTapTarget)
+                }
+            }
+        }
+    }
+
+    private func weekFigure(_ value: String, _ label: String) -> some View {
+        VStack(alignment: .leading, spacing: 2) {
+            Text(value)
+                .font(Typography.statValueSmall)
+                .monospacedDigit()
+                .foregroundStyle(Palette.textPrimary)
+            Text(label)
+                .font(Typography.caption)
+                .foregroundStyle(Palette.textSecondary)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
+    }
+
     // MARK: - Retention
 
     private var retentionCard: some View {
-        CardContainer(style: .crayon, wobbleSeed: 0x57A7_0001) {
+        StatsCard {
             VStack(alignment: .leading, spacing: Spacing.xs) {
                 Text("记忆正确率")
                     .font(Typography.sectionHeader)
@@ -123,7 +193,7 @@ struct StatsView: View {
     // MARK: - Streak
 
     private var streakCard: some View {
-        CardContainer(style: .crayon, wobbleSeed: 0x57A7_0002) {
+        StatsCard {
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 streakNumbers
                 // Offered from three days: one or two is not yet a habit worth posting.
@@ -135,7 +205,7 @@ struct StatsView: View {
                             look: look,
                             level: level
                         )),
-                        label: "分享我的连续打卡"
+                        label: "分享连续天数"
                     )
                 }
             }
@@ -146,14 +216,11 @@ struct StatsView: View {
         Group {
             HStack(spacing: Spacing.md) {
                 VStack(alignment: .leading, spacing: 2) {
-                    HStack(spacing: Spacing.xxs) {
-                        Image(systemName: "flame.fill")
-                            .foregroundStyle(Palette.brandSecondary)
-                        Text("\(statistics.currentStreak)")
-                            .font(Typography.statValue)
-                            .foregroundStyle(Palette.textPrimary)
-                    }
-                    Text("连续打卡天数")
+                    Text("\(statistics.currentStreak)")
+                        .font(Typography.statValue)
+                        .monospacedDigit()
+                        .foregroundStyle(Palette.textPrimary)
+                    Text("连续天数")
                         .font(Typography.caption)
                         .foregroundStyle(Palette.textSecondary)
                 }
@@ -161,6 +228,7 @@ struct StatsView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text("\(statistics.longestStreak)")
                         .font(Typography.statValueSmall)
+                        .monospacedDigit()
                         .foregroundStyle(Palette.textPrimary)
                     Text("最长")
                         .font(Typography.caption)
@@ -169,14 +237,14 @@ struct StatsView: View {
                 Spacer()
             }
             .accessibilityElement(children: .combine)
-            .accessibilityLabel("连续打卡 \(statistics.currentStreak) 天。最长 \(statistics.longestStreak) 天。")
+            .accessibilityLabel("连续 \(statistics.currentStreak) 天。最长 \(statistics.longestStreak) 天。")
         }
     }
 
     // MARK: - Forecast
 
     private var forecastCard: some View {
-        CardContainer(style: .crayon, wobbleSeed: 0x57A7_0003) {
+        StatsCard {
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 SectionHeader(
                     "接下来",
@@ -234,8 +302,8 @@ struct StatsView: View {
     private var legend: some View {
         HStack(spacing: Spacing.sm) {
             legendItem("学习中", .learning)
-            legendItem("认识了", .young)
-            legendItem("记得很牢", .mature)
+            legendItem("巩固中", .young)
+            legendItem("已记牢", .mature)
         }
         .accessibilityHidden(true)
     }
@@ -254,7 +322,7 @@ struct StatsView: View {
     // MARK: - Heatmap
 
     private var heatmapCard: some View {
-        CardContainer(style: .crayon, wobbleSeed: 0x57A7_0004) {
+        StatsCard {
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 SectionHeader("复习记录", subtitle: "最近 12 个月")
                 ScrollViewReader { proxy in
@@ -264,7 +332,9 @@ struct StatsView: View {
                         LazyHGrid(rows: Array(repeating: GridItem(.fixed(12), spacing: 3), count: 7), spacing: 3) {
                             ForEach(statistics.heatmap) { day in
                                 RoundedRectangle(cornerRadius: 2)
-                                    .fill(Palette.heatmapLevel(day.reviews, max: heatmapPeak))
+                                    .fill(day.reviews > 0
+                                        ? Palette.heatmapLevel(day.reviews, max: heatmapPeak)
+                                        : Palette.barTrack)
                                     .frame(width: 12, height: 12)
                                     .id(day.dayKey)
                                     .accessibilityLabel("\(day.dayKey)：\(day.reviews) 次复习")
@@ -293,7 +363,7 @@ struct StatsView: View {
     // MARK: - Collection
 
     private var collectionCard: some View {
-        CardContainer(style: .crayon, wobbleSeed: 0x57A7_0005) {
+        StatsCard {
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 SectionHeader("你的卡片", subtitle: "\(statistics.totalEnrolled) 张卡片")
                 ForEach(CardMaturity.allCases, id: \.self) { maturity in
@@ -311,7 +381,7 @@ struct StatsView: View {
                     }
                     .accessibilityElement(children: .combine)
                 }
-                Text("“记得很牢”指复习间隔达到 \(Int(CardMaturity.matureThresholdDays)) 天或以上。")
+                Text("“已记牢”指复习间隔达到 \(Int(CardMaturity.matureThresholdDays)) 天或以上。")
                     .font(Typography.caption)
                     .foregroundStyle(Palette.textTertiary)
             }
@@ -322,8 +392,8 @@ struct StatsView: View {
         switch maturity {
         case .new: "未开始"
         case .learning: "学习中"
-        case .young: "认识了"
-        case .mature: "记得很牢"
+        case .young: "巩固中"
+        case .mature: "已记牢"
         }
     }
 
@@ -372,6 +442,16 @@ struct StatsView: View {
         } else {
             daysUntilFirstReport = nil
         }
+    }
+}
+
+/// The surface every card on 进度 sits on: flat, one radius, no outline — the same as the
+/// vocabulary estimate at the top of the page.
+private struct StatsCard<Content: View>: View {
+    @ViewBuilder var content: () -> Content
+
+    var body: some View {
+        CardContainer(style: .plain) { content() }
     }
 }
 

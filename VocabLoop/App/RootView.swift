@@ -1,7 +1,7 @@
 import SwiftUI
 import SwiftData
 
-/// Decides what the user sees first: onboarding, the auth landing, or the app.
+/// Decides what the user sees first: the auth landing, onboarding, or the app.
 ///
 /// Note what is *not* here: a sign-in wall. Auth is offered once and can be skipped
 /// forever — ``AuthService`` always has a session, so the tabs are reachable from the
@@ -74,10 +74,12 @@ struct RootView: View {
     }
 
     private func advance() {
-        if !hasCompletedOnboarding {
-            phase = .onboarding
-        } else if !hasSeenAuthLanding, dependencies.auth.isGuest {
+        // The account options come before onboarding, so that "开始学习" at the end of placement
+        // leads straight to the first set with no page in between.
+        if !hasSeenAuthLanding, dependencies.auth.isGuest {
             phase = .authLanding
+        } else if !hasCompletedOnboarding {
+            phase = .onboarding
         } else {
             phase = .main
         }

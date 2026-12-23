@@ -75,7 +75,7 @@ struct StickerView: View {
         switch state {
         case .locked: return "未开始"
         case .sketch: return "学习中"
-        case .coloured: return "认识了"
+        case .coloured: return "巩固中"
         case .shiny: return "闪亮"
         }
     }

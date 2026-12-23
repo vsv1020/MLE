@@ -38,7 +38,7 @@ public struct SpeedRoundItem: Identifiable, Hashable, Sendable {
 ///
 /// Learned words only, and it never touches scheduling: a yes/no judgement under time pressure
 /// says little about recall, and feeding it to FSRS would let a fun minute distort intervals.
-/// Score is the number of right answers. The clock is the caller's: this type only knows the
+/// Score is right answers minus wrong ones, never below zero, so guessing does not pay. The clock is the caller's: this type only knows the
 /// items and the score.
 public struct SpeedRound: Hashable, Sendable {
     public static let duration: TimeInterval = 45
@@ -49,8 +49,11 @@ public struct SpeedRound: Hashable, Sendable {
 
     public private(set) var items: [SpeedRoundItem]
     public private(set) var index = 0
-    public private(set) var score = 0
+    public private(set) var rightCount = 0
     public private(set) var answeredCount = 0
+
+    /// Right minus wrong, never below zero.
+    public var score: Int { max(0, rightCount - (answeredCount - rightCount)) }
 
     public init(words: [SpeedWord], seed: UInt64, count: Int = SpeedRound.itemCount) {
         self.items = Self.makeItems(words: words, seed: seed, count: count)
@@ -67,7 +70,7 @@ public struct SpeedRound: Hashable, Sendable {
     public mutating func answer(saysMatch: Bool) -> Bool? {
         guard let item = current else { return nil }
         let isRight = saysMatch == item.isMatch
-        if isRight { score += 1 }
+        if isRight { rightCount += 1 }
         answeredCount += 1
         index += 1
         return isRight

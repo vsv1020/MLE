@@ -14,6 +14,8 @@ struct SetSummaryView: View {
     @State private var pendingReport: ProgressReport?
     @State private var openReport: ProgressReport?
     @State private var isShowingPlus = false
+    /// The buttons appear where the last answer was just tapped, so they wait a moment.
+    @State private var acceptsInput = false
 
     private var hasReports: Bool { dependencies.entitlements.has(.progressReports) }
 
@@ -30,6 +32,7 @@ struct SetSummaryView: View {
                     estimate
                     if let report = pendingReport {
                         reportRow(report)
+                            .disabled(!acceptsInput)
                     }
                 }
                 .padding(Spacing.md)
@@ -44,10 +47,16 @@ struct SetSummaryView: View {
                 PrimaryButton("今天到这里", role: .secondary) { onRest() }
                     .accessibilityIdentifier("guided.summary.done")
             }
+            .disabled(!acceptsInput)
             .padding(Spacing.md)
             .readableWidth()
         }
         .task { loadReport() }
+        .task {
+            try? await Task.sleep(for: .milliseconds(600))
+            guard !Task.isCancelled else { return }
+            acceptsInput = true
+        }
         .sheet(item: $openReport, onDismiss: { loadReport() }) { report in
             NavigationStack {
                 ProgressReportView(report: report)
@@ -95,17 +104,28 @@ struct SetSummaryView: View {
 
     private var estimate: some View {
         VStack(alignment: .leading, spacing: Spacing.sm) {
-            Text("词汇量估计")
+            // An estimate of zero says nothing: lead with the words being learned instead.
+            let leadsWithLearning = summary.vocabularyEstimate == 0 && summary.wordsInLearning > 0
+            Text(leadsWithLearning ? "学习中的词" : "词汇量估计")
                 .font(Typography.caption)
                 .foregroundStyle(Palette.textSecondary)
             HStack(alignment: .firstTextBaseline, spacing: Spacing.sm) {
-                Text(summary.vocabularyEstimate.formatted())
+                Text((leadsWithLearning ? summary.wordsInLearning : summary.vocabularyEstimate).formatted())
                     .font(Typography.statValue)
                     .foregroundStyle(Palette.textPrimary)
-                Text("今天 \(GuidedDisplay.signed(summary.vocabularyChangeToday))")
-                    .font(Typography.bodyEmphasis)
-                    .monospacedDigit()
-                    .foregroundStyle(summary.vocabularyChangeToday > 0 ? Palette.success : Palette.textSecondary)
+                if !leadsWithLearning {
+                    if summary.vocabularyChangeToday != 0 {
+                        Text("今天 \(GuidedDisplay.signed(summary.vocabularyChangeToday))")
+                            .font(Typography.bodyEmphasis)
+                            .monospacedDigit()
+                            .foregroundStyle(summary.vocabularyChangeToday > 0 ? Palette.success : Palette.textSecondary)
+                    } else if summary.wordsInLearning > 0 {
+                        Text(GuidedCopy.learningLine(summary.wordsInLearning))
+                            .font(Typography.bodyEmphasis)
+                            .monospacedDigit()
+                            .foregroundStyle(Palette.textSecondary)
+                    }
+                }
             }
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(GuidedCopy.estimateLine(summary))

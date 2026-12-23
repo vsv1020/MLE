@@ -25,6 +25,9 @@ public struct CardContainer<Content: View>: View {
         /// The reason is the trust surfaces: account, password, delete-my-data. A screen that
         /// takes your password and then apologises for it in crayon is worse than a plain one.
         case crayon
+        /// The surface of the 1.1 study-loop pages: ``Palette/surface``, a 16 pt continuous
+        /// radius, no outline and no shadow.
+        case plain
     }
 
     private let isRaised: Bool
@@ -74,6 +77,8 @@ public struct CardContainer<Content: View>: View {
             AnyShape(WobbleShape(cornerRadius: Radius.card, seed: wobbleSeed))
         case .flat, .sticker:
             AnyShape(RoundedRectangle(cornerRadius: Radius.card, style: .continuous))
+        case .plain:
+            AnyShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         }
     }
 
@@ -83,7 +88,7 @@ public struct CardContainer<Content: View>: View {
         switch style {
         case .crayon: 3
         case .sticker: 1.5
-        case .flat: 0
+        case .flat, .plain: 0
         }
     }
 
@@ -98,6 +103,7 @@ public struct CardContainer<Content: View>: View {
         // Matches the flashcard and the rating buttons, so every drawn object in the app sits
         // on the same thickness of base.
         case .crayon: Chunky.cardDepth
+        case .plain: 0
         }
     }
 
@@ -108,6 +114,7 @@ public struct CardContainer<Content: View>: View {
         case .sticker: Palette.textTertiary.opacity(0.28)
         case .crayon: Chunky.baseColor
         case .flat: isRaised ? .clear : Elevation.shadowColor
+        case .plain: .clear
         }
     }
 }
@@ -617,8 +624,8 @@ public struct MaturityDot: View {
         switch maturity {
         case .new: "还没开始"
         case .learning: "学习中"
-        case .young: "认识了，还在巩固"
-        case .mature: "已经记牢"
+        case .young: "巩固中"
+        case .mature: "已记牢"
         }
     }
 }
