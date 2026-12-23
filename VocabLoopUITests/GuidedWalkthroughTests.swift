@@ -59,6 +59,10 @@ final class GuidedWalkthroughTests: XCTestCase {
                         shot(label == "进度" ? "progress" : "settings")
                         app.swipeUp()
                         shot(label == "进度" ? "progress-2" : "settings-2")
+                        if label == "进度" {
+                            app.swipeUp()
+                            shot("progress-3")
+                        }
                     }
                 }
             }
