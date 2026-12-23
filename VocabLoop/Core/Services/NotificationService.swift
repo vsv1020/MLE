@@ -116,8 +116,11 @@ public final class NotificationService {
         guard generation == streakReminderGeneration else { return }
 
         let content = UNMutableNotificationContent()
-        content.title = Self.streakReminderTitle
-        content.body = Self.streakReminderBody(streak: streak)
+        let isGuided: Bool = preferences.studyStyle == .guided
+        content.title = isGuided ? Self.guidedStreakReminderTitle : Self.streakReminderTitle
+        content.body = isGuided
+            ? Self.guidedStreakReminderBody(streak: streak)
+            : Self.streakReminderBody(streak: streak)
         content.sound = .default
         content.interruptionLevel = .passive
         // No badge: the nudge is an invitation, not a count of something owed.
@@ -148,6 +151,13 @@ public final class NotificationService {
     /// Kind on purpose: never "lose", "break" or "don't let", and no countdown.
     static func streakReminderBody(streak: Int) -> String {
         "你已经连续打卡 \(streak) 天，今天也在等你。背 3 个单词就能接上 —— 麻薯给你留好了位置。"
+    }
+
+    static let guidedStreakReminderTitle = "今天还没学"
+
+    /// Guided style: the day counts when one set is finished, so the nudge names a set.
+    static func guidedStreakReminderBody(streak: Int) -> String {
+        "已连续学习 \(streak) 天。做完一组就算今天，约 2 分钟。"
     }
 
     /// The next 19:30 after `now` — or 18:30 when the daily reminder is set for 19:30, since two

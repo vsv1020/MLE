@@ -193,6 +193,10 @@ final class StreakReminderTests: XCTestCase {
 
     func testCopyIsKind() {
         XCTAssertEqual(NotificationService.streakRiskIdentifier, "vocabloop.streak.risk")
+        XCTAssertEqual(
+            NotificationService.guidedStreakReminderBody(streak: 5),
+            "已连续学习 5 天。做完一组就算今天，约 2 分钟。"
+        )
         XCTAssertEqual(NotificationService.streakReminderTitle, "睡前背几个单词吗？")
         let body = NotificationService.streakReminderBody(streak: 5)
         XCTAssertEqual(
