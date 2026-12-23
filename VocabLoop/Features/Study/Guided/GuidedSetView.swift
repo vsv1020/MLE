@@ -245,6 +245,8 @@ struct GuidedIntroView: View {
 struct GuidedRestView: View {
     let summary: SetSummary
     let onNextSet: () -> Void
+    /// 再来一组 sits where 今天到这里 was a moment ago; a double tap must not start a set.
+    @State private var acceptsInput = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: Spacing.lg) {
@@ -263,6 +265,12 @@ struct GuidedRestView: View {
             Spacer()
             PrimaryButton("再来一组", role: .secondary) { onNextSet() }
                 .accessibilityIdentifier("guided.rest.next")
+                .disabled(!acceptsInput)
+        }
+        .task {
+            try? await Task.sleep(for: .milliseconds(600))
+            guard !Task.isCancelled else { return }
+            acceptsInput = true
         }
         .padding(Spacing.md)
         .frame(maxWidth: .infinity, alignment: .leading)
