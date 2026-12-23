@@ -523,7 +523,7 @@ struct GuidedItemView: View {
                 .transition(.identity)
                 .disabled(isAnswered)
                 .accessibilityLabel("选项 \(index + 1)：\(option.text)")
-                .accessibilityIdentifier("guided.option.\(index)")
+                .accessibilityIdentifier(optionIdentifier(index))
                 .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: [])
                 }
             }
@@ -531,6 +531,15 @@ struct GuidedItemView: View {
         // The options that go away must not slide: an outer animation would otherwise carry the
         // two that stay through each other.
         .transaction { $0.animation = nil }
+    }
+
+    /// `guided.option.<index>`. In an App Store screenshot run (debug builds only) the right
+    /// answer is named `guided.option.correct`, so the capture can pick right and wrong.
+    private func optionIdentifier(_ index: Int) -> String {
+        #if DEBUG
+        if AppStoreScreenshots.isActive && index == question.correctIndex { return "guided.option.correct" }
+        #endif
+        return "guided.option.\(index)"
     }
 
     private var isWrongAnswered: Bool {

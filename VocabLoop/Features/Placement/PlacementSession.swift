@@ -38,6 +38,14 @@ final class PlacementSession {
             finish()
             return
         }
+        #if DEBUG
+        // App Store screenshots show the seeded result rather than asking random words.
+        if AppStoreScreenshots.isActive {
+            engine = AppStoreScreenshots.placementEngine()
+            finish()
+            return
+        }
+        #endif
         do {
             sampler = try dependencies.placement.makeSampler(
                 languageCode: preferences.activeLanguageCode,

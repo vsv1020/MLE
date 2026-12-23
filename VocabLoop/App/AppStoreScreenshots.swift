@@ -6,9 +6,13 @@ import OSLog
 ///
 /// Launched with that argument (by `VocabLoopUITests/AppStoreScreenshotTests`, run from
 /// `.github/workflows/screenshots.yml`), a debug build wipes itself to a fresh install, skips the
-/// first run and seeds a believable library — a 12-day streak, 24 of 30 cards done today, Mochi at
-/// level 9 in a straw hat and scarf, a finished sticker page and a few badges — so every screenshot
-/// is a real frame of the real app.
+/// first run and seeds a believable adult learner of English in guided style: placed at B1 three
+/// weeks ago, a few hundred words learned or marked known, 21 study days at about 85 % accuracy,
+/// and one set waiting — so every screenshot is a real frame of the real app, with numbers the
+/// app's own services computed.
+///
+/// The waiting set is fixed: items 1–3 are warm-up reviews, 4, 6 and 8 the new words
+/// (``newHeadwords``), 5, 7 and 9 the other reviews, 10–12 the new words again.
 ///
 /// Everything that acts lives under `#if DEBUG`; in a release build ``isActive`` is a constant
 /// `false` and the argument does nothing. Without the argument nothing here runs at all, so the
@@ -31,42 +35,47 @@ enum AppStoreScreenshots {
     /// The U.S. price of the Plus lifetime purchase (`docs/APP-STORE-LISTING.md` §4).
     static let displayPrice = "¥198"
 
-    /// The words due today, in the order the session asks them (most overdue first).
-    ///
-    /// Three self-graded cards build a combo, the fourth is the study-screen screenshot, the
-    /// fifth is the multiple-choice question, and the sixth reaches the daily goal (24 + 6 = 30).
-    static let dueHeadwords = ["island", "imagine", "ocean", "delicious", "adventure", "journey"]
-
-    /// The one due word asked as a multiple-choice question.
-    static let quizHeadword = "adventure"
-
     static let languageCode = LearningLanguage.english.rawValue
-    static let dailyGoal = 30
-    static let reviewsAlreadyToday = 24
-    static let streakDays = 12
-    /// Level 9 (1,440–1,799 candy): the "kid" stage, with the straw hat, scarf and blueberry
-    /// colour unlocked — and far enough from level 10 that the capture never levels up mid-run.
-    static let candyTotal = 1_520
-    static let enrolledWordTarget = 80
+
+    /// Due reviews the set warms up with: the three most likely to be remembered.
+    static let warmUpHeadwords = ["improve", "require", "benefit"]
+    /// The other due reviews, most at risk first. The first is item 5, answered wrongly for the
+    /// second screenshot.
+    static let reviewHeadwords = ["avoid", "recommend", "encourage"]
+    /// The set's new words, in frequency order. The first is item 4, the first screenshot.
+    static let newHeadwords = ["afford", "appreciate", "deadline"]
+
+    /// The placement check as it was answered: from A2, right up to B2 and back, settling
+    /// between B1 and B2. ``PlacementEngine`` reads it as "从 B1 开始".
+    static let placementAnswers: [PlacementAnswer] = [
+        .right, .right, .right, .right, .right, .wrong, .wrong,
+        .right, .right, .right, .dontKnow, .right, .right, .dontKnow, .dontKnow,
+    ]
+
+    private static let studiedDaysBeforeToday = 21
+    private static let learnedB1 = 290
+    private static let knownB1 = 240
+    private static let learnedB2 = 80
+    private static let knownB2 = 70
+    private static let candyTotal = 1_520
 
     private static let seededKey = "appStoreScreenshots.seeded"
     private static let logger = Logger(subsystem: "com.vocabloop.app", category: "screenshots")
 
-    /// How each due card is asked: every one a flip card except ``quizHeadword``.
-    private static let forcedKinds: [String: QuestionKind] = {
-        var kinds: [String: QuestionKind] = [:]
-        for headword in dueHeadwords {
-            let stableID = Entry.makeStableID(language: languageCode, headword: headword)
-            let cardID = Card.makeCardID(entryStableID: stableID, direction: .recognition)
-            kinds[cardID] = headword == quizHeadword ? .multipleChoice : .flip
-        }
-        return kinds
-    }()
+    /// The guided formats a screenshot run asks, first buildable one first. Only choice formats,
+    /// so the capture can answer every item by tapping an option.
+    static func guidedFormats(for phase: LearningPhase) -> [QuestionKind] {
+        phase == .new ? [.contextGuess, .multipleChoice] : [.clozeChoose, .multipleChoice]
+    }
 
-    /// The scripted question kind for `cardID`, or `nil` to let ``QuestionGenerator`` decide.
-    static func forcedQuestionKind(for cardID: String) -> QuestionKind? {
-        guard isActive else { return nil }
-        return forcedKinds[cardID]
+    /// The engine after ``placementAnswers``. Used to seed the profile and to show the result
+    /// screen, so the two agree.
+    static func placementEngine() -> PlacementEngine {
+        var engine = PlacementEngine()
+        for answer in placementAnswers {
+            engine.record(answer)
+        }
+        return engine
     }
 
     // MARK: - Reset
@@ -96,7 +105,7 @@ enum AppStoreScreenshots {
 
     // MARK: - Seed
 
-    /// Seed the demo library into the active (guest) account. Once per launch.
+    /// Seed the demo learner into the active (guest) account. Once per launch.
     @MainActor
     static func seedDemoLibrary(into dependencies: AppDependencies, now: Date = Date()) {
         let defaults = UserDefaults.standard
@@ -115,68 +124,51 @@ enum AppStoreScreenshots {
         let account = try context.activeAccount()
         guard let preferences = account.preferences else { return }
 
-        // Preferences: English, quizzes on, recognition cards, a goal of 30.
+        // Preferences: English, guided sets of 12 with 3 new words.
         preferences.activeLanguageCode = languageCode
-        preferences.dailyGoal = dailyGoal
+        preferences.studyStyle = .guided
+        preferences.setSize = 12
+        preferences.newPerSet = newHeadwords.count
         preferences.quizModesEnabled = true
         preferences.enabledDirections = [.recognition]
-        // The scripted shots are of the classic card screen (flip cards, the rating bar, the goal
-        // screen). Guided sets have no scripted shots yet; retaking them needs a seeded set.
-        preferences.studyStyle = .classic
         preferences.touch(now)
         try context.save()
 
+        // Placement: the floor, ceiling and known bands come from the real service.
+        try dependencies.placement.apply(placementEngine().result, preferences: preferences, now: now)
+
         let calendar = StudyCalendar(preferences: preferences)
-
-        // MARK: Cards
-
-        // The due words first, so nothing below can claim them.
-        var dueEntries: [Entry] = []
-        for headword in dueHeadwords {
-            let stableID = Entry.makeStableID(language: languageCode, headword: headword)
-            if let entry = try context.entry(stableID: stableID) {
-                dueEntries.append(entry)
-            } else {
-                logger.error("Screenshot seed: no entry for \(headword, privacy: .public)")
-            }
-        }
-        let dueIDs = Set(dueEntries.map(\.stableID))
-
-        // Everything else comes from the first two A1 sticker pages of each word family, so the
-        // sticker book has a finished page (the first one) and several nearly-finished ones.
-        let albums = try dependencies.collection.albums(languageCode: languageCode)
-        let familyOrder = WordFamily.allCases
-        let pagesToFill = albums
-            .filter { $0.level == .a1 && $0.page <= 2 }
-            .sorted { lhs, rhs in
-                if lhs.page != rhs.page { return lhs.page < rhs.page }
-                let a = familyOrder.firstIndex(of: lhs.family) ?? 0
-                let b = familyOrder.firstIndex(of: rhs.family) ?? 0
-                return a < b
-            }
-        let completeAlbumID = pagesToFill.first?.id
-
-        let otherTarget = max(0, enrolledWordTarget - dueEntries.count)
-        var otherIDs: [(stableID: String, isCompletePage: Bool)] = []
-        for album in pagesToFill {
-            for stableID in album.entryStableIDs where !dueIDs.contains(stableID) {
-                guard otherIDs.count < otherTarget else { break }
-                otherIDs.append((stableID: stableID, isCompletePage: album.id == completeAlbumID))
-            }
-        }
-
         let day: TimeInterval = 86_400
+
+        // MARK: Words
+
+        let scripted = warmUpHeadwords + reviewHeadwords + newHeadwords
+        let scriptedIDs = Set(scripted.map { Entry.makeStableID(language: languageCode, headword: $0) })
+        let code = languageCode
+        let entries = try context.fetch(
+            FetchDescriptor<Entry>(predicate: #Predicate { $0.languageCode == code })
+        )
+        func words(in band: CEFRLevel) -> [Entry] {
+            entries
+                .filter { $0.cefr == band && !scriptedIDs.contains($0.stableID) }
+                .sorted { lhs, rhs in
+                    let a = lhs.frequencyRank ?? Int.max
+                    let b = rhs.frequencyRank ?? Int.max
+                    return a == b ? lhs.stableID < rhs.stableID : a < b
+                }
+        }
+        let b1 = words(in: .b1)
+        let b2 = words(in: .b2)
+
+        // Learned in the app: in review, the next one days or weeks away, never today.
+        let learned: [Entry] = Array(b1.prefix(learnedB1)) + Array(b2.prefix(learnedB2))
         var matureWords = 0
-        for (index, item) in otherIDs.enumerated() {
-            guard let entry = try context.entry(stableID: item.stableID) else { continue }
+        for (index, entry) in learned.enumerated() {
             let cards = try dependencies.review.enroll(entry: entry, preferences: preferences, now: now)
-            // Two in three outside the finished page shine; the rest are "known" (young).
-            let isMature = item.isCompletePage || index % 3 != 2
+            let isMature = index % 3 == 0
             if isMature { matureWords += 1 }
-            // Shining: a 25–64 day interval, last seen 1–15 days ago. Known: 5–14 days, last seen
-            // 1–3 days ago. Either way the next review is days or weeks away, never today.
-            let interval: Double = isMature ? Double(25 + (index * 7) % 40) : Double(5 + index % 10)
-            let reviewedDaysAgo: Double = isMature ? Double(index % 15 + 1) : Double(index % 3 + 1)
+            let interval: Double = isMature ? Double(25 + (index * 7) % 40) : Double(8 + index % 12)
+            let reviewedDaysAgo: Double = Double(index % 4 + 1)
             let reviewedAt = now.addingTimeInterval(-reviewedDaysAgo * day)
             for card in cards {
                 card.schedulingState = SchedulingState(
@@ -194,83 +186,120 @@ enum AppStoreScreenshots {
             }
         }
 
-        // The six due cards: two-day reviews, a little overdue, each less so than the one
-        // before, which is exactly the order `ReviewQueueBuilder` asks them in. Young, and a
-        // "Good" keeps them well short of 21 days — no sticker lights up mid-capture.
-        for (index, entry) in dueEntries.enumerated() {
+        // The six due reviews. All on a 10-day interval, so the longer ago one was seen the less
+        // likely it is remembered: that orders the set (see `SetBuilder.build`).
+        let elapsed: [Double] = [10.1, 10.2, 10.3, 14.0, 12.0, 11.0]
+        for (headword, elapsedDays) in zip(warmUpHeadwords + reviewHeadwords, elapsed) {
+            guard let entry = try scriptedEntry(headword, context: context) else { continue }
             let cards = try dependencies.review.enroll(entry: entry, preferences: preferences, now: now)
-            let elapsedDays = 3.6 - Double(index) * 0.25
+            let reviewedAt = now.addingTimeInterval(-elapsedDays * day)
             for card in cards {
-                let reviewedAt = now.addingTimeInterval(-elapsedDays * day)
                 card.schedulingState = SchedulingState(
                     phase: .review,
-                    stability: 2,
+                    stability: 10,
                     difficulty: 5,
-                    intervalDays: 2,
-                    due: reviewedAt.addingTimeInterval(2 * day),
+                    intervalDays: 10,
+                    due: reviewedAt.addingTimeInterval(10 * day),
                     lastReviewedAt: reviewedAt,
-                    reps: 3,
+                    reps: 4,
                     lapses: 0,
                     stepIndex: 0
                 )
                 card.touch(now)
             }
         }
+
+        // The new words: enrolled and never answered, so the set takes exactly these.
+        for headword in newHeadwords {
+            guard let entry = try scriptedEntry(headword, context: context) else { continue }
+            _ = try dependencies.review.enroll(entry: entry, preferences: preferences, now: now)
+        }
+
+        // Words marked "我认识".
+        let known: [Entry] = Array(b1.dropFirst(learnedB1).prefix(knownB1))
+            + Array(b2.dropFirst(learnedB2).prefix(knownB2))
+        let profile = try dependencies.placement.profile(languageCode: languageCode)
+        profile.knownEntryStableIDs = known.map(\.stableID)
+        profile.touch(now)
         try context.save()
 
-        // MARK: Study days — a 12-day streak, today 24 of 30
+        // MARK: Study days and daily snapshots
 
-        // Midday of each study day, well clear of the rollover hour on either side.
+        // Today is left empty: the set the capture plays is today's.
+        let estimate = try dependencies.progress.vocabularyEstimate(
+            languageCode: languageCode, preferences: preferences
+        )
         let todayNoon = calendar.dayStart(for: now).addingTimeInterval(8 * 3_600)
-        let pastReviews = [32, 41, 30, 36, 28, 45, 33, 30, 38, 31, 35]
-        var goalDays = 0
+        let setsPerDay = [1, 2, 1, 3, 2, 1, 2]
         var lifetimeReviews = 0
-        for offset in 0..<streakDays {
-            let date = offset == 0 ? now : todayNoon.addingTimeInterval(-Double(offset) * day)
+        var goalDays = 0
+        for offset in 1...studiedDaysBeforeToday {
+            let date = todayNoon.addingTimeInterval(-Double(offset) * day)
             guard let studyDay = try dependencies.review.studyDay(
                 for: date, preferences: preferences, createIfMissing: true
             ) else { continue }
-            let reviews = offset == 0 ? reviewsAlreadyToday : pastReviews[(offset - 1) % pastReviews.count]
+            let sets = setsPerDay[offset % setsPerDay.count]
+            let reviews = sets * 12
+            let correct = Int((Double(reviews) * 0.85).rounded())
             studyDay.reviewsCompleted = reviews
-            studyDay.correctCount = Int((Double(reviews) * 0.88).rounded())
-            studyDay.newCardsIntroduced = offset == 0 ? 0 : 3 + offset % 4
-            studyDay.studySeconds = reviews * 14
-            studyDay.goalMet = offset > 0 && reviews >= dailyGoal
-            if studyDay.goalMet { goalDays += 1 }
+            studyDay.setReviewsCompleted = reviews
+            studyDay.setsCompleted = sets
+            studyDay.correctCount = correct
+            studyDay.newCardsIntroduced = sets * 3
+            studyDay.studySeconds = reviews * 13
+            studyDay.goalMet = true
+            goalDays += 1
             lifetimeReviews += reviews
+
+            let snapshot = ProgressSnapshot(
+                userID: account.userID, dayKey: calendar.dayKey(for: date), languageCode: languageCode,
+                dayStart: calendar.dayStart(for: date), now: date
+            )
+            snapshot.estimateAtDayStart = max(0, estimate.total - offset * 14)
+            snapshot.vocabularyEstimate = max(0, estimate.total - (offset - 1) * 14)
+            snapshot.learnedAtDayStart = max(0, estimate.learnedCount - offset * 9)
+            snapshot.learnedCount = max(0, estimate.learnedCount - (offset - 1) * 9)
+            snapshot.formatAnswered = [QuestionKind.clozeChoose.rawValue: reviews]
+            snapshot.formatCorrect = [QuestionKind.clozeChoose.rawValue: correct]
+            snapshot.setsCompleted = sets
+            context.insert(snapshot)
+
+            if offset == studiedDaysBeforeToday {
+                profile.firstSetDayKey = snapshot.dayKey
+            }
         }
+        // Both reports were opened when they were due, so the set summary does not offer one.
+        profile.seenReportDays = ProgressService.reportDays
         try context.save()
 
-        // MARK: Mochi, stickers and badges
+        // MARK: Badges
 
-        let profile = try dependencies.engagement.profile()
-        profile.candyTotal = candyTotal
-        profile.candyThisWeek = 164
-        profile.lifetimeReviews = lifetimeReviews + 310
-        profile.quizCorrectTotal = 86
-        profile.goalDaysTotal = goalDays
-        profile.bestCombo = 23
-        profile.bestComboThisWeek = 14
-        profile.weekKey = EngagementService.weekKey(for: now, calendar: calendar)
-        profile.lastStudiedAt = now.addingTimeInterval(-10 * 60)
-        // Today's first-review bonus is already paid: today has 24 reviews.
-        profile.lastFirstReviewDayKey = calendar.dayKey(for: now)
+        // Every badge this history has earned, plus the two clock badges — granted up front so
+        // nothing pops up over a screenshot.
+        let engagementProfile = try dependencies.engagement.profile()
+        engagementProfile.candyTotal = candyTotal
+        engagementProfile.candyThisWeek = 164
+        engagementProfile.lifetimeReviews = lifetimeReviews
+        engagementProfile.quizCorrectTotal = Int((Double(lifetimeReviews) * 0.85).rounded())
+        engagementProfile.goalDaysTotal = goalDays
+        engagementProfile.bestCombo = 23
+        engagementProfile.bestComboThisWeek = 14
+        engagementProfile.weekKey = EngagementService.weekKey(for: now, calendar: calendar)
+        engagementProfile.lastStudiedAt = now.addingTimeInterval(-day)
 
-        let progress = try dependencies.collection.allProgress(languageCode: languageCode)
-        profile.completedAlbumIDs = progress.filter(\.isComplete).map(\.album.id)
+        let albums = try dependencies.collection.allProgress(languageCode: languageCode)
+        engagementProfile.completedAlbumIDs = albums.filter(\.isComplete).map(\.album.id)
 
-        // Every badge this history has earned, plus the two clock badges — granted up front so a
-        // capture that happens to run at night does not pop a "Night owl" toast over a screenshot.
         let earned = AchievementCatalog.evaluate(
             AchievementContext(
-                lifetimeReviews: profile.lifetimeReviews,
-                currentStreak: streakDays,
-                longestStreak: streakDays,
-                bestCombo: profile.bestCombo,
+                lifetimeReviews: engagementProfile.lifetimeReviews,
+                currentStreak: studiedDaysBeforeToday + 1,
+                longestStreak: studiedDaysBeforeToday + 1,
+                bestCombo: engagementProfile.bestCombo,
                 matureWords: matureWords,
-                completedAlbums: profile.completedAlbumIDs.count,
-                goalDaysTotal: profile.goalDaysTotal,
-                quizCorrectTotal: profile.quizCorrectTotal,
+                completedAlbums: engagementProfile.completedAlbumIDs.count,
+                goalDaysTotal: engagementProfile.goalDaysTotal,
+                quizCorrectTotal: engagementProfile.quizCorrectTotal,
                 level: RewardEngine.level(forCandy: candyTotal),
                 localHour: 12
             ),
@@ -279,22 +308,25 @@ enum AppStoreScreenshots {
         var unlocked: [UnlockedAchievement] = []
         for (index, id) in (earned + [AchievementID.night_owl, .early_bird]).enumerated() {
             if unlocked.contains(where: { $0.id == id.rawValue }) { continue }
-            let daysAgo = Double(max(1, streakDays * 3 - index * 3))
+            let daysAgo = Double(max(1, studiedDaysBeforeToday - index))
             unlocked.append(UnlockedAchievement(id: id.rawValue, unlockedAt: now.addingTimeInterval(-daysAgo * day)))
         }
-        // Accessories a badge unlocks (the nightcap, the sun visor) follow from the badges.
-        profile.unlockedAchievements = unlocked
-        profile.touch(now)
+        engagementProfile.unlockedAchievements = unlocked
+        engagementProfile.touch(now)
         try context.save()
-
-        // Dressed through the wardrobe's own rules, which check the level just reached.
-        try dependencies.engagement.setEquipped(.strawHat, slot: .head)
-        try dependencies.engagement.setEquipped(.redScarf, slot: .neck)
-        try dependencies.engagement.setBodyColor(.blueberry)
 
         dependencies.collection.invalidateCache()
         dependencies.engagement.invalidateAlbumCache()
-        logger.info("Screenshot seed: \(otherIDs.count + dueEntries.count) words, \(matureWords) shining")
+        logger.info("Screenshot seed: \(learned.count) learned, \(known.count) known, estimate \(estimate.total)")
+    }
+
+    @MainActor
+    private static func scriptedEntry(_ headword: String, context: ModelContext) throws -> Entry? {
+        let entry = try context.entry(stableID: Entry.makeStableID(language: languageCode, headword: headword))
+        if entry == nil {
+            logger.error("Screenshot seed: no entry for \(headword, privacy: .public)")
+        }
+        return entry
     }
 
     #endif

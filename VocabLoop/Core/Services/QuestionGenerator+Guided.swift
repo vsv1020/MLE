@@ -96,6 +96,7 @@ extension QuestionGenerator {
             canBuildSentence: buildable != nil,
             canType: language.map(Self.canType) ?? false
         )
+<<<<<<< HEAD
         var forced: QuestionKind? = forcing.flatMap { availability.allows($0) ? $0 : nil }
         #if DEBUG
         // The guided preview photographs the formats a fresh install would not reach for weeks.
@@ -103,6 +104,17 @@ extension QuestionGenerator {
             let preferred: [QuestionKind] = previous == .typed ? [.sentenceBuild, .typed] : [.typed, .sentenceBuild]
             forced = preferred.first { availability.allows($0) }
         }
+=======
+        let requested = forcing.flatMap { availability.allows($0) ? $0 : nil }
+        #if DEBUG
+        // App Store screenshots ask only choice formats — see `AppStoreScreenshots`. Never in a
+        // release build, and never without the launch argument.
+        let forced: QuestionKind? = requested ?? (AppStoreScreenshots.isActive
+            ? AppStoreScreenshots.guidedFormats(for: card.phase).first { availability.allows($0) }
+            : nil)
+        #else
+        let forced = requested
+>>>>>>> worktree-agent-a4811a0608858ba55
         #endif
         let kind = forced ?? Self.guidedKind(
             phase: card.phase, intervalDays: card.intervalDays, seed: seed,
