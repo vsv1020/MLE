@@ -13,6 +13,9 @@ struct PlacementView: View {
     @Environment(\.appDependencies) private var dependencies
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var session: PlacementSession?
+    /// The item that may be answered. Set a moment after it appears, so a double tap on one
+    /// item cannot answer the next.
+    @State private var readyItemID: String?
 
     var body: some View {
         VStack(spacing: 0) {
@@ -25,6 +28,11 @@ struct PlacementView: View {
                             asking(session: session, item: item)
                                 .id(item.id)
                                 .transition(.opacity)
+                                .task(id: item.id) {
+                                    try? await Task.sleep(for: .milliseconds(300))
+                                    guard !Task.isCancelled else { return }
+                                    readyItemID = item.id
+                                }
                         } else {
                             ProgressView()
                         }
@@ -46,6 +54,11 @@ struct PlacementView: View {
             // environment's dependencies are the real ones.
             if session == nil { session = PlacementSession(dependencies: dependencies) }
         }
+    }
+
+    /// Also refuses the outgoing item's buttons while it fades.
+    private func accepts(_ item: PlacementItem, in session: PlacementSession) -> Bool {
+        readyItemID == item.id && session.currentItem?.id == item.id
     }
 
     private var topBar: some View {
@@ -96,6 +109,7 @@ struct PlacementView: View {
                 VStack(spacing: Spacing.xs) {
                     ForEach(Array(item.options.enumerated()), id: \.element.id) { index, option in
                         GuidedOptionButton(text: option.text, state: .idle) {
+                            guard accepts(item, in: session) else { return }
                             Haptics.tap()
                             session.choose(optionIndex: index)
                         }
@@ -105,6 +119,7 @@ struct PlacementView: View {
                 }
                 // A fifth control, set apart from the four: an honest "no" is not a fifth guess.
                 Button {
+                    guard accepts(item, in: session) else { return }
                     Haptics.tap()
                     session.dontKnow()
                 } label: {

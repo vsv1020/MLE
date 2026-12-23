@@ -16,8 +16,9 @@ public struct GuidedFeedback: Equatable, Sendable {
     public var hintsUsed: Int
 
     /// Right answers move on by themselves after ``GuidedSetSession/autoAdvanceDelay`` (the
-    /// screen may hold while touched); wrong ones wait for "继续" under the word panel.
-    public var autoAdvances: Bool { isCorrect }
+    /// screen may hold while touched); wrong ones wait for "继续" under the word panel. So does a
+    /// near miss: the right spelling has to be readable for as long as it takes.
+    public var autoAdvances: Bool { isCorrect && !wasNearMiss }
 }
 
 /// The numbers on the set summary (docs/STUDY-LOOP-1.1.md §5).
@@ -26,6 +27,8 @@ public struct SetSummary: Equatable, Sendable {
     /// New words met in this set, not counting ones marked known.
     public var newWords: Int
     public var wordsMarkedKnown: Int
+    /// Right answers and answers, leaving out new words' first appearances: a word never seen
+    /// before says nothing about how much was remembered.
     public var correctCount: Int
     public var answeredCount: Int
     public var durationSeconds: Int
@@ -36,6 +39,9 @@ public struct SetSummary: Equatable, Sendable {
     public var isNewSpeedBest: Bool
     public var vocabularyEstimate: Int
     public var vocabularyChangeToday: Int
+    /// Words of this language still in the learning steps. Shown where the estimate or today's
+    /// change would read as zero.
+    public var wordsInLearning: Int
     /// The band bar: "B1 已掌握 37%".
     public var currentBand: BandProgress?
     /// This set was today's first: the day's goal, and what keeps the streak.
@@ -58,7 +64,7 @@ public struct SetSummary: Equatable, Sendable {
 final class GuidedSetSession {
     enum Stage: Equatable {
         case loading
-        /// "这一组 12 题 · 约 4 分钟". Wait for a tap only when ``introRequiresTap``.
+        /// "这一组 12 题 · 约 2 分钟". Wait for a tap only when ``introRequiresTap``.
         case intro
         /// An item, unanswered or showing ``feedback``.
         case item
@@ -81,11 +87,15 @@ final class GuidedSetSession {
     /// The plan's items as they now stand ("我认识" can swap one).
     private(set) var items: [SetItem] = []
     private(set) var index = 0
-    /// "这一组 12 题 · 约 4 分钟".
+    /// "这一组 12 题 · 约 2 分钟".
     private(set) var introLine = ""
-    /// `true` for the first set of the day. Later sets go straight from the line into the first
-    /// item.
+    /// `false` only for a set asked for with "再来一组", which goes straight from the line into
+    /// the first item. A set built on launch or on coming back to the screen waits for "开始".
     private(set) var introRequiresTap = true
+    /// Counts the sets built, so the intro on screen is a new view for each one.
+    private(set) var setNumber = 0
+    /// When the current set was built.
+    private(set) var builtAt: Date?
     /// The topic new words came from, when the learner studies by topic and may.
     private(set) var topic: String?
     /// The language the set was built for.
@@ -104,9 +114,22 @@ final class GuidedSetSession {
         case .item, .speedRound: return true
         case .summary:
             guard let started = setStartedAt else { return false }
-            return Calendar.current.isDate(started, inSameDayAs: now)
+            return isSameStudyDay(started, now)
         case .intro, .loading, .nothingToStudy: return false
         }
+    }
+
+    /// An intro or a summary (the resting screen included) left over from an earlier study day,
+    /// which the screen replaces when the app comes back.
+    func isFromEarlierStudyDay(now: Date) -> Bool {
+        guard stage == .intro || stage == .summary, let date = setStartedAt ?? builtAt else { return false }
+        return !isSameStudyDay(date, now)
+    }
+
+    /// The study day starts at the learner's day-start hour, not at midnight.
+    private func isSameStudyDay(_ a: Date, _ b: Date) -> Bool {
+        let calendar = dependencies.preferences.map { StudyCalendar(preferences: $0) } ?? StudyCalendar()
+        return calendar.isSameDay(a, b)
     }
 
     var itemCount: Int { items.count }
@@ -120,6 +143,8 @@ final class GuidedSetSession {
     private(set) var currentQuestion: Question?
     private(set) var questionShownAt: Date?
     private(set) var feedback: GuidedFeedback?
+    /// "现在不方便听" was chosen: no more listening questions in this set.
+    private(set) var isListeningOff = false
     /// `typed`: hints shown so far, `0…TypedHint.maxLevel`.
     private(set) var hintLevel = 0
     /// `sentenceBuild`: tiles placed, in order.
@@ -137,6 +162,11 @@ final class GuidedSetSession {
     var canRequestHint: Bool {
         currentQuestion?.kind == .typed && feedback == nil && hintLevel < TypedHint.maxLevel
     }
+    /// `sentenceBuild`: every tile is placed and the sentence waits for "确定".
+    var canSubmitTiles: Bool {
+        guard let question = currentQuestion, question.kind == .sentenceBuild, feedback == nil else { return false }
+        return !question.tiles.isEmpty && placedTiles.count == question.tiles.count
+    }
     /// `sentenceBuild`: tiles not yet placed, in their shuffled order.
     var remainingTiles: [SentenceTile] {
         let placed = Set(placedTiles.map(\.id))
@@ -149,6 +179,11 @@ final class GuidedSetSession {
     /// `nil` until ``beginSpeedRound(now:)``.
     private(set) var speedRoundEndsAt: Date?
     private(set) var lastSpeedAnswerWasRight: Bool?
+    /// The round started without the "开始" screen, so "跳过" stays on offer while it runs.
+    private(set) var speedRoundStartedItself = false
+
+    /// UserDefaults key: the learner has started a speed round before.
+    static let speedRoundStartedKey = "study.speedRoundStarted"
 
     // MARK: Results
 
@@ -160,6 +195,7 @@ final class GuidedSetSession {
     // MARK: Internals
 
     private let dependencies: AppDependencies
+    private let defaults: UserDefaults
     @ObservationIgnored private var cardsByID: [String: Card] = [:]
     /// Enrolled never-answered cards the plan did not use: the first stand-ins for "我认识".
     @ObservationIgnored private var spareNewCards: [Card] = []
@@ -169,8 +205,9 @@ final class GuidedSetSession {
     @ObservationIgnored private var speedBestAfterRound: Int?
     @ObservationIgnored private var isNewSpeedBest = false
 
-    init(dependencies: AppDependencies) {
+    init(dependencies: AppDependencies, defaults: UserDefaults = .standard) {
         self.dependencies = dependencies
+        self.defaults = defaults
     }
 
     // MARK: - Starting
@@ -179,8 +216,12 @@ final class GuidedSetSession {
     ///
     /// - Parameter topic: The topic the learner chose. Applied only with
     ///   ``PlusFeature/topicStudy``; ignored otherwise.
-    func start(topic: String? = nil, now: Date = Date()) {
+    /// - Parameter beginsByItself: The learner asked for another set, so the intro line needs
+    ///   no tap.
+    func start(topic: String? = nil, now: Date = Date(), beginsByItself: Bool = false) {
         reset()
+        setNumber += 1
+        builtAt = now
         guard let preferences = dependencies.preferences else {
             stage = .nothingToStudy
             return
@@ -189,8 +230,8 @@ final class GuidedSetSession {
         languageCode = preferences.activeLanguageCode
         hasSpeech = dependencies.speech.isSupported(preferences.activeLanguage)
         do {
-            let snapshot = try dependencies.progress.beginDay(preferences: preferences, now: now)
-            introRequiresTap = snapshot.setsCompleted == 0
+            _ = try dependencies.progress.beginDay(preferences: preferences, now: now)
+            introRequiresTap = !beginsByItself
             // One fetch for the set; a failure only narrows the formats to typed and flip.
             try? dependencies.questions.prepare(
                 languageCode: preferences.activeLanguageCode,
@@ -226,7 +267,7 @@ final class GuidedSetSession {
 
     /// "再来一组".
     func startNextSet(now: Date = Date()) {
-        start(topic: dependencies.preferences?.studyTopic, now: now)
+        start(topic: dependencies.preferences?.studyTopic, now: now, beginsByItself: true)
     }
 
     private func reset() {
@@ -243,6 +284,9 @@ final class GuidedSetSession {
         feedback = nil
         hintLevel = 0
         placedTiles = []
+        isListeningOff = false
+        introRequiresTap = true
+        speedRoundStartedItself = false
         speedRound = nil
         speedRoundEndsAt = nil
         lastSpeedAnswerWasRight = nil
@@ -348,7 +392,7 @@ final class GuidedSetSession {
                 currentItem = item
                 currentCard = card
                 currentQuestion = dependencies.questions.makeGuided(
-                    for: card, previous: previousKind, hasSpeech: hasSpeech
+                    for: card, previous: previousKind, hasSpeech: hasSpeech && !isListeningOff
                 )
                 questionShownAt = now
                 return
@@ -385,15 +429,18 @@ final class GuidedSetSession {
         hintLevel += 1
     }
 
-    /// Place a tile. The last one submits the sentence.
-    func placeTile(id: Int, now: Date = Date()) {
+    /// Place a tile. Nothing is submitted until ``submitTiles(now:)``.
+    func placeTile(id: Int) {
         guard let question = currentQuestion, question.kind == .sentenceBuild, feedback == nil,
               let tile = remainingTiles.first(where: { $0.id == id }) else { return }
         placedTiles.append(tile)
-        if placedTiles.count == question.tiles.count {
-            let correct = QuestionGenerator.isSentenceCorrect(placed: placedTiles, answer: question.answerText)
-            answer(quality: correct ? .exact : .wrong, now: now)
-        }
+    }
+
+    /// "确定" under a built sentence.
+    func submitTiles(now: Date = Date()) {
+        guard canSubmitTiles, let question = currentQuestion else { return }
+        let correct = QuestionGenerator.isSentenceCorrect(placed: placedTiles, answer: question.answerText)
+        answer(quality: correct ? .exact : .wrong, now: now)
     }
 
     /// Take a placed tile back.
@@ -405,7 +452,19 @@ final class GuidedSetSession {
     /// "不知道": graded as a miss.
     func giveUp(now: Date = Date()) {
         guard currentQuestion != nil, feedback == nil else { return }
-        answer(quality: .wrong, now: now)
+        answer(quality: .wrong, gaveUp: true, now: now)
+    }
+
+    /// "现在不方便听": the same word as a plain multiple choice, not counted as anything, and no
+    /// more listening questions in this set.
+    func optOutOfListening(now: Date = Date()) {
+        guard stage == .item, feedback == nil, currentQuestion?.kind == .listenChoose,
+              let card = currentCard else { return }
+        isListeningOff = true
+        currentQuestion = dependencies.questions.makeGuided(
+            for: card, previous: previousKind, hasSpeech: false, forcing: .multipleChoice
+        )
+        questionShownAt = now
     }
 
     /// The flip fallback (a word with too few distractors and nothing else to ask): the learner
@@ -415,7 +474,9 @@ final class GuidedSetSession {
         answer(quality: remembered ? .exact : .wrong, now: now)
     }
 
-    private func answer(quality: MatchQuality, chosenIndex: Int? = nil, typedAnswer: String? = nil, now: Date) {
+    private func answer(
+        quality: MatchQuality, chosenIndex: Int? = nil, typedAnswer: String? = nil, gaveUp: Bool = false, now: Date
+    ) {
         guard let question = currentQuestion, let card = currentCard, let item = currentItem,
               let preferences = dependencies.preferences else { return }
         let responseMS = questionShownAt.map { max(0, Int(now.timeIntervalSince($0) * 1000)) } ?? 0
@@ -467,8 +528,13 @@ final class GuidedSetSession {
             wasNearMiss: quality == .nearMiss, hintsUsed: hintLevel
         )
         previousKind = question.kind
-        // The spec's feedback: a light tap for right, the error haptic for wrong.
-        if isCorrect { Haptics.tap() } else { Haptics.error() }
+        // The spec's feedback: a light tap for right, the error haptic for a wrong answer.
+        // "不知道" is honest, not a mistake, and gets none.
+        if isCorrect {
+            Haptics.tap()
+        } else if !gaveUp {
+            Haptics.error()
+        }
     }
 
     /// Move on from an answered item: by itself after ``autoAdvanceDelay`` when right, on
@@ -541,6 +607,11 @@ final class GuidedSetSession {
         if plan.hasSpeedRound, let round = makeSpeedRound(preferences: preferences, now: now) {
             speedRound = round
             stage = .speedRound
+            // From the second round on there is no "开始" screen.
+            if hasStartedSpeedRound {
+                speedRoundStartedItself = true
+                beginSpeedRound(now: now)
+            }
         } else {
             makeSummary(now: now)
         }
@@ -571,10 +642,18 @@ final class GuidedSetSession {
         return round.items.isEmpty ? nil : round
     }
 
+    /// The learner has started a round before, on this device or (a best score) on another.
+    private var hasStartedSpeedRound: Bool {
+        if defaults.bool(forKey: Self.speedRoundStartedKey) { return true }
+        guard let code = languageCode else { return false }
+        return ((try? dependencies.progress.speedBest(languageCode: code)) ?? 0) > 0
+    }
+
     /// Start the 45-second clock.
     func beginSpeedRound(now: Date = Date()) {
         guard stage == .speedRound, speedRoundEndsAt == nil else { return }
         speedRoundEndsAt = now.addingTimeInterval(SpeedRound.duration)
+        defaults.set(true, forKey: Self.speedRoundStartedKey)
     }
 
     /// "对" (`true`) or "不对". After the clock runs out the round finishes instead.
@@ -603,10 +682,12 @@ final class GuidedSetSession {
         makeSummary(now: now)
     }
 
-    /// Skip the speed round before it starts.
+    /// Skip the speed round: before it starts, or while a round that started by itself runs.
+    /// Nothing is recorded.
     func skipSpeedRound(now: Date = Date()) {
-        guard stage == .speedRound, speedRoundEndsAt == nil else { return }
+        guard stage == .speedRound, speedRoundEndsAt == nil || speedRoundStartedItself else { return }
         speedRound = nil
+        speedRoundEndsAt = nil
         makeSummary(now: now)
     }
 
@@ -619,23 +700,36 @@ final class GuidedSetSession {
         let snapshot = setRecord?.snapshot
         let total = estimate?.total ?? snapshot?.vocabularyEstimate ?? 0
         let ranRound = speedRoundEndsAt != nil && speedRound != nil
+        let scored = results.filter { $0.role != .newWord }
         summary = SetSummary(
             itemCount: results.count,
             newWords: results.filter { $0.role == .newWord }.count,
             wordsMarkedKnown: wordsMarkedKnown,
-            correctCount: results.filter(\.isCorrect).count,
-            answeredCount: results.count,
+            correctCount: scored.filter(\.isCorrect).count,
+            answeredCount: scored.count,
             durationSeconds: setStartedAt.map { max(0, Int(now.timeIntervalSince($0))) } ?? 0,
             speedScore: ranRound ? speedRound?.score : nil,
             speedBest: ranRound ? speedBestAfterRound : nil,
             isNewSpeedBest: ranRound && isNewSpeedBest,
             vocabularyEstimate: total,
             vocabularyChangeToday: total - (snapshot?.estimateAtDayStart ?? total),
+            wordsInLearning: wordsInLearning(languageCode: preferences?.activeLanguageCode),
             currentBand: estimate?.currentBand,
             isFirstSetToday: setRecord?.isFirstSetToday ?? false,
             streak: streak?.current ?? 0
         )
         stage = .summary
+    }
+
+    private func wordsInLearning(languageCode: String?) -> Int {
+        guard let languageCode else { return 0 }
+        let learningPhase = LearningPhase.learning.rawValue
+        guard let cards = try? dependencies.context.fetch(
+            FetchDescriptor<Card>(predicate: #Predicate {
+                $0.languageCode == languageCode && $0.phaseRaw == learningPhase
+            })
+        ) else { return 0 }
+        return Set(cards.compactMap { $0.entry?.stableID }).count
     }
 }
 
@@ -655,11 +749,34 @@ enum GuidedCopy {
         return parts.joined(separator: " · ")
     }
 
-    /// "词汇量估计 2,340（今天 +12）".
+    /// "词汇量估计 2,340（今天 +12）". Where a number would read as zero, the words in learning
+    /// take its place: "词汇量估计 2,340（4 个词学习中）", or "4 个词学习中" alone.
     static func estimateLine(_ summary: SetSummary) -> String {
         let change = summary.vocabularyChangeToday
+        let learning = summary.wordsInLearning
+        if summary.vocabularyEstimate == 0, learning > 0 { return learningLine(learning) }
+        if change == 0 {
+            let base = "词汇量估计 \(summary.vocabularyEstimate.formatted())"
+            return learning > 0 ? "\(base)（\(learningLine(learning))）" : base
+        }
         let sign = change >= 0 ? "+" : "−"
         return "词汇量估计 \(summary.vocabularyEstimate.formatted())（今天 \(sign)\(abs(change))）"
+    }
+
+    /// "4 个词学习中".
+    static func learningLine(_ count: Int) -> String {
+        "\(count) 个词学习中"
+    }
+
+    /// "时间到 · 得分 12".
+    static func timeUpLine(score: Int) -> String {
+        "时间到 · 得分 \(score)"
+    }
+
+    /// What VoiceOver says once an item is answered.
+    static func announcement(isCorrect: Bool, wasNearMiss: Bool, answer: String) -> String {
+        if wasNearMiss { return "答对，拼写接近，正确拼写是 \(answer)" }
+        return isCorrect ? "答对" : "答错，正确答案是 \(answer)"
     }
 
     /// "B1 已掌握 37%".

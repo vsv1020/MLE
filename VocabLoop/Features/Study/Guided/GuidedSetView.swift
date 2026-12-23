@@ -19,11 +19,24 @@ struct GuidedSetView: View {
     let onMochi: () -> Void
     /// "再来一组".
     let onNextSet: () -> Void
+    /// "再试一次", and coming back from placement: build again, and wait for "开始".
+    let onRetry: () -> Void
     /// "今天到这里".
     let onRest: () -> Void
 
     @Environment(\.appDependencies) private var dependencies
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var isPlacing = false
+
+    /// A sheet opened now would eat the round's clock, so the ways into one are hidden.
+    private var isSpeedRoundRunning: Bool {
+        session.stage == .speedRound && session.speedRoundEndsAt != nil
+    }
+
+    /// Switching language mid-set would throw the set away.
+    private var canSwitchLanguage: Bool {
+        session.stage != .item && session.stage != .speedRound
+    }
 
     private var showsMochi: Bool {
         dependencies.preferences?.showsMochiOnStudyScreen ?? true
@@ -36,6 +49,9 @@ struct GuidedSetView: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .animation(Motion.phase(reduceMotion), value: session.stage)
+        .fullScreenCover(isPresented: $isPlacing, onDismiss: onRetry) {
+            PlacementView { _ in isPlacing = false }
+        }
         .alert("出了点问题", isPresented: Binding(
             get: { session.errorMessage != nil },
             set: { if !$0 { session.errorMessage = nil } }
@@ -59,6 +75,8 @@ struct GuidedSetView: View {
                 requiresTap: session.introRequiresTap,
                 onBegin: { session.beginItems() }
             )
+            // A rebuilt set (a language switch) gets a new view, so its auto-start runs again.
+            .id(session.setNumber)
         case .item:
             if let card = session.currentCard, let question = session.currentQuestion {
                 GuidedItemView(session: session, card: card, question: question)
@@ -91,12 +109,15 @@ struct GuidedSetView: View {
             Text("现在没有可学的词")
                 .font(Typography.sectionHeader)
                 .foregroundStyle(Palette.textPrimary)
-            Text("没有到期的复习，这个级别范围里也没有可以开始的新词。可以在设置里扩大级别范围、换一个主题，或者重新定级。")
+            Text("没有到期的复习，也没有可以开始的新词。重新定级会更新新词的级别范围。")
                 .font(Typography.body)
                 .foregroundStyle(Palette.textSecondary)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
-            PrimaryButton("再试一次", role: .secondary) { onNextSet() }
+            PrimaryButton("重新定级") { isPlacing = true }
+                .frame(maxWidth: 220)
+                .accessibilityIdentifier("guided.placement")
+            PrimaryButton("再试一次", role: .secondary) { onRetry() }
                 .frame(maxWidth: 220)
                 .accessibilityIdentifier("guided.retry")
             Spacer()
@@ -117,6 +138,10 @@ struct GuidedSetView: View {
             }
             .foregroundStyle(Palette.textSecondary)
             .accessibilityLabel(presentation == .root ? "打开词库" : "关闭学习")
+            // At the root this opens the library sheet; in a pushed session it only closes.
+            .opacity(isSpeedRoundRunning && presentation == .root ? 0 : 1)
+            .disabled(isSpeedRoundRunning && presentation == .root)
+            .accessibilityHidden(isSpeedRoundRunning && presentation == .root)
 
             if session.stage == .item, session.itemCount > 0 {
                 ThinBar(value: progress, height: 3)
@@ -130,7 +155,7 @@ struct GuidedSetView: View {
                 Spacer()
             }
 
-            if let activeLanguage {
+            if let activeLanguage, canSwitchLanguage {
                 Button(action: onLanguage) {
                     HStack(spacing: 2) {
                         Text(activeLanguage.displayName)
@@ -159,6 +184,9 @@ struct GuidedSetView: View {
                 .buttonStyle(.plain)
                 .accessibilityLabel("麻薯")
                 .accessibilityHint("打开麻薯的小屋")
+                .opacity(isSpeedRoundRunning ? 0 : 1)
+                .disabled(isSpeedRoundRunning)
+                .accessibilityHidden(isSpeedRoundRunning)
             }
         }
         .padding(.horizontal, Spacing.sm)
@@ -173,8 +201,8 @@ struct GuidedSetView: View {
     }
 }
 
-/// "这一组 12 题 · 约 4 分钟". The day's first set waits for a tap; later sets show the line for
-/// a moment and go straight in.
+/// "这一组 12 题 · 约 2 分钟". Waits for a tap, except after "再来一组", when the line shows for a
+/// moment and the set goes straight in.
 struct GuidedIntroView: View {
     let line: String
     let requiresTap: Bool
@@ -189,7 +217,7 @@ struct GuidedIntroView: View {
                 .multilineTextAlignment(.center)
                 .accessibilityIdentifier("guided.intro.line")
             if requiresTap {
-                Text("答对自动进入下一题，答错会显示这个词的解释。")
+                Text("答对自动进入下一题，答错会显示这个词的解释。\n答对后点一下屏幕可以停留。")
                     .font(Typography.caption)
                     .foregroundStyle(Palette.textSecondary)
                     .multilineTextAlignment(.center)
@@ -203,7 +231,7 @@ struct GuidedIntroView: View {
         }
         .padding(Spacing.md)
         .readableWidth()
-        .task {
+        .task(id: requiresTap) {
             guard !requiresTap else { return }
             // Long enough to read one line, short enough not to be a step.
             try? await Task.sleep(nanoseconds: 900_000_000)
