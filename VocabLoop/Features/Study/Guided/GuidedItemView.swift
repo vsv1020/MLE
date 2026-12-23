@@ -284,6 +284,16 @@ struct GuidedItemView: View {
     private var typed: some View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             instruction("写出这个词")
+            #if DEBUG
+            // Invisible: lets the guided preview type a right answer and a near miss.
+            if GuidedPreview.richFormats {
+                Color.clear
+                    .frame(width: 1, height: 1)
+                    .accessibilityElement()
+                    .accessibilityLabel(question.answerText)
+                    .accessibilityIdentifier("guided.debug.answer")
+            }
+            #endif
             if let cloze = question.clozePrompt {
                 clozeSentence(cloze)
                 Text(question.prompt ?? entry?.primarySense?.meaning ?? "")

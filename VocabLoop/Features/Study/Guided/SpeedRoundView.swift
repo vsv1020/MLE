@@ -96,7 +96,8 @@ struct SpeedRoundView: View {
                     argument: GuidedCopy.timeUpLine(score: session.speedRound?.score ?? 0)
                 )
             }
-            try? await Task.sleep(nanoseconds: 1_000_000_000)
+            // Longer in the guided preview, which has to photograph it.
+            try? await Task.sleep(nanoseconds: GuidedPreview.richFormats ? 5_000_000_000 : 1_000_000_000)
             guard !Task.isCancelled else { return }
             session.finishSpeedRound()
         }
@@ -106,7 +107,7 @@ struct SpeedRoundView: View {
             acceptsInput = true
         }
         .task(id: flashCount) {
-            try? await Task.sleep(for: .milliseconds(180))
+            try? await Task.sleep(for: .milliseconds(GuidedPreview.richFormats ? 2_500 : 180))
             guard !Task.isCancelled else { return }
             flash = nil
         }

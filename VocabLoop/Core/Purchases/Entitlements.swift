@@ -56,7 +56,7 @@ public final class Entitlements {
     /// - Parameter defaults: `nil` keeps the flag in memory only, which is what tests want.
     public init(defaults: UserDefaults? = .standard) {
         self.defaults = defaults
-        self.isPlus = defaults?.bool(forKey: Self.key) ?? false
+        self.isPlus = GuidedPreview.grantsPlus || (defaults?.bool(forKey: Self.key) ?? false)
     }
 
     /// `true` when this device may use `feature`. Every feature comes with Plus.
@@ -65,7 +65,8 @@ public final class Entitlements {
     }
 
     public func setPlus(_ value: Bool) {
-        guard value != isPlus else { return }
+        // The UI-test grant (debug builds only) outlasts StoreKit's "not owned" and is never cached.
+        guard !GuidedPreview.grantsPlus, value != isPlus else { return }
         isPlus = value
         defaults?.set(value, forKey: Self.key)
     }
