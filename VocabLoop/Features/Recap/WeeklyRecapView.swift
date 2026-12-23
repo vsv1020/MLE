@@ -65,11 +65,20 @@ struct WeeklyRecapView: View {
         _recap = State(initialValue: recap)
     }
 
+    private var isGuided: Bool {
+        guard let preferences = dependencies.preferences else { return false }
+        return dependencies.studyStyle(for: preferences) == .guided
+    }
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Spacing.lg) {
                 if let recap {
-                    content(recap)
+                    if isGuided {
+                        guidedContent(recap)
+                    } else {
+                        content(recap)
+                    }
                 } else if didLoad {
                     EmptyStateView(
                         systemImage: "calendar",
@@ -136,8 +145,49 @@ struct WeeklyRecapView: View {
         }
     }
 
-    private func wordList(_ title: String, subtitle: String, words: [RecapWord], seed: UInt64) -> some View {
-        CardContainer(style: .crayon, wobbleSeed: seed) {
+    /// Guided style: numbers on flat cards. No poster preview, flame, combo or star candy; the
+    /// share button stays at the bottom and shares the same poster as classic style.
+    @ViewBuilder
+    private func guidedContent(_ recap: WeeklyRecap) -> some View {
+        Text(RecapCopy.plainHeadline(wordsMastered: recap.wordsMastered, reviews: recap.reviews))
+            .font(Typography.screenTitle)
+            .monospacedDigit()
+            .foregroundStyle(Palette.textPrimary)
+            .fixedSize(horizontal: false, vertical: true)
+
+        CardContainer(style: .plain) {
+            VStack(alignment: .leading, spacing: Spacing.sm) {
+                SectionHeader("这七天")
+                RecapDayDots(dayKeys: recap.dayKeys, studiedDays: recap.studiedDays)
+                LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: Spacing.xs) {
+                    StatTile(value: "\(recap.wordsMastered)", label: "已记牢的单词")
+                    StatTile(value: "\(recap.wordsStarted)", label: "开始学的单词")
+                    StatTile(value: "\(recap.reviews)", label: "复习次数")
+                    StatTile(value: RecapCopy.percent(recap.accuracy), label: "正确率")
+                    StatTile(
+                        value: "\(RecapCopy.displayMinutes(recap.minutes, reviews: recap.reviews))",
+                        label: "分钟"
+                    )
+                    StatTile(value: "\(recap.streak)", label: "连续天数")
+                }
+            }
+        }
+
+        if !recap.nailedWords.isEmpty {
+            wordList("本周记得最牢", subtitle: nil, words: recap.nailedWords, seed: 0)
+        }
+        if !recap.trickyWords.isEmpty {
+            wordList("值得再看看", subtitle: "它们会早一点回来复习", words: recap.trickyWords, seed: 0)
+        }
+
+        if isSharingEnabled, let rendered {
+            ShareCardLink(rendered: rendered, label: "分享我的一周")
+                .frame(maxWidth: .infinity)
+        }
+    }
+
+    private func wordList(_ title: String, subtitle: String?, words: [RecapWord], seed: UInt64) -> some View {
+        CardContainer(style: isGuided ? .plain : .crayon, wobbleSeed: seed) {
             VStack(alignment: .leading, spacing: Spacing.sm) {
                 SectionHeader(title, subtitle: subtitle)
                 ForEach(words) { word in

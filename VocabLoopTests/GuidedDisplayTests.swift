@@ -17,6 +17,11 @@ final class GuidedDisplayTests: XCTestCase {
         XCTAssertEqual(GuidedDisplay.signed(-3), "−3")
     }
 
+    func testTallyShowsTheCountsBehindAPercentage() {
+        XCTAssertEqual(GuidedDisplay.tally(correct: 9, answered: 12), "9/12")
+        XCTAssertNil(GuidedDisplay.tally(correct: 0, answered: 0))
+    }
+
     func testEveryFormatHasANameAndAPlaceInTheReport() {
         for kind in QuestionKind.allCases {
             XCTAssertFalse(GuidedDisplay.formatName(kind).isEmpty, "\(kind)")

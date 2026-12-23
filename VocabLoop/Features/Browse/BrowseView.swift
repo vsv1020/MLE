@@ -134,8 +134,8 @@ struct BrowseView: View {
         switch maturity {
         case .new: "未开始"
         case .learning: "学习中"
-        case .young: "认识了"
-        case .mature: "记得很牢"
+        case .young: "巩固中"
+        case .mature: "已记牢"
         }
     }
 

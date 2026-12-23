@@ -54,7 +54,10 @@ struct StatsView: View {
                         if let recap {
                             weekCard(recap)
                         }
-                        retentionCard
+                        // A percentage of a handful of answers says nothing yet.
+                        if statistics.reviewsLast30Days >= Self.retentionMinimumReviews {
+                            retentionCard
+                        }
                         streakCard
                         forecastCard
                         heatmapCard
@@ -77,6 +80,9 @@ struct StatsView: View {
         }
     }
 
+    /// Reviews in the last 30 days before 记忆正确率 is shown.
+    static let retentionMinimumReviews = 50
+
     // MARK: - This week
 
     /// The last seven days as numbers: days studied, reviews, minutes, and a strip of which days.
@@ -91,7 +97,9 @@ struct StatsView: View {
                 HStack(alignment: .top, spacing: Spacing.md) {
                     weekFigure("\(studied)", "学习天数")
                     weekFigure("\(recap.reviews)", "复习次数")
-                    weekFigure("\(recap.minutes)", "分钟")
+                    weekFigure(
+                        "\(RecapCopy.displayMinutes(recap.minutes, reviews: recap.reviews))", "分钟"
+                    )
                     weekFigure(RecapCopy.percent(recap.accuracy), "正确率")
                 }
                 HStack(spacing: Spacing.xxs) {
@@ -99,7 +107,7 @@ struct StatsView: View {
                         let didStudy: Bool = index < recap.studiedDays.count && recap.studiedDays[index]
                         VStack(spacing: Spacing.xxs) {
                             RoundedRectangle(cornerRadius: 3, style: .continuous)
-                                .fill(didStudy ? Palette.brandPrimary : Palette.surfaceRaised)
+                                .fill(didStudy ? Palette.brandPrimary : Palette.barTrack)
                                 .frame(height: 6)
                             Text(RecapCopy.weekdayInitial(dayKey: key))
                                 .font(Typography.chip)
@@ -294,8 +302,8 @@ struct StatsView: View {
     private var legend: some View {
         HStack(spacing: Spacing.sm) {
             legendItem("学习中", .learning)
-            legendItem("认识了", .young)
-            legendItem("记得很牢", .mature)
+            legendItem("巩固中", .young)
+            legendItem("已记牢", .mature)
         }
         .accessibilityHidden(true)
     }
@@ -324,7 +332,9 @@ struct StatsView: View {
                         LazyHGrid(rows: Array(repeating: GridItem(.fixed(12), spacing: 3), count: 7), spacing: 3) {
                             ForEach(statistics.heatmap) { day in
                                 RoundedRectangle(cornerRadius: 2)
-                                    .fill(Palette.heatmapLevel(day.reviews, max: heatmapPeak))
+                                    .fill(day.reviews > 0
+                                        ? Palette.heatmapLevel(day.reviews, max: heatmapPeak)
+                                        : Palette.barTrack)
                                     .frame(width: 12, height: 12)
                                     .id(day.dayKey)
                                     .accessibilityLabel("\(day.dayKey)：\(day.reviews) 次复习")
@@ -371,7 +381,7 @@ struct StatsView: View {
                     }
                     .accessibilityElement(children: .combine)
                 }
-                Text("“记得很牢”指复习间隔达到 \(Int(CardMaturity.matureThresholdDays)) 天或以上。")
+                Text("“已记牢”指复习间隔达到 \(Int(CardMaturity.matureThresholdDays)) 天或以上。")
                     .font(Typography.caption)
                     .foregroundStyle(Palette.textTertiary)
             }
@@ -382,8 +392,8 @@ struct StatsView: View {
         switch maturity {
         case .new: "未开始"
         case .learning: "学习中"
-        case .young: "认识了"
-        case .mature: "记得很牢"
+        case .young: "巩固中"
+        case .mature: "已记牢"
         }
     }
 
@@ -441,10 +451,7 @@ private struct StatsCard<Content: View>: View {
     @ViewBuilder var content: () -> Content
 
     var body: some View {
-        content()
-            .padding(Spacing.md)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .background(Palette.surface, in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+        CardContainer(style: .plain) { content() }
     }
 }
 

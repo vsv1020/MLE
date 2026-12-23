@@ -4,6 +4,10 @@ import SwiftUI
 // compiles. The rest of `Palette` lives in `VocabLoopShared/`.
 
 public extension Palette {
+    /// The empty part of a bar or a heatmap. ``surfaceRaised`` is about 1.06:1 on ``surface``,
+    /// which leaves a track invisible; this shows in both appearances.
+    static var barTrack: Color { textTertiary.opacity(0.18) }
+
     /// Dots are non-text UI, so WCAG 1.4.11's 3:1 applies rather than 4.5:1 — but these sit well
     /// above it anyway (5.08:1 at worst, the light `new` dot), because a dot is small and that
     /// threshold assumes a shape whose edges you can already make out.
