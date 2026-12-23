@@ -1,0 +1,2105 @@
+{
+ "entries": [
+  {
+   "headword": "happy",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She looks happy in her new job.",
+     "zh": "她换了新工作，看起来很开心。"
+    }
+   ]
+  },
+  {
+   "headword": "action",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We need action, not more meetings.",
+     "zh": "我们需要的是行动，而不是更多的会议。"
+    }
+   ]
+  },
+  {
+   "headword": "bank",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The bank closes at four on Fridays.",
+     "zh": "银行星期五四点关门。"
+    }
+   ]
+  },
+  {
+   "headword": "behind",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The car park is behind the supermarket.",
+     "zh": "停车场在超市后面。"
+    }
+   ]
+  },
+  {
+   "headword": "board",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The manager wrote the dates on the board.",
+     "zh": "经理把日期写在了白板上。"
+    }
+   ]
+  },
+  {
+   "headword": "check",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Could you check my bill, please?",
+     "zh": "请帮我核对一下账单好吗？"
+    }
+   ]
+  },
+  {
+   "headword": "fire",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The fire started in the kitchen.",
+     "zh": "火是从厨房烧起来的。"
+    }
+   ]
+  },
+  {
+   "headword": "pass",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He didn't pass the exam the first time.",
+     "zh": "他第一次考试没通过。"
+    }
+   ]
+  },
+  {
+   "headword": "please",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please turn off your phone during the film.",
+     "zh": "看电影时请关闭手机。"
+    }
+   ]
+  },
+  {
+   "headword": "probably",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'll probably be home before nine.",
+     "zh": "我大概九点前到家。"
+    }
+   ]
+  },
+  {
+   "headword": "round",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She bought a round mirror for the hall.",
+     "zh": "她给门厅买了一面圆镜子。"
+    }
+   ]
+  },
+  {
+   "headword": "voice",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I recognised your voice on the phone.",
+     "zh": "我在电话里听出了你的声音。"
+    }
+   ]
+  },
+  {
+   "headword": "easy",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "This soup is very easy to make.",
+     "zh": "这道汤很容易做。"
+    }
+   ]
+  },
+  {
+   "headword": "answer",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'm still waiting for an answer to my email.",
+     "zh": "我还在等邮件的回复。"
+    }
+   ]
+  },
+  {
+   "headword": "sign",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Follow the signs to the car park.",
+     "zh": "跟着指示牌走到停车场。"
+    }
+   ]
+  },
+  {
+   "headword": "wall",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We painted the bedroom walls white.",
+     "zh": "我们把卧室的墙刷成了白色。"
+    }
+   ]
+  },
+  {
+   "headword": "ago",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The film started ten minutes ago.",
+     "zh": "电影十分钟前开始了。"
+    }
+   ]
+  },
+  {
+   "headword": "century",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The church was built in the last century.",
+     "zh": "这座教堂建于上个世纪。"
+    }
+   ]
+  },
+  {
+   "headword": "choose",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It's hard to choose between these two flats.",
+     "zh": "这两套公寓很难选。"
+    }
+   ]
+  },
+  {
+   "headword": "cold",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My coffee has gone cold.",
+     "zh": "我的咖啡凉了。"
+    }
+   ]
+  },
+  {
+   "headword": "computer",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My computer is very slow today.",
+     "zh": "我的电脑今天很慢。"
+    }
+   ]
+  },
+  {
+   "headword": "dark",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The stairs are dark, so be careful.",
+     "zh": "楼梯很黑，小心点。"
+    }
+   ]
+  },
+  {
+   "headword": "date",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Let's choose a date for the meeting.",
+     "zh": "我们定个开会日期吧。"
+    }
+   ]
+  },
+  {
+   "headword": "describe",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Can you describe the man you saw?",
+     "zh": "你能描述一下你看到的那个男人吗？"
+    }
+   ]
+  },
+  {
+   "headword": "exactly",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The taxi cost exactly twenty pounds.",
+     "zh": "打车正好花了二十英镑。"
+    }
+   ]
+  },
+  {
+   "headword": "finally",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I've finally paid off my car.",
+     "zh": "我终于还清了车贷。"
+    }
+   ]
+  },
+  {
+   "headword": "kid",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She has two kids and a full-time job.",
+     "zh": "她有两个孩子，还有一份全职工作。"
+    }
+   ]
+  },
+  {
+   "headword": "listen",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please listen carefully to the safety instructions.",
+     "zh": "请仔细听安全须知。"
+    }
+   ]
+  },
+  {
+   "headword": "middle",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My car broke down in the middle of the road.",
+     "zh": "我的车在路中间抛锚了。"
+    }
+   ]
+  },
+  {
+   "headword": "miss",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I don't want to miss my flight.",
+     "zh": "我可不想误了航班。"
+    }
+   ]
+  },
+  {
+   "headword": "nature",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We moved here to be close to nature.",
+     "zh": "我们搬到这里是为了亲近大自然。"
+    }
+   ]
+  },
+  {
+   "headword": "nice",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It was nice to meet your family.",
+     "zh": "很高兴见到你的家人。"
+    }
+   ]
+  },
+  {
+   "headword": "perhaps",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Perhaps we should take a taxi.",
+     "zh": "也许我们应该打车。"
+    }
+   ]
+  },
+  {
+   "headword": "present",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I need to buy a present for my boss.",
+     "zh": "我需要给老板买份礼物。"
+    }
+   ]
+  },
+  {
+   "headword": "receive",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Did you receive my message yesterday?",
+     "zh": "你昨天收到我的消息了吗？"
+    }
+   ]
+  },
+  {
+   "headword": "save",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We save money by cooking at home.",
+     "zh": "我们在家做饭来省钱。"
+    }
+   ]
+  },
+  {
+   "headword": "size",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Do you have this jacket in a bigger size?",
+     "zh": "这件夹克有大一号的吗？"
+    }
+   ]
+  },
+  {
+   "headword": "son",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My son works for a bank.",
+     "zh": "我儿子在一家银行工作。"
+    }
+   ]
+  },
+  {
+   "headword": "sorry",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'm sorry about the mess in the kitchen.",
+     "zh": "厨房这么乱，真抱歉。"
+    }
+   ]
+  },
+  {
+   "headword": "strong",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I need a cup of strong coffee.",
+     "zh": "我需要一杯浓咖啡。"
+    }
+   ]
+  },
+  {
+   "headword": "doctor",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The doctor told me to rest for a week.",
+     "zh": "医生让我休息一个星期。"
+    }
+   ]
+  },
+  {
+   "headword": "piece",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Can you give me a piece of paper?",
+     "zh": "能给我一张纸吗？"
+    }
+   ]
+  },
+  {
+   "headword": "explain",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The agent explained the contract to us.",
+     "zh": "中介给我们解释了合同。"
+    }
+   ]
+  },
+  {
+   "headword": "above",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The flat above ours is very noisy.",
+     "zh": "我们楼上那套公寓很吵。"
+    }
+   ]
+  },
+  {
+   "headword": "animal",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Animals are not allowed in the restaurant.",
+     "zh": "餐厅不许带动物进入。"
+    }
+   ]
+  },
+  {
+   "headword": "blue",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He wore a blue shirt to the interview.",
+     "zh": "他穿了一件蓝衬衫去面试。"
+    }
+   ]
+  },
+  {
+   "headword": "born",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our baby was born last Tuesday.",
+     "zh": "我们的宝宝上星期二出生了。"
+    }
+   ]
+  },
+  {
+   "headword": "brother",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My brother lives in Canada with his family.",
+     "zh": "我哥哥和家人住在加拿大。"
+    }
+   ]
+  },
+  {
+   "headword": "clearly",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I can't see clearly without my glasses.",
+     "zh": "不戴眼镜我看不清楚。"
+    }
+   ]
+  },
+  {
+   "headword": "club",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our running club meets on Sunday mornings.",
+     "zh": "我们的跑步俱乐部星期天早上集合。"
+    }
+   ]
+  },
+  {
+   "headword": "college",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She studied cooking at a local college.",
+     "zh": "她在当地一所学院学过烹饪。"
+    }
+   ]
+  },
+  {
+   "headword": "colour",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I don't like the colour of this sofa.",
+     "zh": "我不喜欢这张沙发的颜色。"
+    }
+   ]
+  },
+  {
+   "headword": "dead",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "These flowers are dead. Let's throw them out.",
+     "zh": "这些花枯死了，扔掉吧。"
+    }
+   ]
+  },
+  {
+   "headword": "design",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He designs kitchens for a living.",
+     "zh": "他以设计厨房为生。"
+    }
+   ]
+  },
+  {
+   "headword": "drink",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I don't drink coffee after three o'clock.",
+     "zh": "三点以后我不喝咖啡。"
+    }
+   ]
+  },
+  {
+   "headword": "enter",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Enter your password to continue.",
+     "zh": "输入密码后继续。"
+    }
+   ]
+  },
+  {
+   "headword": "especially",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The traffic is bad, especially on Fridays.",
+     "zh": "交通很差，尤其是星期五。"
+    }
+   ]
+  },
+  {
+   "headword": "evening",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Are you free on Friday evening?",
+     "zh": "你星期五晚上有空吗？"
+    }
+   ]
+  },
+  {
+   "headword": "floor",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I need to wash the kitchen floor.",
+     "zh": "我得擦一下厨房地板。"
+    }
+   ]
+  },
+  {
+   "headword": "green",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Wait until the light turns green.",
+     "zh": "等灯变绿了再走。"
+    }
+   ]
+  },
+  {
+   "headword": "hair",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I need to get my hair cut.",
+     "zh": "我得去理发了。"
+    }
+   ]
+  },
+  {
+   "headword": "hit",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The car hit a wall near the station.",
+     "zh": "汽车在车站附近撞上了一堵墙。"
+    }
+   ]
+  },
+  {
+   "headword": "hospital",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He spent three days in hospital.",
+     "zh": "他住了三天院。"
+    }
+   ]
+  },
+  {
+   "headword": "hundred",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The repair cost about a hundred pounds.",
+     "zh": "修理费大约是一百英镑。"
+    }
+   ]
+  },
+  {
+   "headword": "king",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The king will visit the city next month.",
+     "zh": "国王下个月将访问这座城市。"
+    }
+   ]
+  },
+  {
+   "headword": "message",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Can I leave a message for Mr Li?",
+     "zh": "我能给李先生留个口信吗？"
+    }
+   ]
+  },
+  {
+   "headword": "modern",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel has a very modern bathroom.",
+     "zh": "这家酒店的浴室很现代。"
+    }
+   ]
+  },
+  {
+   "headword": "north",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our office is in the north of the city.",
+     "zh": "我们办公室在城北。"
+    }
+   ]
+  },
+  {
+   "headword": "oil",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We're nearly out of olive oil.",
+     "zh": "我们的橄榄油快用完了。"
+    }
+   ]
+  },
+  {
+   "headword": "parent",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Being a single parent is hard work.",
+     "zh": "单身家长很辛苦。"
+    }
+   ]
+  },
+  {
+   "headword": "plant",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I bought a plant for my desk.",
+     "zh": "我给办公桌买了一盆植物。"
+    }
+   ]
+  },
+  {
+   "headword": "poor",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The city built new homes for poor families.",
+     "zh": "市政府为贫困家庭建了新房。"
+    }
+   ]
+  },
+  {
+   "headword": "practice",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I need more practice before my driving test.",
+     "zh": "驾照考试前我需要多练习。"
+    }
+   ]
+  },
+  {
+   "headword": "season",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Autumn is the busiest season for our company.",
+     "zh": "秋天是我们公司最忙的季节。"
+    }
+   ]
+  },
+  {
+   "headword": "simple",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We cooked a simple meal at home.",
+     "zh": "我们在家做了顿简单的饭。"
+    }
+   ]
+  },
+  {
+   "headword": "south",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Birds fly south before the winter.",
+     "zh": "鸟儿在入冬前飞往南方。"
+    }
+   ]
+  },
+  {
+   "headword": "summer",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It's too hot to run in summer.",
+     "zh": "夏天太热，没法跑步。"
+    }
+   ]
+  },
+  {
+   "headword": "television",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We don't have a television in our bedroom.",
+     "zh": "我们卧室里没有电视机。"
+    }
+   ]
+  },
+  {
+   "headword": "thousand",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "This laptop costs over a thousand pounds.",
+     "zh": "这台笔记本电脑要一千多英镑。"
+    }
+   ]
+  },
+  {
+   "headword": "tree",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He parked the car under a big tree.",
+     "zh": "他把车停在一棵大树下。"
+    }
+   ]
+  },
+  {
+   "headword": "west",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The airport is ten miles west of the city.",
+     "zh": "机场在城市以西十英里处。"
+    }
+   ]
+  },
+  {
+   "headword": "teacher",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My wife works as a music teacher.",
+     "zh": "我妻子是一名音乐老师。"
+    }
+   ]
+  },
+  {
+   "headword": "final",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The final decision is yours.",
+     "zh": "最终决定权在你。"
+    }
+   ]
+  },
+  {
+   "headword": "machine",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The coffee machine at work is broken.",
+     "zh": "公司的咖啡机坏了。"
+    }
+   ]
+  },
+  {
+   "headword": "normal",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It's normal to feel nervous before an interview.",
+     "zh": "面试前紧张是正常的。"
+    }
+   ]
+  },
+  {
+   "headword": "park",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I go jogging in the park after work.",
+     "zh": "下班后我去公园慢跑。"
+    }
+   ]
+  },
+  {
+   "headword": "sea",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our hotel room looks out over the sea.",
+     "zh": "我们的酒店房间正对着大海。"
+    }
+   ]
+  },
+  {
+   "headword": "activity",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The hotel offers many activities for guests.",
+     "zh": "酒店为住客提供很多活动。"
+    }
+   ]
+  },
+  {
+   "headword": "arm",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He was carrying a coat over his arm.",
+     "zh": "他胳膊上搭着一件外套。"
+    }
+   ]
+  },
+  {
+   "headword": "catch",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The police caught the thief near the station.",
+     "zh": "警察在车站附近抓住了小偷。",
+     "cloze": "The police {{caught}} the thief near the station."
+    }
+   ]
+  },
+  {
+   "headword": "daughter",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our daughter is starting a new job.",
+     "zh": "我们的女儿要开始一份新工作了。"
+    }
+   ]
+  },
+  {
+   "headword": "deep",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "How deep is the water near the boat?",
+     "zh": "船附近的水有多深？"
+    }
+   ]
+  },
+  {
+   "headword": "draw",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She draws pictures of old buildings.",
+     "zh": "她画老建筑。"
+    }
+   ]
+  },
+  {
+   "headword": "earth",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We all need to look after the Earth.",
+     "zh": "我们都需要爱护地球。"
+    }
+   ]
+  },
+  {
+   "headword": "east",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The new shopping centre is east of here.",
+     "zh": "新购物中心在这里的东面。"
+    }
+   ]
+  },
+  {
+   "headword": "everybody",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Is everybody ready to order?",
+     "zh": "大家都准备好点菜了吗？"
+    }
+   ]
+  },
+  {
+   "headword": "foreign",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our company has many foreign customers.",
+     "zh": "我们公司有很多外国客户。"
+    }
+   ]
+  },
+  {
+   "headword": "hot",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Be careful, the plate is very hot.",
+     "zh": "小心，盘子很烫。"
+    }
+   ]
+  },
+  {
+   "headword": "inside",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please wait inside until your taxi arrives.",
+     "zh": "出租车到之前请在里面等。"
+    }
+   ]
+  },
+  {
+   "headword": "match",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Are you watching the tennis match tonight?",
+     "zh": "今晚你看网球比赛吗？"
+    }
+   ]
+  },
+  {
+   "headword": "nearly",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I nearly missed the last train.",
+     "zh": "我差点没赶上末班车。"
+    }
+   ]
+  },
+  {
+   "headword": "necessary",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "It isn't necessary to book a table.",
+     "zh": "没必要订位。"
+    }
+   ]
+  },
+  {
+   "headword": "notice",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I didn't notice the price before I paid.",
+     "zh": "我付款前没注意价格。"
+    }
+   ]
+  },
+  {
+   "headword": "science",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I enjoy reading about science and technology.",
+     "zh": "我喜欢阅读科学和技术方面的内容。"
+    }
+   ]
+  },
+  {
+   "headword": "shop",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's a small shop next to my building.",
+     "zh": "我住的楼旁边有家小店。"
+    }
+   ]
+  },
+  {
+   "headword": "station",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Is there a petrol station near here?",
+     "zh": "这附近有加油站吗？"
+    }
+   ]
+  },
+  {
+   "headword": "thank",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Don't forget to thank your hosts.",
+     "zh": "别忘了向主人道谢。"
+    }
+   ]
+  },
+  {
+   "headword": "train",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The train to the airport is very fast.",
+     "zh": "去机场的火车很快。"
+    }
+   ]
+  },
+  {
+   "headword": "wish",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I wish I had more free time.",
+     "zh": "真希望我有更多空闲时间。"
+    }
+   ]
+  },
+  {
+   "headword": "worry",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I worry about money at the end of the month.",
+     "zh": "每到月底我就为钱发愁。"
+    }
+   ]
+  },
+  {
+   "headword": "travel",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I often travel for work.",
+     "zh": "我经常出差。"
+    }
+   ]
+  },
+  {
+   "headword": "forget",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I always forget my password.",
+     "zh": "我总是忘记密码。"
+    }
+   ]
+  },
+  {
+   "headword": "act",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He wants to act in films.",
+     "zh": "他想演电影。"
+    }
+   ]
+  },
+  {
+   "headword": "article",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's an interesting article in today's newspaper.",
+     "zh": "今天的报纸上有篇有意思的文章。"
+    }
+   ]
+  },
+  {
+   "headword": "bill",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The phone bill was higher this month.",
+     "zh": "这个月电话费更高了。"
+    }
+   ]
+  },
+  {
+   "headword": "box",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We packed our plates into boxes.",
+     "zh": "我们把盘子装进了箱子。"
+    }
+   ]
+  },
+  {
+   "headword": "card",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She gave me a card on my birthday.",
+     "zh": "我生日时她送了我一张贺卡。"
+    }
+   ]
+  },
+  {
+   "headword": "clean",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Are there any clean towels?",
+     "zh": "有干净毛巾吗？"
+    }
+   ]
+  },
+  {
+   "headword": "count",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Let me count the chairs before the guests arrive.",
+     "zh": "客人来之前让我数数椅子。"
+    }
+   ]
+  },
+  {
+   "headword": "cup",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I broke my favourite cup this morning.",
+     "zh": "今天早上我把最喜欢的杯子打碎了。"
+    }
+   ]
+  },
+  {
+   "headword": "customer",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A customer wants to speak to the manager.",
+     "zh": "一位顾客想和经理谈谈。"
+    }
+   ]
+  },
+  {
+   "headword": "detail",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Check every detail before you sign.",
+     "zh": "签字前把每个细节都核对一遍。"
+    }
+   ]
+  },
+  {
+   "headword": "direction",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We drove in the wrong direction.",
+     "zh": "我们开错了方向。"
+    }
+   ]
+  },
+  {
+   "headword": "dog",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our dog sleeps by the front door.",
+     "zh": "我们的狗睡在前门旁边。"
+    }
+   ]
+  },
+  {
+   "headword": "dream",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I had a dream about my old office.",
+     "zh": "我梦见了以前的办公室。"
+    }
+   ]
+  },
+  {
+   "headword": "drop",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Be careful not to drop those glasses.",
+     "zh": "小心别把那些杯子摔了。"
+    }
+   ]
+  },
+  {
+   "headword": "easily",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You can easily get there by bus.",
+     "zh": "坐公交车很容易就能到那里。"
+    }
+   ]
+  },
+  {
+   "headword": "except",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The shop is open every day except Sunday.",
+     "zh": "这家店除星期天外每天营业。"
+    }
+   ]
+  },
+  {
+   "headword": "exercise",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I don't get enough exercise during the week.",
+     "zh": "我平时锻炼不够。"
+    }
+   ]
+  },
+  {
+   "headword": "garden",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She grows tomatoes in her garden.",
+     "zh": "她在花园里种番茄。"
+    }
+   ]
+  },
+  {
+   "headword": "glass",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Would you like a glass of orange juice?",
+     "zh": "你想来杯橙汁吗？"
+    }
+   ]
+  },
+  {
+   "headword": "goal",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our team needs one more goal to win.",
+     "zh": "我们队再进一球就能赢。"
+    }
+   ]
+  },
+  {
+   "headword": "husband",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My husband does most of the cooking.",
+     "zh": "家里大部分饭是我丈夫做的。"
+    }
+   ]
+  },
+  {
+   "headword": "imagine",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I can't imagine life without the internet.",
+     "zh": "我无法想象没有互联网的生活。"
+    }
+   ]
+  },
+  {
+   "headword": "island",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We spent our holiday on a small island.",
+     "zh": "我们在一个小岛上度过了假期。"
+    }
+   ]
+  },
+  {
+   "headword": "leg",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "My legs are tired after the long walk.",
+     "zh": "走了很长的路，我腿很累。"
+    }
+   ]
+  },
+  {
+   "headword": "lie",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Why did you lie about your age?",
+     "zh": "你为什么谎报年龄？"
+    }
+   ]
+  },
+  {
+   "headword": "okay",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Is it okay to park here?",
+     "zh": "在这里停车可以吗？"
+    }
+   ]
+  },
+  {
+   "headword": "opinion",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "What's your opinion of the new plan?",
+     "zh": "你对新计划有什么看法？"
+    }
+   ]
+  },
+  {
+   "headword": "post",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Could you post this letter for me?",
+     "zh": "你能帮我把这封信寄了吗？"
+    }
+   ]
+  },
+  {
+   "headword": "pretty",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We stayed in a pretty village near the lake.",
+     "zh": "我们住在湖边一个漂亮的村子里。"
+    }
+   ]
+  },
+  {
+   "headword": "pull",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "He pulled a chair up to the table.",
+     "zh": "他把一把椅子拉到桌边。"
+    }
+   ]
+  },
+  {
+   "headword": "radio",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I listen to the radio in the car.",
+     "zh": "我在车里听广播。"
+    }
+   ]
+  },
+  {
+   "headword": "river",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Our flat looks over the river.",
+     "zh": "我们的公寓能看到河。"
+    }
+   ]
+  },
+  {
+   "headword": "safe",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Keep your money in a safe place.",
+     "zh": "把钱放在安全的地方。"
+    }
+   ]
+  },
+  {
+   "headword": "sister",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'm meeting my sister for lunch.",
+     "zh": "我要和妹妹一起吃午饭。"
+    }
+   ]
+  },
+  {
+   "headword": "song",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "They played our song at the restaurant.",
+     "zh": "餐厅里放了我们的那首歌。"
+    }
+   ]
+  },
+  {
+   "headword": "star",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You can see many stars in the countryside.",
+     "zh": "在乡下能看到很多星星。"
+    }
+   ]
+  },
+  {
+   "headword": "sun",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Don't sit in the sun too long.",
+     "zh": "别在太阳下坐太久。"
+    }
+   ]
+  },
+  {
+   "headword": "tomorrow",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I have a job interview tomorrow.",
+     "zh": "我明天有个工作面试。"
+    }
+   ]
+  },
+  {
+   "headword": "trip",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "How was your trip to the coast?",
+     "zh": "你的海边之行怎么样？"
+    }
+   ]
+  },
+  {
+   "headword": "video",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She sent me a video of the flat.",
+     "zh": "她给我发了一段那套公寓的视频。"
+    }
+   ]
+  },
+  {
+   "headword": "weekend",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'm working this weekend.",
+     "zh": "这个周末我要上班。"
+    }
+   ]
+  },
+  {
+   "headword": "welcome",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Welcome home! How was your flight?",
+     "zh": "欢迎回家！航班怎么样？"
+    }
+   ]
+  },
+  {
+   "headword": "winter",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I wear two jumpers in winter.",
+     "zh": "冬天我穿两件毛衣。"
+    }
+   ]
+  },
+  {
+   "headword": "ball",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We need a new ball for the game.",
+     "zh": "打比赛需要一个新球。"
+    }
+   ]
+  },
+  {
+   "headword": "below",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please don't write below this line.",
+     "zh": "请不要在这条线以下书写。"
+    }
+   ]
+  },
+  {
+   "headword": "eight",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I usually sleep for eight hours.",
+     "zh": "我通常睡八个小时。"
+    }
+   ]
+  },
+  {
+   "headword": "email",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please send the report by email.",
+     "zh": "请用电子邮件发送报告。"
+    }
+   ]
+  },
+  {
+   "headword": "fun",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Cooking with friends is great fun.",
+     "zh": "和朋友一起做饭很有意思。"
+    }
+   ]
+  },
+  {
+   "headword": "introduce",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She introduced me to her boss.",
+     "zh": "她把我介绍给了她的老板。"
+    }
+   ]
+  },
+  {
+   "headword": "push",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Push the button to open the door.",
+     "zh": "按一下按钮开门。"
+    }
+   ]
+  },
+  {
+   "headword": "seat",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'd like a seat by the window.",
+     "zh": "我想要靠窗的座位。"
+    }
+   ]
+  },
+  {
+   "headword": "sport",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Do you play any sport at the weekend?",
+     "zh": "你周末做什么运动吗？"
+    }
+   ]
+  },
+  {
+   "headword": "spring",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We're getting married next spring.",
+     "zh": "我们明年春天结婚。"
+    }
+   ]
+  },
+  {
+   "headword": "text",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I got a text from the bank.",
+     "zh": "我收到一条银行发来的短信。"
+    }
+   ]
+  },
+  {
+   "headword": "touch",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Don't touch the pan; it's still hot.",
+     "zh": "别碰那个锅，还很烫。"
+    }
+   ]
+  },
+  {
+   "headword": "village",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's only one shop in the village.",
+     "zh": "村里只有一家商店。"
+    }
+   ]
+  },
+  {
+   "headword": "yesterday",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I worked from home yesterday.",
+     "zh": "我昨天在家办公。"
+    }
+   ]
+  },
+  {
+   "headword": "quickly",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We ate quickly and went back to work.",
+     "zh": "我们很快吃完就回去上班了。"
+    }
+   ]
+  },
+  {
+   "headword": "afternoon",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The shop is quiet on Monday afternoons.",
+     "zh": "星期一下午店里很清静。"
+    }
+   ]
+  },
+  {
+   "headword": "alone",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I don't like eating alone.",
+     "zh": "我不喜欢一个人吃饭。"
+    }
+   ]
+  },
+  {
+   "headword": "artist",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A local artist painted this wall.",
+     "zh": "一位当地艺术家画了这面墙。"
+    }
+   ]
+  },
+  {
+   "headword": "bird",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I saw a beautiful bird in the park.",
+     "zh": "我在公园看到一只漂亮的鸟。"
+    }
+   ]
+  },
+  {
+   "headword": "copy",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please copy this file to your computer.",
+     "zh": "请把这个文件复制到你的电脑上。"
+    }
+   ]
+  },
+  {
+   "headword": "driver",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Ask the bus driver where to get off.",
+     "zh": "问问公交车司机在哪里下车。"
+    }
+   ]
+  },
+  {
+   "headword": "dry",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The air is very dry in winter.",
+     "zh": "冬天空气很干燥。"
+    }
+   ]
+  },
+  {
+   "headword": "extra",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Is there an extra charge for delivery?",
+     "zh": "送货要额外收费吗？"
+    }
+   ]
+  },
+  {
+   "headword": "fair",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I think that's a fair price.",
+     "zh": "我觉得这个价格很公道。"
+    }
+   ]
+  },
+  {
+   "headword": "fit",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "This jacket fits you perfectly.",
+     "zh": "这件夹克你穿正合身。"
+    }
+   ]
+  },
+  {
+   "headword": "hall",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You can leave your shoes in the hall.",
+     "zh": "你可以把鞋放在门厅。"
+    }
+   ]
+  },
+  {
+   "headword": "internet",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The internet is very slow this evening.",
+     "zh": "今晚网速很慢。"
+    }
+   ]
+  },
+  {
+   "headword": "laugh",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I couldn't stop laughing at the film.",
+     "zh": "那部电影让我笑个不停。"
+    }
+   ]
+  },
+  {
+   "headword": "married",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "How long have you been married?",
+     "zh": "你结婚多久了？"
+    }
+   ]
+  },
+  {
+   "headword": "mountain",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's snow on the mountains already.",
+     "zh": "山上已经有雪了。"
+    }
+   ]
+  },
+  {
+   "headword": "partner",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I need a partner for tennis on Sunday.",
+     "zh": "星期天我需要一个网球搭档。"
+    }
+   ]
+  },
+  {
+   "headword": "pound",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Can you lend me five pounds?",
+     "zh": "你能借我五英镑吗？"
+    }
+   ]
+  },
+  {
+   "headword": "strange",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's a strange smell in the fridge.",
+     "zh": "冰箱里有股怪味。"
+    }
+   ]
+  },
+  {
+   "headword": "pain",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The medicine helped with the pain.",
+     "zh": "药缓解了疼痛。"
+    }
+   ]
+  },
+  {
+   "headword": "address",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Please send it to my home address.",
+     "zh": "请寄到我家地址。"
+    }
+   ]
+  },
+  {
+   "headword": "anywhere",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You can sit anywhere you like.",
+     "zh": "你想坐哪里都可以。"
+    }
+   ]
+  },
+  {
+   "headword": "bag",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Can I have a bag for these apples?",
+     "zh": "能给我个袋子装苹果吗？"
+    }
+   ]
+  },
+  {
+   "headword": "band",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "A jazz band plays here every Friday.",
+     "zh": "每星期五都有爵士乐队在这里演出。"
+    }
+   ]
+  },
+  {
+   "headword": "boat",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "You can rent a small boat on the lake.",
+     "zh": "在湖上可以租小船。"
+    }
+   ]
+  },
+  {
+   "headword": "bottom",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The keys were at the bottom of my bag.",
+     "zh": "钥匙在我包的最底下。"
+    }
+   ]
+  },
+  {
+   "headword": "brown",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I'm looking for a brown leather belt.",
+     "zh": "我在找一条棕色皮带。"
+    }
+   ]
+  },
+  {
+   "headword": "bus",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "The last bus leaves at midnight.",
+     "zh": "末班公交车午夜发车。"
+    }
+   ]
+  },
+  {
+   "headword": "chair",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We need four chairs for the kitchen.",
+     "zh": "厨房需要四把椅子。"
+    }
+   ]
+  },
+  {
+   "headword": "collect",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "She collects old maps.",
+     "zh": "她收藏旧地图。"
+    }
+   ]
+  },
+  {
+   "headword": "competition",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's a lot of competition for this job.",
+     "zh": "这份工作的竞争很激烈。"
+    }
+   ]
+  },
+  {
+   "headword": "conversation",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I had an interesting conversation with a taxi driver.",
+     "zh": "我和一位出租车司机聊得很有意思。"
+    }
+   ]
+  },
+  {
+   "headword": "cool",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "Keep the medicine in a cool place.",
+     "zh": "把药放在阴凉处。"
+    }
+   ]
+  },
+  {
+   "headword": "cross",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We crossed the river by the old bridge.",
+     "zh": "我们从老桥过了河。"
+    }
+   ]
+  },
+  {
+   "headword": "dad",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I call my dad every Sunday.",
+     "zh": "我每个星期天给爸爸打电话。"
+    }
+   ]
+  },
+  {
+   "headword": "dance",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We danced all night at the party.",
+     "zh": "我们在聚会上跳了一整夜舞。"
+    }
+   ]
+  },
+  {
+   "headword": "guide",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "We hired a guide for the mountain walk.",
+     "zh": "我们请了一位向导带我们走山路。"
+    }
+   ]
+  },
+  {
+   "headword": "hate",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "I hate waiting in long queues.",
+     "zh": "我讨厌排长队。"
+    }
+   ]
+  },
+  {
+   "headword": "horse",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There are two horses in the field.",
+     "zh": "田里有两匹马。"
+    }
+   ]
+  },
+  {
+   "headword": "lady",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "An old lady asked me to help her.",
+     "zh": "一位老太太请我帮忙。"
+    }
+   ]
+  },
+  {
+   "headword": "mistake",
+   "examples": [
+    {
+     "sense": 1,
+     "text": "There's a mistake in our bill.",
+     "zh": "我们的账单有个错误。"
+    }
+   ]
+  }
+ ]
+}
