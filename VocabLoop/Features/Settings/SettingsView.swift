@@ -8,82 +8,88 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
-                Section {
-                    NavigationLink {
-                        AccountView()
-                    } label: {
-                        accountRow
-                    }
-                }
-
-                Section {
-                    NavigationLink {
-                        PlusView()
-                    } label: {
-                        Label {
-                            Text(dependencies.entitlements.isPlus ? "麻薯 Plus · 已解锁" : "麻薯 Plus")
-                        } icon: {
-                            Image(systemName: "sparkles").foregroundStyle(Palette.brandSecondary)
-                        }
-                    }
-                    .accessibilityIdentifier("settings.plus")
-                }
-
-                StudyLoopSettingsSections()
-
-                // Classic only: in guided style the day's goal is one set (docs/STUDY-LOOP-1.1.md
-                // §4). The number stays in 每日计划 for the widgets.
-                if dependencies.preferences?.studyStyle == .classic {
+                Group {
                     Section {
-                        DailyGoalStepper()
-                    } header: {
-                        Text("每日目标")
-                    } footer: {
-                        Text("达成目标会有小庆祝，然后你可以选择停下或继续背。设为 0 就是不设目标。")
-                    }
-                }
-
-                Section("学习") {
-                    NavigationLink("每日计划") { DailyTargetsView() }
-                    NavigationLink("复习算法") { SchedulerSettingsView() }
-                    NavigationLink("卡片类型") { CardTypeSettingsView() }
-                }
-
-                Section("内容") {
-                    NavigationLink("语言") { LanguageSettingsView() }
-                    NavigationLink("显示与声音") { PresentationSettingsView() }
-                }
-
-                Section("提醒") {
-                    NavigationLink("通知") { NotificationSettingsView() }
-                }
-
-                Section {
-                    NavigationLink {
-                        ParentGateView()
-                    } label: {
-                        Label {
-                            Text("家长报告")
-                        } icon: {
-                            Image(systemName: "person.2.fill").foregroundStyle(Palette.brandPrimary)
+                        NavigationLink {
+                            AccountView()
+                        } label: {
+                            accountRow
                         }
                     }
-                } header: {
-                    Text("给家长")
-                } footer: {
-                    Text("给大人看的每周总结，先做一道简单的算术题才能打开。全部在这台设备上计算，不会发送到任何地方。")
-                }
 
-                Section("数据") {
-                    NavigationLink("存储与同步") { DataSettingsView() }
-                }
+                    Section {
+                        NavigationLink {
+                            PlusView()
+                        } label: {
+                            Label {
+                                Text(dependencies.entitlements.isPlus ? "麻薯 Plus · 已解锁" : "麻薯 Plus")
+                            } icon: {
+                                Image(systemName: "sparkles").foregroundStyle(Palette.brandSecondary)
+                            }
+                        }
+                        .accessibilityIdentifier("settings.plus")
+                    }
 
-                Section {
-                    NavigationLink("关于麻薯背单词") { AboutView() }
-                } footer: {
-                    Text("麻薯背单词完全可以离线使用。复习、统计、发音和整部词典都不需要网络。")
+                    StudyLoopSettingsSections()
+
+                    // Classic only: in guided style the day's goal is one set (docs/STUDY-LOOP-1.1.md
+                    // §4).
+                    if preferences?.studyStyle == .classic {
+                        Section {
+                            DailyGoalStepper()
+                        } header: {
+                            Text("每日目标")
+                        } footer: {
+                            Text("达成目标会有小庆祝，然后你可以选择停下或继续背。设为 0 就是不设目标。")
+                        }
+                    }
+
+                    Section("学习") {
+                        NavigationLink("每日计划") { DailyTargetsView() }
+                        NavigationLink("复习算法") { SchedulerSettingsView() }
+                        NavigationLink("卡片类型") { CardTypeSettingsView() }
+                    }
+
+                    Section("内容") {
+                        NavigationLink("语言") { LanguageSettingsView() }
+                        NavigationLink("显示与声音") { PresentationSettingsView() }
+                    }
+
+                    Section("提醒") {
+                        NavigationLink("通知") { NotificationSettingsView() }
+                    }
+
+                    Section("数据") {
+                        NavigationLink("存储与同步") { DataSettingsView() }
+                    }
+
+                    Section {
+                        NavigationLink("关于麻薯背单词") { AboutView() }
+                    } footer: {
+                        Text("麻薯背单词完全可以离线使用。复习、统计、发音和整部词典都不需要网络。")
+                    }
+
+                    Section {
+                        NavigationLink {
+                            ParentGateView()
+                        } label: {
+                            Label {
+                                Text("家长报告")
+                            } icon: {
+                                Image(systemName: "person.2.fill").foregroundStyle(Palette.brandPrimary)
+                            }
+                        }
+                    } header: {
+                        Text("给家长")
+                    } footer: {
+                        Text("给大人看的每周总结，先做一道简单的算术题才能打开。全部在这台设备上计算，不会发送到任何地方。")
+                    }
                 }
+                // The default row fill all but disappears on the dark canvas.
+                .listRowBackground(Palette.surface)
             }
+            .scrollContentBackground(.hidden)
+            .screenBackground()
             .navigationTitle("设置")
         }
     }
@@ -136,31 +142,40 @@ struct DailyGoalStepper: View {
 struct DailyTargetsView: View {
     @Environment(\.appDependencies) private var dependencies
 
+    /// The goal, new words per day and cards per round are read by classic sessions only; a set
+    /// has its own size and new-word count (``StudyLoopSettingsSections``).
+    private var isGuided: Bool {
+        guard let preferences = dependencies.preferences else { return false }
+        return dependencies.studyStyle(for: preferences) == .guided
+    }
+
     var body: some View {
         Form {
             if let preferences = dependencies.preferences {
-                Section {
-                    DailyGoalStepper()
-                } footer: {
-                    Text("可选。设了目标，“今天”页的圆环会朝它慢慢填满；不设目标就没有倒计时，想学多久就学多久。修改目标不会影响已经完成的日子。")
-                }
+                if !isGuided {
+                    Section {
+                        DailyGoalStepper()
+                    } footer: {
+                        Text("可选。设了目标，“今天”页的圆环会朝它慢慢填满；不设目标就没有倒计时，想学多久就学多久。修改目标不会影响已经完成的日子。")
+                    }
 
-                Section {
-                    Stepper(
-                        "每天新词：\(preferences.newWordsPerDay)",
-                        value: binding(\.newWordsPerDay), in: 0...50
-                    )
-                } footer: {
-                    Text("每个新词在第一个月里大约要复习四次。设为 0 可以暂停学新词，连续打卡不会中断。")
-                }
+                    Section {
+                        Stepper(
+                            "每天新词：\(preferences.newWordsPerDay)",
+                            value: binding(\.newWordsPerDay), in: 0...50
+                        )
+                    } footer: {
+                        Text("每个新词在第一个月里大约要复习四次。设为 0 可以暂停学新词，连续打卡不会中断。")
+                    }
 
-                Section {
-                    Stepper(
-                        "每轮卡片：\(preferences.maxReviewsPerSession)",
-                        value: binding(\.maxReviewsPerSession), in: 10...500, step: 10
-                    )
-                } footer: {
-                    Text("限制一轮学习的数量，积压的卡片会分成一轮一轮来，不会一下子全压过来。超出上限的卡片仍然待复习。")
+                    Section {
+                        Stepper(
+                            "每轮卡片：\(preferences.maxReviewsPerSession)",
+                            value: binding(\.maxReviewsPerSession), in: 10...500, step: 10
+                        )
+                    } footer: {
+                        Text("限制一轮学习的数量，积压的卡片会分成一轮一轮来，不会一下子全压过来。超出上限的卡片仍然待复习。")
+                    }
                 }
 
                 Section {
@@ -441,6 +456,13 @@ struct PresentationSettingsView: View {
     /// Lock Screen is nobody else's business, and it is not worth a schema change.
     @AppStorage(StudyActivityController.enabledKey) private var liveActivityEnabled = true
 
+    /// Guided sets show no interval preview, play no sounds, start no Live Activity and pick
+    /// their own question formats, so those rows are classic only.
+    private var isGuided: Bool {
+        guard let preferences = dependencies.preferences else { return false }
+        return dependencies.studyStyle(for: preferences) == .guided
+    }
+
     var body: some View {
         Form {
             // Existence check only — every row here binds through `toggle`, which reads
@@ -449,38 +471,45 @@ struct PresentationSettingsView: View {
             if dependencies.preferences != nil {
                 Section {
                     Toggle("显示音标", isOn: toggle(\.showPhonetics))
-                    Toggle("自动播放发音", isOn: toggle(\.autoPlayAudio))
                 } footer: {
                     Text("发音在设备上生成，所以每种语言都能离线使用。")
                 }
 
-                Section {
-                    Toggle("在评分按钮上显示下次间隔", isOn: toggle(\.showIntervalPreview))
-                } footer: {
-                    Text("显示每个按钮会把下次复习安排在多久之后，比如“4 天”“9 天”，复习安排就不会显得莫名其妙。推荐打开。")
+                if !isGuided {
+                    Section {
+                        Toggle("在评分按钮上显示下次间隔", isOn: toggle(\.showIntervalPreview))
+                    } footer: {
+                        Text("显示每个按钮会把下次复习安排在多久之后，比如“4 天”“9 天”，复习安排就不会显得莫名其妙。推荐打开。")
+                    }
                 }
 
                 Section {
                     Toggle("触感反馈", isOn: toggle(\.hapticsEnabled))
-                    Toggle("音效", isOn: toggle(\.soundEffectsEnabled))
+                    if !isGuided {
+                        Toggle("音效", isOn: toggle(\.soundEffectsEnabled))
+                    }
                 } footer: {
-                    Text("答对、连击和得到奖励时会有小小的提示音。忘了单词时从不出声，静音开关打开时一律静音。")
+                    if !isGuided {
+                        Text("答对、连击和得到奖励时会有小小的提示音。忘了单词时从不出声，静音开关打开时一律静音。")
+                    }
                 }
 
-                Section {
-                    Toggle("在锁定屏幕上显示进度", isOn: $liveActivityEnabled)
-                        .onChange(of: liveActivityEnabled) { _, isOn in
-                            // Off means gone now, not at the end of the session.
-                            if !isOn { dependencies.liveActivity.endAllImmediately() }
-                        }
-                } footer: {
-                    Text("学习时在灵动岛和锁定屏幕上显示今天的目标。")
-                }
+                if !isGuided {
+                    Section {
+                        Toggle("在锁定屏幕上显示进度", isOn: $liveActivityEnabled)
+                            .onChange(of: liveActivityEnabled) { _, isOn in
+                                // Off means gone now, not at the end of the session.
+                                if !isOn { dependencies.liveActivity.endAllImmediately() }
+                            }
+                    } footer: {
+                        Text("学习时在灵动岛和锁定屏幕上显示今天的目标。")
+                    }
 
-                Section {
-                    Toggle("小测验题目", isOn: toggle(\.quizModesEnabled))
-                } footer: {
-                    Text("在复习已认识的单词时，穿插选释义、听力和拼写题。新词总是先以普通卡片出现。关闭后每张卡片都由你自己评分。")
+                    Section {
+                        Toggle("小测验题目", isOn: toggle(\.quizModesEnabled))
+                    } footer: {
+                        Text("在复习学过的单词时，穿插选释义、听力和拼写题。新词总是先以普通卡片出现。关闭后每张卡片都由你自己评分。")
+                    }
                 }
             }
         }
@@ -565,7 +594,7 @@ struct NotificationSettingsView: View {
                             set: { setStreakReminder($0, preferences: preferences) }
                         ))
                     } footer: {
-                        Text("傍晚一条温柔的提醒：只在当天还没学习、而且已经连续打卡 2 天以上时才会发。每天最多一次。")
+                        Text("傍晚每天一条提醒：只在当天还没学习、而且已经连续打卡 2 天以上时才会发。")
                     }
                 }
             }

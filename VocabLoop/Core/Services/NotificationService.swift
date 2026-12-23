@@ -194,7 +194,7 @@ public final class NotificationService {
 
     private func scheduleDailyReminder(preferences: StudyPreferences, dueCount: Int) async {
         let content = UNMutableNotificationContent()
-        content.title = "该复习啦"
+        content.title = "该复习了"
         // The count is a snapshot from when the reminder was scheduled and will drift.
         // Phrase it so a stale number still reads as true rather than as a wrong claim.
         content.body = dueCount > 0

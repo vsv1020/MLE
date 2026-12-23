@@ -16,6 +16,11 @@ enum GuidedDisplay {
         value >= 0 ? "+\(value)" : "−\(abs(value))"
     }
 
+    /// "9/12": the answers behind a percentage. `nil` when nothing was answered.
+    static func tally(correct: Int, answered: Int) -> String? {
+        answered > 0 ? "\(correct)/\(answered)" : nil
+    }
+
     /// The name of a question format, for the report's per-format table.
     static func formatName(_ kind: QuestionKind) -> String {
         switch kind {
@@ -146,7 +151,7 @@ struct ThinBar: View {
     var body: some View {
         GeometryReader { proxy in
             ZStack(alignment: .leading) {
-                Capsule().fill(Palette.surfaceRaised)
+                Capsule().fill(Palette.barTrack)
                 Capsule()
                     .fill(tint)
                     .frame(width: proxy.size.width * CGFloat(min(max(value, 0), 1)))

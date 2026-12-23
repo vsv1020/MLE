@@ -36,6 +36,17 @@ final class RecapHeadlineTests: XCTestCase {
         XCTAssertEqual(RecapCopy.parentHeadline(wordsMastered: 9), "本周有 9 个单词达到“记得很牢”")
     }
 
+    func testPlainHeadlineIsNumbers() {
+        XCTAssertEqual(RecapCopy.plainHeadline(wordsMastered: 0, reviews: 12), "复习 12 次 · 记牢 0 个")
+        XCTAssertEqual(RecapCopy.plainHeadline(wordsMastered: 3, reviews: 120), "复习 120 次 · 记牢 3 个")
+    }
+
+    func testMinutesAreAtLeastOneAfterReviews() {
+        XCTAssertEqual(RecapCopy.displayMinutes(0, reviews: 4), 1)
+        XCTAssertEqual(RecapCopy.displayMinutes(0, reviews: 0), 0)
+        XCTAssertEqual(RecapCopy.displayMinutes(7, reviews: 40), 7)
+    }
+
     func testCounts() {
         // Chinese has no plural: the count is the number, a space and the unit, and the
         // optional plural argument is ignored.

@@ -20,6 +20,11 @@ enum RecapCopy {
         }
     }
 
+    /// The guided recap's headline: the week as two numbers.
+    static func plainHeadline(wordsMastered: Int, reviews: Int) -> String {
+        "复习 \(max(reviews, 0)) 次 · 记牢 \(max(wordsMastered, 0)) 个"
+    }
+
     /// The same headline for a parent reading about their child.
     static func parentHeadline(wordsMastered: Int) -> String {
         switch wordsMastered {
@@ -40,6 +45,12 @@ enum RecapCopy {
     static func daysStudied(_ studiedDays: [Bool]) -> String {
         let studied = studiedDays.filter { $0 }.count
         return "\(studiedDays.count) 天中学了 \(studied) 天"
+    }
+
+    /// Minutes as shown next to a review count: at least 1 once anything was reviewed, so a
+    /// short session does not read as no time at all.
+    static func displayMinutes(_ minutes: Int, reviews: Int) -> Int {
+        reviews > 0 ? max(minutes, 1) : minutes
     }
 
     /// "84%", or an em dash with nothing to measure.

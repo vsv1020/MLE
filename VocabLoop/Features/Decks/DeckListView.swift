@@ -205,6 +205,12 @@ struct DeckDetailView: View {
                     PrimaryButton("学习这个词库", isEnabled: deck.enrolledCount > 0) {
                         isStudying = true
                     }
+                    if deck.enrolledCount == 0 {
+                        Text("这个词库里还没有开始学的单词。")
+                            .font(Typography.caption)
+                            .foregroundStyle(Palette.textSecondary)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                     // Every pack is free since 1.1; Plus sells depth (``PlusFeature``), not words.
                     Toggle("从这个词库推荐新词", isOn: Binding(
                         get: { deck.isActiveForNewWords },

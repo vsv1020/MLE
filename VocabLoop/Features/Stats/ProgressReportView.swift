@@ -8,6 +8,10 @@ struct ProgressReportView: View {
 
     @Environment(\.appDependencies) private var dependencies
 
+    /// "9/12" per format, on day 1 and on the latest study day in the window.
+    @State private var talliesStart: [QuestionKind: String] = [:]
+    @State private var talliesEnd: [QuestionKind: String] = [:]
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Spacing.lg) {
@@ -48,6 +52,7 @@ struct ProgressReportView: View {
         .navigationBarTitleDisplayMode(.inline)
         .onAppear {
             try? dependencies.progress.markReportSeen(day: report.day, languageCode: report.languageCode)
+            loadTallies()
         }
     }
 
@@ -55,44 +60,74 @@ struct ProgressReportView: View {
         let kinds = GuidedDisplay.reportFormatOrder.filter {
             report.accuracyByFormatStart[$0] != nil || report.accuracyByFormatEnd[$0] != nil
         }
-        return VStack(alignment: .leading, spacing: Spacing.sm) {
-            Text("各题型正确率")
-                .font(Typography.sectionHeader)
-                .foregroundStyle(Palette.textPrimary)
-            if kinds.isEmpty {
-                Text("还没有足够的答题记录。")
-                    .font(Typography.caption)
-                    .foregroundStyle(Palette.textSecondary)
-            } else {
-                HStack {
-                    Text("题型")
-                    Spacer()
-                    Text("第 1 天").frame(width: 64, alignment: .trailing)
-                    Text("第 \(report.day) 天").frame(width: 64, alignment: .trailing)
-                }
-                .font(Typography.caption)
-                .foregroundStyle(Palette.textTertiary)
-                ForEach(kinds, id: \.self) { kind in
+        return CardContainer(style: .plain) {
+            VStack(alignment: .leading, spacing: Spacing.sm) {
+                Text("各题型正确率")
+                    .font(Typography.sectionHeader)
+                    .foregroundStyle(Palette.textPrimary)
+                if kinds.isEmpty {
+                    Text("还没有足够的答题记录。")
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                } else {
                     HStack {
-                        Text(GuidedDisplay.formatName(kind))
-                            .font(Typography.body)
-                            .foregroundStyle(Palette.textPrimary)
+                        Text("题型")
                         Spacer()
-                        Text(report.accuracyByFormatStart[kind].map(GuidedDisplay.percent) ?? "—")
-                            .frame(width: 64, alignment: .trailing)
-                        Text(report.accuracyByFormatEnd[kind].map(GuidedDisplay.percent) ?? "—")
-                            .frame(width: 64, alignment: .trailing)
+                        Text("第 1 天").frame(width: 64, alignment: .trailing)
+                        Text("第 \(report.day) 天").frame(width: 64, alignment: .trailing)
                     }
-                    .font(Typography.body)
-                    .monospacedDigit()
-                    .foregroundStyle(Palette.textSecondary)
-                    .accessibilityElement(children: .combine)
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.textTertiary)
+                    ForEach(kinds, id: \.self) { kind in
+                        HStack {
+                            Text(GuidedDisplay.formatName(kind))
+                                .font(Typography.body)
+                                .foregroundStyle(Palette.textPrimary)
+                            Spacer()
+                            formatFigure(report.accuracyByFormatStart[kind], talliesStart[kind])
+                            formatFigure(report.accuracyByFormatEnd[kind], talliesEnd[kind])
+                        }
+                        .font(Typography.body)
+                        .monospacedDigit()
+                        .foregroundStyle(Palette.textSecondary)
+                        .accessibilityElement(children: .combine)
+                    }
+                    Text("第 1 天和最近一个学习日的数字。")
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textTertiary)
                 }
-                Text("第 1 天和最近一个学习日的数字。")
+            }
+        }
+    }
+
+    private func loadTallies() {
+        let snapshots = (try? dependencies.progress.snapshots(languageCode: report.languageCode)) ?? []
+        talliesStart = tallies(snapshots.first { $0.dayKey == report.startDayKey })
+        talliesEnd = tallies(snapshots.first { $0.dayKey == report.endDayKey })
+    }
+
+    private func tallies(_ snapshot: ProgressSnapshot?) -> [QuestionKind: String] {
+        guard let snapshot else { return [:] }
+        var result: [QuestionKind: String] = [:]
+        for kind in QuestionKind.allCases {
+            result[kind] = GuidedDisplay.tally(
+                correct: snapshot.formatCorrect[kind.rawValue] ?? 0,
+                answered: snapshot.formatAnswered[kind.rawValue] ?? 0
+            )
+        }
+        return result
+    }
+
+    private func formatFigure(_ accuracy: Double?, _ tally: String?) -> some View {
+        VStack(alignment: .trailing, spacing: 2) {
+            Text(accuracy.map(GuidedDisplay.percent) ?? "—")
+            if let tally {
+                Text(tally)
                     .font(Typography.caption)
                     .foregroundStyle(Palette.textTertiary)
             }
         }
+        .frame(width: 64, alignment: .trailing)
     }
 
     private func comparisonRow(_ label: String, start: String, end: String, change: String) -> some View {
@@ -118,6 +153,6 @@ struct ProgressReportView: View {
     private func accuracyChange(_ start: Double?, _ end: Double?) -> String {
         guard let start, let end else { return "" }
         let points = Int(((end - start) * 100).rounded())
-        return "\(GuidedDisplay.signed(points)) 点"
+        return "\(GuidedDisplay.signed(points)) 个百分点"
     }
 }
