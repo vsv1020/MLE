@@ -8,15 +8,16 @@ name: App Store screenshots
 # docs/appstore/preview/ on that branch instead.
 #
 # The app is launched with `-appStoreScreenshots` (debug builds only): it wipes itself to a fresh
-# install and seeds a demo library — see VocabLoop/App/AppStoreScreenshots.swift. The capture is
+# install and seeds a demo learner — see VocabLoop/App/AppStoreScreenshots.swift, and the test's
+# header for what each file name shows. The capture is
 # VocabLoopUITests/AppStoreScreenshotTests.swift, which skips itself unless this workflow sets
 # TEST_RUNNER_APPSTORE_SCREENSHOTS=1, so the regular test suite never wipes its own data.
 
 on:
   workflow_dispatch:
   push:
-    # On the development branch a SCREENSHOTS change makes a preview (see the last step).
-    branches: [main, claude/english-vocab-ios-app-2r5um5]
+    # On a development branch a SCREENSHOTS change makes a preview (see the last step).
+    branches: [main, claude/english-vocab-ios-app-2r5um5, claude/study-loop-redesign]
     paths: [SCREENSHOTS]
 
 concurrency:

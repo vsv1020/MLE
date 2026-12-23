@@ -96,7 +96,16 @@ extension QuestionGenerator {
             canBuildSentence: buildable != nil,
             canType: language.map(Self.canType) ?? false
         )
-        let forced = forcing.flatMap { availability.allows($0) ? $0 : nil }
+        let requested = forcing.flatMap { availability.allows($0) ? $0 : nil }
+        #if DEBUG
+        // App Store screenshots ask only choice formats — see `AppStoreScreenshots`. Never in a
+        // release build, and never without the launch argument.
+        let forced: QuestionKind? = requested ?? (AppStoreScreenshots.isActive
+            ? AppStoreScreenshots.guidedFormats(for: card.phase).first { availability.allows($0) }
+            : nil)
+        #else
+        let forced = requested
+        #endif
         let kind = forced ?? Self.guidedKind(
             phase: card.phase, intervalDays: card.intervalDays, seed: seed,
             previous: previous, availability: availability
