@@ -97,7 +97,9 @@ struct GuidedItemView: View {
 
             bottomBar
         }
-        .animation(Motion.reveal(reduceMotion), value: isAnswered)
+        // A wrong answer changes the layout (two options stay, the word panel appears): that is
+        // shown at once, not animated, so nothing passes through anything else.
+        .animation(isWrongAnswered ? nil : Motion.reveal(reduceMotion), value: isAnswered)
         .animation(Motion.reveal(reduceMotion), value: isHolding)
         .task(id: isAnswered) {
             await autoAdvanceIfRight()
