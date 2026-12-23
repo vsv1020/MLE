@@ -49,6 +49,12 @@ public struct WidgetSnapshot: Codable, Equatable, Sendable {
     /// Graded cards due by the end of the *next* study day — what `dueNow` becomes once
     /// `dayEndsAt` has passed and the app has not written a new file. Added in 1.0.8.
     public var dueTomorrow: Int?
+    /// Guided style: guided sets finished today. The day's goal is then one set, and
+    /// ``dailyGoal`` is not shown. `nil` in classic style (and then left out of the file).
+    public var setsToday: Int?
+
+    /// Whether there is a goal to draw.
+    public var hasGoal: Bool { setsToday != nil || dailyGoal > 0 }
 
     public init(
         dueNow: Int,
@@ -62,7 +68,8 @@ public struct WidgetSnapshot: Codable, Equatable, Sendable {
         accessories: [String],
         updatedAt: Date,
         dayEndsAt: Date? = nil,
-        dueTomorrow: Int? = nil
+        dueTomorrow: Int? = nil,
+        setsToday: Int? = nil
     ) {
         self.dueNow = dueNow
         self.reviewsToday = reviewsToday
@@ -76,6 +83,7 @@ public struct WidgetSnapshot: Codable, Equatable, Sendable {
         self.updatedAt = updatedAt
         self.dayEndsAt = dayEndsAt
         self.dueTomorrow = dueTomorrow
+        self.setsToday = setsToday
     }
 }
 

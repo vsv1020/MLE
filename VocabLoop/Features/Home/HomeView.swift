@@ -18,6 +18,8 @@ struct HomeView: View {
 
     /// Set by the root session on the library sheet; `nil` in classic style.
     @Environment(\.guidedSetStatus) private var guidedSetStatus
+    /// Set alongside ``guidedSetStatus``: how "再来一组" reaches the root session.
+    @Environment(NextSetRequest.self) private var nextSetRequest: NextSetRequest?
     @State private var isGuided = false
     @State private var setsToday = 0
     @State private var vocabularyEstimate: Int?
@@ -160,8 +162,14 @@ struct HomeView: View {
                     .font(Typography.sectionHeader)
                     .foregroundStyle(Palette.textPrimary)
 
-                // Dismisses: the set lives in the root session behind this sheet.
-                PrimaryButton(status.actionTitle, systemImage: "arrow.uturn.backward") {
+                // Dismisses: the set lives in the root session behind this sheet. After a finished
+                // set it also asks that session for the next one.
+                let startsNext: Bool = nextSetRequest != nil && status.startsNextSet(setsToday: setsToday)
+                PrimaryButton(
+                    startsNext ? status.buttonTitle(setsToday: setsToday) : status.actionTitle,
+                    systemImage: startsNext ? "arrow.right" : "arrow.uturn.backward"
+                ) {
+                    if startsNext { nextSetRequest?.isPending = true }
                     dismiss()
                 }
                 .accessibilityIdentifier("home.startSet")

@@ -604,7 +604,7 @@ final class GuidedSetSession {
         dependencies.engagement.writeWidgetSnapshot(preferences: preferences, now: now)
         Haptics.success()
 
-        if plan.hasSpeedRound, let round = makeSpeedRound(preferences: preferences, now: now) {
+        if plan.hasSpeedRound || GuidedPreview.richFormats, let round = makeSpeedRound(preferences: preferences, now: now) {
             speedRound = round
             stage = .speedRound
             // From the second round on there is no "开始" screen.
@@ -626,9 +626,19 @@ final class GuidedSetSession {
                 $0.languageCode == languageCode && ($0.phaseRaw == reviewPhase || $0.phaseRaw == relearningPhase)
             })
         ) else { return nil }
+        var pool: [Card] = cards
+        var minimum = SpeedRound.minimumLearnedWords
+        #if DEBUG
+        // The guided preview always has a round: any enrolled word of the language will do.
+        if GuidedPreview.richFormats {
+            let all = FetchDescriptor<Card>(predicate: #Predicate { $0.languageCode == languageCode })
+            pool = (try? dependencies.context.fetch(all)) ?? cards
+            minimum = 2
+        }
+        #endif
         let reading = preferences.readingLanguageCodes
         var words: [SpeedWord] = []
-        for card in cards {
+        for card in pool {
             guard let entry = card.entry, let sense = entry.primarySense else { continue }
             words.append(SpeedWord(
                 entryStableID: entry.stableID, headword: entry.headword,
@@ -636,7 +646,7 @@ final class GuidedSetSession {
                 partOfSpeech: sense.partOfSpeech
             ))
         }
-        guard Set(words.map(\.entryStableID)).count >= SpeedRound.minimumLearnedWords else { return nil }
+        guard Set(words.map(\.entryStableID)).count >= minimum else { return nil }
         let seed = UInt64(bitPattern: Int64(now.timeIntervalSince1970 * 1000))
         let round = SpeedRound(words: words, seed: seed)
         return round.items.isEmpty ? nil : round

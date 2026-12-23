@@ -8,6 +8,7 @@ import XCTest
 final class GuidedWalkthroughTests: XCTestCase {
     private var app: XCUIApplication!
     private var shotCount = 0
+    private var otherShotCount = 0
 
     override func setUpWithError() throws {
         try XCTSkipUnless(
@@ -67,6 +68,267 @@ final class GuidedWalkthroughTests: XCTestCase {
                 }
             }
         }
+    }
+
+    // MARK: - The other screens
+
+    /// Screens the first run never reaches, named `hNN-*`. A separate method, so a failure here
+    /// keeps the first run's screenshots. Nothing is asserted: a screen that cannot be reached is
+    /// recorded as `hNN-missing-<what>` and the walk goes on.
+    func testWalkThroughTheOtherScreens() throws {
+        let locale: [String] = ["-AppleLanguages", "(zh-Hans)", "-AppleLocale", "zh_CN"]
+        app.terminate()
+        app.launchArguments = ["-uiTestingRichFormats", "-uiTestingPlus"] + locale
+        app.launch()
+
+        playARichSet()
+        restAndTakeTheNextSet()
+        visitTheLibrary()
+
+        // The Plus page is seen by someone without Plus, and without the wipe.
+        app.terminate()
+        app.launchArguments = locale
+        app.launch()
+        photographThePlusPage()
+    }
+
+    /// One set with typed and sentence questions, then its speed round, to the summary.
+    private func playARichSet() {
+        // A wiped install imports every word again before the first set.
+        _ = app.buttons["guided.intro.start"].waitForExistence(timeout: 120)
+        let deadline = Date().addingTimeInterval(420)
+        var taken: Set<String> = []
+
+        while Date() < deadline {
+            if app.buttons["guided.summary.next"].exists { break }
+            if tap("guided.intro.start") { continue }
+            if app.buttons["guided.speed.start"].exists, app.buttons["guided.speed.start"].isHittable {
+                otherShot("speed-ready")
+                taken.insert("speed-ready")
+                app.buttons["guided.speed.start"].tap()
+                playTheSpeedRound(taken: &taken)
+                continue
+            }
+            if tap("guided.continue") { continue }
+            let field: XCUIElement = app.textFields["guided.typedField"]
+            if field.exists, field.isHittable {
+                answerTyped(field, taken: &taken)
+                continue
+            }
+            if app.buttons["guided.tiles.submit"].exists, app.buttons["guided.tiles.submit"].isHittable {
+                if !taken.contains("tiles-placed") {
+                    otherShot("tiles-placed")
+                    taken.insert("tiles-placed")
+                }
+                app.buttons["guided.tiles.submit"].tap()
+                Thread.sleep(forTimeInterval: 1.2)
+                continue
+            }
+            let tiles: [XCUIElement] = app.buttons.matching(
+                NSPredicate(format: "identifier BEGINSWITH 'guided.tile.'")
+            ).allElementsBoundByIndex
+            if let tile = tiles.last, tile.exists, tile.isHittable {
+                tile.tap()
+                continue
+            }
+            let option: XCUIElement = app.buttons["guided.option.1"]
+            if option.exists, option.isHittable {
+                option.tap()
+                Thread.sleep(forTimeInterval: 1.2)
+                continue
+            }
+            if tap("guided.flip.remembered") || tap("guided.flip.reveal") { continue }
+            _ = app.buttons["guided.continue"].waitForExistence(timeout: 0.7)
+        }
+
+        for what in ["typed-hint", "typed-near-miss", "tiles-placed", "speed-ready", "speed-running", "speed-time-up"]
+        where !taken.contains(what) {
+            otherShot("missing-\(what)")
+        }
+    }
+
+    /// The first typed question uses a hint; a later one, long enough, is typed one letter off.
+    private func answerTyped(_ field: XCUIElement, taken: inout Set<String>) {
+        let debug: XCUIElement = app.descendants(matching: .any).matching(identifier: "guided.debug.answer").firstMatch
+        let answer: String = debug.waitForExistence(timeout: 3) ? debug.label : ""
+        guard !answer.isEmpty else {
+            _ = tap("guided.dontKnow")
+            return
+        }
+        var text: String = answer
+        var isNearMiss = false
+        if !taken.contains("typed-hint") {
+            otherShot("typed")
+            if tap("guided.hint") {
+                otherShot("typed-hint")
+                taken.insert("typed-hint")
+            }
+        } else if !taken.contains("typed-near-miss"), answer.count >= 5 {
+            text = String(answer.dropLast()) + (answer.hasSuffix("x") ? "z" : "x")
+            isNearMiss = true
+        }
+        field.tap()
+        // Return submits.
+        field.typeText(text + "\n")
+        if isNearMiss, app.buttons["guided.continue"].waitForExistence(timeout: 5) {
+            otherShot("typed-near-miss")
+            taken.insert("typed-near-miss")
+        } else {
+            Thread.sleep(forTimeInterval: 1.2)
+        }
+    }
+
+    private func playTheSpeedRound(taken: inout Set<String>) {
+        let yes: XCUIElement = app.buttons["guided.speed.yes"]
+        guard yes.waitForExistence(timeout: 5) else { return }
+        // The buttons ignore taps for the first moment.
+        Thread.sleep(forTimeInterval: 0.6)
+        otherShot("speed-running")
+        taken.insert("speed-running")
+        // Both answers, so that ✓ and ✗ are each likely to be seen.
+        for identifier in ["guided.speed.yes", "guided.speed.no", "guided.speed.yes"] {
+            if tap(identifier) { otherShot("speed-flash") }
+        }
+        if app.staticTexts["guided.speed.timeUp"].waitForExistence(timeout: 60) {
+            otherShot("speed-time-up")
+            taken.insert("speed-time-up")
+        }
+        _ = app.buttons["guided.summary.next"].waitForExistence(timeout: 15)
+    }
+
+    /// The summary, the rest screen, 今天 with its 再来一组, and the set that one tap starts.
+    private func restAndTakeTheNextSet() {
+        let done: XCUIElement = app.buttons["guided.summary.done"]
+        guard done.waitForExistence(timeout: 10) else {
+            otherShot("missing-summary")
+            return
+        }
+        // The summary's buttons wait a moment before taking taps.
+        Thread.sleep(forTimeInterval: 1.0)
+        otherShot("summary")
+        done.tap()
+        if app.buttons["guided.rest.next"].waitForExistence(timeout: 5) {
+            otherShot("rest")
+        } else {
+            otherShot("missing-rest")
+        }
+        guard openLibrary() else { return }
+        let next: XCUIElement = app.buttons["home.startSet"]
+        guard next.waitForExistence(timeout: 10) else {
+            otherShot("missing-today")
+            return
+        }
+        otherShot("today-after-a-set")
+        next.tap()
+        if app.staticTexts["guided.progress"].waitForExistence(timeout: 15) {
+            otherShot("next-set")
+        } else {
+            otherShot("missing-next-set")
+        }
+    }
+
+    /// 设置 ▸ 学习主题, the day-7 report and the weekly recap.
+    private func visitTheLibrary() {
+        guard openLibrary() else { return }
+        let tabBar: XCUIElement = app.tabBars.firstMatch
+
+        tabBar.buttons["设置"].tap()
+        let topic: XCUIElement = app.buttons["settings.topic"]
+        if scroll(to: topic) {
+            topic.tap()
+            Thread.sleep(forTimeInterval: 1.0)
+            otherShot("topic-picker")
+            goBack()
+        } else {
+            otherShot("missing-topic-picker")
+        }
+
+        tabBar.buttons["进度"].tap()
+        let report: XCUIElement = app.buttons["stats.report.7"]
+        if scroll(to: report) {
+            report.tap()
+            Thread.sleep(forTimeInterval: 1.0)
+            otherShot("report")
+            app.swipeUp()
+            otherShot("report-2")
+            goBack()
+        } else {
+            otherShot("missing-report")
+        }
+
+        let recap: XCUIElement = app.buttons.matching(NSPredicate(format: "label BEGINSWITH '本周详情'")).firstMatch
+        if scroll(to: recap) {
+            recap.tap()
+            Thread.sleep(forTimeInterval: 1.0)
+            otherShot("weekly-recap")
+            app.swipeUp()
+            otherShot("weekly-recap-2")
+        } else {
+            otherShot("missing-weekly-recap")
+        }
+    }
+
+    private func photographThePlusPage() {
+        _ = app.buttons["打开词库"].waitForExistence(timeout: 60)
+        guard openLibrary() else { return }
+        app.tabBars.firstMatch.buttons["设置"].tap()
+        let plus: XCUIElement = app.buttons["settings.plus"]
+        guard scroll(to: plus) else {
+            otherShot("missing-plus")
+            return
+        }
+        plus.tap()
+        Thread.sleep(forTimeInterval: 1.5)
+        otherShot("plus")
+        app.swipeUp()
+        otherShot("plus-2")
+    }
+
+    private func openLibrary() -> Bool {
+        // Still open when an earlier step could not leave it.
+        if app.tabBars.firstMatch.exists { return true }
+        let library: XCUIElement = app.buttons["打开词库"]
+        guard library.waitForExistence(timeout: 10), library.isHittable else {
+            otherShot("missing-library")
+            return false
+        }
+        library.tap()
+        guard app.tabBars.firstMatch.waitForExistence(timeout: 10) else {
+            otherShot("missing-library")
+            return false
+        }
+        return true
+    }
+
+    private func goBack() {
+        let back: XCUIElement = app.navigationBars.buttons.element(boundBy: 0)
+        if back.exists, back.isHittable { back.tap() }
+    }
+
+    /// Swipe up until `element` can be tapped.
+    private func scroll(to element: XCUIElement) -> Bool {
+        _ = element.waitForExistence(timeout: 3)
+        for _ in 0..<6 {
+            if element.exists, element.isHittable { return true }
+            app.swipeUp()
+        }
+        return element.exists && element.isHittable
+    }
+
+    private func tap(_ identifier: String) -> Bool {
+        let button: XCUIElement = app.buttons[identifier]
+        guard button.exists, button.isHittable else { return false }
+        button.tap()
+        return true
+    }
+
+    private func otherShot(_ name: String) {
+        guard otherShotCount < 70 else { return }
+        otherShotCount += 1
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = String(format: "h%02d-%@", otherShotCount, name)
+        attachment.lifetime = .keepAlways
+        add(attachment)
     }
 
     /// Do the one thing the current screen wants, and say what it was.

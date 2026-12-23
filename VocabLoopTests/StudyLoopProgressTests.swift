@@ -172,6 +172,33 @@ final class StudyLoopProgressTests: XCTestCase {
         XCTAssertEqual(try dependencies.progress.speedBest(languageCode: "fr"), 0)
     }
 
+    func testABestFromTheOldScoringRuleIsReadAsNone() throws {
+        let dependencies = try StudyLoopFixtures.makeDependencies()
+        let preferences = try XCTUnwrap(dependencies.preferences)
+        let account = try dependencies.context.activeAccount()
+        // As a row from before the rule changed: a best, and no version marker.
+        let profile = try XCTUnwrap(try dependencies.context.languageProfile(
+            userID: account.userID, languageCode: "en", create: true
+        ))
+        profile.speedBest = 30
+        profile.knownEntryStableIDs = ["en:kept:1"]
+        let snapshot = try dependencies.progress.beginDay(preferences: preferences, now: referenceDate)
+        snapshot.speedBest = 30
+        snapshot.speedBestToday = 30
+        snapshot.speedScoringVersion = 0
+
+        XCTAssertEqual(try dependencies.progress.speedBest(languageCode: "en"), 0)
+        XCTAssertEqual(snapshot.currentSpeedBest, 0)
+
+        let outcome = try dependencies.progress.recordSpeedRound(score: 9, preferences: preferences, now: referenceDate)
+        XCTAssertTrue(outcome.isNewBest)
+        XCTAssertEqual(outcome.best, 9)
+        XCTAssertEqual(try dependencies.progress.speedBest(languageCode: "en"), 9)
+        XCTAssertEqual(snapshot.currentSpeedBest, 9)
+        XCTAssertEqual(snapshot.currentSpeedBestToday, 9, "today's old figure does not outrank it")
+        XCTAssertEqual(profile.knownEntryStableIDs, ["en:kept:1"], "nothing else is touched")
+    }
+
     // MARK: - Topics
 
     func testTopicsComeFromTheDataWithRemainingAndTotal() throws {

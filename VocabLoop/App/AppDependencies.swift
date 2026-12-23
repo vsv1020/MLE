@@ -166,6 +166,7 @@ public final class AppDependencies {
         #if DEBUG
         // Before the first screen, so the session opens onto the demo library.
         if AppStoreScreenshots.isActive { AppStoreScreenshots.seedDemoLibrary(into: self) }
+        if GuidedPreview.richFormats { GuidedPreview.seed(into: self) }
         #endif
         isContentReady = true
 

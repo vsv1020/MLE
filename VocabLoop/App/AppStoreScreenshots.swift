@@ -299,3 +299,74 @@ enum AppStoreScreenshots {
 
     #endif
 }
+
+/// Guided preview mode, for the second run of `VocabLoopUITests/GuidedWalkthroughTests`: screens a
+/// fresh install does not reach by itself. Same rule as ``AppStoreScreenshots``: everything acts
+/// only in a debug build, and only with its launch argument.
+enum GuidedPreview {
+    /// Start from a wiped install; ask recalls as `typed` / `sentenceBuild`, end every set with a
+    /// speed round, hold its brief states long enough to photograph, and seed a day-7 report.
+    static let richFormatsArgument = "-uiTestingRichFormats"
+    /// Behave as if Plus had been bought, without writing that anywhere.
+    static let plusArgument = "-uiTestingPlus"
+
+    static let richFormats: Bool = {
+        #if DEBUG
+        return ProcessInfo.processInfo.arguments.contains(richFormatsArgument)
+        #else
+        return false
+        #endif
+    }()
+
+    static let grantsPlus: Bool = {
+        #if DEBUG
+        return ProcessInfo.processInfo.arguments.contains(plusArgument)
+        #else
+        return false
+        #endif
+    }()
+
+    #if DEBUG
+    /// B1–B2 words (long enough for a one-letter typo to count as a near miss), and a first set
+    /// dated six study days ago so the day-7 report exists.
+    @MainActor
+    static func seed(into dependencies: AppDependencies, now: Date = Date()) {
+        do {
+            let account = try dependencies.context.activeAccount()
+            guard let preferences = account.preferences else { return }
+            preferences.cefrFloor = .b1
+            preferences.cefrCeiling = .b2
+            preferences.touch(now)
+
+            let calendar = StudyCalendar(preferences: preferences)
+            let firstDay = now.addingTimeInterval(-6 * 86_400)
+            let languageCode = preferences.activeLanguageCode
+            let dayKey = calendar.dayKey(for: firstDay)
+            let profile = try dependencies.context.languageProfile(
+                userID: account.userID, languageCode: languageCode, create: true
+            )
+            profile?.firstSetDayKey = dayKey
+
+            let snapshot = ProgressSnapshot(
+                userID: account.userID, dayKey: dayKey, languageCode: languageCode,
+                dayStart: calendar.dayStart(for: firstDay), now: firstDay
+            )
+            snapshot.formatAnswered = [
+                QuestionKind.multipleChoice.rawValue: 8, QuestionKind.typed.rawValue: 4,
+            ]
+            snapshot.formatCorrect = [
+                QuestionKind.multipleChoice.rawValue: 6, QuestionKind.typed.rawValue: 2,
+            ]
+            snapshot.speedBest = 5
+            snapshot.speedBestToday = 5
+            snapshot.speedScoringVersion = SpeedRound.scoringVersion
+            snapshot.setsCompleted = 1
+            dependencies.context.insert(snapshot)
+            try dependencies.context.save()
+        } catch {
+            Logger(subsystem: "com.vocabloop.app", category: "preview")
+                .error("Guided preview seed failed: \(error.localizedDescription, privacy: .public)")
+        }
+    }
+    #endif
+}

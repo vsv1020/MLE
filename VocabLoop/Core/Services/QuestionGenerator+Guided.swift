@@ -96,7 +96,14 @@ extension QuestionGenerator {
             canBuildSentence: buildable != nil,
             canType: language.map(Self.canType) ?? false
         )
-        let forced = forcing.flatMap { availability.allows($0) ? $0 : nil }
+        var forced: QuestionKind? = forcing.flatMap { availability.allows($0) ? $0 : nil }
+        #if DEBUG
+        // The guided preview photographs the formats a fresh install would not reach for weeks.
+        if GuidedPreview.richFormats, forcing == nil, card.phase != .new {
+            let preferred: [QuestionKind] = previous == .typed ? [.sentenceBuild, .typed] : [.typed, .sentenceBuild]
+            forced = preferred.first { availability.allows($0) }
+        }
+        #endif
         let kind = forced ?? Self.guidedKind(
             phase: card.phase, intervalDays: card.intervalDays, seed: seed,
             previous: previous, availability: availability

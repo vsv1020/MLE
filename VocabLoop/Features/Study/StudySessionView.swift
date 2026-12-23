@@ -36,6 +36,8 @@ struct StudySessionView: View {
     @State private var isShowingLanguages = false
     /// Guided style, root only: "今天到这里" was chosen, so the summary rests.
     @State private var isGuidedResting = false
+    /// "再来一组" tapped on 今天, inside the library sheet.
+    @State private var nextSetRequest = NextSetRequest()
 
     var body: some View {
         VStack(spacing: 0) {
@@ -136,12 +138,14 @@ struct StudySessionView: View {
             // rebuilt rather than resumed. Reviews already graded are in the store, not in
             // this queue, so nothing is lost by starting again.
             startSession()
+            startRequestedSet()
             // A set in progress is kept as it was; the time in the library is not thinking time.
             model.restartQuestionClock()
             model.guided?.restartQuestionClock()
         }) {
             MainTabView()
                 .environment(\.guidedSetStatus, guidedStatus)
+                .environment(nextSetRequest)
         }
         .sheet(isPresented: $isShowingLanguages, onDismiss: {
             model.restartQuestionClock()
@@ -306,6 +310,14 @@ struct StudySessionView: View {
         if presentation == .root, model.restIfGoalAlreadyMet() {
             isRestingForToday = true
         }
+    }
+
+    /// The next set asked for on 今天: the summary's 再来一组 by another door, so it goes straight
+    /// in. Taken after the session has rebuilt, which may have changed the style or language.
+    private func startRequestedSet() {
+        guard nextSetRequest.take(), model.phase == .guided, let guided = model.guided else { return }
+        isGuidedResting = false
+        guided.startNextSet()
     }
 
     /// Act on a one-shot instruction left by an App Intent.

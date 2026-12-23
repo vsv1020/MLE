@@ -124,6 +124,16 @@ final class WidgetTimelinePlannerTests: XCTestCase {
         XCTAssertEqual(plan.entries[1].snapshot?.reviewsToday, 0)
     }
 
+    func testRolloverStartsTheNewDayWithNoSets() {
+        var file = snapshot(updatedAt: date(15, 10), dayEndsAt: date(16, 4))
+        file.setsToday = 2
+        XCTAssertEqual(WidgetTimelinePlanner.state(of: file, at: date(15, 11)).snapshot?.setsToday, 2)
+        XCTAssertEqual(WidgetTimelinePlanner.state(of: file, at: date(16, 5)).snapshot?.setsToday, 0)
+
+        file.setsToday = nil
+        XCTAssertNil(WidgetTimelinePlanner.state(of: file, at: date(16, 5)).snapshot?.setsToday)
+    }
+
     func testDisplayHelpers() {
         var file = snapshot(updatedAt: date(15, 10), dayEndsAt: date(16, 4))
         file.reviewsToday = 45
