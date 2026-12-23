@@ -104,9 +104,6 @@ public enum AutoGrader {
     /// Tapping five to nine tiles takes longer than typing one word.
     public static let guidedSentenceEasyMS = 10_000
     public static let guidedSentenceFastMS = 25_000
-    /// From this many hints on, a right answer counts as not remembered: by the third hint
-    /// every other letter is on screen.
-    public static let guidedHintsForLapse = 3
 
     /// The grade for a guided answer (docs/STUDY-LOOP-1.1.md §3).
     ///
@@ -116,8 +113,7 @@ public enum AutoGrader {
     /// - Choice formats: right → `good`, right but slower than ``guidedChoiceFastMS`` → `hard`.
     ///   Never `easy`: a pick among four has a 25 % guess floor.
     /// - `typed` / `sentenceBuild` are free recall, so `easy` is allowed: right, no hints and fast
-    ///   → `easy`; right → `good`; slow, a near miss, or one or two hints → `hard`; three hints →
-    ///   `again`. Each hint takes the grade at least one step below what the answer alone earned.
+    ///   → `easy`; right → `good`; slow, a near miss, or any hint → `hard`.
     public static func guidedRating(
         kind: QuestionKind,
         quality: MatchQuality,
@@ -132,7 +128,6 @@ public enum AutoGrader {
             guard quality == .exact else { return .again }
             return responseMS <= guidedChoiceFastMS ? .good : .hard
         case .typed, .sentenceBuild:
-            if hintsUsed >= guidedHintsForLapse { return .again }
             if hintsUsed > 0 || quality == .nearMiss { return .hard }
             let easyMS = kind == .typed ? guidedTypedEasyMS : guidedSentenceEasyMS
             let fastMS = kind == .typed ? typedFastMS : guidedSentenceFastMS

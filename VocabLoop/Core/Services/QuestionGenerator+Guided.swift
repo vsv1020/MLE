@@ -62,7 +62,12 @@ extension QuestionGenerator {
     /// Deterministic from the card and `previous`, like ``make(for:policy:)``. Needs
     /// ``prepare(languageCode:nativeCodes:)`` for distractors; without it every choice format is
     /// unavailable and the card is typed or flipped.
-    public func makeGuided(for card: Card, previous: QuestionKind?, hasSpeech: Bool) -> Question {
+    ///
+    /// - Parameter forcing: A format to use instead of the card's own choice, when it can be
+    ///   built.
+    public func makeGuided(
+        for card: Card, previous: QuestionKind?, hasSpeech: Bool, forcing: QuestionKind? = nil
+    ) -> Question {
         let seed = Self.seed(for: card)
         let headword = card.entry?.headword ?? ""
         let flip = Question(
@@ -91,7 +96,8 @@ extension QuestionGenerator {
             canBuildSentence: buildable != nil,
             canType: language.map(Self.canType) ?? false
         )
-        let kind = Self.guidedKind(
+        let forced = forcing.flatMap { availability.allows($0) ? $0 : nil }
+        let kind = forced ?? Self.guidedKind(
             phase: card.phase, intervalDays: card.intervalDays, seed: seed,
             previous: previous, availability: availability
         )
@@ -227,10 +233,9 @@ extension QuestionGenerator {
     }
 }
 
-/// Progressive hints for a guided `typed` question: first letter → length → every other letter.
-/// Each hint lowers the grade (``AutoGrader/guidedRating(kind:quality:responseMS:hintsUsed:isIntroduction:)``).
+/// Progressive hints for a guided `typed` question: first letter → length. A hint lowers the grade (``AutoGrader/guidedRating(kind:quality:responseMS:hintsUsed:isIntroduction:)``).
 public enum TypedHint {
-    public static let maxLevel = 3
+    public static let maxLevel = 2
 
     /// One position of the hint.
     public enum Slot: Hashable, Sendable {
@@ -240,7 +245,7 @@ public enum TypedHint {
         case gap
     }
 
-    /// The hint at `level` (`0` none, `1` first letter, `2` length, `3` every other letter).
+    /// The hint at `level` (`0` none, `1` first letter, `2` length).
     /// At level 1 only the first slot is returned — the length is level 2's hint.
     public static func slots(for answer: String, level: Int) -> [Slot] {
         let level = min(max(level, 0), maxLevel)
@@ -255,14 +260,14 @@ public enum TypedHint {
                 slots.append(.gap)
                 continue
             }
-            let shown = letterIndex == 0 || (level >= 3 && letterIndex.isMultiple(of: 2))
+            let shown = letterIndex == 0
             slots.append(shown ? .shown(character) : .hidden)
             letterIndex += 1
         }
         return slots
     }
 
-    /// The hint as text: `"a…"`, `"a _ _ _ _"`, `"a _ p _ e"`. Empty at level 0.
+    /// The hint as text: `"a…"`, `"a _ _ _ _"`. Empty at level 0.
     public static func text(for answer: String, level: Int) -> String {
         let slots = slots(for: answer, level: level)
         guard !slots.isEmpty else { return "" }

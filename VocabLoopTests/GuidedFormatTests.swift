@@ -186,13 +186,13 @@ final class GuidedFormatTests: XCTestCase {
 
     // MARK: - Hints
 
-    func testHintsRevealFirstLetterThenLengthThenEveryOtherLetter() {
+    func testHintsRevealFirstLetterThenLengthAndNoMore() {
         XCTAssertEqual(TypedHint.text(for: "apple", level: 0), "")
         XCTAssertEqual(TypedHint.text(for: "apple", level: 1), "a…")
         XCTAssertEqual(TypedHint.text(for: "apple", level: 2), "a _ _ _ _")
-        XCTAssertEqual(TypedHint.text(for: "apple", level: 3), "a _ p _ e")
-        XCTAssertEqual(TypedHint.text(for: "apple", level: 9), "a _ p _ e", "clamped")
-        XCTAssertEqual(TypedHint.slots(for: "ice cream", level: 3).filter { $0 == .gap }.count, 1, "the gap is shown")
+        XCTAssertEqual(TypedHint.maxLevel, 2)
+        XCTAssertEqual(TypedHint.text(for: "apple", level: 9), "a _ _ _ _", "clamped")
+        XCTAssertEqual(TypedHint.slots(for: "ice cream", level: 2).filter { $0 == .gap }.count, 1, "the gap is shown")
         XCTAssertEqual(TypedHint.slots(for: "", level: 2), [])
     }
 
@@ -216,7 +216,7 @@ final class GuidedFormatTests: XCTestCase {
         XCTAssertEqual(AutoGrader.guidedRating(kind: .typed, quality: .nearMiss, responseMS: 2_000), .hard)
         XCTAssertEqual(AutoGrader.guidedRating(kind: .typed, quality: .exact, responseMS: 2_000, hintsUsed: 1), .hard)
         XCTAssertEqual(AutoGrader.guidedRating(kind: .typed, quality: .exact, responseMS: 2_000, hintsUsed: 2), .hard)
-        XCTAssertEqual(AutoGrader.guidedRating(kind: .typed, quality: .exact, responseMS: 2_000, hintsUsed: 3), .again)
+        XCTAssertEqual(AutoGrader.guidedRating(kind: .typed, quality: .exact, responseMS: 2_000, hintsUsed: 3), .hard, "a hint never makes a lapse")
         XCTAssertEqual(AutoGrader.guidedRating(kind: .typed, quality: .wrong, responseMS: 2_000), .again)
 
         XCTAssertEqual(AutoGrader.guidedRating(kind: .sentenceBuild, quality: .exact, responseMS: 9_000), .easy)
