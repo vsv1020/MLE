@@ -516,7 +516,9 @@ struct GuidedItemView: View {
                 }
             }
         }
-        .animation(nil, value: isAnswered)
+        // The options that go away must not slide: an outer animation would otherwise carry the
+        // two that stay through each other.
+        .transaction { $0.animation = nil }
     }
 
     private var isWrongAnswered: Bool {

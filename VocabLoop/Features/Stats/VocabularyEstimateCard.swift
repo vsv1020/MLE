@@ -34,7 +34,7 @@ struct VocabularyEstimateCard: View {
                 ForEach(estimate.bands) { band in
                     BandShareRow(
                         band: band.band,
-                        share: band.masteredShare,
+                        share: shownShare(band),
                         note: note(for: band),
                         isHighlighted: band.isStudied
                     )
@@ -62,7 +62,17 @@ struct VocabularyEstimateCard: View {
     private func note(for band: BandProgress) -> String? {
         if band.isKnownWholesale { return "已认识" }
         if band.isStudied { return "在学" }
+        if band.placementShare > 0 { return "推算" }
         return nil
+    }
+
+    /// What the bar shows, so that the bars add up to the number above them: a band outside the
+    /// studied range counts its placement share of the words not yet learned, exactly as
+    /// `VocabularyEstimator.estimate` does.
+    private func shownShare(_ band: BandProgress) -> Double {
+        guard !band.isStudied, !band.isKnownWholesale else { return band.masteredShare }
+        let placement: Double = min(max(band.placementShare, 0), 1)
+        return min(band.masteredShare + (1 - band.masteredShare) * placement, 1)
     }
 }
 
