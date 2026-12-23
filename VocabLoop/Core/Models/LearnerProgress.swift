@@ -41,8 +41,11 @@ public final class LanguageProfile {
 
     // MARK: Sets
 
-    /// Best speed-round score in this language.
+    /// Best speed-round score in this language, under the rule ``speedScoringVersion`` names.
+    /// Read it through ``currentSpeedBest``.
     public var speedBest: Int = 0
+    /// ``SpeedRound/scoringVersion`` when ``speedBest`` was set.
+    public var speedScoringVersion: Int = 0
     /// ``StudyCalendar`` day key of the first finished guided set — day 1 of the 7- and 14-day
     /// reports. Empty until then.
     public var firstSetDayKey: String = ""
@@ -62,6 +65,7 @@ public final class LanguageProfile {
         self.placementInviteDismissed = false
         self.knownEntryStableIDs = []
         self.speedBest = 0
+        self.speedScoringVersion = 0
         self.firstSetDayKey = ""
         self.seenReportDays = []
         self.updatedAt = now
@@ -72,6 +76,11 @@ public final class LanguageProfile {
     }
 
     public var hasPlacement: Bool { placedAt != nil }
+
+    /// The best under today's scoring rule; `0` when the stored one is from an older rule.
+    public var currentSpeedBest: Int {
+        speedScoringVersion == SpeedRound.scoringVersion ? speedBest : 0
+    }
 
     public var measuredBand: CEFRLevel? {
         measuredBandRaw.flatMap(CEFRLevel.init(rawValue:))
@@ -156,6 +165,8 @@ public final class ProgressSnapshot {
     public var speedBest: Int = 0
     /// Best speed-round score today.
     public var speedBestToday: Int = 0
+    /// ``SpeedRound/scoringVersion`` the two speed figures above were recorded under.
+    public var speedScoringVersion: Int = 0
     public var setsCompleted: Int = 0
 
     public var updatedAt: Date = Date()
@@ -174,12 +185,31 @@ public final class ProgressSnapshot {
         self.formatCorrect = [:]
         self.speedBest = 0
         self.speedBestToday = 0
+        self.speedScoringVersion = 0
         self.setsCompleted = 0
         self.updatedAt = now
     }
 
     public static func makeKey(userID: String, dayKey: String, languageCode: String) -> String {
         "\(userID)|\(dayKey)|\(languageCode)"
+    }
+
+    /// ``speedBest`` if recorded under today's scoring rule, else `0`.
+    public var currentSpeedBest: Int {
+        speedScoringVersion == SpeedRound.scoringVersion ? speedBest : 0
+    }
+
+    /// ``speedBestToday`` if recorded under today's scoring rule, else `0`.
+    public var currentSpeedBestToday: Int {
+        speedScoringVersion == SpeedRound.scoringVersion ? speedBestToday : 0
+    }
+
+    /// Drop speed figures from an older rule before writing new ones beside them.
+    public func adoptCurrentSpeedScoring() {
+        guard speedScoringVersion != SpeedRound.scoringVersion else { return }
+        speedBest = 0
+        speedBestToday = 0
+        speedScoringVersion = SpeedRound.scoringVersion
     }
 
     /// Accuracy per format today, `nil` entries left out.

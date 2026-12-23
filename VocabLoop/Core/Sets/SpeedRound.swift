@@ -41,6 +41,10 @@ public struct SpeedRoundItem: Identifiable, Hashable, Sendable {
 /// Score is right answers minus wrong ones, never below zero, so guessing does not pay. The clock is the caller's: this type only knows the
 /// items and the score.
 public struct SpeedRound: Hashable, Sendable {
+    /// Which scoring rule a stored best belongs to. `0` (the stored default) is the first rule,
+    /// right answers only; `1` is right minus wrong. A best from another rule is not comparable
+    /// and is read as no best at all. Raise this when the rule changes again.
+    public static let scoringVersion = 1
     public static let duration: TimeInterval = 45
     /// Learned words needed before a set ends with a speed round.
     public static let minimumLearnedWords = 8

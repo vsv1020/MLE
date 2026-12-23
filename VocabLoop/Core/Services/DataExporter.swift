@@ -120,7 +120,7 @@ public struct DataExporter {
                     bandShares: $0.bandSharesRaw,
                     knownBelowBand: $0.knownBelowBandRaw,
                     knownWords: $0.knownEntryStableIDs,
-                    speedBest: $0.speedBest,
+                    speedBest: $0.currentSpeedBest,
                     firstSetDayKey: $0.firstSetDayKey
                 )
             },
@@ -137,7 +137,7 @@ public struct DataExporter {
                     learnedCount: $0.learnedCount,
                     formatAnswered: $0.formatAnswered,
                     formatCorrect: $0.formatCorrect,
-                    speedBest: $0.speedBest,
+                    speedBest: $0.currentSpeedBest,
                     setsCompleted: $0.setsCompleted
                 )
             }
