@@ -189,7 +189,7 @@ No data is collected; everything is stored on the device.
 | 04-mochi | 一组完成的小结 |
 | 05-stickers | 进度页：词汇量估计、各级别、最近 7 天 |
 
-另有 06-plus（麻薯 Plus 页面），只用作内购审核截图。文件名沿用旧版，上传脚本按文件名排序。
+06-plus（麻薯 Plus 页面）是 iPhone 的第 6 张商店截图，也用作内购审核截图；iPad 没有这一张。文件名沿用旧版，上传脚本按文件名排序。
 
 ## 8. 词库规模
 
