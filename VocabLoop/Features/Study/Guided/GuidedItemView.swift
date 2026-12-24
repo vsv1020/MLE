@@ -437,7 +437,7 @@ struct GuidedItemView: View {
         .disabled(isAnswered)
         .accessibilityLabel(tile.text)
         .accessibilityHint(isPlaced ? "点按移回" : "点按放进句子")
-        .accessibilityIdentifier("guided.tile.\(tile.id)")
+        .accessibilityIdentifier(isPlaced ? "guided.placed.\(tile.id)" : "guided.tile.\(tile.id)")
     }
 
     /// The last resort for a word with nothing else to ask: look, recall, say honestly.

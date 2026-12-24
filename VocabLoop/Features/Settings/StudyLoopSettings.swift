@@ -215,7 +215,10 @@ struct TopicPickerView: View {
                 }
             }
         }
+        .scrollContentBackground(.hidden)
+        .screenBackground()
         .navigationTitle("学习主题")
+        .navigationBarTitleDisplayMode(.inline)
     }
 
     private func row(title: String, detail: String, isSelected: Bool, action: @escaping () -> Void) -> some View {

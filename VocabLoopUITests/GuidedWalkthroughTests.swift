@@ -168,6 +168,9 @@ final class GuidedWalkthroughTests: XCTestCase {
             isNearMiss = true
         }
         field.tap()
+        // A fresh simulator covers the keyboard with a tip the first time it comes up.
+        let tip: XCUIElement = app.buttons["Continue"]
+        if tip.waitForExistence(timeout: 2) { tip.tap() }
         // Return submits.
         field.typeText(text + "\n")
         if isNearMiss, app.buttons["guided.continue"].waitForExistence(timeout: 5) {
@@ -376,7 +379,7 @@ final class GuidedWalkthroughTests: XCTestCase {
             return "option"
         }
         if tapIfHittable("guided.tiles.submit", shotName: "tiles-ready") { return "tiles-submit" }
-        // Placed tiles come first on screen, so the last match is one still to be placed.
+        // Placed tiles carry another identifier, so every match is one still to be placed.
         let tiles: [XCUIElement] = app.buttons.matching(
             NSPredicate(format: "identifier BEGINSWITH 'guided.tile.'")
         ).allElementsBoundByIndex
