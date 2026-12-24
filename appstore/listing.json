@@ -32,7 +32,7 @@
   },
   "screenshots": {
     "dir": "docs/appstore/screenshots",
-    "pattern": "^0[1-5]-.*\\.png$",
+    "pattern": "^0[1-6]-.*\\.png$",
     "displayTypes": [
       "APP_IPHONE_67",
       "APP_IPHONE_69",

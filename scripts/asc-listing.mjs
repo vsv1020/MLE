@@ -13,7 +13,7 @@
 //   1. App info: localizations (name, subtitle, privacy policy URL), categories, age rating.
 //   2. Version: the editable iOS version (created when missing, versionString from RELEASE),
 //      copyright, release type, localizations, build, App Review details.
-//   3. Screenshots (6.9" iPhone) from docs/appstore/screenshots/0[1-5]-*.png when present.
+//   3. Screenshots (6.9" iPhone) from docs/appstore/screenshots/0[1-6]-*.png when present.
 //   4. In-app purchase: product, localizations, price (¥198, base territory CHN), availability,
 //      review screenshot docs/appstore/screenshots/06-plus.png when present.
 //   5. Checklist of what only the owner can do in the web UI.
