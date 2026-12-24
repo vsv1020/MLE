@@ -567,7 +567,8 @@ struct NotificationSettingsView: View {
                             displayedComponents: .hourAndMinute
                         )
 
-                        Toggle("早上提醒学新词", isOn: Binding(
+                        // Guided style has no daily new-word number to promise.
+                        Toggle(preferences.studyStyle == .guided ? "早上再提醒一次" : "早上提醒学新词", isOn: Binding(
                             get: { preferences.dailyWordNotificationEnabled },
                             set: {
                                 preferences.dailyWordNotificationEnabled = $0

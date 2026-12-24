@@ -1,4 +1,5 @@
 import SwiftUI
+import Observation
 
 /// Formatting shared by the guided set, placement and the 进度 tab (docs/STUDY-LOOP-1.1.md §6):
 /// plain numbers, no adjectives, no exclamation marks.
@@ -100,6 +101,19 @@ struct GuidedSetStatus: Equatable {
     var line: String
     /// The button that closes the library and returns to the set.
     var actionTitle: String
+    /// Items or the speed round are on screen: there is a set to go back to.
+    var isUnderWay: Bool = false
+
+    /// Once a set has been finished today, 今天 offers the next one rather than the way back: one
+    /// tap, not a return to the summary followed by 再来一组. A set under way is still continued.
+    func startsNextSet(setsToday: Int) -> Bool {
+        setsToday > 0 && !isUnderWay
+    }
+
+    /// The title of 今天's button.
+    func buttonTitle(setsToday: Int) -> String {
+        startsNextSet(setsToday: setsToday) ? "再来一组" : actionTitle
+    }
 
     /// The status for a session in `stage`. `nil` stage (no session, loading, nothing to study)
     /// falls back to the set the preferences would build.
@@ -114,15 +128,31 @@ struct GuidedSetStatus: Equatable {
         case .intro?:
             return GuidedSetStatus(line: introLine, actionTitle: "开始这一组")
         case .item?:
-            return GuidedSetStatus(line: "这一组做到第 \(itemNumber) / \(itemCount) 题", actionTitle: "继续这一组")
+            return GuidedSetStatus(
+                line: "这一组做到第 \(itemNumber) / \(itemCount) 题", actionTitle: "继续这一组", isUnderWay: true
+            )
         case .speedRound?:
-            return GuidedSetStatus(line: "这一组只剩快答", actionTitle: "继续这一组")
+            return GuidedSetStatus(line: "这一组只剩快答", actionTitle: "继续这一组", isUnderWay: true)
         case .summary?:
             return GuidedSetStatus(line: "这一组已经做完", actionTitle: "回到学习")
         case .loading?, .nothingToStudy?, nil:
             let minutes = SetBuilder.estimatedMinutes(itemCount: setSize)
             return GuidedSetStatus(line: "每组 \(setSize) 题 · 约 \(minutes) 分钟", actionTitle: "开始一组")
         }
+    }
+}
+
+/// 今天 asking the root study screen for the next set. The screen takes the request when the
+/// library sheet closes, and starts the set the same way the summary's 再来一组 does.
+@MainActor
+@Observable
+final class NextSetRequest {
+    var isPending = false
+
+    /// Read and clear.
+    func take() -> Bool {
+        defer { isPending = false }
+        return isPending
     }
 }
 

@@ -284,6 +284,16 @@ struct GuidedItemView: View {
     private var typed: some View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             instruction("写出这个词")
+            #if DEBUG
+            // Invisible: lets the guided preview type a right answer and a near miss.
+            if GuidedPreview.richFormats {
+                Color.clear
+                    .frame(width: 1, height: 1)
+                    .accessibilityElement()
+                    .accessibilityLabel(question.answerText)
+                    .accessibilityIdentifier("guided.debug.answer")
+            }
+            #endif
             if let cloze = question.clozePrompt {
                 clozeSentence(cloze)
                 Text(question.prompt ?? entry?.primarySense?.meaning ?? "")
@@ -427,7 +437,7 @@ struct GuidedItemView: View {
         .disabled(isAnswered)
         .accessibilityLabel(tile.text)
         .accessibilityHint(isPlaced ? "点按移回" : "点按放进句子")
-        .accessibilityIdentifier("guided.tile.\(tile.id)")
+        .accessibilityIdentifier(isPlaced ? "guided.placed.\(tile.id)" : "guided.tile.\(tile.id)")
     }
 
     /// The last resort for a word with nothing else to ask: look, recall, say honestly.
@@ -513,7 +523,7 @@ struct GuidedItemView: View {
                 .transition(.identity)
                 .disabled(isAnswered)
                 .accessibilityLabel("选项 \(index + 1)：\(option.text)")
-                .accessibilityIdentifier("guided.option.\(index)")
+                .accessibilityIdentifier(optionIdentifier(index))
                 .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: [])
                 }
             }
@@ -521,6 +531,15 @@ struct GuidedItemView: View {
         // The options that go away must not slide: an outer animation would otherwise carry the
         // two that stay through each other.
         .transaction { $0.animation = nil }
+    }
+
+    /// `guided.option.<index>`. In an App Store screenshot run (debug builds only) the right
+    /// answer is named `guided.option.correct`, so the capture can pick right and wrong.
+    private func optionIdentifier(_ index: Int) -> String {
+        #if DEBUG
+        if AppStoreScreenshots.isActive && index == question.correctIndex { return "guided.option.correct" }
+        #endif
+        return "guided.option.\(index)"
     }
 
     private var isWrongAnswered: Bool {

@@ -95,6 +95,30 @@ final class GuidedDisplayTests: XCTestCase {
         XCTAssertEqual(nothing.actionTitle, "开始一组")
     }
 
+    func testTodayOffersTheNextSetOnceOneIsFinished() {
+        func status(_ stage: GuidedSetSession.Stage?) -> GuidedSetStatus {
+            GuidedSetStatus.make(stage: stage, introLine: "", itemNumber: 2, itemCount: 12, setSize: 12)
+        }
+        XCTAssertEqual(status(.summary).buttonTitle(setsToday: 1), "再来一组")
+        XCTAssertTrue(status(.summary).startsNextSet(setsToday: 1))
+        XCTAssertEqual(status(.intro).buttonTitle(setsToday: 2), "再来一组", "a relaunch after a set")
+        XCTAssertEqual(status(.intro).buttonTitle(setsToday: 0), "开始这一组")
+        XCTAssertEqual(status(.summary).buttonTitle(setsToday: 0), "回到学习")
+        for stage in [GuidedSetSession.Stage.item, .speedRound] {
+            XCTAssertEqual(status(stage).buttonTitle(setsToday: 1), "继续这一组")
+            XCTAssertFalse(status(stage).startsNextSet(setsToday: 1))
+        }
+    }
+
+    @MainActor
+    func testTheNextSetRequestIsTakenOnce() {
+        let request = NextSetRequest()
+        XCTAssertFalse(request.take())
+        request.isPending = true
+        XCTAssertTrue(request.take())
+        XCTAssertFalse(request.take())
+    }
+
     private func summary(estimate: Int, change: Int, learning: Int) -> SetSummary {
         SetSummary(
             itemCount: 12, newWords: 0, wordsMarkedKnown: 0, correctCount: 0, answeredCount: 0,

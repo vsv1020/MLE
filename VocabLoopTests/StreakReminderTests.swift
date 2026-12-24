@@ -168,10 +168,35 @@ final class StreakReminderTests: XCTestCase {
         ))
     }
 
+    // MARK: - Morning reminder
+
+    func testTheMorningReminderSpeaksTheStudyStylesTerms() throws {
+        let (preferences, _) = try makePreferences()
+        preferences.newWordsPerDay = 8
+
+        preferences.studyStyle = .classic
+        let classic = NotificationService.dailyWordContent(preferences: preferences, dueCount: 5)
+        XCTAssertEqual(classic.title, "今天的新词准备好了")
+        XCTAssertEqual(classic.body, "8 个\(preferences.activeLanguage.displayName)新词在等你。")
+
+        preferences.studyStyle = .guided
+        let guided = NotificationService.dailyWordContent(preferences: preferences, dueCount: 5)
+        XCTAssertEqual(guided.title, "今天的一组准备好了")
+        XCTAssertEqual(guided.body, "至少 5 个复习到期。一组约 2 分钟。")
+        XCTAssertEqual(
+            NotificationService.dailyWordContent(preferences: preferences, dueCount: 0).body,
+            "一组约 2 分钟。"
+        )
+    }
+
     // MARK: - Copy
 
     func testCopyIsKind() {
         XCTAssertEqual(NotificationService.streakRiskIdentifier, "vocabloop.streak.risk")
+        XCTAssertEqual(
+            NotificationService.guidedStreakReminderBody(streak: 5),
+            "已连续学习 5 天。做完一组就算今天，约 2 分钟。"
+        )
         XCTAssertEqual(NotificationService.streakReminderTitle, "睡前背几个单词吗？")
         let body = NotificationService.streakReminderBody(streak: 5)
         XCTAssertEqual(

@@ -31,13 +31,16 @@ public struct WidgetDisplayState: Equatable, Sendable {
 
     /// `true` when the goal is set and met.
     public var isGoalMet: Bool {
+        if let sets = snapshot?.setsToday { return sets >= 1 }
         guard let snapshot, snapshot.dailyGoal > 0 else { return false }
         return snapshot.reviewsToday >= snapshot.dailyGoal
     }
 
     /// Fraction of the goal, `0…1`; `nil` with no goal or no numbers.
     public var goalProgress: Double? {
-        guard kind == .current, let snapshot, snapshot.dailyGoal > 0 else { return nil }
+        guard kind == .current, let snapshot, snapshot.hasGoal else { return nil }
+        // Guided style: one set, done or not.
+        if let sets = snapshot.setsToday { return sets >= 1 ? 1 : 0 }
         return min(1, Double(max(0, snapshot.reviewsToday)) / Double(snapshot.dailyGoal))
     }
 
@@ -77,6 +80,7 @@ public enum WidgetTimelinePlanner {
             // A new study day the app has not seen yet. The streak is left as it was, with a grey
             // flame, rather than guessed at.
             snapshot.reviewsToday = 0
+            if snapshot.setsToday != nil { snapshot.setsToday = 0 }
             snapshot.studiedToday = false
             snapshot.dueNow = snapshot.dueTomorrow ?? snapshot.dueNow
         }

@@ -32,8 +32,12 @@ struct ProgressReportView: View {
                                   end: report.accuracyEnd.map(GuidedDisplay.percent) ?? "—",
                                   change: accuracyChange(report.accuracyStart, report.accuracyEnd))
                     Divider()
-                    comparisonRow("快答最好", start: "\(report.speedBestStart)", end: "\(report.speedBestEnd)",
-                                  change: GuidedDisplay.signed(report.speedBestEnd - report.speedBestStart))
+                    // A side with no score under the current rule shows as a dash, not as a drop to 0.
+                    comparisonRow("快答最好",
+                                  start: report.speedBestStart > 0 ? "\(report.speedBestStart)" : "—",
+                                  end: report.speedBestEnd > 0 ? "\(report.speedBestEnd)" : "—",
+                                  change: report.speedBestStart > 0 && report.speedBestEnd > 0
+                                      ? GuidedDisplay.signed(report.speedBestEnd - report.speedBestStart) : "")
                 }
                 .padding(.horizontal, Spacing.md)
                 .background(Palette.surface, in: RoundedRectangle(cornerRadius: 16, style: .continuous))

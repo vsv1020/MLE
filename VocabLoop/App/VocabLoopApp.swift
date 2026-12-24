@@ -50,6 +50,11 @@ struct VocabLoopApp: App {
             AppStoreScreenshots.resetToFreshInstall()
             return
         }
+        // The guided preview's second run starts from a wiped install too.
+        if GuidedPreview.richFormats {
+            AppStoreScreenshots.resetToFreshInstall()
+            return
+        }
         guard ProcessInfo.processInfo.arguments.contains("-uiTestingResetFirstRun") else { return }
         for key in ["onboarding.completed", "auth.landingShown"] {
             UserDefaults.standard.removeObject(forKey: key)

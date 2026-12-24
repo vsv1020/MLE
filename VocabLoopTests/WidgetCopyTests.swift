@@ -40,6 +40,25 @@ final class WidgetCopyTests: XCTestCase {
         XCTAssertEqual(WidgetCopy.mochiMood(state(kind: .empty)), .curious)
     }
 
+    private func guidedState(sets: Int, dueNow: Int = 12, dailyGoal: Int = 30) -> WidgetDisplayState {
+        var guided = state(dueNow: dueNow, dailyGoal: dailyGoal)
+        guided.snapshot?.setsToday = sets
+        return guided
+    }
+
+    func testGuidedStyleCountsSetsAgainstOneSet() throws {
+        XCTAssertEqual(WidgetCopy.rectangularDetail(guidedState(sets: 0)), "待复习 12 · 今天 0/1 组")
+        XCTAssertEqual(WidgetCopy.rectangularDetail(guidedState(sets: 2)), "待复习 12 · 今天 2 组")
+        XCTAssertEqual(WidgetCopy.goalCaption(try XCTUnwrap(guidedState(sets: 0).snapshot)), "今天的目标：一组")
+        XCTAssertEqual(WidgetCopy.goalCaption(try XCTUnwrap(guidedState(sets: 1).snapshot)), "今天完成 1 组")
+
+        XCTAssertEqual(guidedState(sets: 0).goalProgress, 0)
+        XCTAssertEqual(guidedState(sets: 1, dailyGoal: 0).goalProgress, 1, "the classic goal does not matter")
+        XCTAssertFalse(guidedState(sets: 0).isGoalMet, "eight reviews are not a set")
+        XCTAssertTrue(guidedState(sets: 1).isGoalMet)
+        XCTAssertEqual(WidgetCopy.mochiMood(guidedState(sets: 1)), .cheer)
+    }
+
     /// Kids audience: nothing counts what did not happen. The copy is Chinese, so the banned
     /// words are the Chinese for "missed | only | failed | 0 left".
     func testNoCopyCountsWhatDidNotHappen() throws {

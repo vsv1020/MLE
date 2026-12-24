@@ -227,6 +227,7 @@ public final class ProgressService {
         let languageCode = preferences.activeLanguageCode
         let dayKey = calendar.dayKey(for: now)
         if let existing = try snapshot(userID: userID, dayKey: dayKey, languageCode: languageCode) {
+            existing.adoptCurrentSpeedScoring()
             return existing
         }
         let estimate = try vocabularyEstimate(languageCode: languageCode, preferences: preferences)
@@ -239,7 +240,8 @@ public final class ProgressService {
         snapshot.vocabularyEstimate = estimate.total
         snapshot.learnedAtDayStart = estimate.learnedCount
         snapshot.learnedCount = estimate.learnedCount
-        snapshot.speedBest = profile?.speedBest ?? 0
+        snapshot.speedBest = profile?.currentSpeedBest ?? 0
+        snapshot.speedScoringVersion = SpeedRound.scoringVersion
         context.insert(snapshot)
         try context.save()
         return snapshot
@@ -280,7 +282,7 @@ public final class ProgressService {
             profile.firstSetDayKey = dayKey
             profile.touch(now)
         }
-        snapshot.speedBest = profile?.speedBest ?? snapshot.speedBest
+        snapshot.speedBest = profile?.currentSpeedBest ?? snapshot.speedBest
         try context.save()
         return SetRecord(isFirstSetToday: isFirstSetToday, snapshot: ProgressSnapshotValue(snapshot))
     }
@@ -292,10 +294,11 @@ public final class ProgressService {
         let userID = try context.activeAccount().userID
         let languageCode = preferences.activeLanguageCode
         let profile = try context.languageProfile(userID: userID, languageCode: languageCode, create: true)
-        let previous = profile?.speedBest ?? 0
+        let previous = profile?.currentSpeedBest ?? 0
         let isNewBest = score > previous
         if isNewBest {
             profile?.speedBest = score
+            profile?.speedScoringVersion = SpeedRound.scoringVersion
             profile?.touch(now)
         }
         let best = max(previous, score)
@@ -310,7 +313,7 @@ public final class ProgressService {
     /// The language's speed-round best, `0` before the first round.
     public func speedBest(languageCode: String) throws -> Int {
         let userID = try context.activeAccount().userID
-        return try context.languageProfile(userID: userID, languageCode: languageCode, create: false)?.speedBest ?? 0
+        return try context.languageProfile(userID: userID, languageCode: languageCode, create: false)?.currentSpeedBest ?? 0
     }
 
     /// Snapshots for a language, oldest first.
@@ -357,8 +360,8 @@ public final class ProgressService {
                 accuracyEnd: last.accuracy,
                 accuracyByFormatStart: first.accuracyByFormat,
                 accuracyByFormatEnd: last.accuracyByFormat,
-                speedBestStart: first.speedBestToday,
-                speedBestEnd: last.speedBest,
+                speedBestStart: first.currentSpeedBestToday,
+                speedBestEnd: last.currentSpeedBest,
                 daysWithSets: window.filter { $0.setsCompleted > 0 }.count,
                 setsCompleted: window.reduce(0) { $0 + $1.setsCompleted },
                 isSeen: profile.seenReportDays.contains(day)
