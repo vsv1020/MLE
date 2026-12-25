@@ -93,6 +93,9 @@ jobs:
                       shutil.copyfile(os.path.join(src, attachment["exportedFileName"]), os.path.join(dst, name + ".png"))
                       print(name)
           PY
+          if ! ls docs/previews/guided/*.png >/dev/null 2>&1; then
+            echo "::error::The walkthrough produced no screenshots; keeping the old ones"; exit 1
+          fi
           for f in docs/previews/guided/*.png; do sips -Z 900 "$f" >/dev/null; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
