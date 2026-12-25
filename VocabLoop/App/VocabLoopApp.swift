@@ -55,6 +55,12 @@ struct VocabLoopApp: App {
             AppStoreScreenshots.resetToFreshInstall()
             return
         }
+        // The beginner walkthrough: a wiped install that still has onboarding to do.
+        if GuidedPreview.freshOnboarding {
+            AppStoreScreenshots.resetToFreshInstall()
+            UserDefaults.standard.removeObject(forKey: "onboarding.completed")
+            return
+        }
         guard ProcessInfo.processInfo.arguments.contains("-uiTestingResetFirstRun") else { return }
         for key in ["onboarding.completed", "auth.landingShown"] {
             UserDefaults.standard.removeObject(forKey: key)
