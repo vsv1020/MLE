@@ -108,6 +108,12 @@ A session is a **set**, not an endless queue.
   and a bar for the current band ("B1 已掌握 37%"). 正确率 leaves out new words' first appearances
   ("—" when nothing else was answered). When today's change is 0, "n 个词学习中" takes its place;
   when the estimate is 0, the words in learning lead. The buttons wait 0.6 s before taking taps.
+- 分享打卡: a quiet button on the summary, on the resting screen and in 今天's status card once a
+  set is finished today. The poster is flat (cream, ink, blue; no Mochi, border or emoji): date,
+  "连续 n 天" (or "今天完成 n 组" before a streak of two), today's sets, new words, reviews and
+  accuracy ("—" under 5 answers, new words' first appearances left out), the estimate with today's
+  gain, seven days and the QR code. Streak and days cover the account; the rest is the active
+  language. The parent's sharing switch hides it. Classic keeps its goal card.
 - A daily `ProgressSnapshot` (date, language, vocabulary estimate, learned count, accuracy per
   format, speed best). Day 7 and day 14 after the first guided set: a report comparing with day 1,
   reachable later from 进度.

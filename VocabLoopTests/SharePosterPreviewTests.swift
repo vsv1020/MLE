@@ -4,7 +4,7 @@ import XCTest
 /// Renders one poster of every kind as a test attachment, for the screenshot workflow's preview.
 ///
 /// Skips itself unless the workflow sets TEST_RUNNER_SHARE_POSTER_PREVIEW=1, so the regular test
-/// suite does not carry seven 1080×1440 images in every result bundle.
+/// suite does not carry eight 1080×1440 images in every result bundle.
 @MainActor
 final class SharePosterPreviewTests: XCTestCase {
     func testRenderEveryPosterForReview() throws {
