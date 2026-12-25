@@ -208,6 +208,13 @@ struct GuidedItemView: View {
                     .font(sentenceFont)
                     .foregroundStyle(Palette.textPrimary)
                     .fixedSize(horizontal: false, vertical: true)
+                if let reading = example.reading, !reading.isEmpty {
+                    Text(reading)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("guided.introduce.exampleReading")
+                }
                 if let translation = example.translation(preferring: ["zh"]), !translation.isEmpty {
                     Text(translation)
                         .font(Typography.body)
@@ -817,6 +824,12 @@ struct GuidedWordPanel: View {
                     .font(Typography.example)
                     .foregroundStyle(Palette.textPrimary)
                     .fixedSize(horizontal: false, vertical: true)
+                if let reading = example.reading, !reading.isEmpty {
+                    Text(reading)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
                 if let translation = example.translation(preferring: ["zh"]), !translation.isEmpty {
                     Text(translation)
                         .font(Typography.caption)

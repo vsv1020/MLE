@@ -174,6 +174,8 @@ def check_entry(e, lang="en"):
                 continue
             if not (ex.get("translations") or {}).get("zh"):
                 p.append(f"{tag} example {j + 1}: translations.zh missing")
+            if "reading" in ex and (not isinstance(ex["reading"], str) or not ex["reading"].strip()):
+                p.append(f"{tag} example {j + 1}: reading must be a non-empty string")
             if ex.get("cloze"):
                 stripped = ex["cloze"].replace("{{", "").replace("}}", "")
                 if stripped != ex["text"] or ex["cloze"].count("{{") != 1:
@@ -407,6 +409,9 @@ def enrich_packs(packs, patches, lang, topics):
                 sense = dict(entry["senses"][n - 1])
                 exs = list(sense.get("examples") or [])
                 texts = [x["text"] for x in exs]
+                # A patch carries no romanization: keep the one the same sentence already has.
+                if text in texts and exs[texts.index(text)].get("reading"):
+                    new_ex = {**new_ex, "reading": exs[texts.index(text)]["reading"]}
                 if "replace" in op:
                     old = op["replace"]
                     if old in texts:

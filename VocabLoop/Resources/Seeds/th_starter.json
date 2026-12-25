@@ -1,6 +1,6 @@
 {
  "packName": "th_starter",
- "version": 6,
+ "version": 7,
  "languageCode": "th",
  "deck": {
   "name": "泰语核心词 · A1–A2",
@@ -264,14 +264,16 @@
        "translations": {
         "zh": "明天我要去市场。",
         "en": "Tomorrow I will go to the market."
-       }
+       },
+       "reading": "phrûng-níi phǒm jà pai tà-làat"
       },
       {
        "text": "วันเสาร์นี้เราจะไปเชียงใหม่",
        "translations": {
         "zh": "这周六我们要去清迈。"
        },
-       "cloze": "วันเสาร์นี้เราจะ{{ไป}}เชียงใหม่"
+       "cloze": "วันเสาร์นี้เราจะ{{ไป}}เชียงใหม่",
+       "reading": "wan-sǎo níi rao jà pai chiang-mài"
       }
      ]
     }
@@ -303,14 +305,16 @@
        "translations": {
         "zh": "我有两只猫。",
         "en": "I have two cats."
-       }
+       },
+       "reading": "chǎn mii mɛɛo sɔ̌ɔng tua"
       },
       {
        "text": "ร้านนี้มีอาหารมังสวิรัติไหมครับ",
        "translations": {
         "zh": "这家店有素食吗？"
        },
-       "cloze": "ร้านนี้{{มี}}อาหารมังสวิรัติไหมครับ"
+       "cloze": "ร้านนี้{{มี}}อาหารมังสวิรัติไหมครับ",
+       "reading": "ráan níi mii aa-hǎan mang-sà-wí-rát mǎi khráp"
       }
      ]
     },
@@ -327,7 +331,8 @@
        "translations": {
         "zh": "房间里有三个人。",
         "en": "There are three people in the room."
-       }
+       },
+       "reading": "nai hɔ̂ng mii khon sǎam khon"
       }
      ]
     }
@@ -359,14 +364,16 @@
        "translations": {
         "zh": "他来自中国。",
         "en": "He comes from China."
-       }
+       },
+       "reading": "khǎo maa jàak jiin"
       },
       {
        "text": "เพื่อนจะมาเที่ยวเมืองไทยเดือนหน้า",
        "translations": {
         "zh": "朋友下个月要来泰国玩。"
        },
-       "cloze": "เพื่อนจะ{{มา}}เที่ยวเมืองไทยเดือนหน้า"
+       "cloze": "เพื่อนจะ{{มา}}เที่ยวเมืองไทยเดือนหน้า",
+       "reading": "phʉ̂an jà maa thîao mʉang-thai dʉan nâa"
       }
      ]
     }
@@ -626,14 +633,16 @@
        "translations": {
         "zh": "他是我的朋友。",
         "en": "He is my friend."
-       }
+       },
+       "reading": "khǎo pen phʉ̂an phǒm"
       },
       {
        "text": "เขาทำงานที่โรงแรมแถวสีลม",
        "translations": {
         "zh": "他在是隆一带的酒店工作。"
        },
-       "cloze": "{{เขา}}ทำงานที่โรงแรมแถวสีลม"
+       "cloze": "{{เขา}}ทำงานที่โรงแรมแถวสีลม",
+       "reading": "khǎo tham-ngaan thîi roong-rɛɛm thɛ̌ɛo sǐi-lom"
       }
      ],
      "usageNote": "男女都可用。口语常读高调 kháo。注意别和 เข้า（降调，进）混淆。"
@@ -853,14 +862,16 @@
        "translations": {
         "zh": "我叫Ton。",
         "en": "My name is Ton."
-       }
+       },
+       "reading": "phǒm chʉ̂ʉ tôn khráp"
       },
       {
        "text": "ผมทำงานที่กรุงเทพมาห้าปีแล้ว",
        "translations": {
         "zh": "我在曼谷工作五年了。"
        },
-       "cloze": "{{ผม}}ทำงานที่กรุงเทพมาห้าปีแล้ว"
+       "cloze": "{{ผม}}ทำงานที่กรุงเทพมาห้าปีแล้ว",
+       "reading": "phǒm tham-ngaan thîi krung-thêep maa hâa pii lɛ́ɛo"
       }
      ],
      "usageNote": "只有男性用 ผม 自称，常和 ครับ 搭配。ผม 还有“头发”的意思。"
@@ -969,14 +980,16 @@
        "translations": {
         "zh": "你叫什么名字？",
         "en": "What's your name?"
-       }
+       },
+       "reading": "khun chʉ̂ʉ à-rai khráp"
       },
       {
        "text": "คุณมาเมืองไทยกี่วันครับ",
        "translations": {
         "zh": "您来泰国几天？"
        },
-       "cloze": "{{คุณ}}มาเมืองไทยกี่วันครับ"
+       "cloze": "{{คุณ}}มาเมืองไทยกี่วันครับ",
+       "reading": "khun maa mʉang-thai kìi wan khráp"
       }
      ],
      "usageNote": "คุณ 放在名字前表示尊称：คุณสมชาย（颂猜先生）。"
@@ -1087,14 +1100,16 @@
        "translations": {
         "zh": "我喜欢吃芒果。",
         "en": "I like eating mangoes."
-       }
+       },
+       "reading": "chǎn chɔ̂ɔp kin má-mûang"
       },
       {
        "text": "ฉันทำงานเป็นพยาบาลที่โรงพยาบาลเอกชน",
        "translations": {
         "zh": "我在一家私立医院当护士。"
        },
-       "cloze": "{{ฉัน}}ทำงานเป็นพยาบาลที่โรงพยาบาลเอกชน"
+       "cloze": "{{ฉัน}}ทำงานเป็นพยาบาลที่โรงพยาบาลเอกชน",
+       "reading": "chǎn tham-ngaan pen phá-yaa-baan thîi roong-phá-yaa-baan èek-kà-chon"
       }
      ],
      "usageNote": "女性日常常用 ฉัน；男性在朋友、歌词中也会用。口语常读成高调 chán。"
@@ -1166,14 +1181,16 @@
        "translations": {
         "zh": "这是什么？",
         "en": "What is this?"
-       }
+       },
+       "reading": "nîi khʉʉ à-rai"
       },
       {
        "text": "เที่ยงนี้อยากกินอะไร",
        "translations": {
         "zh": "今天中午想吃什么？"
        },
-       "cloze": "เที่ยงนี้อยากกิน{{อะไร}}"
+       "cloze": "เที่ยงนี้อยากกิน{{อะไร}}",
+       "reading": "thîang níi yàak kin à-rai"
       }
      ],
      "usageNote": "泰语疑问词通常放在句末：คุณกินอะไร（你吃什么？）。"
@@ -1206,14 +1223,16 @@
        "translations": {
         "zh": "天气很好。",
         "en": "The weather is very nice."
-       }
+       },
+       "reading": "aa-kàat dii mâak"
       },
       {
        "text": "โรงแรมนี้บริการดีมาก",
        "translations": {
         "zh": "这家酒店服务很好。"
        },
-       "cloze": "โรงแรมนี้บริการ{{ดี}}มาก"
+       "cloze": "โรงแรมนี้บริการ{{ดี}}มาก",
+       "reading": "roong-rɛɛm níi bɔɔ-rí-kaan dii mâak"
       }
      ]
     }
@@ -1570,14 +1589,16 @@
        "translations": {
         "zh": "我每天学泰语。",
         "en": "I study Thai every day."
-       }
+       },
+       "reading": "chǎn rian phaa-sǎa thai thúk wan"
       },
       {
        "text": "ผมพักที่โรงแรมนี้สามวัน",
        "translations": {
         "zh": "我在这家酒店住三天。"
        },
-       "cloze": "ผมพักที่โรงแรมนี้สาม{{วัน}}"
+       "cloze": "ผมพักที่โรงแรมนี้สาม{{วัน}}",
+       "reading": "phǒm phák thîi roong-rɛɛm níi sǎam wan"
       }
      ]
     }
@@ -1648,14 +1669,16 @@
        "translations": {
         "zh": "我吃过饭了。",
         "en": "I have eaten."
-       }
+       },
+       "reading": "phǒm kin khâao lɛ́ɛo"
       },
       {
        "text": "คนไทยชอบกินข้าวเหนียวกับส้มตำ",
        "translations": {
         "zh": "泰国人喜欢糯米饭配青木瓜沙拉。"
        },
-       "cloze": "คนไทยชอบ{{กิน}}ข้าวเหนียวกับส้มตำ"
+       "cloze": "คนไทยชอบ{{กิน}}ข้าวเหนียวกับส้มตำ",
+       "reading": "khon thai chɔ̂ɔp kin khâao-nǐao kàp sôm-tam"
       }
      ],
      "usageNote": "กินข้าว 字面是“吃米饭”，日常就是“吃饭”。"
@@ -1803,14 +1826,16 @@
        "translations": {
         "en": "Hello (said by a man).",
         "zh": "你好（男性用语）。"
-       }
+       },
+       "reading": "sà-wàt-dii khráp"
       },
       {
        "text": "สวัสดีค่ะ ยินดีต้อนรับค่ะ",
        "translations": {
         "zh": "您好，欢迎光临。"
        },
-       "cloze": "{{สวัสดี}}ค่ะ ยินดีต้อนรับค่ะ"
+       "cloze": "{{สวัสดี}}ค่ะ ยินดีต้อนรับค่ะ",
+       "reading": "sà-wàt-dii khâ yin-dii tɔ̂ɔn-ráp khâ"
       }
      ],
      "usageNote": "句末加 ครับ（男性）或 ค่ะ（女性）显得礼貌，不加听起来比较生硬。"
@@ -1843,14 +1868,16 @@
        "translations": {
         "zh": "要一杯咖啡。",
         "en": "One coffee, please."
-       }
+       },
+       "reading": "khɔ̌ɔ kaa-fɛɛ nʉ̀ng kɛ̂ɛw"
       },
       {
        "text": "ผมจะพักที่นี่หนึ่งอาทิตย์",
        "translations": {
         "zh": "我会在这里住一周。"
        },
-       "cloze": "ผมจะพักที่นี่{{หนึ่ง}}อาทิตย์"
+       "cloze": "ผมจะพักที่นี่{{หนึ่ง}}อาทิตย์",
+       "reading": "phǒm jà phák thîi-nîi nʉ̀ng aa-thít"
       }
      ],
      "usageNote": "数数的“一”是 หนึ่ง；在十位后面（11、21……）要说 เอ็ด：สิบเอ็ด（十一）。"
@@ -1939,14 +1966,16 @@
        "translations": {
         "zh": "这里人很多。",
         "en": "There are a lot of people here."
-       }
+       },
+       "reading": "thîi-nîi mii khon yə́ mâak"
       },
       {
        "text": "ร้านนี้คนเยอะทุกวันเสาร์",
        "translations": {
         "zh": "这家店每周六人都很多。"
        },
-       "cloze": "ร้านนี้{{คน}}เยอะทุกวันเสาร์"
+       "cloze": "ร้านนี้{{คน}}เยอะทุกวันเสาร์",
+       "reading": "ráan níi khon yə́ thúk wan-sǎo"
       }
      ],
      "usageNote": "คน 也是“人”的量词：เด็กสามคน（三个孩子）。"
@@ -2018,14 +2047,16 @@
        "translations": {
         "zh": "我不知道。",
         "en": "I don't know."
-       }
+       },
+       "reading": "phǒm mâi rúu khráp"
       },
       {
        "text": "คุณรู้ไหมว่าร้านนี้เปิดกี่โมง",
        "translations": {
         "zh": "你知道这家店几点开门吗？"
        },
-       "cloze": "คุณ{{รู้}}ไหมว่าร้านนี้เปิดกี่โมง"
+       "cloze": "คุณ{{รู้}}ไหมว่าร้านนี้เปิดกี่โมง",
+       "reading": "khun rúu mǎi wâa ráan níi pə̀ət kìi moong"
       }
      ],
      "usageNote": "รู้ 是“知道（事情）”；“认识（人）”用 รู้จัก。"
@@ -2058,14 +2089,16 @@
        "translations": {
         "zh": "我有两个哥哥/姐姐。",
         "en": "I have two older siblings."
-       }
+       },
+       "reading": "chǎn mii phîi sɔ̌ɔng khon"
       },
       {
        "text": "ขอตั๋วไปพัทยาสองใบครับ",
        "translations": {
         "zh": "请给我两张去芭提雅的票。"
        },
-       "cloze": "ขอตั๋วไปพัทยา{{สอง}}ใบครับ"
+       "cloze": "ขอตั๋วไปพัทยา{{สอง}}ใบครับ",
+       "reading": "khɔ̌ɔ tǔa pai phát-thá-yaa sɔ̌ɔng bai khráp"
       }
      ],
      "usageNote": "泰语计数：名词 + 数字 + 量词，如 แมวสองตัว（两只猫）。"
@@ -2098,14 +2131,16 @@
        "translations": {
         "zh": "要一杯冰咖啡。",
         "en": "One iced coffee, please."
-       }
+       },
+       "reading": "ao kaa-fɛɛ yen nʉ̀ng kɛ̂ɛw khráp"
       },
       {
        "text": "เอาตัวสีดำครับ",
        "translations": {
         "zh": "我要黑色那件。"
        },
-       "cloze": "{{เอา}}ตัวสีดำครับ"
+       "cloze": "{{เอา}}ตัวสีดำครับ",
+       "reading": "ao tua sǐi dam khráp"
       }
      ]
     }
@@ -2137,14 +2172,16 @@
        "translations": {
         "zh": "我们一起看电影吗？",
         "en": "Shall we watch a film?"
-       }
+       },
+       "reading": "rao duu nǎng kan mǎi"
       },
       {
        "text": "คืนนี้ผมจะดูฟุตบอลที่บ้าน",
        "translations": {
         "zh": "今晚我要在家看足球。"
        },
-       "cloze": "คืนนี้ผมจะ{{ดู}}ฟุตบอลที่บ้าน"
+       "cloze": "คืนนี้ผมจะ{{ดู}}ฟุตบอลที่บ้าน",
+       "reading": "khʉʉn-níi phǒm jà duu fút-bɔɔn thîi bâan"
       }
      ]
     }
@@ -2370,14 +2407,16 @@
        "translations": {
         "en": "Thank you very much (said by a woman).",
         "zh": "非常感谢（女性用语）。"
-       }
+       },
+       "reading": "khɔ̀ɔp-khun mâak khâ"
       },
       {
        "text": "ขอบคุณที่มาส่งที่สนามบินนะครับ",
        "translations": {
         "zh": "谢谢你送我到机场。"
        },
-       "cloze": "{{ขอบคุณ}}ที่มาส่งที่สนามบินนะครับ"
+       "cloze": "{{ขอบคุณ}}ที่มาส่งที่สนามบินนะครับ",
+       "reading": "khɔ̀ɔp-khun thîi maa sòng thîi sà-nǎam-bin ná khráp"
       }
      ]
     }
@@ -2448,14 +2487,16 @@
        "translations": {
         "zh": "我今年三十岁。"
        },
-       "cloze": "{{ปี}}นี้ฉันอายุสามสิบปี"
+       "cloze": "{{ปี}}นี้ฉันอายุสามสิบปี",
+       "reading": "pii níi chǎn aa-yú sǎam-sìp pii"
       },
       {
        "text": "ผมมาเมืองไทยทุกปี",
        "translations": {
         "zh": "我每年都来泰国。"
        },
-       "cloze": "ผมมาเมืองไทยทุก{{ปี}}"
+       "cloze": "ผมมาเมืองไทยทุก{{ปี}}",
+       "reading": "phǒm maa mʉang-thai thúk pii"
       }
      ]
     }
@@ -2487,14 +2528,16 @@
        "translations": {
         "zh": "你会说泰语吗？",
         "en": "Can you speak Thai?"
-       }
+       },
+       "reading": "khun phûut phaa-sǎa thai dâai mǎi"
       },
       {
        "text": "ช่วยพูดช้า ๆ หน่อยได้ไหมครับ",
        "translations": {
         "zh": "可以说慢一点吗？"
        },
-       "cloze": "ช่วย{{พูด}}ช้า ๆ หน่อยได้ไหมครับ"
+       "cloze": "ช่วย{{พูด}}ช้า ๆ หน่อยได้ไหมครับ",
+       "reading": "chûai phûut cháa-cháa nɔ̀i dâai mǎi khráp"
       }
      ]
     }
@@ -2565,14 +2608,16 @@
        "translations": {
         "zh": "我吃过饭了。",
         "en": "I've already eaten."
-       }
+       },
+       "reading": "chǎn kin khâao lɛ́ɛo"
       },
       {
        "text": "เที่ยงนี้ไปกินข้าวที่ไหนดี",
        "translations": {
         "zh": "今天中午去哪儿吃饭好？"
        },
-       "cloze": "เที่ยงนี้ไปกิน{{ข้าว}}ที่ไหนดี"
+       "cloze": "เที่ยงนี้ไปกิน{{ข้าว}}ที่ไหนดี",
+       "reading": "thîang níi pai kin khâao thîi-nǎi dii"
       }
      ],
      "usageNote": "กินข้าว 泛指“吃饭”。打招呼时也常问 กินข้าวหรือยัง（吃饭了吗）。"
@@ -2699,14 +2744,16 @@
        "translations": {
         "zh": "我想去海边。",
         "en": "I want to go to the sea."
-       }
+       },
+       "reading": "chǎn yàak pai thá-lee"
       },
       {
        "text": "คืนนี้ผมอยากกินอาหารทะเล",
        "translations": {
         "zh": "今晚我想吃海鲜。"
        },
-       "cloze": "คืนนี้ผม{{อยาก}}กินอาหารทะเล"
+       "cloze": "คืนนี้ผม{{อยาก}}กินอาหารทะเล",
+       "reading": "khʉʉn-níi phǒm yàak kin aa-hǎan thá-lee"
       }
      ],
      "usageNote": "อยาก 后面接动词：อยากกิน（想吃）。想要某样东西常说 อยากได้。"
@@ -2816,14 +2863,16 @@
        "translations": {
         "zh": "这是什么？",
         "en": "What is this?"
-       }
+       },
+       "reading": "nîi khʉʉ à-rai khá"
       },
       {
        "text": "นี่คือร้านที่ผมเล่าให้ฟัง",
        "translations": {
         "zh": "这就是我跟你说过的那家店。"
        },
-       "cloze": "{{นี่}}คือร้านที่ผมเล่าให้ฟัง"
+       "cloze": "{{นี่}}คือร้านที่ผมเล่าให้ฟัง",
+       "reading": "nîi khʉʉ ráan thîi phǒm lâo hâi fang"
       }
      ],
      "usageNote": "นี่（降调）单独作代词；นี้（高调）放在名词后：อันนี้（这个）。"
@@ -2857,14 +2906,16 @@
        "translations": {
         "zh": "我家在市场附近。",
         "en": "My house is near the market."
-       }
+       },
+       "reading": "bâan khɔ̌ɔng chǎn yùu klâi tà-làat"
       },
       {
        "text": "บ้านเช่าแถวนี้เดือนละเท่าไหร่",
        "translations": {
         "zh": "这一带租房子一个月多少钱？"
        },
-       "cloze": "{{บ้าน}}เช่าแถวนี้เดือนละเท่าไหร่"
+       "cloze": "{{บ้าน}}เช่าแถวนี้เดือนละเท่าไหร่",
+       "reading": "bâan châo thɛ̌ɛo níi dʉan lá thâo-rài"
       }
      ],
      "usageNote": "“回家”说 กลับบ้าน。"
@@ -2897,14 +2948,16 @@
        "translations": {
         "zh": "我们有三个人。",
         "en": "There are three of us."
-       }
+       },
+       "reading": "rao mii sǎam khon"
       },
       {
        "text": "เราจองห้องไว้สามคืน",
        "translations": {
         "zh": "我们订了三晚的房间。"
        },
-       "cloze": "เราจองห้องไว้{{สาม}}คืน"
+       "cloze": "เราจองห้องไว้{{สาม}}คืน",
+       "reading": "rao jɔɔng hɔ̂ng wái sǎam khʉʉn"
       }
      ]
     }
@@ -3014,14 +3067,16 @@
        "translations": {
         "en": "One glass of water, please.",
         "zh": "请给我一杯水。"
-       }
+       },
+       "reading": "khɔ̌ɔ náam nʉ̀ng kɛ̂ɛw"
       },
       {
        "text": "อากาศร้อน ต้องดื่มน้ำเยอะ ๆ",
        "translations": {
         "zh": "天气热，要多喝水。"
        },
-       "cloze": "อากาศร้อน ต้องดื่ม{{น้ำ}}เยอะ ๆ"
+       "cloze": "อากาศร้อน ต้องดื่ม{{น้ำ}}เยอะ ๆ",
+       "reading": "aa-kàat rɔ́ɔn tɔ̂ng dʉ̀ʉm náam yə́-yə́"
       }
      ]
     }
@@ -3186,14 +3241,16 @@
        "translations": {
         "zh": "我喜欢泰国菜。",
         "en": "I like Thai food."
-       }
+       },
+       "reading": "phǒm chɔ̂ɔp aa-hǎan thai"
       },
       {
        "text": "เธอชอบไปเดินตลาดนัดวันเสาร์",
        "translations": {
         "zh": "她喜欢周六去逛集市。"
        },
-       "cloze": "เธอ{{ชอบ}}ไปเดินตลาดนัดวันเสาร์"
+       "cloze": "เธอ{{ชอบ}}ไปเดินตลาดนัดวันเสาร์",
+       "reading": "thəə chɔ̂ɔp pai dəən tà-làat-nát wan-sǎo"
       }
      ]
     }
@@ -3225,14 +3282,16 @@
        "translations": {
         "zh": "现在几点了？",
         "en": "What time is it now?"
-       }
+       },
+       "reading": "tɔɔn-níi kìi moong lɛ́ɛo"
       },
       {
        "text": "ตอนนี้ผมทำงานที่เชียงใหม่",
        "translations": {
         "zh": "我现在在清迈工作。"
        },
-       "cloze": "{{ตอนนี้}}ผมทำงานที่เชียงใหม่"
+       "cloze": "{{ตอนนี้}}ผมทำงานที่เชียงใหม่",
+       "reading": "tɔɔn-níi phǒm tham-ngaan thîi chiang-mài"
       }
      ]
     }
@@ -3264,14 +3323,16 @@
        "translations": {
         "zh": "你在哪里？",
         "en": "Where are you?"
-       }
+       },
+       "reading": "khun yùu thîi-nǎi"
       },
       {
        "text": "ขายตั๋วรถไฟที่ไหนครับ",
        "translations": {
         "zh": "火车票在哪里卖？"
        },
-       "cloze": "ขายตั๋วรถไฟ{{ที่ไหน}}ครับ"
+       "cloze": "ขายตั๋วรถไฟ{{ที่ไหน}}ครับ",
+       "reading": "khǎai tǔa rót-fai thîi-nǎi khráp"
       }
      ]
     }
@@ -3303,14 +3364,16 @@
        "translations": {
         "zh": "这个十泰铢。",
         "en": "This one is ten baht."
-       }
+       },
+       "reading": "an níi sìp bàat"
       },
       {
        "text": "รออีกสิบนาทีนะครับ",
        "translations": {
         "zh": "请再等十分钟。"
        },
-       "cloze": "รออีก{{สิบ}}นาทีนะครับ"
+       "cloze": "รออีก{{สิบ}}นาทีนะครับ",
+       "reading": "rɔɔ ìik sìp naa-thii ná khráp"
       }
      ],
      "usageNote": "十一是 สิบเอ็ด，十二是 สิบสอง；二十是 ยี่สิบ，不说 สองสิบ。"
@@ -3344,14 +3407,16 @@
        "translations": {
         "zh": "妈妈做的饭很好吃。",
         "en": "Mom cooks really tasty food."
-       }
+       },
+       "reading": "mɛ̂ɛ tham aa-hǎan à-rɔ̀i mâak"
       },
       {
        "text": "แม่ผมอยู่ต่างจังหวัด",
        "translations": {
         "zh": "我妈妈住在外地。"
        },
-       "cloze": "{{แม่}}ผมอยู่ต่างจังหวัด"
+       "cloze": "{{แม่}}ผมอยู่ต่างจังหวัด",
+       "reading": "mɛ̂ɛ phǒm yùu tàang jang-wàt"
       }
      ]
     }
@@ -3383,14 +3448,16 @@
        "translations": {
         "zh": "是的，我是中国人。",
         "en": "Yes, I'm Chinese."
-       }
+       },
+       "reading": "châi khráp phǒm pen khon jiin"
       },
       {
        "text": "ใช่ค่ะ ห้องนี้มีอาหารเช้าด้วย",
        "translations": {
         "zh": "对，这个房间含早餐。"
        },
-       "cloze": "{{ใช่}}ค่ะ ห้องนี้มีอาหารเช้าด้วย"
+       "cloze": "{{ใช่}}ค่ะ ห้องนี้มีอาหารเช้าด้วย",
+       "reading": "châi khâ hɔ̂ng níi mii aa-hǎan cháao dûai"
       }
      ],
      "usageNote": "ใช่（降调，是）和 ใช้（高调，用）只差声调。"
@@ -3500,14 +3567,16 @@
        "translations": {
         "zh": "爸爸每天去上班。",
         "en": "Dad goes to work every day."
-       }
+       },
+       "reading": "phɔ̂ɔ pai tham-ngaan thúk wan"
       },
       {
        "text": "พ่อผมเกษียณแล้ว",
        "translations": {
         "zh": "我爸爸已经退休了。"
        },
-       "cloze": "{{พ่อ}}ผมเกษียณแล้ว"
+       "cloze": "{{พ่อ}}ผมเกษียณแล้ว",
+       "reading": "phɔ̂ɔ phǒm kà-sǐan lɛ́ɛo"
       }
      ]
     }
@@ -3539,14 +3608,16 @@
        "translations": {
         "zh": "您叫什么名字？",
         "en": "What's your name?"
-       }
+       },
+       "reading": "khun chʉ̂ʉ à-rai khráp"
       },
       {
        "text": "ร้านนี้ชื่ออะไรครับ",
        "translations": {
         "zh": "这家店叫什么名字？"
        },
-       "cloze": "ร้านนี้{{ชื่อ}}อะไรครับ"
+       "cloze": "ร้านนี้{{ชื่อ}}อะไรครับ",
+       "reading": "ráan níi chʉ̂ʉ à-rai khráp"
       }
      ],
      "usageNote": "问名字直接说 คุณชื่ออะไร，ชื่อ 在这里像动词“叫”。"
@@ -3579,14 +3650,16 @@
        "translations": {
         "zh": "爸爸在银行工作。",
         "en": "Dad works at a bank."
-       }
+       },
+       "reading": "phɔ̂ɔ tham-ngaan thîi thá-naa-khaan"
       },
       {
        "text": "ผมทำงานวันจันทร์ถึงวันศุกร์",
        "translations": {
         "zh": "我周一到周五上班。"
        },
-       "cloze": "ผม{{ทำงาน}}วันจันทร์ถึงวันศุกร์"
+       "cloze": "ผม{{ทำงาน}}วันจันทร์ถึงวันศุกร์",
+       "reading": "phǒm tham-ngaan wan-jan thʉ̌ng wan-sùk"
       }
      ]
     }
@@ -3618,14 +3691,16 @@
        "translations": {
         "zh": "这栋房子有四个房间。",
         "en": "This house has four rooms."
-       }
+       },
+       "reading": "bâan níi mii sìi hɔ̂ng"
       },
       {
        "text": "ห้องพักสำหรับสี่คนราคาเท่าไหร่",
        "translations": {
         "zh": "四人房多少钱？"
        },
-       "cloze": "ห้องพักสำหรับ{{สี่}}คนราคาเท่าไหร่"
+       "cloze": "ห้องพักสำหรับ{{สี่}}คนราคาเท่าไหร่",
+       "reading": "hɔ̂ng-phák sǎm-ràp sìi khon raa-khaa thâo-rài"
       }
      ]
     }
@@ -3657,14 +3732,16 @@
        "translations": {
         "zh": "那是谁？",
         "en": "Who is that?"
-       }
+       },
+       "reading": "nân khrai"
       },
       {
        "text": "ใครเป็นคนจองโต๊ะ",
        "translations": {
         "zh": "是谁订的位？"
        },
-       "cloze": "{{ใคร}}เป็นคนจองโต๊ะ"
+       "cloze": "{{ใคร}}เป็นคนจองโต๊ะ",
+       "reading": "khrai pen khon jɔɔng tó"
       }
      ]
     }
@@ -3696,14 +3773,16 @@
        "translations": {
         "zh": "可以帮我一下吗？",
         "en": "Could you help me?"
-       }
+       },
+       "reading": "chûai phǒm nɔ̀i dâai mǎi khráp"
       },
       {
        "text": "ช่วยถ่ายรูปให้หน่อยได้ไหมครับ",
        "translations": {
         "zh": "能帮我拍张照吗？"
        },
-       "cloze": "{{ช่วย}}ถ่ายรูปให้หน่อยได้ไหมครับ"
+       "cloze": "{{ช่วย}}ถ่ายรูปให้หน่อยได้ไหมครับ",
+       "reading": "chûai thàai rûup hâi nɔ̀i dâai mǎi khráp"
       }
      ],
      "usageNote": "ช่วย + 动词 + หน่อย 是礼貌地请别人做事：ช่วยพูดช้า ๆ หน่อย（请说慢一点）。"
@@ -3814,14 +3893,16 @@
        "translations": {
         "zh": "今天天气很热。",
         "en": "It's very hot today."
-       }
+       },
+       "reading": "wan-níi aa-kàat rɔ́ɔn mâak"
       },
       {
        "text": "วันนี้ผมเลิกงานเร็ว",
        "translations": {
         "zh": "我今天下班早。"
        },
-       "cloze": "{{วันนี้}}ผมเลิกงานเร็ว"
+       "cloze": "{{วันนี้}}ผมเลิกงานเร็ว",
+       "reading": "wan-níi phǒm lə̂ək ngaan reo"
       }
      ]
     }
@@ -3853,14 +3934,16 @@
        "translations": {
         "zh": "下午五点见。",
         "en": "See you at five p.m."
-       }
+       },
+       "reading": "hâa moong yen jəə kan ná"
       },
       {
        "text": "ผมจะพักที่นี่ห้าคืน",
        "translations": {
         "zh": "我会在这里住五晚。"
        },
-       "cloze": "ผมจะพักที่นี่{{ห้า}}คืน"
+       "cloze": "ผมจะพักที่นี่{{ห้า}}คืน",
+       "reading": "phǒm jà phák thîi-nîi hâa khʉʉn"
       }
      ],
      "usageNote": "网上用 555（ห้าห้าห้า，hâa-hâa-hâa）表示“哈哈哈”。"
@@ -3893,14 +3976,16 @@
        "translations": {
         "zh": "他家很大。",
         "en": "His house is very big."
-       }
+       },
+       "reading": "bâan khǎo yài mâak"
       },
       {
        "text": "เขาเพิ่งซื้อรถคันใหญ่",
        "translations": {
         "zh": "他刚买了一辆大车。"
        },
-       "cloze": "เขาเพิ่งซื้อรถคัน{{ใหญ่}}"
+       "cloze": "เขาเพิ่งซื้อรถคัน{{ใหญ่}}",
+       "reading": "khǎo phə̂ng sʉ́ʉ rót khan yài"
       }
      ]
     }
@@ -3932,14 +4017,16 @@
        "translations": {
         "zh": "我不明白。",
         "en": "I don't understand."
-       }
+       },
+       "reading": "chǎn mâi khâo-jai khâ"
       },
       {
        "text": "ผมเข้าใจแล้วครับ ขอบคุณมาก",
        "translations": {
         "zh": "我明白了，非常感谢。"
        },
-       "cloze": "ผม{{เข้าใจ}}แล้วครับ ขอบคุณมาก"
+       "cloze": "ผม{{เข้าใจ}}แล้วครับ ขอบคุณมาก",
+       "reading": "phǒm khâo-jai lɛ́ɛo khráp khɔ̀ɔp-khun mâak"
       }
      ]
     }
@@ -4010,14 +4097,16 @@
        "translations": {
         "zh": "我的朋友来自中国。",
         "en": "My friend is from China."
-       }
+       },
+       "reading": "phʉ̂an khɔ̌ɔng chǎn maa jàak jiin"
       },
       {
        "text": "คืนนี้ผมจะไปกินข้าวกับเพื่อนที่ทำงาน",
        "translations": {
         "zh": "今晚我要和同事去吃饭。"
        },
-       "cloze": "คืนนี้ผมจะไปกินข้าวกับ{{เพื่อน}}ที่ทำงาน"
+       "cloze": "คืนนี้ผมจะไปกินข้าวกับ{{เพื่อน}}ที่ทำงาน",
+       "reading": "khʉʉn-níi phǒm jà pai kin khâao kàp phʉ̂an thîi tham-ngaan"
       }
      ]
     }
@@ -4049,14 +4138,16 @@
        "translations": {
         "zh": "你为什么没来？",
         "en": "Why didn't you come?"
-       }
+       },
+       "reading": "tham-mai khun mâi maa"
       },
       {
        "text": "ทำไมวันนี้รถติดจัง",
        "translations": {
         "zh": "今天为什么这么堵？"
        },
-       "cloze": "{{ทำไม}}วันนี้รถติดจัง"
+       "cloze": "{{ทำไม}}วันนี้รถติดจัง",
+       "reading": "tham-mai wan-níi rót tìt jang"
       }
      ],
      "usageNote": "ทำไม 可放句首或句末。回答常用 เพราะ（因为）。"
@@ -4089,14 +4180,16 @@
        "translations": {
         "zh": "我喜欢听音乐。",
         "en": "I like listening to music."
-       }
+       },
+       "reading": "phǒm chɔ̂ɔp fang phleeng"
       },
       {
        "text": "ผมฟังข่าวในรถทุกเช้า",
        "translations": {
         "zh": "我每天早上在车里听新闻。"
        },
-       "cloze": "ผม{{ฟัง}}ข่าวในรถทุกเช้า"
+       "cloze": "ผม{{ฟัง}}ข่าวในรถทุกเช้า",
+       "reading": "phǒm fang khàao nai rót thúk cháao"
       }
      ]
     }
@@ -4128,14 +4221,16 @@
        "translations": {
         "zh": "妈妈很爱孩子。",
         "en": "Mum loves her child very much."
-       }
+       },
+       "reading": "mɛ̂ɛ rák lûuk mâak"
       },
       {
        "text": "เขารักภรรยามาก",
        "translations": {
         "zh": "他很爱他的妻子。"
        },
-       "cloze": "เขา{{รัก}}ภรรยามาก"
+       "cloze": "เขา{{รัก}}ภรรยามาก",
+       "reading": "khǎo rák phan-rá-yaa mâak"
       }
      ]
     }
@@ -4245,14 +4340,16 @@
        "translations": {
         "zh": "我在市场买水果。",
         "en": "I buy fruit at the market."
-       }
+       },
+       "reading": "phǒm sʉ́ʉ phǒn-lá-máai thîi tà-làat"
       },
       {
        "text": "เธอซื้อของฝากที่สนามบิน",
        "translations": {
         "zh": "她在机场买了伴手礼。"
        },
-       "cloze": "เธอ{{ซื้อ}}ของฝากที่สนามบิน"
+       "cloze": "เธอ{{ซื้อ}}ของฝากที่สนามบิน",
+       "reading": "thəə sʉ́ʉ khɔ̌ɔng-fàak thîi sà-nǎam-bin"
       }
      ]
     }
@@ -4284,14 +4381,16 @@
        "translations": {
         "zh": "市场的水果更便宜。",
         "en": "Fruit at the market is cheaper."
-       }
+       },
+       "reading": "phǒn-lá-máai thîi tà-làat thùuk kwàa"
       },
       {
        "text": "เสื้อผ้าที่ตลาดนัดถูกมาก",
        "translations": {
         "zh": "集市上的衣服很便宜。"
        },
-       "cloze": "เสื้อผ้าที่ตลาดนัด{{ถูก}}มาก"
+       "cloze": "เสื้อผ้าที่ตลาดนัด{{ถูก}}มาก",
+       "reading": "sʉ̂a-phâa thîi tà-làat-nát thùuk mâak"
       }
      ],
      "usageNote": "ถูก 有“便宜”和“正确”两个意思。"
@@ -4309,7 +4408,8 @@
        "translations": {
         "zh": "这个答案是对的。",
         "en": "This answer is correct."
-       }
+       },
+       "reading": "kham-tɔ̀ɔp níi thùuk"
       }
      ]
     }
@@ -4342,14 +4442,16 @@
        "translations": {
         "zh": "他有两个孩子。",
         "en": "He has two children."
-       }
+       },
+       "reading": "khǎo mii lûuk sɔ̌ɔng khon"
       },
       {
        "text": "ลูกชายผมทำงานที่สิงคโปร์",
        "translations": {
         "zh": "我儿子在新加坡工作。"
        },
-       "cloze": "{{ลูก}}ชายผมทำงานที่สิงคโปร์"
+       "cloze": "{{ลูก}}ชายผมทำงานที่สิงคโปร์",
+       "reading": "lûuk-chaai phǒm tham-ngaan thîi sǐng-khá-poo"
       }
      ],
      "usageNote": "ลูก 指“某人的子女”；泛指小孩用 เด็ก。ลูก 也是水果、球等圆形物的量词。"
@@ -4382,14 +4484,16 @@
        "translations": {
         "zh": "下个月我们要搬家。",
         "en": "Next month we're moving house."
-       }
+       },
+       "reading": "dʉan nâa rao jà yáai bâan"
       },
       {
        "text": "ค่าเช่าห้องเดือนละหนึ่งหมื่นบาท",
        "translations": {
         "zh": "房租每月一万泰铢。"
        },
-       "cloze": "ค่าเช่าห้อง{{เดือน}}ละหนึ่งหมื่นบาท"
+       "cloze": "ค่าเช่าห้อง{{เดือน}}ละหนึ่งหมื่นบาท",
+       "reading": "khâa châo hɔ̂ng dʉan lá nʉ̀ng mʉ̀ʉn bàat"
       }
      ]
     }
@@ -4501,14 +4605,16 @@
        "translations": {
         "en": "Thai food is very delicious.",
         "zh": "泰国菜非常好吃。"
-       }
+       },
+       "reading": "aa-hǎan thai à-rɔ̀i mâak"
       },
       {
        "text": "อาหารที่โรงแรมนี้แพงไปหน่อย",
        "translations": {
         "zh": "这家酒店的饭菜有点贵。"
        },
-       "cloze": "{{อาหาร}}ที่โรงแรมนี้แพงไปหน่อย"
+       "cloze": "{{อาหาร}}ที่โรงแรมนี้แพงไปหน่อย",
+       "reading": "aa-hǎan thîi roong-rɛɛm níi phɛɛng pai nɔ̀i"
       }
      ]
     }
@@ -4540,14 +4646,16 @@
        "translations": {
         "zh": "我每天晚上看书。",
         "en": "I read every night."
-       }
+       },
+       "reading": "chǎn àan nǎng-sʉ̌ʉ thúk khʉʉn"
       },
       {
        "text": "ผมอ่านข่าวในโทรศัพท์ทุกเช้า",
        "translations": {
         "zh": "我每天早上用手机看新闻。"
        },
-       "cloze": "ผม{{อ่าน}}ข่าวในโทรศัพท์ทุกเช้า"
+       "cloze": "ผม{{อ่าน}}ข่าวในโทรศัพท์ทุกเช้า",
+       "reading": "phǒm àan khàao nai thoo-rá-sàp thúk cháao"
       }
      ]
     }
@@ -4656,14 +4764,16 @@
        "translations": {
         "zh": "孩子已经睡了。",
         "en": "The child is asleep."
-       }
+       },
+       "reading": "lûuk nɔɔn lɛ́ɛo"
       },
       {
        "text": "เมื่อคืนผมนอนไม่หลับ",
        "translations": {
         "zh": "昨晚我睡不着。"
        },
-       "cloze": "เมื่อคืนผม{{นอน}}ไม่หลับ"
+       "cloze": "เมื่อคืนผม{{นอน}}ไม่หลับ",
+       "reading": "mʉ̂a-khʉʉn phǒm nɔɔn mâi làp"
       }
      ]
     }
@@ -5045,14 +5155,16 @@
        "translations": {
         "zh": "这里的海很美。",
         "en": "The sea here is beautiful."
-       }
+       },
+       "reading": "thá-lee thîi-nîi sǔai mâak"
       },
       {
        "text": "วิวจากห้องนี้สวยมาก",
        "translations": {
         "zh": "从这个房间看出去的景色很美。"
        },
-       "cloze": "วิวจากห้องนี้{{สวย}}มาก"
+       "cloze": "วิวจากห้องนี้{{สวย}}มาก",
+       "reading": "wiu jàak hɔ̂ng níi sǔai mâak"
       }
      ],
      "usageNote": "สวย 一般形容女性、风景、东西；形容男性帅用 หล่อ。"
@@ -5123,14 +5235,16 @@
        "translations": {
         "zh": "女儿六岁。",
         "en": "My daughter is six."
-       }
+       },
+       "reading": "lûuk-sǎao aa-yú hòk khùap"
       },
       {
        "text": "ร้านเปิดหกโมงเช้า",
        "translations": {
         "zh": "店早上六点开门。"
        },
-       "cloze": "ร้านเปิด{{หก}}โมงเช้า"
+       "cloze": "ร้านเปิด{{หก}}โมงเช้า",
+       "reading": "ráan pə̀ət hòk moong cháao"
       }
      ]
     }
@@ -5162,14 +5276,16 @@
        "translations": {
         "zh": "请在这里写名字。",
         "en": "Write your name here, please."
-       }
+       },
+       "reading": "khǐan chʉ̂ʉ trong níi khráp"
       },
       {
        "text": "ช่วยเขียนที่อยู่ให้หน่อยได้ไหม",
        "translations": {
         "zh": "能帮我写一下地址吗？"
        },
-       "cloze": "ช่วย{{เขียน}}ที่อยู่ให้หน่อยได้ไหม"
+       "cloze": "ช่วย{{เขียน}}ที่อยู่ให้หน่อยได้ไหม",
+       "reading": "chûai khǐan thîi-yùu hâi nɔ̀i dâai mǎi"
       }
      ]
     }
@@ -5201,14 +5317,16 @@
        "translations": {
         "zh": "我忘了带钱。",
         "en": "I forgot to bring money."
-       }
+       },
+       "reading": "chǎn lʉʉm ao ngən maa"
       },
       {
        "text": "ผมต้องไปถอนเงินที่ตู้เอทีเอ็ม",
        "translations": {
         "zh": "我得去ATM取钱。"
        },
-       "cloze": "ผมต้องไปถอน{{เงิน}}ที่ตู้เอทีเอ็ม"
+       "cloze": "ผมต้องไปถอน{{เงิน}}ที่ตู้เอทีเอ็ม",
+       "reading": "phǒm tɔ̂ng pai thɔ̌ɔn ngən thîi tûu ee-thii-em"
       }
      ],
      "usageNote": "“付钱”说 จ่ายเงิน。"
@@ -5241,14 +5359,16 @@
        "translations": {
         "en": "I am learning Thai.",
         "zh": "我在学泰语。"
-       }
+       },
+       "reading": "phǒm rian phaa-sǎa thai"
       },
       {
        "text": "เธอเรียนทำอาหารไทยที่เชียงใหม่",
        "translations": {
         "zh": "她在清迈学做泰国菜。"
        },
-       "cloze": "เธอ{{เรียน}}ทำอาหารไทยที่เชียงใหม่"
+       "cloze": "เธอ{{เรียน}}ทำอาหารไทยที่เชียงใหม่",
+       "reading": "thəə rian tham aa-hǎan thai thîi chiang-mài"
       }
      ]
     }
@@ -5280,14 +5400,16 @@
        "translations": {
         "zh": "这家店卖什么？",
         "en": "What does this shop sell?"
-       }
+       },
+       "reading": "ráan níi khǎai à-rai khráp"
       },
       {
        "text": "ตลาดนี้ขายผลไม้ราคาถูก",
        "translations": {
         "zh": "这个市场卖便宜的水果。"
        },
-       "cloze": "ตลาดนี้{{ขาย}}ผลไม้ราคาถูก"
+       "cloze": "ตลาดนี้{{ขาย}}ผลไม้ราคาถูก",
+       "reading": "tà-làat níi khǎai phǒn-lá-máai raa-khaa thùuk"
       }
      ],
      "usageNote": "ขาย（升调，卖）和 ซื้อ（高调，买）是一对反义词。"
@@ -5358,14 +5480,16 @@
        "translations": {
         "zh": "我每天走路去上班。"
        },
-       "cloze": "ผม{{เดิน}}ไปทำงานทุกวัน"
+       "cloze": "ผม{{เดิน}}ไปทำงานทุกวัน",
+       "reading": "phǒm dəən pai tham-ngaan thúk wan"
       },
       {
        "text": "จากโรงแรมเดินไปทะเลแค่ห้านาที",
        "translations": {
         "zh": "从酒店走到海边只要五分钟。"
        },
-       "cloze": "จากโรงแรม{{เดิน}}ไปทะเลแค่ห้านาที"
+       "cloze": "จากโรงแรม{{เดิน}}ไปทะเลแค่ห้านาที",
+       "reading": "jàak roong-rɛɛm dəən pai thá-lee khɛ̂ɛ hâa naa-thii"
       }
      ]
     }
@@ -5435,14 +5559,16 @@
        "translations": {
         "zh": "请稍等一下。",
         "en": "Please wait a moment."
-       }
+       },
+       "reading": "rɔɔ sàk-khrûu ná khá"
       },
       {
        "text": "เรารอรถเมล์นานมาก",
        "translations": {
         "zh": "我们等公交等了很久。"
        },
-       "cloze": "เรา{{รอ}}รถเมล์นานมาก"
+       "cloze": "เรา{{รอ}}รถเมล์นานมาก",
+       "reading": "rao rɔɔ rót-mee naan mâak"
       }
      ],
      "usageNote": "รอสักครู่ 是礼貌的“请稍等”，女性句末用 นะคะ，男性用 นะครับ。"
@@ -5475,14 +5601,16 @@
        "translations": {
         "zh": "去火车站怎么走？",
         "en": "How do I get to the train station?"
-       }
+       },
+       "reading": "pai sà-thǎa-nii rót-fai yàang-rai"
       },
       {
        "text": "ไปสนามบินสุวรรณภูมิอย่างไรดีครับ",
        "translations": {
         "zh": "去素万那普机场怎么走比较好？"
        },
-       "cloze": "ไปสนามบินสุวรรณภูมิ{{อย่างไร}}ดีครับ"
+       "cloze": "ไปสนามบินสุวรรณภูมิ{{อย่างไร}}ดีครับ",
+       "reading": "pai sà-nǎam-bin sù-wan-ná-phuum yàang-rai dii khráp"
       }
      ],
      "usageNote": "อย่างไร 较书面，口语常说 ยังไง。"
@@ -5553,14 +5681,16 @@
        "translations": {
         "zh": "一个星期有七天。",
         "en": "A week has seven days."
-       }
+       },
+       "reading": "nʉ̀ng sàp-daa mii jèt wan"
       },
       {
        "text": "ทริปนี้เราไปเจ็ดวัน",
        "translations": {
         "zh": "这次旅行我们去七天。"
        },
-       "cloze": "ทริปนี้เราไป{{เจ็ด}}วัน"
+       "cloze": "ทริปนี้เราไป{{เจ็ด}}วัน",
+       "reading": "tríp níi rao pai jèt wan"
       }
      ]
     }
@@ -5593,14 +5723,16 @@
        "translations": {
         "zh": "这个孩子很可爱。",
         "en": "This child is very cute."
-       }
+       },
+       "reading": "dèk khon níi nâa-rák mâak"
       },
       {
        "text": "ร้านอาหารนี้มีเก้าอี้สำหรับเด็ก",
        "translations": {
         "zh": "这家餐厅有儿童座椅。"
        },
-       "cloze": "ร้านอาหารนี้มีเก้าอี้สำหรับ{{เด็ก}}"
+       "cloze": "ร้านอาหารนี้มีเก้าอี้สำหรับ{{เด็ก}}",
+       "reading": "ráan-aa-hǎan níi mii kâo-îi sǎm-ràp dèk"
       }
      ]
     }
@@ -5632,14 +5764,16 @@
        "translations": {
         "zh": "请坐。",
         "en": "Please sit down."
-       }
+       },
+       "reading": "chəən nâng khráp"
       },
       {
        "text": "นั่งตรงนี้ได้ไหมครับ",
        "translations": {
         "zh": "我可以坐这里吗？"
        },
-       "cloze": "{{นั่ง}}ตรงนี้ได้ไหมครับ"
+       "cloze": "{{นั่ง}}ตรงนี้ได้ไหมครับ",
+       "reading": "nâng trong níi dâai mǎi khráp"
       }
      ],
      "usageNote": "坐车也用 นั่ง：นั่งรถเมล์（坐公交车）。"
@@ -5710,14 +5844,16 @@
        "translations": {
         "zh": "办公室八点半开始上班。"
        },
-       "cloze": "ที่ออฟฟิศเริ่มงาน{{แปด}}โมงครึ่ง"
+       "cloze": "ที่ออฟฟิศเริ่มงาน{{แปด}}โมงครึ่ง",
+       "reading": "thîi ɔ́ɔp-fít rə̂əm ngaan pɛ̀ɛt moong khrʉ̂ng"
       },
       {
        "text": "ผมนอนวันละแปดชั่วโมง",
        "translations": {
         "zh": "我每天睡八个小时。"
        },
-       "cloze": "ผมนอนวันละ{{แปด}}ชั่วโมง"
+       "cloze": "ผมนอนวันละ{{แปด}}ชั่วโมง",
+       "reading": "phǒm nɔɔn wan lá pɛ̀ɛt chûa-moong"
       }
      ]
     }
@@ -5749,14 +5885,16 @@
        "translations": {
         "zh": "对不起，来晚了。",
         "en": "Sorry I'm late."
-       }
+       },
+       "reading": "khɔ̌ɔ-thôot khráp maa cháa"
       },
       {
        "text": "ขอโทษครับ ห้องน้ำอยู่ทางไหน",
        "translations": {
         "zh": "不好意思，洗手间在哪边？"
        },
-       "cloze": "{{ขอโทษ}}ครับ ห้องน้ำอยู่ทางไหน"
+       "cloze": "{{ขอโทษ}}ครับ ห้องน้ำอยู่ทางไหน",
+       "reading": "khɔ̌ɔ-thôot khráp hɔ̂ng-náam yùu thaang nǎi"
       }
      ],
      "usageNote": "也用来引起别人注意，相当于“打扰一下”。"
@@ -5789,14 +5927,16 @@
        "translations": {
         "zh": "我每天早上喝咖啡。",
         "en": "I drink coffee every morning."
-       }
+       },
+       "reading": "chǎn dʉ̀ʉm kaa-fɛɛ thúk cháao"
       },
       {
        "text": "ผมไม่ดื่มเหล้าครับ",
        "translations": {
         "zh": "我不喝酒。"
        },
-       "cloze": "ผมไม่{{ดื่ม}}เหล้าครับ"
+       "cloze": "ผมไม่{{ดื่ม}}เหล้าครับ",
+       "reading": "phǒm mâi dʉ̀ʉm lâo khráp"
       }
      ],
      "usageNote": "口语里也常用 กิน 表示“喝”，如 กินน้ำ（喝水）。"
@@ -5829,14 +5969,16 @@
        "translations": {
         "zh": "那是我的家。",
         "en": "That is my house."
-       }
+       },
+       "reading": "nân bâan khɔ̌ɔng chǎn"
       },
       {
        "text": "นั่นคือวัดพระแก้ว",
        "translations": {
         "zh": "那就是玉佛寺。"
        },
-       "cloze": "{{นั่น}}คือวัดพระแก้ว"
+       "cloze": "{{นั่น}}คือวัดพระแก้ว",
+       "reading": "nân khʉʉ wát phrá-kɛ̂ɛw"
       }
      ]
     }
@@ -5869,14 +6011,16 @@
        "translations": {
         "zh": "那个男人是店主。"
        },
-       "cloze": "{{ผู้ชาย}}คนนั้นเป็นเจ้าของร้าน"
+       "cloze": "{{ผู้ชาย}}คนนั้นเป็นเจ้าของร้าน",
+       "reading": "phûu-chaai khon nán pen jâo-khɔ̌ɔng ráan"
       },
       {
        "text": "ห้องน้ำผู้ชายอยู่ชั้นสอง",
        "translations": {
         "zh": "男洗手间在二楼。"
        },
-       "cloze": "ห้องน้ำ{{ผู้ชาย}}อยู่ชั้นสอง"
+       "cloze": "ห้องน้ำ{{ผู้ชาย}}อยู่ชั้นสอง",
+       "reading": "hɔ̂ng-náam phûu-chaai yùu chán sɔ̌ɔng"
       }
      ]
     }
@@ -5988,14 +6132,16 @@
        "translations": {
         "zh": "爸爸开车去上班。",
         "en": "Dad drives to work."
-       }
+       },
+       "reading": "phɔ̂ɔ khàp rót pai tham-ngaan"
       },
       {
        "text": "ผมจอดรถไว้หน้าร้าน",
        "translations": {
         "zh": "我把车停在店门口。"
        },
-       "cloze": "ผมจอด{{รถ}}ไว้หน้าร้าน"
+       "cloze": "ผมจอด{{รถ}}ไว้หน้าร้าน",
+       "reading": "phǒm jɔ̀ɔt rót wái nâa ráan"
       }
      ],
      "usageNote": "รถติด 是“堵车”。"
@@ -6028,14 +6174,16 @@
        "translations": {
         "zh": "泰国很热。",
         "en": "Thailand is very hot."
-       }
+       },
+       "reading": "mʉang-thai rɔ́ɔn mâak"
       },
       {
        "text": "กาแฟร้อนหนึ่งแก้วครับ",
        "translations": {
         "zh": "一杯热咖啡。"
        },
-       "cloze": "กาแฟ{{ร้อน}}หนึ่งแก้วครับ"
+       "cloze": "กาแฟ{{ร้อน}}หนึ่งแก้วครับ",
+       "reading": "kaa-fɛɛ rɔ́ɔn nʉ̀ng kɛ̂ɛw khráp"
       }
      ]
     }
@@ -6144,14 +6292,16 @@
        "translations": {
         "zh": "这个房间很凉快。",
         "en": "This room is nice and cool."
-       }
+       },
+       "reading": "hɔ̂ng níi yen sà-baai"
       },
       {
        "text": "ห้องของผมมองเห็นทะเล",
        "translations": {
         "zh": "我的房间能看到海。"
        },
-       "cloze": "{{ห้อง}}ของผมมองเห็นทะเล"
+       "cloze": "{{ห้อง}}ของผมมองเห็นทะเล",
+       "reading": "hɔ̂ng khɔ̌ɔng phǒm mɔɔng hěn thá-lee"
       }
      ]
     }
@@ -6183,14 +6333,16 @@
        "translations": {
         "zh": "商店早上九点开门。",
         "en": "The shop opens at nine a.m."
-       }
+       },
+       "reading": "ráan pə̀ət kâao moong cháao"
       },
       {
        "text": "ตั๋วใบนี้ราคาเก้าร้อยบาท",
        "translations": {
         "zh": "这张票九百泰铢。"
        },
-       "cloze": "ตั๋วใบนี้ราคา{{เก้า}}ร้อยบาท"
+       "cloze": "ตั๋วใบนี้ราคา{{เก้า}}ร้อยบาท",
+       "reading": "tǔa bai níi raa-khaa kâao rɔ́ɔi bàat"
       }
      ],
      "usageNote": "เก้า（降调，九）和 เก่า（低调，旧）只差声调。"
@@ -6223,14 +6375,16 @@
        "translations": {
         "zh": "你什么时候回来？",
         "en": "When will you come back?"
-       }
+       },
+       "reading": "khun jà klàp mʉ̂a-rai"
       },
       {
        "text": "ร้านจะเปิดอีกเมื่อไร",
        "translations": {
         "zh": "店什么时候重新开门？"
        },
-       "cloze": "ร้านจะเปิดอีก{{เมื่อไร}}"
+       "cloze": "ร้านจะเปิดอีก{{เมื่อไร}}",
+       "reading": "ráan jà pə̀ət ìik mʉ̂a-rai"
       }
      ],
      "usageNote": "口语常读作 mʉ̂a-rài（低调），也常写成 เมื่อไหร่。"
@@ -6263,14 +6417,16 @@
        "translations": {
         "zh": "傍晚我们去散步。",
         "en": "In the evening we go for a walk."
-       }
+       },
+       "reading": "tɔɔn yen rao pai dəən lên kan"
       },
       {
        "text": "เย็นนี้ผมมีประชุม",
        "translations": {
         "zh": "今天傍晚我有个会。"
        },
-       "cloze": "{{เย็น}}นี้ผมมีประชุม"
+       "cloze": "{{เย็น}}นี้ผมมีประชุม",
+       "reading": "yen níi phǒm mii prà-chum"
       }
      ]
     },
@@ -6287,7 +6443,8 @@
        "translations": {
         "zh": "要一瓶冰水。",
         "en": "A bottle of cold water, please."
-       }
+       },
+       "reading": "khɔ̌ɔ náam yen nʉ̀ng khùat"
       }
      ]
     }
@@ -6451,14 +6608,16 @@
        "translations": {
         "zh": "不是，我不是泰国人。",
         "en": "No, I'm not Thai."
-       }
+       },
+       "reading": "mâi-châi khâ chǎn mâi-châi khon thai"
       },
       {
        "text": "ไม่ใช่ครับ ผมมาจากไต้หวัน",
        "translations": {
         "zh": "不是，我来自台湾。"
        },
-       "cloze": "{{ไม่ใช่}}ครับ ผมมาจากไต้หวัน"
+       "cloze": "{{ไม่ใช่}}ครับ ผมมาจากไต้หวัน",
+       "reading": "mâi-châi khráp phǒm maa jàak tâi-wǎn"
       }
      ],
      "usageNote": "否定名词句用 ไม่ใช่（不是），否定动词、形容词用 ไม่。"
@@ -6530,14 +6689,16 @@
        "translations": {
         "zh": "那个女人很漂亮。",
         "en": "That woman is very beautiful."
-       }
+       },
+       "reading": "phûu-yǐng khon nán sǔai mâak"
       },
       {
        "text": "บริษัทนี้มีพนักงานผู้หญิงเยอะ",
        "translations": {
         "zh": "这家公司女员工很多。"
        },
-       "cloze": "บริษัทนี้มีพนักงาน{{ผู้หญิง}}เยอะ"
+       "cloze": "บริษัทนี้มีพนักงาน{{ผู้หญิง}}เยอะ",
+       "reading": "bɔɔ-rí-sàt níi mii phá-nák-ngaan phûu-yǐng yə́"
       }
      ]
     }
@@ -6570,14 +6731,16 @@
        "translations": {
         "en": "Two books.",
         "zh": "两本书。"
-       }
+       },
+       "reading": "nǎng-sʉ̌ʉ sɔ̌ɔng lêm"
       },
       {
        "text": "ผมชอบอ่านหนังสือก่อนนอน",
        "translations": {
         "zh": "我喜欢睡前看书。"
        },
-       "cloze": "ผมชอบอ่าน{{หนังสือ}}ก่อนนอน"
+       "cloze": "ผมชอบอ่าน{{หนังสือ}}ก่อนนอน",
+       "reading": "phǒm chɔ̂ɔp àan nǎng-sʉ̌ʉ kɔ̀ɔn nɔɔn"
       }
      ],
      "usageNote": "泰语计数用量词：名词 + 数字 + 量词。书的量词是 เล่ม。"
@@ -6688,14 +6851,16 @@
        "translations": {
         "zh": "教泰语的老师人很好。",
         "en": "The Thai teacher is very kind."
-       }
+       },
+       "reading": "khruu sɔ̌ɔn phaa-sǎa thai jai-dii mâak"
       },
       {
        "text": "เพื่อนผมเป็นครูสอนภาษาจีนที่ภูเก็ต",
        "translations": {
         "zh": "我朋友在普吉当中文老师。"
        },
-       "cloze": "เพื่อนผมเป็น{{ครู}}สอนภาษาจีนที่ภูเก็ต"
+       "cloze": "เพื่อนผมเป็น{{ครู}}สอนภาษาจีนที่ภูเก็ต",
+       "reading": "phʉ̂an phǒm pen khruu sɔ̌ɔn phaa-sǎa jiin thîi phuu-kèt"
       }
      ],
      "usageNote": "学生可直接用 ครู 称呼老师，前面也可加 คุณ 表示尊敬：คุณครู。"
@@ -6882,14 +7047,16 @@
        "translations": {
         "zh": "我很早就起床了。",
         "en": "I get up early."
-       }
+       },
+       "reading": "phǒm tʉ̀ʉn tɛ̀ɛ cháao"
       },
       {
        "text": "เช้านี้รถติดมาก",
        "translations": {
         "zh": "今天早上很堵车。"
        },
-       "cloze": "{{เช้า}}นี้รถติดมาก"
+       "cloze": "{{เช้า}}นี้รถติดมาก",
+       "reading": "cháao níi rót tìt mâak"
       }
      ],
      "usageNote": "ตอนเช้า = 在早上。เช้า 也可当形容词“早”。"
@@ -6960,14 +7127,16 @@
        "translations": {
         "zh": "这个多少钱？",
         "en": "How much is this?"
-       }
+       },
+       "reading": "an níi thâo-rai khráp"
       },
       {
        "text": "ค่าส่งไปเมืองจีนเท่าไรครับ",
        "translations": {
         "zh": "寄到中国运费多少？"
        },
-       "cloze": "ค่าส่งไปเมืองจีน{{เท่าไร}}ครับ"
+       "cloze": "ค่าส่งไปเมืองจีน{{เท่าไร}}ครับ",
+       "reading": "khâa sòng pai mʉang jiin thâo-rai khráp"
       }
      ],
      "usageNote": "口语常读作 thâo-rài（低调），也常写成 เท่าไหร่。"
@@ -7000,14 +7169,16 @@
        "translations": {
         "zh": "这个房间太小了。",
         "en": "This room is too small."
-       }
+       },
+       "reading": "hɔ̂ng níi lék pai"
       },
       {
        "text": "ห้องน้ำในคอนโดนี้เล็กมาก",
        "translations": {
         "zh": "这个公寓的卫生间很小。"
        },
-       "cloze": "ห้องน้ำในคอนโดนี้{{เล็ก}}มาก"
+       "cloze": "ห้องน้ำในคอนโดนี้{{เล็ก}}มาก",
+       "reading": "hɔ̂ng-náam nai khɔɔn-doo níi lék mâak"
       }
      ]
     }
@@ -7154,14 +7325,16 @@
        "translations": {
         "zh": "明天见。",
         "en": "See you tomorrow."
-       }
+       },
+       "reading": "phrûng-níi jəə kan ná"
       },
       {
        "text": "พรุ่งนี้ผมต้องไปสนามบินแต่เช้า",
        "translations": {
         "zh": "明天我得一早去机场。"
        },
-       "cloze": "{{พรุ่งนี้}}ผมต้องไปสนามบินแต่เช้า"
+       "cloze": "{{พรุ่งนี้}}ผมต้องไปสนามบินแต่เช้า",
+       "reading": "phrûng-níi phǒm tɔ̂ng pai sà-nǎam-bin tɛ̀ɛ cháao"
       }
      ]
     }
@@ -7462,14 +7635,16 @@
        "translations": {
         "zh": "青木瓜沙拉很好吃。",
         "en": "The papaya salad is delicious."
-       }
+       },
+       "reading": "sôm-tam à-rɔ̀i mâak"
       },
       {
        "text": "ร้านข้างทางนี้อร่อยและถูก",
        "translations": {
         "zh": "这家路边摊又好吃又便宜。"
        },
-       "cloze": "ร้านข้างทางนี้{{อร่อย}}และถูก"
+       "cloze": "ร้านข้างทางนี้{{อร่อย}}และถูก",
+       "reading": "ráan khâang thaang níi à-rɔ̀i lɛ́ thùuk"
       }
      ]
     }
@@ -7618,14 +7793,16 @@
        "translations": {
         "zh": "我孩子在家附近的学校上学。"
        },
-       "cloze": "ลูกผมเรียนที่{{โรงเรียน}}ใกล้บ้าน"
+       "cloze": "ลูกผมเรียนที่{{โรงเรียน}}ใกล้บ้าน",
+       "reading": "lûuk phǒm rian thîi roong-rian klâi bâan"
       },
       {
        "text": "แถวนี้มีโรงเรียนนานาชาติหลายแห่ง",
        "translations": {
         "zh": "这一带有好几所国际学校。"
        },
-       "cloze": "แถวนี้มี{{โรงเรียน}}นานาชาติหลายแห่ง"
+       "cloze": "แถวนี้มี{{โรงเรียน}}นานาชาติหลายแห่ง",
+       "reading": "thɛ̌ɛo níi mii roong-rian naa-naa-châat lǎai hɛ̀ng"
       }
      ]
     }
@@ -7657,14 +7834,16 @@
        "translations": {
         "zh": "没关系。",
         "en": "That's all right."
-       }
+       },
+       "reading": "mâi-pen-rai khráp"
       },
       {
        "text": "ไม่เป็นไรค่ะ ฉันรอได้",
        "translations": {
         "zh": "没关系，我可以等。"
        },
-       "cloze": "{{ไม่เป็นไร}}ค่ะ ฉันรอได้"
+       "cloze": "{{ไม่เป็นไร}}ค่ะ ฉันรอได้",
+       "reading": "mâi-pen-rai khâ chǎn rɔɔ dâai"
       }
      ],
      "usageNote": "回应 ขอโทษ（对不起）或 ขอบคุณ（谢谢）都可以用。"
@@ -8678,14 +8857,16 @@
        "translations": {
         "zh": "我家有五口人。",
         "en": "There are five people in my family."
-       }
+       },
+       "reading": "khrɔ̂ɔp-khrua khɔ̌ɔng chǎn mii hâa khon"
       },
       {
        "text": "ช่วงปีใหม่ผมกลับไปหาครอบครัว",
        "translations": {
         "zh": "新年期间我回去看家人。"
        },
-       "cloze": "ช่วงปีใหม่ผมกลับไปหา{{ครอบครัว}}"
+       "cloze": "ช่วงปีใหม่ผมกลับไปหา{{ครอบครัว}}",
+       "reading": "chûang pii-mài phǒm klàp pai hǎa khrɔ̂ɔp-khrua"
       }
      ]
     }
@@ -9274,14 +9455,16 @@
        "translations": {
         "zh": "昨天下雨了。",
         "en": "It rained yesterday."
-       }
+       },
+       "reading": "mʉ̂a-waan fǒn tòk"
       },
       {
        "text": "เมื่อวานผมทำงานถึงสามทุ่ม",
        "translations": {
         "zh": "我昨天工作到晚上九点。"
        },
-       "cloze": "{{เมื่อวาน}}ผมทำงานถึงสามทุ่ม"
+       "cloze": "{{เมื่อวาน}}ผมทำงานถึงสามทุ่ม",
+       "reading": "mʉ̂a-waan phǒm tham-ngaan thʉ̌ng sǎam thûm"
       }
      ],
      "usageNote": "也说 เมื่อวานนี้。"
@@ -9352,14 +9535,16 @@
        "translations": {
         "zh": "这件衣服太贵了。",
         "en": "This shirt is too expensive."
-       }
+       },
+       "reading": "sʉ̂a tua níi phɛɛng pai"
       },
       {
        "text": "ค่าครองชีพในกรุงเทพแพงขึ้นทุกปี",
        "translations": {
         "zh": "曼谷的生活费每年都在涨。"
        },
-       "cloze": "ค่าครองชีพในกรุงเทพ{{แพง}}ขึ้นทุกปี"
+       "cloze": "ค่าครองชีพในกรุงเทพ{{แพง}}ขึ้นทุกปี",
+       "reading": "khâa khrɔɔng-chîip nai krung-thêep phɛɛng khʉ̂n thúk pii"
       }
      ]
     }
@@ -9891,14 +10076,16 @@
        "translations": {
         "zh": "下周我要去普吉。",
         "en": "Next week I'm going to Phuket."
-       }
+       },
+       "reading": "sàp-daa nâa phǒm jà pai phuu-kèt"
       },
       {
        "text": "ผมทำงานสัปดาห์ละห้าวัน",
        "translations": {
         "zh": "我每周工作五天。"
        },
-       "cloze": "ผมทำงาน{{สัปดาห์}}ละห้าวัน"
+       "cloze": "ผมทำงาน{{สัปดาห์}}ละห้าวัน",
+       "reading": "phǒm tham-ngaan sàp-daa lá hâa wan"
       }
      ],
      "usageNote": "สัปดาห์ 较正式，口语常说 อาทิตย์。"
@@ -10297,14 +10484,16 @@
        "translations": {
         "zh": "借一下电话。",
         "en": "Can I borrow your phone?"
-       }
+       },
+       "reading": "khɔ̌ɔ yʉʉm thoo-rá-sàp nɔ̀i"
       },
       {
        "text": "โทรศัพท์ผมแบตหมด",
        "translations": {
         "zh": "我手机没电了。"
        },
-       "cloze": "{{โทรศัพท์}}ผมแบตหมด"
+       "cloze": "{{โทรศัพท์}}ผมแบตหมด",
+       "reading": "thoo-rá-sàp phǒm bɛ̀ɛt mòt"
       }
      ],
      "usageNote": "“打电话”说 โทร 或 โทรศัพท์。"
@@ -10568,14 +10757,16 @@
        "translations": {
         "zh": "我早上六点起床。",
         "en": "I wake up at six in the morning."
-       }
+       },
+       "reading": "chǎn tʉ̀ʉn hòk moong cháao"
       },
       {
        "text": "วันเสาร์ผมตื่นสาย",
        "translations": {
         "zh": "周六我起得晚。"
        },
-       "cloze": "วันเสาร์ผม{{ตื่น}}สาย"
+       "cloze": "วันเสาร์ผม{{ตื่น}}สาย",
+       "reading": "wan-sǎo phǒm tʉ̀ʉn sǎai"
       }
      ]
     }
@@ -10608,14 +10799,16 @@
        "translations": {
         "zh": "这条路很堵。",
         "en": "This road has heavy traffic."
-       }
+       },
+       "reading": "thà-nǒn níi rót tìt mâak"
       },
       {
        "text": "ถนนข้าวสารมีนักท่องเที่ยวเยอะ",
        "translations": {
         "zh": "考山路上游客很多。"
        },
-       "cloze": "{{ถนน}}ข้าวสารมีนักท่องเที่ยวเยอะ"
+       "cloze": "{{ถนน}}ข้าวสารมีนักท่องเที่ยวเยอะ",
+       "reading": "thà-nǒn khâao-sǎan mii nák-thɔ̂ng-thîao yə́"
       }
      ]
     }
@@ -10842,14 +11035,16 @@
        "translations": {
         "zh": "妈妈在市场买鱼。",
         "en": "Mom buys fish at the market."
-       }
+       },
+       "reading": "mɛ̂ɛ sʉ́ʉ plaa thîi tà-làat"
       },
       {
        "text": "ร้านนี้มีปลานึ่งมะนาวอร่อยมาก",
        "translations": {
         "zh": "这家店的柠檬蒸鱼很好吃。"
        },
-       "cloze": "ร้านนี้มี{{ปลา}}นึ่งมะนาวอร่อยมาก"
+       "cloze": "ร้านนี้มี{{ปลา}}นึ่งมะนาวอร่อยมาก",
+       "reading": "ráan níi mii plaa nʉ̂ng má-naao à-rɔ̀i mâak"
       }
      ]
     }
@@ -10921,14 +11116,16 @@
        "translations": {
         "zh": "饭后吃药。",
         "en": "Take the medicine after meals."
-       }
+       },
+       "reading": "kin yaa lǎng aa-hǎan"
       },
       {
        "text": "ผมลืมกินยาเมื่อเช้า",
        "translations": {
         "zh": "我今早忘了吃药。"
        },
-       "cloze": "ผมลืมกิน{{ยา}}เมื่อเช้า"
+       "cloze": "ผมลืมกิน{{ยา}}เมื่อเช้า",
+       "reading": "phǒm lʉʉm kin yaa mʉ̂a-cháao"
       }
      ],
      "usageNote": "“吃药”在泰语里直接说 กินยา。"
@@ -11075,14 +11272,16 @@
        "translations": {
         "zh": "清迈的冬天很冷。",
         "en": "Winter in Chiang Mai is very cold."
-       }
+       },
+       "reading": "nâa-nǎao thîi chiang-mài nǎao mâak"
       },
       {
        "text": "เดือนธันวาคมบนดอยหนาวมาก",
        "translations": {
         "zh": "十二月山上很冷。"
        },
-       "cloze": "เดือนธันวาคมบนดอย{{หนาว}}มาก"
+       "cloze": "เดือนธันวาคมบนดอย{{หนาว}}มาก",
+       "reading": "dʉan than-waa-khom bon dɔɔi nǎao mâak"
       }
      ],
      "usageNote": "天气冷用 หนาว；饮料、东西凉用 เย็น。"
@@ -11116,14 +11315,16 @@
        "translations": {
         "zh": "不舒服要去看医生。",
         "en": "If you're unwell, you should see a doctor."
-       }
+       },
+       "reading": "mâi sà-baai tɔ̂ng pai hǎa mɔ̌ɔ"
       },
       {
        "text": "หมอบอกให้ผมพักผ่อนเยอะ ๆ",
        "translations": {
         "zh": "医生让我多休息。"
        },
-       "cloze": "{{หมอ}}บอกให้ผมพักผ่อนเยอะ ๆ"
+       "cloze": "{{หมอ}}บอกให้ผมพักผ่อนเยอะ ๆ",
+       "reading": "mɔ̌ɔ bɔ̀ɔk hâi phǒm phák-phɔ̀n yə́-yə́"
       }
      ],
      "usageNote": "“看医生”说 ไปหาหมอ。正式说法是 แพทย์。"
@@ -11196,14 +11397,16 @@
        "translations": {
         "zh": "洗手间在哪里？",
         "en": "Where is the toilet?"
-       }
+       },
+       "reading": "hɔ̂ng-náam yùu thîi-nǎi khráp"
       },
       {
        "text": "ห้องน้ำในห้องพักสะอาดมาก",
        "translations": {
         "zh": "客房里的浴室很干净。"
        },
-       "cloze": "{{ห้องน้ำ}}ในห้องพักสะอาดมาก"
+       "cloze": "{{ห้องน้ำ}}ในห้องพักสะอาดมาก",
+       "reading": "hɔ̂ng-náam nai hɔ̂ng-phák sà-àat mâak"
       }
      ],
      "usageNote": "泰国的卫生间和浴室通常是同一间，问厕所就说 ห้องน้ำ。"
@@ -11274,14 +11477,16 @@
        "translations": {
         "zh": "今天好累。",
         "en": "I'm very tired today."
-       }
+       },
+       "reading": "wan-níi nʉ̀ai mâak"
       },
       {
        "text": "ทำงานทั้งวัน เหนื่อยมาก",
        "translations": {
         "zh": "工作了一整天，很累。"
        },
-       "cloze": "ทำงานทั้งวัน {{เหนื่อย}}มาก"
+       "cloze": "ทำงานทั้งวัน {{เหนื่อย}}มาก",
+       "reading": "tham-ngaan tháng wan nʉ̀ai mâak"
       }
      ]
     }
@@ -11430,14 +11635,16 @@
        "translations": {
         "zh": "这里晚上很安静。",
         "en": "It's very quiet here at night."
-       }
+       },
+       "reading": "klaang-khʉʉn thîi-nîi ngîap mâak"
       },
       {
        "text": "ตลาดนี้เปิดเฉพาะกลางคืน",
        "translations": {
         "zh": "这个市场只在晚上开。"
        },
-       "cloze": "ตลาดนี้เปิดเฉพาะ{{กลางคืน}}"
+       "cloze": "ตลาดนี้เปิดเฉพาะ{{กลางคืน}}",
+       "reading": "tà-làat níi pə̀ət chà-phɔ́ klaang-khʉʉn"
       }
      ]
     }
@@ -11625,14 +11832,16 @@
        "translations": {
         "zh": "去市场买菜。",
         "en": "Go to the market to buy vegetables."
-       }
+       },
+       "reading": "pai sʉ́ʉ phàk thîi tà-làat"
       },
       {
        "text": "ตลาดน้ำเปิดเฉพาะวันเสาร์อาทิตย์",
        "translations": {
         "zh": "水上市场只在周六周日开。"
        },
-       "cloze": "{{ตลาด}}น้ำเปิดเฉพาะวันเสาร์อาทิตย์"
+       "cloze": "{{ตลาด}}น้ำเปิดเฉพาะวันเสาร์อาทิตย์",
+       "reading": "tà-làat-náam pə̀ət chà-phɔ́ wan-sǎo aa-thít"
       }
      ]
     }
@@ -12053,14 +12262,16 @@
        "translations": {
         "zh": "我饿了。",
         "en": "I'm hungry."
-       }
+       },
+       "reading": "phǒm hǐu lɛ́ɛo"
       },
       {
        "text": "ยังไม่หิวเลย เพิ่งกินไป",
        "translations": {
         "zh": "还不饿，刚吃过。"
        },
-       "cloze": "ยังไม่{{หิว}}เลย เพิ่งกินไป"
+       "cloze": "ยังไม่{{หิว}}เลย เพิ่งกินไป",
+       "reading": "yang mâi hǐu ləəi phə̂ng kin pai"
       }
      ],
      "usageNote": "口渴说 หิวน้ำ（字面“饿水”）。"
@@ -12439,14 +12650,16 @@
        "translations": {
         "zh": "医院在酒店附近。",
         "en": "The hospital is near the hotel."
-       }
+       },
+       "reading": "roong-phá-yaa-baan yùu klâi roong-rɛɛm"
       },
       {
        "text": "ผมพาพ่อไปโรงพยาบาลเมื่อวาน",
        "translations": {
         "zh": "我昨天带爸爸去医院了。"
        },
-       "cloze": "ผมพาพ่อไป{{โรงพยาบาล}}เมื่อวาน"
+       "cloze": "ผมพาพ่อไป{{โรงพยาบาล}}เมื่อวาน",
+       "reading": "phǒm phaa phɔ̂ɔ pai roong-phá-yaa-baan mʉ̂a-waan"
       }
      ]
     }
@@ -12826,14 +13039,16 @@
        "translations": {
         "zh": "一盘猪肉炒饭。",
         "en": "One pork fried rice."
-       }
+       },
+       "reading": "khâao-phàt mǔu nʉ̀ng jaan"
       },
       {
        "text": "ผมไม่กินหมูครับ",
        "translations": {
         "zh": "我不吃猪肉。"
        },
-       "cloze": "ผมไม่กิน{{หมู}}ครับ"
+       "cloze": "ผมไม่กิน{{หมู}}ครับ",
+       "reading": "phǒm mâi kin mǔu khráp"
       }
      ]
     }
@@ -12982,14 +13197,16 @@
        "translations": {
         "zh": "我喜欢吃炸鸡。",
         "en": "I like eating fried chicken."
-       }
+       },
+       "reading": "chǎn chɔ̂ɔp kin kài thɔ̂ɔt"
       },
       {
        "text": "ขอข้าวมันไก่หนึ่งจาน",
        "translations": {
         "zh": "来一份海南鸡饭。"
        },
-       "cloze": "ขอข้าวมัน{{ไก่}}หนึ่งจาน"
+       "cloze": "ขอข้าวมัน{{ไก่}}หนึ่งจาน",
+       "reading": "khɔ̌ɔ khâao-man-kài nʉ̀ng jaan"
       }
      ]
     }
@@ -13022,14 +13239,16 @@
        "translations": {
         "zh": "请给我一杯冰咖啡。",
         "en": "One iced coffee, please."
-       }
+       },
+       "reading": "khɔ̌ɔ kaa-fɛɛ yen nʉ̀ng kɛ̂ɛw"
       },
       {
        "text": "ผมไม่ใส่น้ำตาลในกาแฟ",
        "translations": {
         "zh": "我咖啡里不加糖。"
        },
-       "cloze": "ผมไม่ใส่น้ำตาลใน{{กาแฟ}}"
+       "cloze": "ผมไม่ใส่น้ำตาลใน{{กาแฟ}}",
+       "reading": "phǒm mâi sài nám-taan nai kaa-fɛɛ"
       }
      ],
      "usageNote": "泰国的冰咖啡通常很甜，要少糖说 หวานน้อย。"
@@ -13452,14 +13671,16 @@
        "translations": {
         "zh": "银行几点关门？",
         "en": "What time does the bank close?"
-       }
+       },
+       "reading": "thá-naa-khaan pìt kìi moong"
       },
       {
        "text": "ผมต้องไปธนาคารเพื่อโอนเงิน",
        "translations": {
         "zh": "我得去银行转账。"
        },
-       "cloze": "ผมต้องไป{{ธนาคาร}}เพื่อโอนเงิน"
+       "cloze": "ผมต้องไป{{ธนาคาร}}เพื่อโอนเงิน",
+       "reading": "phǒm tɔ̂ng pai thá-naa-khaan phʉ̂a oon ngən"
       }
      ]
     }
@@ -13623,14 +13844,16 @@
        "translations": {
         "zh": "雨下得很大。",
         "en": "It's raining heavily."
-       }
+       },
+       "reading": "fǒn tòk nàk mâak"
       },
       {
        "text": "ช่วงนี้ฝนตกทุกเย็น",
        "translations": {
         "zh": "这段时间每天傍晚都下雨。"
        },
-       "cloze": "ช่วงนี้{{ฝน}}ตกทุกเย็น"
+       "cloze": "ช่วงนี้{{ฝน}}ตกทุกเย็น",
+       "reading": "chûang níi fǒn tòk thúk yen"
       }
      ],
      "usageNote": "“下雨”说 ฝนตก。"
@@ -13741,14 +13964,16 @@
        "translations": {
         "zh": "穿短裤不能进寺庙。",
         "en": "You can't enter a temple in shorts."
-       }
+       },
+       "reading": "sài kaang-keeng khǎa-sân khâo wát mâi dâai"
       },
       {
        "text": "เชียงใหม่มีวัดสวย ๆ เยอะ",
        "translations": {
         "zh": "清迈有很多漂亮的寺庙。"
        },
-       "cloze": "เชียงใหม่มี{{วัด}}สวย ๆ เยอะ"
+       "cloze": "เชียงใหม่มี{{วัด}}สวย ๆ เยอะ",
+       "reading": "chiang-mài mii wát sǔai-sǔai yə́"
       }
      ],
      "usageNote": "参观寺庙要穿遮住肩膀和膝盖的衣服，进殿前脱鞋。"
@@ -14435,14 +14660,16 @@
        "translations": {
         "zh": "这家酒店离海边很近。",
         "en": "This hotel is near the sea."
-       }
+       },
+       "reading": "roong-rɛɛm níi yùu klâi thá-lee"
       },
       {
        "text": "โรงแรมนี้มีสระว่ายน้ำบนดาดฟ้า",
        "translations": {
         "zh": "这家酒店有屋顶泳池。"
        },
-       "cloze": "{{โรงแรม}}นี้มีสระว่ายน้ำบนดาดฟ้า"
+       "cloze": "{{โรงแรม}}นี้มีสระว่ายน้ำบนดาดฟ้า",
+       "reading": "roong-rɛɛm níi mii sà wâai-náam bon dàat-fáa"
       }
      ]
     }
@@ -14745,14 +14972,16 @@
        "translations": {
         "zh": "我尽量每天吃蔬菜。"
        },
-       "cloze": "ผมพยายามกิน{{ผัก}}ทุกวัน"
+       "cloze": "ผมพยายามกิน{{ผัก}}ทุกวัน",
+       "reading": "phǒm phá-yaa-yaam kin phàk thúk wan"
       },
       {
        "text": "ตลาดนี้ผักสดและถูก",
        "translations": {
         "zh": "这个市场的蔬菜新鲜又便宜。"
        },
-       "cloze": "ตลาดนี้{{ผัก}}สดและถูก"
+       "cloze": "ตลาดนี้{{ผัก}}สดและถูก",
+       "reading": "tà-làat níi phàk sòt lɛ́ thùuk"
       }
      ]
     }
@@ -15171,14 +15400,16 @@
        "translations": {
         "zh": "泰国的水果很好吃。",
         "en": "Thailand has delicious fruit."
-       }
+       },
+       "reading": "prà-thêet thai mii phǒn-lá-máai à-rɔ̀i mâak"
       },
       {
        "text": "หน้าร้อนมีผลไม้หลายอย่าง",
        "translations": {
         "zh": "夏天有很多种水果。"
        },
-       "cloze": "หน้าร้อนมี{{ผลไม้}}หลายอย่าง"
+       "cloze": "หน้าร้อนมี{{ผลไม้}}หลายอย่าง",
+       "reading": "nâa-rɔ́ɔn mii phǒn-lá-máai lǎai yàang"
       }
      ]
     }
@@ -15828,14 +16059,16 @@
        "translations": {
         "zh": "我想去海边玩。",
         "en": "I want to go to the seaside."
-       }
+       },
+       "reading": "chǎn yàak pai thîao thá-lee"
       },
       {
        "text": "ห้องนี้เห็นวิวทะเล",
        "translations": {
         "zh": "这个房间能看到海景。"
        },
-       "cloze": "ห้องนี้เห็นวิว{{ทะเล}}"
+       "cloze": "ห้องนี้เห็นวิว{{ทะเล}}",
+       "reading": "hɔ̂ng níi hěn wiu thá-lee"
       }
      ]
     }
@@ -15908,14 +16141,16 @@
        "translations": {
         "zh": "我在咖啡里加一点牛奶。"
        },
-       "cloze": "ผมใส่{{นม}}ในกาแฟนิดหน่อย"
+       "cloze": "ผมใส่{{นม}}ในกาแฟนิดหน่อย",
+       "reading": "phǒm sài nom nai kaa-fɛɛ nít-nɔ̀i"
       },
       {
        "text": "ร้านสะดวกซื้อมีนมสดหลายยี่ห้อ",
        "translations": {
         "zh": "便利店有好几个牌子的鲜奶。"
        },
-       "cloze": "ร้านสะดวกซื้อมี{{นม}}สดหลายยี่ห้อ"
+       "cloze": "ร้านสะดวกซื้อมี{{นม}}สดหลายยี่ห้อ",
+       "reading": "ráan sà-dùak-sʉ́ʉ mii nom sòt lǎai yîi-hɔ̂ɔ"
       }
      ]
     }
@@ -16065,14 +16300,16 @@
        "translations": {
         "zh": "请把门关上。",
         "en": "Please close the door."
-       }
+       },
+       "reading": "chûai pìt prà-tuu dûai"
       },
       {
        "text": "ประตูขึ้นเครื่องอยู่ทางขวา",
        "translations": {
         "zh": "登机口在右边。"
        },
-       "cloze": "{{ประตู}}ขึ้นเครื่องอยู่ทางขวา"
+       "cloze": "{{ประตู}}ขึ้นเครื่องอยู่ทางขวา",
+       "reading": "prà-tuu khʉ̂n khrʉ̂ang yùu thaang khwǎa"
       }
      ]
     }
@@ -16643,14 +16880,16 @@
        "translations": {
         "zh": "这家餐馆又好吃又不贵。",
         "en": "This restaurant is tasty and not expensive."
-       }
+       },
+       "reading": "ráan-aa-hǎan níi à-rɔ̀i lɛ́ mâi phɛɛng"
       },
       {
        "text": "แถวนี้มีร้านอาหารจีนไหมครับ",
        "translations": {
         "zh": "这附近有中餐馆吗？"
        },
-       "cloze": "แถวนี้มี{{ร้านอาหาร}}จีนไหมครับ"
+       "cloze": "แถวนี้มี{{ร้านอาหาร}}จีนไหมครับ",
+       "reading": "thɛ̌ɛo níi mii ráan-aa-hǎan jiin mǎi khráp"
       }
      ]
     }
@@ -18120,14 +18359,16 @@
        "translations": {
         "zh": "请给我一个煎蛋。",
         "en": "One fried egg, please."
-       }
+       },
+       "reading": "khɔ̌ɔ khài-daao nʉ̀ng fɔɔng"
       },
       {
        "text": "ผมแพ้ไข่ครับ",
        "translations": {
         "zh": "我对鸡蛋过敏。"
        },
-       "cloze": "ผมแพ้{{ไข่}}ครับ"
+       "cloze": "ผมแพ้{{ไข่}}ครับ",
+       "reading": "phǒm phɛ́ɛ khài khráp"
       }
      ],
      "usageNote": "注意声调：ไข่（低调）是蛋，ไข้（降调）是发烧。"
@@ -18396,14 +18637,16 @@
        "translations": {
         "zh": "泰式冰奶茶很甜。",
         "en": "Thai iced tea is very sweet."
-       }
+       },
+       "reading": "chaa yen wǎan mâak"
       },
       {
        "text": "ผมชอบดื่มชาเขียวไม่ใส่น้ำตาล",
        "translations": {
         "zh": "我喜欢喝不加糖的绿茶。"
        },
-       "cloze": "ผมชอบดื่ม{{ชา}}เขียวไม่ใส่น้ำตาล"
+       "cloze": "ผมชอบดื่ม{{ชา}}เขียวไม่ใส่น้ำตาล",
+       "reading": "phǒm chɔ̂ɔp dʉ̀ʉm chaa khǐao mâi sài nám-taan"
       }
      ]
     }

@@ -309,10 +309,17 @@ public struct ExampleSentence: Codable, Hashable, Sendable, Identifiable {
     /// UUID would change on every re-encode and break SwiftUI's diffing.
     public var id: String { text }
 
-    public init(text: String, translations: [String: String] = [:], cloze: String? = nil) {
+    /// The sentence in romanization, for scripts a beginner cannot read yet (Thai). Optional;
+    /// decodes as `nil` when absent.
+    public var reading: String?
+
+    public init(
+        text: String, translations: [String: String] = [:], cloze: String? = nil, reading: String? = nil
+    ) {
         self.text = text
         self.translations = translations
         self.cloze = cloze
+        self.reading = reading
     }
 
     public func translation(preferring codes: [String]) -> String? {

@@ -212,7 +212,8 @@ public actor SeedImporter {
                     ExampleSentence(
                         text: $0.text,
                         translations: $0.translations ?? [:],
-                        cloze: $0.cloze
+                        cloze: $0.cloze,
+                        reading: $0.reading
                     )
                 },
                 synonyms: seedSense.synonyms ?? [],
