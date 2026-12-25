@@ -108,6 +108,12 @@ A session is a **set**, not an endless queue.
   and a bar for the current band ("B1 已掌握 37%"). 正确率 leaves out new words' first appearances
   ("—" when nothing else was answered). When today's change is 0, "n 个词学习中" takes its place;
   when the estimate is 0, the words in learning lead. The buttons wait 0.6 s before taking taps.
+- 分享打卡: a quiet button on the summary, on the resting screen and in 今天's status card once a
+  set is finished today. The poster is flat (cream, ink, blue; no Mochi, border or emoji): date,
+  "连续 n 天" (or "今天完成 n 组" before a streak of two), today's sets, new words, reviews and
+  accuracy ("—" under 5 answers, new words' first appearances left out), the estimate with today's
+  gain, seven days and the QR code. Streak and days cover the account; the rest is the active
+  language. The parent's sharing switch hides it. Classic keeps its goal card.
 - A daily `ProgressSnapshot` (date, language, vocabulary estimate, learned count, accuracy per
   format, speed best). Day 7 and day 14 after the first guided set: a report comparing with day 1,
   reachable later from 进度.
@@ -135,6 +141,70 @@ nothing to learn. Plus (one lifetime purchase, unchanged price) sells depth inst
 
 Existing purchasers keep everything and gain the new features. A locked feature is shown, named and
 explained once, never as an interruption inside a set.
+
+## 8. Beginner track (入门模式) — planned for 1.2.0
+
+Decided 2026-12-25 after the owner tried Thai: a new word's first appearance is a Thai sentence
+in Thai script (`contextGuess`), and the first words are function words by frequency (ไม่, ครับ).
+Someone who cannot read the script, or knows no word of the language, can do nothing with that.
+French has the same fault in a milder form. English is left as it is.
+
+**Who gets it.** A per-language flag on `LanguageProfile` (`isBeginner`). Set when the learner
+picks 零基础 on the placement screen, which now opens with two choices: 零基础，从头学 (no quiz,
+start at A1) and 学过一些，测一下 (the existing quiz). Default for a Thai or French profile with
+no placement: beginner. English: never. Cleared automatically once 150 words are in review, or
+by hand in 设置 ▸ 每一组.
+
+**1. Teach before testing.** In the beginner track a new word first appears as a 认识卡
+(`QuestionKind.introduce`, ungraded): the word, its reading (Thai: romanization with tone, e.g.
+`mâi · 降`; French: IPA), audio played once on appear and on tap, the Chinese meaning, one short
+example with its Chinese translation, the usage note. One button: 记住了. It is scheduled as
+the first learning step, not as a correct answer, and is excluded from accuracy. The word's
+second appearance in the set is the first real question.
+
+**2. A ladder the learner can read.**
+
+| state | formats (beginner track) |
+|---|---|
+| new | `introduce` |
+| learning / relearning | `listenChoose` to a Chinese meaning, `multipleChoice` (word + reading → Chinese meaning) |
+| review, interval < 21 d | those two + `clozeChoose` with the sentence's Chinese translation shown |
+| review, interval ≥ 21 d | + `typed` (French only), + `sentenceBuild` (French only) |
+
+`listenChoose` in the beginner track offers Chinese meanings as options, not target-language
+words. Wherever a Thai word is shown as a prompt or an option, its romanization is shown under
+it while 显示读音 is on (default on for Thai; the existing phonetics preference). Thai is never
+typed and never built from tiles. French typing accepts a missing accent as 拼写接近.
+
+**3. First words a beginner can use.** New words in the beginner track come in `introRank`
+order where an entry has one, then by frequency. `introRank` is curated for the first 120 words
+of `th_starter` and `fr_starter`: greetings and politeness, 我/你/他, yes/no, numbers 1–10,
+eat/drink/go/want/have, common food, time words, question words. Function words that mean
+nothing alone (particles, `de`) come after the learner has words to attach them to.
+
+**4. Placement items** for Thai show the romanization and can be played aloud.
+
+**Details settled in implementation.**
+
+- The flag is stored as an optional choice (`beginnerChoice`); unset means "beginner until
+  placement is taken". The placement screen writes it each time for Thai and French: 零基础 on;
+  a quiz result off, or on when the result is A1.
+- "150 words" means words past the learning steps (in review or relearning). The automatic
+  switch-off happens once; turning the track on again by hand afterwards stays.
+- The 认识卡 keeps the quiet 我认识 of §2 beside 记住了. Internally 记住了 starts the card's memory
+  as a Good answer would, keeps it on the first learning step, and writes a review log whose
+  previous phase is "new"; the day's answer and right-answer counts do not move.
+- Where fewer than three words of the same part of speech can stand as wrong options (the first
+  greetings), the beginner track takes any words.
+- `introRank` also orders the daily new word, for guided style in the beginner track only.
+  Classic study style is unchanged. The French pack has no entry for `un`, so its numbers start
+  at `deux`.
+- Romanization beside Thai words applies to guided sets (in or out of the track), the speed
+  round and placement. The missing-accent rule applies to beginner French only.
+
+**Not in 1.2.0.** A Thai script course (consonant classes, vowels, tone rules). The track above
+teaches through sound and romanization with the script always visible beside them; reading the
+script unaided is a separate course to design.
 
 ## Out of scope
 

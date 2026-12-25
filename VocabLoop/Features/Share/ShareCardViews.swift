@@ -29,6 +29,8 @@ struct ShareCardView: View {
             AlbumShareCardView(card: album)
         case .week(let recap):
             WeekShareCardView(recap: recap)
+        case .checkIn(let checkIn):
+            CheckInShareCardView(card: checkIn)
         }
     }
 }

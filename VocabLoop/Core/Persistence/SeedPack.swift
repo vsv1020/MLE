@@ -36,6 +36,8 @@ public struct SeedEntry: Codable, Hashable, Sendable {
     public var phonetic: String?
     public var cefr: String?
     public var frequencyRank: Int?
+    /// Order in the beginner track, 1 first. Only the starter packs' first words have one.
+    public var introRank: Int?
     public var tags: [String]?
     public var grammarNotes: [String: String]?
     public var senses: [SeedSense]
@@ -63,6 +65,8 @@ public struct SeedExample: Codable, Hashable, Sendable {
     /// Only needed where ``ClozeMasker`` cannot locate the headword by itself — irregular
     /// verbs and elision. 97% of the bundled content needs no marker.
     public var cloze: String?
+    /// The sentence in romanization, for scripts a beginner cannot read yet (Thai).
+    public var reading: String?
 }
 
 /// What an import actually did — surfaced in Settings ▸ Data and asserted in tests.

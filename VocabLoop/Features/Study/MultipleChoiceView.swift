@@ -83,7 +83,7 @@ struct MultipleChoiceView: View {
                 }
             }
 
-        case .multipleChoice, .flip, .typed, .contextGuess, .sentenceBuild:
+        case .multipleChoice, .flip, .typed, .contextGuess, .sentenceBuild, .introduce:
             // `flip`, `typed` and `sentenceBuild` never reach this view; they get the headword
             // prompt so the switch stays exhaustive without a `default` that would hide a new kind.
             // `contextGuess` is guided-only and drawn by `GuidedItemView`; classic never asks it.

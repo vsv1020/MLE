@@ -122,7 +122,10 @@ struct GuidedItemView: View {
     private func announce(_ feedback: GuidedFeedback) {
         guard UIAccessibility.isVoiceOverRunning else { return }
         // A self-graded card's answer is its meaning, not the word on screen.
-        let answer = question.kind == .flip ? (entry?.primarySense?.meaning ?? question.answerText) : question.answerText
+        var answer = question.kind == .flip ? (entry?.primarySense?.meaning ?? question.answerText) : question.answerText
+        if question.offersMeanings, question.options.indices.contains(question.correctIndex) {
+            answer = question.options[question.correctIndex].text
+        }
         let text = GuidedCopy.announcement(
             isCorrect: feedback.isCorrect, wasNearMiss: feedback.wasNearMiss, answer: answer
         )
@@ -185,7 +188,65 @@ struct GuidedItemView: View {
             sentenceBuild
         case .flip:
             flip
+        case .introduce:
+            introduce
         }
+    }
+
+    /// 认识卡 (docs/STUDY-LOOP-1.1.md §8): the word taught before it is ever asked. The word is
+    /// spoken once as the card appears, and again from its speaker.
+    private var introduce: some View {
+        VStack(alignment: .leading, spacing: Spacing.md) {
+            headwordBlock
+            Text(entry?.primarySense?.meaning ?? "")
+                .font(Typography.wordTitle)
+                .foregroundStyle(Palette.textPrimary)
+                .fixedSize(horizontal: false, vertical: true)
+            if let example = introductionExample {
+                Divider()
+                Text(example.text)
+                    .font(sentenceFont)
+                    .foregroundStyle(Palette.textPrimary)
+                    .fixedSize(horizontal: false, vertical: true)
+                if let reading = example.reading, !reading.isEmpty {
+                    Text(reading)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .accessibilityIdentifier("guided.introduce.exampleReading")
+                }
+                if let translation = example.translation(preferring: ["zh"]), !translation.isEmpty {
+                    Text(translation)
+                        .font(Typography.body)
+                        .foregroundStyle(Palette.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            if let note = entry?.primarySense?.usageNote, !note.isEmpty {
+                Text(note)
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            if session.canMarkKnown {
+                HStack {
+                    Spacer()
+                    QuietButton("我认识") {
+                        guard acceptsInput else { return }
+                        session.markKnown()
+                    }
+                    .accessibilityHint("跳过这个词，计入已认识，换下一个新词")
+                    .accessibilityIdentifier("guided.markKnown")
+                }
+            }
+        }
+        .task(id: question.cardID) { speak(entry?.headword ?? "") }
+    }
+
+    private var introductionExample: ExampleSentence? {
+        guard let entry, let index = question.exampleIndex else { return nil }
+        let examples = QuestionGenerator.guidedExamples(for: entry)
+        return examples.indices.contains(index) ? examples[index] : nil
     }
 
     private var contextGuess: some View {
@@ -197,6 +258,11 @@ struct GuidedItemView: View {
                         .font(Typography.bodyEmphasis)
                         .foregroundStyle(Palette.textSecondary)
                     SpeakerButton(text: entry?.headword ?? "", language: language, size: .body)
+                }
+                if language == .thai, showPhonetics, let reading = entry?.reading {
+                    Text(reading)
+                        .font(Typography.phonetic)
+                        .foregroundStyle(Palette.textSecondary)
                 }
             } else {
                 headwordBlock
@@ -236,7 +302,7 @@ struct GuidedItemView: View {
 
     private var listenChoose: some View {
         VStack(alignment: .leading, spacing: Spacing.md) {
-            instruction("听音，选出这个词")
+            instruction(question.offersMeanings ? "听音，选出它的意思" : "听音，选出这个词")
             Button {
                 speak(question.answerText)
             } label: {
@@ -275,6 +341,13 @@ struct GuidedItemView: View {
             instruction("选出空缺的词")
             if let cloze = question.clozePrompt {
                 clozeSentence(cloze)
+            }
+            // Beginner track: what the sentence says.
+            if let translation = question.prompt, !translation.isEmpty {
+                Text(translation)
+                    .font(Typography.body)
+                    .foregroundStyle(Palette.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             options
             dontKnowRow
@@ -466,8 +539,8 @@ struct GuidedItemView: View {
                     .fixedSize(horizontal: false, vertical: true)
                 SpeakerButton(text: entry?.headword ?? "", language: language, size: .title3)
             }
-            if showPhonetics, let phonetic = entry?.phonetic, !phonetic.isEmpty {
-                Text(phonetic)
+            if showPhonetics, let reading = entry?.reading {
+                Text(reading)
                     .font(Typography.phonetic)
                     .foregroundStyle(Palette.textSecondary)
             }
@@ -515,14 +588,19 @@ struct GuidedItemView: View {
                 // After a wrong answer only the pick and the right option stay, so the word's
                 // explanation below fits on screen without scrolling.
                 if !isWrongAnswered || optionState(index) != .dimmed {
-                GuidedOptionButton(text: option.text, state: optionState(index)) {
+                GuidedOptionButton(
+                    text: option.text, reading: showPhonetics ? option.reading : nil,
+                    state: optionState(index)
+                ) {
                     guard acceptsInput else { return }
                     session.choose(optionIndex: index)
                 }
                 // The others go at once: sliding them out draws the eye away from the answer.
                 .transition(.identity)
                 .disabled(isAnswered)
-                .accessibilityLabel("选项 \(index + 1)：\(option.text)")
+                .accessibilityLabel(
+                    "选项 \(index + 1)：\(option.text)" + (showPhonetics ? option.reading.map { "，\($0)" } ?? "" : "")
+                )
                 .accessibilityIdentifier(optionIdentifier(index))
                 .keyboardShortcut(KeyEquivalent(Character("\(index + 1)")), modifiers: [])
                 }
@@ -635,6 +713,15 @@ struct GuidedItemView: View {
                         .accessibilityIdentifier("guided.continue")
                 }
             }
+        } else if question.kind == .introduce {
+            controlBar {
+                PrimaryButton("记住了") {
+                    guard acceptsInput else { return }
+                    session.finishIntroduction()
+                }
+                .keyboardShortcut(.defaultAction)
+                .accessibilityIdentifier("guided.introduce.next")
+            }
         } else if session.canSubmitTiles {
             controlBar {
                 PrimaryButton("确定") { session.submitTiles() }
@@ -722,8 +809,8 @@ struct GuidedWordPanel: View {
                 }
             }
             if dependencies.preferences?.showPhonetics ?? true,
-               let phonetic = entry?.phonetic, !phonetic.isEmpty {
-                Text(phonetic)
+               let reading = entry?.reading {
+                Text(reading)
                     .font(Typography.phonetic)
                     .foregroundStyle(Palette.textSecondary)
             }
@@ -737,6 +824,12 @@ struct GuidedWordPanel: View {
                     .font(Typography.example)
                     .foregroundStyle(Palette.textPrimary)
                     .fixedSize(horizontal: false, vertical: true)
+                if let reading = example.reading, !reading.isEmpty {
+                    Text(reading)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.textSecondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
                 if let translation = example.translation(preferring: ["zh"]), !translation.isEmpty {
                     Text(translation)
                         .font(Typography.caption)

@@ -245,6 +245,8 @@ struct GuidedIntroView: View {
 struct GuidedRestView: View {
     let summary: SetSummary
     let onNextSet: () -> Void
+    @Environment(\.appDependencies) private var dependencies
+    @State private var checkIn: CheckInCard?
     /// 再来一组 sits where 今天到这里 was a moment ago; a double tap must not start a set.
     @State private var acceptsInput = false
 
@@ -262,11 +264,17 @@ struct GuidedRestView: View {
                     .font(Typography.body)
                     .foregroundStyle(Palette.textSecondary)
             }
+            if let checkIn {
+                ShareCardButton(card: .checkIn(checkIn), label: "分享打卡", style: .quiet)
+                    .accessibilityIdentifier("guided.rest.share")
+                    .disabled(!acceptsInput)
+            }
             Spacer()
             PrimaryButton("再来一组", role: .secondary) { onNextSet() }
                 .accessibilityIdentifier("guided.rest.next")
                 .disabled(!acceptsInput)
         }
+        .task { checkIn = CheckInCardBuilder.today(dependencies: dependencies) }
         .task {
             try? await Task.sleep(for: .milliseconds(600))
             guard !Task.isCancelled else { return }

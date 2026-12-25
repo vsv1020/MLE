@@ -175,6 +175,42 @@ class EnrichTests(unittest.TestCase):
         self.assertEqual(exs[1]["translations"]["zh"], "本季度预算吃紧。")
 
 
+class IntroRankTests(unittest.TestCase):
+    def check(self, entries):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "pack.json")
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(pack("p", entries), f)
+            out = io.StringIO()
+            with redirect_stdout(out):
+                code = seeds.cmd_check([path], "en")
+            return code, out.getvalue()
+
+    def test_optional_and_unique(self):
+        code, out = self.check([entry("book", "I read a book.", introRank=1),
+                                entry("budget", "We are over budget.", introRank=2),
+                                entry("lend", "Lend me a pen.")])
+        self.assertEqual(code, 0, out)
+
+    def test_rejects_repeat_within_a_pack(self):
+        code, out = self.check([entry("book", "I read a book.", introRank=1),
+                                entry("budget", "We are over budget.", introRank=1)])
+        self.assertEqual(code, 1)
+        self.assertIn("introRank 1 is already used by 'book'", out)
+
+    def test_rejects_values_that_are_not_positive_integers(self):
+        for bad in (0, -3, "1", 1.5, True, None):
+            code, out = self.check([entry("book", "I read a book.", introRank=bad)])
+            self.assertEqual(code, 1, repr(bad))
+            self.assertIn("introRank must be an int", out)
+
+    def test_bundled_starter_packs_rank_120_words(self):
+        for lang in ("th", "fr"):
+            with open(os.path.join(seeds.SEEDS, lang + "_starter.json"), encoding="utf-8") as f:
+                ranks = sorted(e["introRank"] for e in json.load(f)["entries"] if "introRank" in e)
+            self.assertEqual(ranks, list(range(1, 121)), lang)
+
+
 class RepositoryTests(unittest.TestCase):
     def test_swift_display_names_match_topics(self):
         topics = seeds.load_topics()

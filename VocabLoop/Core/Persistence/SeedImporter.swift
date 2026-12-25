@@ -185,6 +185,7 @@ public actor SeedImporter {
         entry.phoneticNotationRaw = (LearningLanguage(code: languageCode)?.phoneticNotation ?? .ipa).rawValue
         entry.cefr = seed.resolvedCEFR
         entry.frequencyRank = seed.frequencyRank
+        entry.introRank = seed.introRank
         entry.grammarNotes = seed.grammarNotes ?? [:]
         entry.tags = seed.tags ?? []
         entry.updatedAt = Date()
@@ -211,7 +212,8 @@ public actor SeedImporter {
                     ExampleSentence(
                         text: $0.text,
                         translations: $0.translations ?? [:],
-                        cloze: $0.cloze
+                        cloze: $0.cloze,
+                        reading: $0.reading
                     )
                 },
                 synonyms: seedSense.synonyms ?? [],

@@ -87,16 +87,28 @@ jobs:
               for attachment in test.get("attachments", []):
                   human = attachment.get("suggestedHumanReadableName", "")
                   # g*: the first run through a set. h*: the second run, over the other screens.
-                  if human[:1] in ("g", "h") and human[1:3].isdigit():
+                  # t*: the Thai beginner's first run.
+                  if human[:1] in ("g", "h", "t") and human[1:3].isdigit():
                       name = human.split("_")[0].removesuffix(".png")
                       shutil.copyfile(os.path.join(src, attachment["exportedFileName"]), os.path.join(dst, name + ".png"))
                       print(name)
           PY
+          if ! ls docs/previews/guided/*.png >/dev/null 2>&1; then
+            echo "::error::The walkthrough produced no screenshots; keeping the old ones"; exit 1
+          fi
           for f in docs/previews/guided/*.png; do sips -Z 900 "$f" >/dev/null; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Commit on top of the branch as it is now, not the commit under test: other workflows
+          # push screenshots to this branch meanwhile. No checkout or pull: on the runner's
+          # case-insensitive disk APPSTORE and appstore/ collide. A separate index takes the
+          # branch's tree and replaces only this folder.
+          git fetch origin "${GITHUB_REF_NAME}"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/preview.index"
+          git read-tree FETCH_HEAD
+          git rm -r -q --cached --ignore-unmatch docs/previews/guided
           git add docs/previews/guided
-          git commit -m "Guided preview screenshots [skip ci]" || exit 0
-          # No pull: on the runner's case-insensitive disk APPSTORE and appstore/ collide, so the
-          # tree never looks clean. If the branch moved meanwhile the push fails; run it again.
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          TREE=$(git write-tree)
+          if [ "$TREE" = "$(git rev-parse 'FETCH_HEAD^{tree}')" ]; then echo "No change"; exit 0; fi
+          COMMIT=$(git commit-tree "$TREE" -p FETCH_HEAD -m "Guided preview screenshots [skip ci]")
+          git push origin "$COMMIT:refs/heads/${GITHUB_REF_NAME}"

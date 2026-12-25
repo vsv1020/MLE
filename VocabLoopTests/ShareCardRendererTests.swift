@@ -39,6 +39,14 @@ enum ShareCardFixtures {
         headline: "这周你掌握了 12 个单词"
     )
 
+    static let checkIn = CheckInCard(
+        dayKey: "2026-12-25", dateText: "12月25日 星期五", streak: 22, setsToday: 2,
+        newWordsToday: 6, reviewsToday: 31, accuracy: 0.89,
+        vocabularyEstimate: 1_857, estimateGainToday: 3,
+        studiedDays: Array(repeating: true, count: 7),
+        weekdayLabels: ["六", "日", "一", "二", "三", "四", "五"], languageName: "英语"
+    )
+
     /// One per ``ShareCard`` case. The switch keeps it exhaustive: a new case fails to compile
     /// here until it has a fixture.
     static var all: [ShareCard] {
@@ -51,6 +59,7 @@ enum ShareCardFixtures {
             case .word: return .word(word)
             case .album: return .album(album)
             case .week: return .week(recap)
+            case .checkIn: return .checkIn(checkIn)
             }
         }
     }

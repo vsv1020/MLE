@@ -7,12 +7,18 @@ public struct SpeedWord: Hashable, Sendable {
     /// The Chinese meaning, as a `multipleChoice` option would show it.
     public var meaning: String
     public var partOfSpeech: PartOfSpeech?
+    /// Thai only: the romanization under the word.
+    public var reading: String?
 
-    public init(entryStableID: String, headword: String, meaning: String, partOfSpeech: PartOfSpeech?) {
+    public init(
+        entryStableID: String, headword: String, meaning: String, partOfSpeech: PartOfSpeech?,
+        reading: String? = nil
+    ) {
         self.entryStableID = entryStableID
         self.headword = headword
         self.meaning = meaning
         self.partOfSpeech = partOfSpeech
+        self.reading = reading
     }
 }
 
@@ -24,13 +30,18 @@ public struct SpeedRoundItem: Identifiable, Hashable, Sendable {
     public let shownMeaning: String
     /// `true` when ``shownMeaning`` is the word's own meaning.
     public let isMatch: Bool
+    public let reading: String?
 
-    public init(id: Int, entryStableID: String, headword: String, shownMeaning: String, isMatch: Bool) {
+    public init(
+        id: Int, entryStableID: String, headword: String, shownMeaning: String, isMatch: Bool,
+        reading: String? = nil
+    ) {
         self.id = id
         self.entryStableID = entryStableID
         self.headword = headword
         self.shownMeaning = shownMeaning
         self.isMatch = isMatch
+        self.reading = reading
     }
 }
 
@@ -122,7 +133,7 @@ public struct SpeedRound: Hashable, Sendable {
             }
             items.append(SpeedRoundItem(
                 id: position, entryStableID: word.entryStableID, headword: word.headword,
-                shownMeaning: shown, isMatch: isMatch
+                shownMeaning: shown, isMatch: isMatch, reading: word.reading
             ))
         }
         return items

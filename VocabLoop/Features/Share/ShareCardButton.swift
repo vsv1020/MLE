@@ -13,6 +13,8 @@ struct ShareCardButton: View {
         case capsule
         /// An icon for a navigation bar.
         case toolbar
+        /// A text button with no fill, for screens whose buttons matter more. 44 pt tall.
+        case quiet
     }
 
     private let card: ShareCard
@@ -84,6 +86,12 @@ struct ShareCardLink: View {
                 Label(label, systemImage: "square.and.arrow.up")
                     .labelStyle(.iconOnly)
                     .frame(minWidth: LayoutMetrics.minimumTapTarget, minHeight: LayoutMetrics.minimumTapTarget)
+                    .contentShape(Rectangle())
+            case .quiet:
+                Label(label, systemImage: "square.and.arrow.up")
+                    .font(Typography.buttonLabel)
+                    .foregroundStyle(Palette.brandPrimary)
+                    .frame(minHeight: LayoutMetrics.minimumTapTarget)
                     .contentShape(Rectangle())
             }
         }

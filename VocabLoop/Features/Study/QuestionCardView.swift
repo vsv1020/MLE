@@ -73,6 +73,9 @@ struct QuestionCardView: View {
         case .sentenceBuild:
             // Classic style never asks `sentenceBuild`; `GuidedItemView` draws its tiles.
             FlashcardView(card: card, isAnswerRevealed: isAnswerRevealed, reduceMotion: reduceMotion)
+        case .introduce:
+            // Guided-only, drawn by `GuidedItemView`; classic never asks it.
+            FlashcardView(card: card, isAnswerRevealed: isAnswerRevealed, reduceMotion: reduceMotion)
         case .flip:
             // Never reached — `body` only routes auto-graded kinds here — but spelled out rather
             // than `default`, so a new kind is a compile error instead of a blank card.

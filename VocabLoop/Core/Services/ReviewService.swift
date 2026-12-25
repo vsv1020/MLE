@@ -153,6 +153,65 @@ public final class ReviewService {
         )
     }
 
+    /// A new word's 认识卡 was read ("记住了", docs/STUDY-LOOP-1.1.md §8): put the card on the
+    /// first learning step without counting an answer.
+    ///
+    /// Memory starts as a Good answer would start it — the scheduler needs a stability to work
+    /// from — but the card stays on the first step. The log row keeps the history complete; its
+    /// `phaseBefore` is `new`, which every accuracy figure already leaves out. The day's review
+    /// and right-answer counts are not touched.
+    ///
+    /// Does nothing, and returns `false`, for a card that has been answered before.
+    @discardableResult
+    public func introduce(
+        card: Card,
+        preferences: StudyPreferences,
+        durationMS: Int = 0,
+        now: Date = Date()
+    ) throws -> Bool {
+        guard card.phase == .new else { return false }
+        let scheduler = preferences.makeScheduler()
+        let stateBefore = card.schedulingState
+        let graded = scheduler.apply(rating: .good, to: stateBefore, at: now, fuzzSeed: card.fuzzSeed)
+        let minutes = preferences.schedulerConfig.sanitised.learningStepsMinutes[0]
+        var state = graded.state
+        state.phase = .learning
+        state.stepIndex = 0
+        state.intervalDays = minutes / (24 * 60)
+        state.due = now.addingTimeInterval(minutes * 60)
+        let outcome = SchedulingOutcome(
+            state: state, intervalDays: state.intervalDays, retrievabilityBefore: graded.retrievabilityBefore
+        )
+
+        card.schedulingState = state
+        card.scheduler = scheduler.kind
+        card.touch(now)
+
+        let log = ReviewLog(
+            cardID: card.cardID,
+            entryStableID: card.entry?.stableID ?? "",
+            languageCode: card.languageCode,
+            direction: card.direction,
+            reviewedAt: now,
+            rating: .good,
+            stateBefore: stateBefore,
+            outcome: outcome,
+            durationMS: durationMS,
+            scheduler: scheduler.kind,
+            parametersVersion: preferences.schedulerConfig.fsrsParameters.version
+        )
+        context.insert(log)
+        log.card = card
+
+        if let day = try studyDay(for: now, preferences: preferences, createIfMissing: true) {
+            day.newCardsIntroduced += 1
+            day.studySeconds += Self.cappedSeconds(durationMS)
+        }
+        try enqueueCardState(card)
+        try context.save()
+        return true
+    }
+
     /// Undo the most recent review of a card, restoring the state it had before.
     ///
     /// Reconstructed from the log rather than from an in-memory snapshot, so undo works

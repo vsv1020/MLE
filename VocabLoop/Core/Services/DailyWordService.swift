@@ -91,6 +91,8 @@ public final class DailyWordService {
         // day to day.
         let target = max(0, preferences.newWordsPerDay)
         let window = Array(ranked.prefix(max(target * 12, 60)))
+        // The beginner track's curated order is the point: take it as it comes.
+        if isBeginnerTrack(preferences) { return window.prefix(target).map(\.stableID) }
 
         var generator = SeededGenerator(
             seed: Self.seed(userID: account.userID, dayKey: dayKey, languageCode: languageCode)
@@ -181,11 +183,24 @@ public final class DailyWordService {
         }
 
         // Rank first so any draw is over useful words.
+        let beginner = isBeginnerTrack(preferences)
         return eligible.sorted { lhs, rhs in
-            let a = lhs.frequencyRank ?? Int.max
-            let b = rhs.frequencyRank ?? Int.max
+            let a = Self.introductionKey(introRank: lhs.introRank, frequencyRank: lhs.frequencyRank, beginner: beginner)
+            let b = Self.introductionKey(introRank: rhs.introRank, frequencyRank: rhs.frequencyRank, beginner: beginner)
             return a == b ? lhs.stableID < rhs.stableID : a < b
         }
+    }
+
+    /// The beginner track is a guided-style feature; classic study keeps plain frequency order.
+    private func isBeginnerTrack(_ preferences: StudyPreferences) -> Bool {
+        preferences.studyStyle == .guided
+            && PlacementService(context: context).isBeginner(languageCode: preferences.activeLanguageCode)
+    }
+
+    /// The order new words come in: in the beginner track words with an ``Entry/introRank``
+    /// first, by it; then, and otherwise, by frequency.
+    nonisolated static func introductionKey(introRank: Int?, frequencyRank: Int?, beginner: Bool) -> (Int, Int) {
+        (beginner ? (introRank ?? Int.max) : Int.max, frequencyRank ?? Int.max)
     }
 
     private func previouslyDismissed(userID: String, languageCode: String) throws -> Set<String> {

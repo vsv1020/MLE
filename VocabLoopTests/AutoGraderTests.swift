@@ -47,7 +47,8 @@ final class AutoGraderTests: XCTestCase {
 
     func testOnlyFlipIsSelfGraded() {
         XCTAssertFalse(QuestionKind.flip.isAutoGraded)
-        for kind in QuestionKind.allCases where kind != .flip {
+        XCTAssertFalse(QuestionKind.introduce.isAutoGraded, "nothing is asked")
+        for kind in QuestionKind.allCases where kind != .flip && kind != .introduce {
             XCTAssertTrue(kind.isAutoGraded, "\(kind)")
         }
     }
