@@ -39,6 +39,7 @@ public struct DataExporter {
         var knownWords: [String]
         var speedBest: Int
         var firstSetDayKey: String
+        var beginnerChoice: Bool?
     }
 
     struct ProgressSnapshotExport: Encodable {
@@ -121,7 +122,8 @@ public struct DataExporter {
                     knownBelowBand: $0.knownBelowBandRaw,
                     knownWords: $0.knownEntryStableIDs,
                     speedBest: $0.currentSpeedBest,
-                    firstSetDayKey: $0.firstSetDayKey
+                    firstSetDayKey: $0.firstSetDayKey,
+                    beginnerChoice: $0.beginnerChoice
                 )
             },
             progressSnapshots: try context.fetch(

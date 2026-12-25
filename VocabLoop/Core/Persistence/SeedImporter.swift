@@ -185,6 +185,7 @@ public actor SeedImporter {
         entry.phoneticNotationRaw = (LearningLanguage(code: languageCode)?.phoneticNotation ?? .ipa).rawValue
         entry.cefr = seed.resolvedCEFR
         entry.frequencyRank = seed.frequencyRank
+        entry.introRank = seed.introRank
         entry.grammarNotes = seed.grammarNotes ?? [:]
         entry.tags = seed.tags ?? []
         entry.updatedAt = Date()

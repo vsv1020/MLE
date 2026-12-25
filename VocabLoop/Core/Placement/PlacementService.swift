@@ -10,12 +10,14 @@ public struct PlacementItem: Identifiable, Hashable, Sendable {
     public let band: CEFRLevel
     public let options: [QuestionOption]
     public let correctIndex: Int
+    /// Thai only: the romanization under the word.
+    public let reading: String?
 
     public var id: String { entryStableID }
 
     public init(
         entryStableID: String, headword: String, languageCode: String, band: CEFRLevel,
-        options: [QuestionOption], correctIndex: Int
+        options: [QuestionOption], correctIndex: Int, reading: String? = nil
     ) {
         self.entryStableID = entryStableID
         self.headword = headword
@@ -23,6 +25,7 @@ public struct PlacementItem: Identifiable, Hashable, Sendable {
         self.band = band
         self.options = options
         self.correctIndex = correctIndex
+        self.reading = reading
     }
 }
 
@@ -115,7 +118,7 @@ public struct PlacementSampler {
                 return PlacementItem(
                     entryStableID: candidate.stableID, headword: candidate.headword,
                     languageCode: languageCode, band: band,
-                    options: options, correctIndex: correctIndex
+                    options: options, correctIndex: correctIndex, reading: candidate.reading
                 )
             }
         }
@@ -170,6 +173,72 @@ public final class PlacementService {
         try context.save()
     }
 
+    // MARK: - Beginner track
+
+    /// Whether the active account studies `languageCode` in the beginner track (入门模式).
+    ///
+    /// Also where the track switches itself off: with ``LanguageProfile/beginnerWordLimit``
+    /// words in review the choice is written as off, once.
+    @discardableResult
+    public func isBeginner(languageCode: String, now: Date = Date()) -> Bool {
+        guard LearningLanguage(code: languageCode)?.hasBeginnerTrack == true,
+              let userID = try? context.activeAccount().userID
+        else { return false }
+        let existing = (try? context.languageProfile(userID: userID, languageCode: languageCode, create: false)) ?? nil
+        guard existing?.isBeginner ?? true else { return false }
+        if existing?.beginnerPastLimit == true { return true }
+        guard learnedWordCount(languageCode: languageCode) >= LanguageProfile.beginnerWordLimit else { return true }
+        if let profile = try? self.profile(languageCode: languageCode) {
+            profile.beginnerChoice = false
+            profile.beginnerPastLimit = true
+            profile.touch(now)
+            try? context.save()
+        }
+        return false
+    }
+
+    /// 设置 ▸ 每一组 ▸ 入门模式.
+    public func setBeginner(_ isOn: Bool, languageCode: String, now: Date = Date()) throws {
+        let profile = try profile(languageCode: languageCode)
+        choose(beginner: isOn, on: profile)
+        profile.touch(now)
+        try context.save()
+    }
+
+    private func choose(beginner: Bool, on profile: LanguageProfile) {
+        profile.beginnerChoice = beginner
+        profile.beginnerPastLimit =
+            learnedWordCount(languageCode: profile.languageCode) >= LanguageProfile.beginnerWordLimit
+    }
+
+    private func learnedWordCount(languageCode: String) -> Int {
+        (try? ProgressService(context: context).learnedEntryIDs(languageCode: languageCode).count) ?? 0
+    }
+
+    /// "零基础，从头学": no quiz. New words start at A1 and the beginner track is on. Words
+    /// marked "我认识" stay known.
+    ///
+    /// Does not queue the preferences for sync; the caller does.
+    @discardableResult
+    public func startFromZero(preferences: StudyPreferences, now: Date = Date()) throws -> PlacementOutcome {
+        let profile = try profile(languageCode: preferences.activeLanguageCode)
+        let range = Self.range(measured: .a1)
+        profile.placedAt = now
+        profile.measuredBandRaw = CEFRLevel.a1.rawValue
+        profile.bandSharesRaw = [:]
+        profile.knownBelowBand = nil
+        profile.placementInviteDismissed = true
+        choose(beginner: true, on: profile)
+        profile.touch(now)
+        preferences.cefrFloor = range.floor
+        preferences.cefrCeiling = range.ceiling
+        preferences.touch(now)
+        try context.save()
+        return PlacementOutcome(
+            result: PlacementResult(responses: []), floor: range.floor, ceiling: range.ceiling, knownBelow: nil
+        )
+    }
+
     // MARK: - Running placement
 
     /// A sampler over the language's words. One fetch; call when the check starts.
@@ -197,6 +266,10 @@ public final class PlacementService {
         profile.bandSharesRaw = Dictionary(uniqueKeysWithValues: result.shares.map { ($0.key.rawValue, $0.value) })
         let outcome = Self.outcome(for: result)
         profile.knownBelowBand = outcome.knownBelow
+        // "学过一些，测一下": the beginner track is off unless the check found only A1.
+        if LearningLanguage(code: profile.languageCode)?.hasBeginnerTrack == true {
+            choose(beginner: outcome.floor == .a1, on: profile)
+        }
         profile.touch(now)
         preferences.cefrFloor = outcome.floor
         preferences.cefrCeiling = outcome.ceiling
