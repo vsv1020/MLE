@@ -1,6 +1,6 @@
 {
  "packName": "fr_starter",
- "version": 7,
+ "version": 8,
  "languageCode": "fr",
  "deck": {
   "name": "法语核心词 · A1–A2",
@@ -51,7 +51,7 @@
    "phonetic": "/ɛtʁ/",
    "cefr": "A1",
    "frequencyRank": 2,
-   "introRank": 33,
+   "introRank": 34,
    "tags": [
     "function-words"
    ],
@@ -88,11 +88,48 @@
    ]
   },
   {
+   "headword": "un",
+   "phonetic": "/œ̃/",
+   "cefr": "A1",
+   "frequencyRank": 3,
+   "introRank": 17,
+   "tags": [
+    "time-quantity"
+   ],
+   "senses": [
+    {
+     "partOfSpeech": "number",
+     "definition": "le nombre 1 ; article indéfini (féminin : une)",
+     "translations": {
+      "zh": "一；一个",
+      "en": "one; a"
+     },
+     "examples": [
+      {
+       "text": "J'ai un frère et une sœur.",
+       "translations": {
+        "zh": "我有一个哥哥和一个妹妹。",
+        "en": "I have one brother and one sister."
+       }
+      },
+      {
+       "text": "Un café, s'il vous plaît.",
+       "translations": {
+        "zh": "请给我一杯咖啡。"
+       },
+       "cloze": "{{Un}} café, s'il vous plaît."
+      }
+     ],
+     "usageNote": "阴性名词前用 une /yn/：une table。在元音前要连读：un ami /œ̃.na.mi/。"
+    }
+   ]
+  },
+  {
    "headword": "avoir",
    "phonetic": "/a.vwaʁ/",
    "cefr": "A1",
    "frequencyRank": 4,
-   "introRank": 30,
+   "introRank": 31,
    "tags": [
     "function-words"
    ],
@@ -761,7 +798,7 @@
    "phonetic": "/ki/",
    "cefr": "A1",
    "frequencyRank": 24,
-   "introRank": 45,
+   "introRank": 46,
    "tags": [
     "function-words"
    ],
@@ -797,7 +834,7 @@
    "phonetic": "/a.le/",
    "cefr": "A1",
    "frequencyRank": 25,
-   "introRank": 28,
+   "introRank": 29,
    "tags": [
     "travel"
    ],
@@ -1165,7 +1202,7 @@
    "phonetic": "/vu.lwaʁ/",
    "cefr": "A1",
    "frequencyRank": 35,
-   "introRank": 31,
+   "introRank": 32,
    "tags": [
     "function-words"
    ],
@@ -1338,7 +1375,7 @@
    "phonetic": "/dø/",
    "cefr": "A1",
    "frequencyRank": 39,
-   "introRank": 17,
+   "introRank": 18,
    "tags": [
     "time-quantity"
    ],
@@ -1449,7 +1486,7 @@
    "phonetic": "/və.niʁ/",
    "cefr": "A1",
    "frequencyRank": 40,
-   "introRank": 29,
+   "introRank": 30,
    "tags": [
     "travel"
    ],
@@ -1647,7 +1684,7 @@
    "phonetic": "/pʁɑ̃dʁ/",
    "cefr": "A1",
    "frequencyRank": 45,
-   "introRank": 99,
+   "introRank": 100,
    "tags": [
     "food-drink",
     "travel"
@@ -1836,7 +1873,7 @@
    "phonetic": "/ɡʁɑ̃/",
    "cefr": "A1",
    "frequencyRank": 50,
-   "introRank": 75,
+   "introRank": 76,
    "tags": [
     "function-words"
    ],
@@ -2074,7 +2111,7 @@
    "phonetic": "/ʒuʁ/",
    "cefr": "A1",
    "frequencyRank": 60,
-   "introRank": 85,
+   "introRank": 86,
    "tags": [
     "time-quantity"
    ],
@@ -2185,7 +2222,7 @@
    "phonetic": "/pə.ti/",
    "cefr": "A1",
    "frequencyRank": 63,
-   "introRank": 76,
+   "introRank": 77,
    "tags": [
     "function-words"
    ],
@@ -2224,7 +2261,7 @@
    "phonetic": "/u/",
    "cefr": "A1",
    "frequencyRank": 64,
-   "introRank": 46,
+   "introRank": 47,
    "tags": [
     "function-words"
    ],
@@ -2262,7 +2299,7 @@
    "phonetic": "/dɔ.ne/",
    "cefr": "A1",
    "frequencyRank": 65,
-   "introRank": 100,
+   "introRank": 101,
    "tags": [
     "function-words"
    ],
@@ -2298,7 +2335,7 @@
    "phonetic": "/kɑ̃/",
    "cefr": "A1",
    "frequencyRank": 66,
-   "introRank": 47,
+   "introRank": 48,
    "tags": [
     "function-words"
    ],
@@ -2351,7 +2388,7 @@
    "phonetic": "/bɔ̃/",
    "cefr": "A1",
    "frequencyRank": 67,
-   "introRank": 73,
+   "introRank": 74,
    "tags": [
     "food-drink"
    ],
@@ -2519,7 +2556,7 @@
    "phonetic": "/kɔ.mɑ̃/",
    "cefr": "A1",
    "frequencyRank": 72,
-   "introRank": 48,
+   "introRank": 49,
    "tags": [
     "function-words"
    ],
@@ -2665,7 +2702,7 @@
    "phonetic": "/tʁwa/",
    "cefr": "A1",
    "frequencyRank": 77,
-   "introRank": 18,
+   "introRank": 19,
    "tags": [
     "time-quantity"
    ],
@@ -2701,7 +2738,7 @@
    "phonetic": "/kwa/",
    "cefr": "A1",
    "frequencyRank": 78,
-   "introRank": 44,
+   "introRank": 45,
    "tags": [
     "function-words"
    ],
@@ -2842,7 +2879,7 @@
    "phonetic": "/paʁ.le/",
    "cefr": "A1",
    "frequencyRank": 80,
-   "introRank": 88,
+   "introRank": 89,
    "tags": [
     "ideas-communication"
    ],
@@ -3102,7 +3139,7 @@
    "phonetic": "/mɛ̃t.nɑ̃/",
    "cefr": "A1",
    "frequencyRank": 92,
-   "introRank": 43,
+   "introRank": 44,
    "tags": [
     "time-quantity"
    ],
@@ -3138,7 +3175,7 @@
    "phonetic": "/e.me/",
    "cefr": "A1",
    "frequencyRank": 95,
-   "introRank": 32,
+   "introRank": 33,
    "tags": [
     "people-relationships"
    ],
@@ -3318,7 +3355,7 @@
    "phonetic": "/ɔm/",
    "cefr": "A1",
    "frequencyRank": 100,
-   "introRank": 57,
+   "introRank": 58,
    "tags": [
     "people-relationships"
    ],
@@ -3547,7 +3584,7 @@
    "phonetic": "/puʁ.kwa/",
    "cefr": "A1",
    "frequencyRank": 110,
-   "introRank": 49,
+   "introRank": 50,
    "tags": [
     "function-words"
    ],
@@ -3957,7 +3994,7 @@
    "phonetic": "/nɥi/",
    "cefr": "A1",
    "frequencyRank": 140,
-   "introRank": 84,
+   "introRank": 85,
    "tags": [
     "time-quantity"
    ],
@@ -4071,7 +4108,7 @@
    "phonetic": "/kɔ̃.pʁɑ̃dʁ/",
    "cefr": "A1",
    "frequencyRank": 150,
-   "introRank": 89,
+   "introRank": 90,
    "tags": [
     "ideas-communication"
    ],
@@ -4146,7 +4183,7 @@
    "phonetic": "/fam/",
    "cefr": "A1",
    "frequencyRank": 150,
-   "introRank": 58,
+   "introRank": 59,
    "tags": [
     "people-relationships"
    ],
@@ -4278,7 +4315,7 @@
    "phonetic": "/a.tɑ̃dʁ/",
    "cefr": "A1",
    "frequencyRank": 160,
-   "introRank": 102,
+   "introRank": 103,
    "tags": [
     "travel"
    ],
@@ -4355,7 +4392,7 @@
    "phonetic": "/katʁ/",
    "cefr": "A1",
    "frequencyRank": 160,
-   "introRank": 19,
+   "introRank": 20,
    "tags": [
     "time-quantity"
    ],
@@ -4391,7 +4428,7 @@
    "phonetic": "/ʁə.ɡaʁ.de/",
    "cefr": "A1",
    "frequencyRank": 165,
-   "introRank": 90,
+   "introRank": 91,
    "tags": [
     "culture-arts"
    ],
@@ -4501,7 +4538,7 @@
    "phonetic": "/o.ʒuʁ.dɥi/",
    "cefr": "A1",
    "frequencyRank": 180,
-   "introRank": 40,
+   "introRank": 41,
    "tags": [
     "time-quantity"
    ],
@@ -4537,7 +4574,7 @@
    "phonetic": "/bo/",
    "cefr": "A1",
    "frequencyRank": 180,
-   "introRank": 80,
+   "introRank": 81,
    "tags": [
     "home"
    ],
@@ -4656,7 +4693,7 @@
    "phonetic": "/ʃɛʁ.ʃe/",
    "cefr": "A1",
    "frequencyRank": 190,
-   "introRank": 101,
+   "introRank": 102,
    "tags": [
     "travel"
    ],
@@ -4694,7 +4731,7 @@
    "phonetic": "/sɛ̃k/",
    "cefr": "A1",
    "frequencyRank": 190,
-   "introRank": 20,
+   "introRank": 21,
    "tags": [
     "time-quantity"
    ],
@@ -4879,7 +4916,7 @@
    "phonetic": "/ɑ̃.fɑ̃/",
    "cefr": "A1",
    "frequencyRank": 200,
-   "introRank": 55,
+   "introRank": 56,
    "tags": [
     "people-relationships"
    ],
@@ -5071,7 +5108,7 @@
    "phonetic": "/dis/",
    "cefr": "A1",
    "frequencyRank": 210,
-   "introRank": 25,
+   "introRank": 26,
    "tags": [
     "time-quantity"
    ],
@@ -5224,7 +5261,7 @@
    "phonetic": "/pɛʁ/",
    "cefr": "A1",
    "frequencyRank": 220,
-   "introRank": 53,
+   "introRank": 54,
    "tags": [
     "people-relationships"
    ],
@@ -5336,7 +5373,6 @@
    "phonetic": "/mɛ̃/",
    "cefr": "A1",
    "frequencyRank": 230,
-   "introRank": 120,
    "tags": [
     "health"
    ],
@@ -5377,7 +5413,7 @@
    "phonetic": "/swaʁ/",
    "cefr": "A1",
    "frequencyRank": 230,
-   "introRank": 83,
+   "introRank": 84,
    "tags": [
     "time-quantity"
    ],
@@ -5455,7 +5491,7 @@
    "phonetic": "/ma.tɛ̃/",
    "cefr": "A1",
    "frequencyRank": 240,
-   "introRank": 82,
+   "introRank": 83,
    "tags": [
     "time-quantity"
    ],
@@ -5531,7 +5567,7 @@
    "phonetic": "/mwa/",
    "cefr": "A1",
    "frequencyRank": 240,
-   "introRank": 87,
+   "introRank": 88,
    "tags": [
     "time-quantity"
    ],
@@ -5663,7 +5699,7 @@
    "phonetic": "/nɔ̃/",
    "cefr": "A1",
    "frequencyRank": 250,
-   "introRank": 115,
+   "introRank": 116,
    "tags": [
     "people-relationships"
    ],
@@ -5704,7 +5740,7 @@
    "phonetic": "/e.kʁiʁ/",
    "cefr": "A1",
    "frequencyRank": 250,
-   "introRank": 93,
+   "introRank": 94,
    "tags": [
     "ideas-communication"
    ],
@@ -5853,7 +5889,7 @@
    "phonetic": "/tʁa.va.je/",
    "cefr": "A1",
    "frequencyRank": 260,
-   "introRank": 97,
+   "introRank": 98,
    "tags": [
     "business"
    ],
@@ -6040,7 +6076,7 @@
    "phonetic": "/mɛ.zɔ̃/",
    "cefr": "A1",
    "frequencyRank": 280,
-   "introRank": 51,
+   "introRank": 52,
    "tags": [
     "home"
    ],
@@ -6080,7 +6116,7 @@
    "phonetic": "/mo.vɛ/",
    "cefr": "A1",
    "frequencyRank": 280,
-   "introRank": 74,
+   "introRank": 75,
    "tags": [
     "function-words"
    ],
@@ -6158,7 +6194,7 @@
    "phonetic": "/sis/",
    "cefr": "A1",
    "frequencyRank": 280,
-   "introRank": 21,
+   "introRank": 22,
    "tags": [
     "time-quantity"
    ],
@@ -6461,7 +6497,7 @@
    "phonetic": "/mɛʁ/",
    "cefr": "A1",
    "frequencyRank": 300,
-   "introRank": 54,
+   "introRank": 55,
    "tags": [
     "people-relationships"
    ],
@@ -6650,7 +6686,7 @@
    "phonetic": "/sə.mɛn/",
    "cefr": "A1",
    "frequencyRank": 300,
-   "introRank": 86,
+   "introRank": 87,
    "tags": [
     "time-quantity"
    ],
@@ -6767,7 +6803,7 @@
    "phonetic": "/vil/",
    "cefr": "A1",
    "frequencyRank": 300,
-   "introRank": 105,
+   "introRank": 106,
    "tags": [
     "travel"
    ],
@@ -7139,7 +7175,7 @@
    "phonetic": "/o/",
    "cefr": "A1",
    "frequencyRank": 350,
-   "introRank": 34,
+   "introRank": 35,
    "tags": [
     "food-drink"
    ],
@@ -7180,7 +7216,7 @@
    "phonetic": "/fij/",
    "cefr": "A1",
    "frequencyRank": 350,
-   "introRank": 59,
+   "introRank": 60,
    "tags": [
     "people-relationships"
    ],
@@ -7392,7 +7428,7 @@
    "phonetic": "/də.mɛ̃/",
    "cefr": "A1",
    "frequencyRank": 360,
-   "introRank": 41,
+   "introRank": 42,
    "tags": [
     "time-quantity"
    ],
@@ -7537,7 +7573,7 @@
    "phonetic": "/e.ku.te/",
    "cefr": "A1",
    "frequencyRank": 380,
-   "introRank": 91,
+   "introRank": 92,
    "tags": [
     "culture-arts"
    ],
@@ -7575,7 +7611,7 @@
    "phonetic": "/a.mi/",
    "cefr": "A1",
    "frequencyRank": 400,
-   "introRank": 56,
+   "introRank": 57,
    "tags": [
     "people-relationships"
    ],
@@ -7616,7 +7652,7 @@
    "phonetic": "/aʁ.ʒɑ̃/",
    "cefr": "A1",
    "frequencyRank": 400,
-   "introRank": 70,
+   "introRank": 71,
    "tags": [
     "finance"
    ],
@@ -7709,7 +7745,7 @@
    "phonetic": "/ʃɛʁ/",
    "cefr": "A1",
    "frequencyRank": 400,
-   "introRank": 79,
+   "introRank": 80,
    "tags": [
     "shopping-style"
    ],
@@ -7765,7 +7801,7 @@
    "phonetic": "/kɔ̃.bjɛ̃/",
    "cefr": "A1",
    "frequencyRank": 400,
-   "introRank": 50,
+   "introRank": 51,
    "tags": [
     "function-words"
    ],
@@ -7842,7 +7878,7 @@
    "phonetic": "/ɥit/",
    "cefr": "A1",
    "frequencyRank": 400,
-   "introRank": 23,
+   "introRank": 24,
    "tags": [
     "time-quantity"
    ],
@@ -8021,7 +8057,7 @@
    "phonetic": "/pɔʁt/",
    "cefr": "A1",
    "frequencyRank": 400,
-   "introRank": 107,
+   "introRank": 108,
    "tags": [
     "home"
    ],
@@ -8314,7 +8350,7 @@
    "phonetic": "/livʁ/",
    "cefr": "A1",
    "frequencyRank": 410,
-   "introRank": 103,
+   "introRank": 104,
    "tags": [
     "culture-arts"
    ],
@@ -8390,7 +8426,7 @@
    "phonetic": "/mɑ̃.ʒe/",
    "cefr": "A1",
    "frequencyRank": 420,
-   "introRank": 26,
+   "introRank": 27,
    "tags": [
     "food-drink"
    ],
@@ -8467,7 +8503,7 @@
    "phonetic": "/sɛt/",
    "cefr": "A1",
    "frequencyRank": 420,
-   "introRank": 22,
+   "introRank": 23,
    "tags": [
     "time-quantity"
    ],
@@ -8576,7 +8612,7 @@
    "phonetic": "/ʁy/",
    "cefr": "A1",
    "frequencyRank": 450,
-   "introRank": 106,
+   "introRank": 107,
    "tags": [
     "travel"
    ],
@@ -8654,7 +8690,7 @@
    "phonetic": "/tabl/",
    "cefr": "A1",
    "frequencyRank": 450,
-   "introRank": 108,
+   "introRank": 109,
    "tags": [
     "home"
    ],
@@ -8730,7 +8766,7 @@
    "phonetic": "/pe.je/",
    "cefr": "A1",
    "frequencyRank": 480,
-   "introRank": 96,
+   "introRank": 97,
    "tags": [
     "finance"
    ],
@@ -8881,7 +8917,7 @@
    "phonetic": "/fa.mij/",
    "cefr": "A1",
    "frequencyRank": 500,
-   "introRank": 52,
+   "introRank": 53,
    "tags": [
     "people-relationships"
    ],
@@ -8921,7 +8957,7 @@
    "phonetic": "/jɛʁ/",
    "cefr": "A1",
    "frequencyRank": 500,
-   "introRank": 42,
+   "introRank": 43,
    "tags": [
     "time-quantity"
    ],
@@ -9254,7 +9290,7 @@
    "phonetic": "/e.kɔl/",
    "cefr": "A1",
    "frequencyRank": 500,
-   "introRank": 104,
+   "introRank": 105,
    "tags": [
     "education"
    ],
@@ -9294,7 +9330,7 @@
    "phonetic": "/aʃ.te/",
    "cefr": "A1",
    "frequencyRank": 520,
-   "introRank": 95,
+   "introRank": 96,
    "tags": [
     "shopping-style"
    ],
@@ -9334,7 +9370,7 @@
    "phonetic": "/fʁwa/",
    "cefr": "A1",
    "frequencyRank": 520,
-   "introRank": 78,
+   "introRank": 79,
    "tags": [
     "science-nature"
    ],
@@ -9375,7 +9411,7 @@
    "phonetic": "/nœf/",
    "cefr": "A1",
    "frequencyRank": 550,
-   "introRank": 24,
+   "introRank": 25,
    "tags": [
     "time-quantity"
    ],
@@ -9604,7 +9640,7 @@
    "phonetic": "/ʃɑ̃bʁ/",
    "cefr": "A1",
    "frequencyRank": 600,
-   "introRank": 72,
+   "introRank": 73,
    "tags": [
     "travel"
    ],
@@ -9798,7 +9834,7 @@
    "phonetic": "/liʁ/",
    "cefr": "A2",
    "frequencyRank": 600,
-   "introRank": 92,
+   "introRank": 93,
    "tags": [
     "culture-arts"
    ],
@@ -10248,7 +10284,7 @@
    "phonetic": "/vwa.tyʁ/",
    "cefr": "A1",
    "frequencyRank": 600,
-   "introRank": 65,
+   "introRank": 66,
    "tags": [
     "travel"
    ],
@@ -10443,7 +10479,7 @@
    "phonetic": "/ʃo/",
    "cefr": "A1",
    "frequencyRank": 650,
-   "introRank": 77,
+   "introRank": 78,
    "tags": [
     "science-nature"
    ],
@@ -10563,7 +10599,7 @@
    "phonetic": "/li/",
    "cefr": "A1",
    "frequencyRank": 650,
-   "introRank": 109,
+   "introRank": 110,
    "tags": [
     "home"
    ],
@@ -11092,7 +11128,7 @@
    "phonetic": "/dɔʁ.miʁ/",
    "cefr": "A1",
    "frequencyRank": 700,
-   "introRank": 94,
+   "introRank": 95,
    "tags": [
     "home"
    ],
@@ -11246,7 +11282,7 @@
    "phonetic": "/fʁɛʁ/",
    "cefr": "A1",
    "frequencyRank": 700,
-   "introRank": 61,
+   "introRank": 62,
    "tags": [
     "people-relationships"
    ],
@@ -11545,7 +11581,7 @@
    "phonetic": "/maʁ.ʃe/",
    "cefr": "A1",
    "frequencyRank": 700,
-   "introRank": 114,
+   "introRank": 115,
    "tags": [
     "food-drink"
    ],
@@ -11586,7 +11622,7 @@
    "phonetic": "/mɛʁ/",
    "cefr": "A1",
    "frequencyRank": 700,
-   "introRank": 116,
+   "introRank": 117,
    "tags": [
     "travel"
    ],
@@ -11935,7 +11971,7 @@
    "phonetic": "/tʁɛ̃/",
    "cefr": "A1",
    "frequencyRank": 700,
-   "introRank": 66,
+   "introRank": 67,
    "tags": [
     "travel"
    ],
@@ -12011,7 +12047,7 @@
    "phonetic": "/bwaʁ/",
    "cefr": "A1",
    "frequencyRank": 720,
-   "introRank": 27,
+   "introRank": 28,
    "tags": [
     "food-drink"
    ],
@@ -12123,7 +12159,7 @@
    "phonetic": "/ka.fe/",
    "cefr": "A1",
    "frequencyRank": 800,
-   "introRank": 36,
+   "introRank": 37,
    "tags": [
     "food-drink"
    ],
@@ -12330,7 +12366,7 @@
    "phonetic": "/ɡaʁ.sɔ̃/",
    "cefr": "A1",
    "frequencyRank": 800,
-   "introRank": 60,
+   "introRank": 61,
    "tags": [
     "people-relationships"
    ],
@@ -12673,7 +12709,7 @@
    "phonetic": "/bɑ̃k/",
    "cefr": "A1",
    "frequencyRank": 900,
-   "introRank": 113,
+   "introRank": 114,
    "tags": [
     "finance"
    ],
@@ -13093,7 +13129,7 @@
    "phonetic": "/a.bi.te/",
    "cefr": "A1",
    "frequencyRank": 900,
-   "introRank": 98,
+   "introRank": 99,
    "tags": [
     "home"
    ],
@@ -13280,7 +13316,7 @@
    "phonetic": "/pɛ̃/",
    "cefr": "A1",
    "frequencyRank": 900,
-   "introRank": 35,
+   "introRank": 36,
    "tags": [
     "food-drink"
    ],
@@ -13832,7 +13868,7 @@
    "phonetic": "/sɔ.lɛj/",
    "cefr": "A1",
    "frequencyRank": 900,
-   "introRank": 117,
+   "introRank": 118,
    "tags": [
     "science-nature"
    ],
@@ -13872,7 +13908,7 @@
    "phonetic": "/sœʁ/",
    "cefr": "A1",
    "frequencyRank": 900,
-   "introRank": 62,
+   "introRank": 63,
    "tags": [
     "people-relationships"
    ],
@@ -13983,7 +14019,7 @@
    "phonetic": "/te.le.fɔn/",
    "cefr": "A1",
    "frequencyRank": 900,
-   "introRank": 110,
+   "introRank": 111,
    "tags": [
     "tech"
    ],
@@ -14532,7 +14568,7 @@
    "phonetic": "/ʃjɛ̃/",
    "cefr": "A1",
    "frequencyRank": 1000,
-   "introRank": 63,
+   "introRank": 64,
    "tags": [
     "home"
    ],
@@ -14609,7 +14645,7 @@
    "phonetic": "/fa.ti.ɡe/",
    "cefr": "A1",
    "frequencyRank": 1000,
-   "introRank": 81,
+   "introRank": 82,
    "tags": [
     "health"
    ],
@@ -14799,7 +14835,7 @@
    "phonetic": "/med.sɛ̃/",
    "cefr": "A1",
    "frequencyRank": 1000,
-   "introRank": 111,
+   "introRank": 112,
    "tags": [
     "health"
    ],
@@ -15239,7 +15275,7 @@
    "phonetic": "/aʁbʁ/",
    "cefr": "A1",
    "frequencyRank": 1100,
-   "introRank": 119,
+   "introRank": 120,
    "tags": [
     "science-nature"
    ],
@@ -15548,7 +15584,7 @@
    "phonetic": "/flœʁ/",
    "cefr": "A1",
    "frequencyRank": 1100,
-   "introRank": 118,
+   "introRank": 119,
    "tags": [
     "home"
    ],
@@ -15589,7 +15625,7 @@
    "phonetic": "/ɔ.pi.tal/",
    "cefr": "A1",
    "frequencyRank": 1100,
-   "introRank": 112,
+   "introRank": 113,
    "tags": [
     "health"
    ],
@@ -15630,7 +15666,7 @@
    "phonetic": "/o.tɛl/",
    "cefr": "A1",
    "frequencyRank": 1100,
-   "introRank": 68,
+   "introRank": 69,
    "tags": [
     "travel"
    ],
@@ -16504,7 +16540,7 @@
    "phonetic": "/kɥi.zin/",
    "cefr": "A1",
    "frequencyRank": 1200,
-   "introRank": 71,
+   "introRank": 72,
    "tags": [
     "home"
    ],
@@ -17073,7 +17109,7 @@
    "phonetic": "/vɛ̃/",
    "cefr": "A1",
    "frequencyRank": 1200,
-   "introRank": 37,
+   "introRank": 38,
    "tags": [
     "food-drink"
    ],
@@ -17396,7 +17432,7 @@
    "phonetic": "/ʃa/",
    "cefr": "A1",
    "frequencyRank": 1300,
-   "introRank": 64,
+   "introRank": 65,
    "tags": [
     "home"
    ],
@@ -17843,7 +17879,7 @@
    "phonetic": "/ma.ɡa.zɛ̃/",
    "cefr": "A1",
    "frequencyRank": 1300,
-   "introRank": 69,
+   "introRank": 70,
    "tags": [
     "shopping-style"
    ],
@@ -18200,7 +18236,7 @@
    "phonetic": "/ʁə.pa/",
    "cefr": "A1",
    "frequencyRank": 1300,
-   "introRank": 38,
+   "introRank": 39,
    "tags": [
     "food-drink"
    ],
@@ -18241,7 +18277,7 @@
    "phonetic": "/ʁɛs.tɔ.ʁɑ̃/",
    "cefr": "A1",
    "frequencyRank": 1300,
-   "introRank": 39,
+   "introRank": 40,
    "tags": [
     "food-drink"
    ],
@@ -18702,7 +18738,7 @@
    "phonetic": "/ɡaʁ/",
    "cefr": "A1",
    "frequencyRank": 1400,
-   "introRank": 67,
+   "introRank": 68,
    "tags": [
     "travel"
    ],
