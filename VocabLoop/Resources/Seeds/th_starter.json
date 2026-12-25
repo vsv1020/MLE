@@ -1,6 +1,6 @@
 {
  "packName": "th_starter",
- "version": 7,
+ "version": 8,
  "languageCode": "th",
  "deck": {
   "name": "泰语核心词 · A1–A2",
@@ -1810,7 +1810,7 @@
     "people-relationships"
    ],
    "grammarNotes": {
-    "toneMarks": "sa-wàt-dii · 低, 低, 中"
+    "toneMarks": "sà-wàt-dii · 低, 低, 中"
    },
    "senses": [
     {
