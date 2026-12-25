@@ -65,6 +65,16 @@ enum ShareCopy {
         return "这一页集齐了：\(RecapCopy.count(stickers, "张闪亮贴纸"))"
     }
 
+    /// "每日打卡：连续 22 天"; before a streak of two, today's sets instead.
+    static func checkInHeadline(streak: Int, sets: Int) -> String {
+        "每日打卡：\(checkInFigure(streak: streak, sets: sets))"
+    }
+
+    /// The big line on the check-in poster: "连续 22 天" or "今天完成 1 组".
+    static func checkInFigure(streak: Int, sets: Int) -> String {
+        streak >= 2 ? "连续 \(streak) 天" : "今天完成 \(max(1, sets)) 组"
+    }
+
     // MARK: Eyebrows
 
     /// The small caption above the headline.
@@ -77,6 +87,7 @@ enum ShareCopy {
         case .word: return "新词"
         case .album: return "贴纸册"
         case .week: return "我在麻薯背单词的一周"
+        case .checkIn: return "每日打卡"
         }
     }
 

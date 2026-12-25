@@ -14,6 +14,7 @@ struct SetSummaryView: View {
     @State private var pendingReport: ProgressReport?
     @State private var openReport: ProgressReport?
     @State private var isShowingPlus = false
+    @State private var checkIn: CheckInCard?
     /// The buttons appear where the last answer was just tapped, so they wait a moment.
     @State private var acceptsInput = false
 
@@ -34,6 +35,13 @@ struct SetSummaryView: View {
                         reportRow(report)
                             .disabled(!acceptsInput)
                     }
+                    // In the scrolling part, so it never competes with the two buttons below.
+                    if let checkIn {
+                        ShareCardButton(card: .checkIn(checkIn), label: "分享打卡", style: .quiet)
+                            .accessibilityIdentifier("guided.summary.share")
+                            .frame(maxWidth: .infinity)
+                            .disabled(!acceptsInput)
+                    }
                 }
                 .padding(Spacing.md)
                 .readableWidth()
@@ -52,6 +60,7 @@ struct SetSummaryView: View {
             .readableWidth()
         }
         .task { loadReport() }
+        .task { checkIn = CheckInCardBuilder.today(dependencies: dependencies) }
         .task {
             try? await Task.sleep(for: .milliseconds(600))
             guard !Task.isCancelled else { return }

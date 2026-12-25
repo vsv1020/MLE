@@ -23,6 +23,8 @@ struct HomeView: View {
     @State private var isGuided = false
     @State private var setsToday = 0
     @State private var vocabularyEstimate: Int?
+    /// Today's check-in poster, once a set is finished today.
+    @State private var checkIn: CheckInCard?
     @State private var showsPlacementInvite = false
     @State private var isPlacing = false
 
@@ -173,6 +175,12 @@ struct HomeView: View {
                     dismiss()
                 }
                 .accessibilityIdentifier("home.startSet")
+
+                if let checkIn {
+                    ShareCardButton(card: .checkIn(checkIn), label: "分享打卡", style: .quiet)
+                        .accessibilityIdentifier("today.share.checkin")
+                        .frame(maxWidth: .infinity)
+                }
             }
         }
     }
@@ -447,6 +455,7 @@ struct HomeView: View {
         let code = preferences.activeLanguageCode
         isGuided = dependencies.studyStyle(for: preferences) == .guided
         showsPlacementInvite = isGuided && dependencies.placement.shouldInviteToPlacement(languageCode: code)
+        checkIn = isGuided ? CheckInCardBuilder.today(dependencies: dependencies) : nil
         guard isGuided else { return }
         // `try?` flattens to `StudyDay?`; opening Today is not activity, so nothing is created.
         setsToday = (try? dependencies.review.studyDay(

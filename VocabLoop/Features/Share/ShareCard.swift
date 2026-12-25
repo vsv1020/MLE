@@ -14,8 +14,10 @@ enum ShareCard: Sendable {
     case word(WordCard)
     case album(AlbumCard)
     case week(WeeklyRecap)
+    case checkIn(CheckInCard)
 
     /// The card's kind, without its payload. Seeds the crayon border and names the file.
+    /// ``checkIn`` is the flat poster of guided style and has no border.
     enum Kind: String, CaseIterable, Sendable {
         case goal
         case streak
@@ -24,6 +26,7 @@ enum ShareCard: Sendable {
         case word
         case album
         case week
+        case checkIn = "checkin"
     }
 
     var kind: Kind {
@@ -35,6 +38,7 @@ enum ShareCard: Sendable {
         case .word: return .word
         case .album: return .album
         case .week: return .week
+        case .checkIn: return .checkIn
         }
     }
 
@@ -48,6 +52,7 @@ enum ShareCard: Sendable {
         case .word(let card): return ShareCopy.wordHeadline(headword: card.headword)
         case .album(let card): return ShareCopy.albumHeadline(stickers: card.stickerCount)
         case .week(let recap): return ShareCopy.weekHeadline(wordsMastered: recap.wordsMastered)
+        case .checkIn(let card): return ShareCopy.checkInHeadline(streak: card.streak, sets: card.setsToday)
         }
     }
 
@@ -75,6 +80,8 @@ enum ShareCard: Sendable {
             stem = "album-\(card.albumLevel)-\(card.familyTitle)-\(card.page)"
         case .week(let recap):
             stem = "my-week-\(recap.weekStartKey)"
+        case .checkIn(let card):
+            stem = "checkin-\(card.dayKey)"
         }
         return "麻薯背单词-\(Self.sanitized(stem)).png"
     }
@@ -224,6 +231,30 @@ struct AlbumCard: Equatable, Sendable {
     var look: MochiLook
     /// Mochi's level, for the hero.
     var level: Int
+}
+
+/// Today's check-in in guided style: the streak and what today's sets came to, in one language.
+/// Built by ``CheckInCardBuilder``.
+struct CheckInCard: Equatable, Sendable {
+    /// The study day; names the file.
+    var dayKey: String
+    /// "12月25日 星期五".
+    var dateText: String
+    var streak: Int
+    var setsToday: Int
+    var newWordsToday: Int
+    /// Answers today, leaving out new words' first appearances.
+    var reviewsToday: Int
+    /// `nil` when today has too few answers for a percentage to mean anything.
+    var accuracy: Double?
+    /// `0` leaves the row off the poster.
+    var vocabularyEstimate: Int
+    var estimateGainToday: Int
+    /// The last seven study days, oldest first, today last.
+    var studiedDays: [Bool]
+    /// One per ``studiedDays``: "一", "二"…
+    var weekdayLabels: [String]
+    var languageName: String?
 }
 
 extension ShareCard {
