@@ -29,6 +29,30 @@ public enum TypedAnswerMatcher {
         return .wrong
     }
 
+    /// The beginner track's French spelling rule (docs/STUDY-LOOP-1.1.md §8): an answer that
+    /// misses only accents or a ligature (cafe for café, soeur for sœur) is a near miss, so it
+    /// is accepted as `hard` and the right spelling is shown. Everything else is ``match(typed:answer:)``.
+    public static func beginnerFrenchMatch(typed: String, answer: String) -> MatchQuality {
+        let quality = match(typed: typed, answer: answer)
+        if strict(typed) == strict(answer) { return quality }
+        return match(typed: spellingOutLigatures(typed), answer: spellingOutLigatures(answer)) == .exact
+            ? .nearMiss : quality
+    }
+
+    /// Case and spacing ignored, accents kept.
+    private static func strict(_ text: String) -> String {
+        text.precomposedStringWithCanonicalMapping
+            .lowercased()
+            .split(whereSeparator: { $0.isWhitespace })
+            .joined(separator: " ")
+    }
+
+    private static func spellingOutLigatures(_ text: String) -> String {
+        text.lowercased()
+            .replacingOccurrences(of: "œ", with: "oe")
+            .replacingOccurrences(of: "æ", with: "ae")
+    }
+
     /// Levenshtein distance over `Character`s, so a composed letter counts as one edit.
     static func editDistance(_ a: String, _ b: String) -> Int {
         let lhs = Array(a)
@@ -83,7 +107,8 @@ public enum AutoGrader {
             case .nearMiss: return .hard
             case .wrong: return .again
             }
-        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess, .flip:
+        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess, .flip, .introduce:
+            // `introduce` is never answered; it is here so the switch stays total.
             // A pick is right or wrong; there is no near miss among four options, so anything but
             // an exact match is a lapse. `flip` is self-graded and never asks — it is answered
             // like a choice only so this function is total.
@@ -124,7 +149,7 @@ public enum AutoGrader {
         guard quality != .wrong else { return .again }
         if isIntroduction { return quality == .exact ? .good : .again }
         switch kind {
-        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess, .flip:
+        case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess, .flip, .introduce:
             guard quality == .exact else { return .again }
             return responseMS <= guidedChoiceFastMS ? .good : .hard
         case .typed, .sentenceBuild:

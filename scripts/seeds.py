@@ -9,7 +9,8 @@
 --lang defaults to en.
 
 A chunk file is a JSON array of entries in the SeedEntry shape (see SeedPack.swift). Its level is
-taken from each entry's "cefr". Merge keeps every entry already in the packs, drops invalid or
+taken from each entry's "cefr". "introRank" is optional: the order the beginner track introduces
+words in, an integer of 1 or more, unique within a pack. Merge keeps every entry already in the packs, drops invalid or
 duplicate entries (a word judged at two levels goes to the lower one), sorts by frequency rank and
 bumps each pack's version so installed apps re-import it.
 
@@ -147,6 +148,10 @@ def check_entry(e, lang="en"):
     r = e.get("frequencyRank")
     if not isinstance(r, int) or not 1 <= r <= 40000:
         p.append("frequencyRank must be an int 1..40000")
+    if "introRank" in e:
+        i = e["introRank"]
+        if not isinstance(i, int) or isinstance(i, bool) or i < 1:
+            p.append("introRank must be an int of 1 or more")
     senses = e.get("senses")
     if not isinstance(senses, list) or not senses:
         return p + ["at least one sense required"]
@@ -192,6 +197,7 @@ def cmd_check(paths, lang="en"):
     bad = 0
     total = 0
     seen = {}
+    ranks = {}  # (pack or chunk file, introRank) → headword
     for path in paths:
         for e in load(path):
             total += 1
@@ -204,6 +210,11 @@ def cmd_check(paths, lang="en"):
                 problems.append(f"duplicate of the entry in {seen[key]} (same headword once accents are ignored; "
                                 "add \"homograph\": 2 if both are needed)")
             seen.setdefault(key, os.path.basename(path))
+            rank = e.get("introRank")
+            if isinstance(rank, int) and not isinstance(rank, bool):
+                if (path, rank) in ranks:
+                    problems.append(f"introRank {rank} is already used by {ranks[(path, rank)]!r}")
+                ranks.setdefault((path, rank), hw)
             if problems:
                 bad += 1
                 print(f"{os.path.basename(path)}: {hw!r}: " + "; ".join(problems))

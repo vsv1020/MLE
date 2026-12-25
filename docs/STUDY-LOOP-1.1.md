@@ -184,6 +184,24 @@ nothing alone (particles, `de`) come after the learner has words to attach them 
 
 **4. Placement items** for Thai show the romanization and can be played aloud.
 
+**Details settled in implementation.**
+
+- The flag is stored as an optional choice (`beginnerChoice`); unset means "beginner until
+  placement is taken". The placement screen writes it each time for Thai and French: 零基础 on;
+  a quiz result off, or on when the result is A1.
+- "150 words" means words past the learning steps (in review or relearning). The automatic
+  switch-off happens once; turning the track on again by hand afterwards stays.
+- The 认识卡 keeps the quiet 我认识 of §2 beside 记住了. Internally 记住了 starts the card's memory
+  as a Good answer would, keeps it on the first learning step, and writes a review log whose
+  previous phase is "new"; the day's answer and right-answer counts do not move.
+- Where fewer than three words of the same part of speech can stand as wrong options (the first
+  greetings), the beginner track takes any words.
+- `introRank` also orders the daily new word, for guided style in the beginner track only.
+  Classic study style is unchanged. The French pack has no entry for `un`, so its numbers start
+  at `deux`.
+- Romanization beside Thai words applies to guided sets (in or out of the track), the speed
+  round and placement. The missing-accent rule applies to beginner French only.
+
 **Not in 1.2.0.** A Thai script course (consonant classes, vowels, tone rules). The track above
 teaches through sound and romanization with the script always visible beside them; reading the
 script unaided is a separate course to design.

@@ -9,6 +9,7 @@ final class GuidedWalkthroughTests: XCTestCase {
     private var app: XCUIApplication!
     private var shotCount = 0
     private var otherShotCount = 0
+    private var beginnerShotCount = 0
 
     override func setUpWithError() throws {
         try XCTSkipUnless(
@@ -90,6 +91,117 @@ final class GuidedWalkthroughTests: XCTestCase {
         app.launchArguments = locale
         app.launch()
         photographThePlusPage()
+    }
+
+    // MARK: - The beginner track
+
+    /// A first run in Thai by someone who knows none of it, named `tNN-*`: the two-way placement
+    /// screen, a 认识卡, a listening question with Chinese options, a choice with romanization and
+    /// the summary. Nothing is asserted; what cannot be reached is `tNN-missing-<what>`.
+    func testWalkThroughTheBeginnerTrack() throws {
+        app.terminate()
+        app.launchArguments = [
+            "-uiTestingFreshOnboarding",
+            "-AppleLanguages", "(zh-Hans)",
+            "-AppleLocale", "zh_CN",
+        ]
+        app.launch()
+
+        var taken: Set<String> = []
+        if startThaiFromZero(taken: &taken) {
+            playABeginnerSet(taken: &taken)
+            photographTheBeginnerSetting(taken: &taken)
+        }
+        for what in ["placement-choice", "placement-item", "introduce", "listen", "choice", "summary", "settings"]
+        where !taken.contains(what) {
+            beginnerShot("missing-\(what)")
+        }
+    }
+
+    /// Onboarding with 泰语, a look at one placement word, then "零基础，从头学".
+    private func startThaiFromZero(taken: inout Set<String>) -> Bool {
+        let thai: XCUIElement = app.buttons.matching(NSPredicate(format: "label BEGINSWITH '泰语'")).firstMatch
+        // The account page comes first when it was not already dismissed.
+        if !thai.waitForExistence(timeout: 60) { _ = tap("不注册，直接使用") }
+        guard thai.waitForExistence(timeout: 30) else { return false }
+        thai.tap()
+        guard tap("继续") else { return false }
+        let start: XCUIElement = app.buttons["onboarding.placement.start"]
+        guard start.waitForExistence(timeout: 10) else { return false }
+        Thread.sleep(forTimeInterval: 0.6)
+        start.tap()
+        // The Thai packs are imported first.
+        let zero: XCUIElement = app.buttons["placement.zero"]
+        guard zero.waitForExistence(timeout: 180) else { return false }
+        beginnerShot("placement-choice")
+        taken.insert("placement-choice")
+
+        if tap("placement.quiz"), app.buttons["placement.option.0"].waitForExistence(timeout: 30) {
+            beginnerShot("placement-item")
+            taken.insert("placement-item")
+            _ = tap("placement.close")
+            guard start.waitForExistence(timeout: 10) else { return false }
+            start.tap()
+            guard zero.waitForExistence(timeout: 30) else { return false }
+        }
+        zero.tap()
+        return app.buttons["guided.intro.start"].waitForExistence(timeout: 120)
+    }
+
+    private func playABeginnerSet(taken: inout Set<String>) {
+        let deadline = Date().addingTimeInterval(300)
+        while Date() < deadline {
+            if app.buttons["guided.summary.next"].exists {
+                Thread.sleep(forTimeInterval: 1.0)
+                beginnerShot("summary")
+                taken.insert("summary")
+                return
+            }
+            if tap("guided.intro.start") || tap("guided.continue") { continue }
+            let introduced: XCUIElement = app.buttons["guided.introduce.next"]
+            if introduced.exists, introduced.isHittable {
+                if !taken.contains("introduce") {
+                    beginnerShot("introduce")
+                    taken.insert("introduce")
+                }
+                // The button ignores taps for the first moment.
+                Thread.sleep(forTimeInterval: 0.5)
+                introduced.tap()
+                continue
+            }
+            let option: XCUIElement = app.buttons["guided.option.1"]
+            if option.exists, option.isHittable {
+                let what = app.buttons["guided.listen"].exists ? "listen" : "choice"
+                Thread.sleep(forTimeInterval: 0.5)
+                if !taken.contains(what) {
+                    beginnerShot(what)
+                    taken.insert(what)
+                }
+                option.tap()
+                Thread.sleep(forTimeInterval: 1.2)
+                continue
+            }
+            _ = app.buttons["guided.introduce.next"].waitForExistence(timeout: 0.7)
+        }
+    }
+
+    /// 设置 ▸ 每一组 ▸ 入门模式.
+    private func photographTheBeginnerSetting(taken: inout Set<String>) {
+        guard openLibrary() else { return }
+        app.tabBars.firstMatch.buttons["设置"].tap()
+        let toggle: XCUIElement = app.switches["settings.beginner"]
+        guard scroll(to: toggle) else { return }
+        beginnerShot("settings")
+        taken.insert("settings")
+    }
+
+    private func beginnerShot(_ name: String) {
+        guard beginnerShotCount < 30 else { return }
+        beginnerShotCount += 1
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = String(format: "t%02d-%@", beginnerShotCount, name)
+        attachment.lifetime = .keepAlways
+        add(attachment)
     }
 
     /// One set with typed and sentence questions, then its speed round, to the summary.

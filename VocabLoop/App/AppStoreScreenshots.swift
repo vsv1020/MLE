@@ -339,12 +339,23 @@ enum GuidedPreview {
     /// Start from a wiped install; ask recalls as `typed` / `sentenceBuild`, end every set with a
     /// speed round, hold its brief states long enough to photograph, and seed a day-7 report.
     static let richFormatsArgument = "-uiTestingRichFormats"
+    /// Start from a wiped install with onboarding still to do, so the beginner walkthrough can
+    /// pick Thai and see the placement screen as a new learner does.
+    static let freshOnboardingArgument = "-uiTestingFreshOnboarding"
     /// Behave as if Plus had been bought, without writing that anywhere.
     static let plusArgument = "-uiTestingPlus"
 
     static let richFormats: Bool = {
         #if DEBUG
         return ProcessInfo.processInfo.arguments.contains(richFormatsArgument)
+        #else
+        return false
+        #endif
+    }()
+
+    static let freshOnboarding: Bool = {
+        #if DEBUG
+        return ProcessInfo.processInfo.arguments.contains(freshOnboardingArgument)
         #else
         return false
         #endif

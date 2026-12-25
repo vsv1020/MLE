@@ -113,6 +113,14 @@ public enum LearningLanguage: String, Codable, CaseIterable, Hashable, Sendable,
     public var sortLocale: Locale { Locale(identifier: rawValue) }
 
     /// Bundled seed packs, in import order.
+    /// Languages with a beginner track (入门模式, docs/STUDY-LOOP-1.1.md §8). English has none.
+    public var hasBeginnerTrack: Bool {
+        switch self {
+        case .english: false
+        case .french, .thai: true
+        }
+    }
+
     public var seedPackNames: [String] {
         switch self {
         case .english: ["en_core_a1_a2", "en_core_b1_b2", "en_core_c1"]

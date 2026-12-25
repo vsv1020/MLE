@@ -264,7 +264,7 @@ final class QuestionGeneratorTests: XCTestCase {
                 XCTAssertEqual(question.correctIndex, Int(question.seed % 4))
                 XCTAssertEqual(question.options[question.correctIndex].id, card.entry?.stableID)
                 XCTAssertEqual(question.answerText, "a test definition")
-            case .listenChoose, .clozeChoose, .typed, .contextGuess, .sentenceBuild:
+            case .listenChoose, .clozeChoose, .typed, .contextGuess, .sentenceBuild, .introduce:
                 XCTFail("reps \(reps): no voice, no example sentence and a recognition card allow only flip or choice")
             }
         }

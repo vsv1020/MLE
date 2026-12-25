@@ -84,6 +84,8 @@ final class GuidedSetSessionTests: XCTestCase {
             session.submitTiles(now: now)
         case .flip:
             session.selfGrade(remembered: true, now: now)
+        case .introduce:
+            XCTFail("English has no beginner track")
         }
         XCTAssertEqual(session.feedback?.isCorrect, true, "\(question.kind)")
         session.advance(now: now)

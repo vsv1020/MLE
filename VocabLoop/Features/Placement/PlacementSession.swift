@@ -11,6 +11,10 @@ import Observation
 @Observable
 final class PlacementSession {
     enum Stage: Equatable {
+        /// Thai and French: "零基础，从头学" or "学过一些，测一下", before any word.
+        case choosing
+        /// "零基础" was chosen and written; there is no quiz and no result to show.
+        case startedFromZero
         case asking
         /// The staircase settled; ``result`` is ready to show and apply.
         case finished
@@ -55,7 +59,34 @@ final class PlacementSession {
         } catch {
             errorMessage = error.localizedDescription
         }
+        if preferences.activeLanguage.hasBeginnerTrack {
+            stage = .choosing
+        } else {
+            showNext()
+        }
+    }
+
+    /// "学过一些，测一下".
+    func takeQuiz() {
+        guard stage == .choosing else { return }
+        stage = .asking
         showNext()
+    }
+
+    /// "零基础，从头学": no quiz; start at A1 in the beginner track.
+    @discardableResult
+    func startFromZero(now: Date = Date()) -> PlacementOutcome? {
+        guard stage == .choosing, let preferences = dependencies.preferences else { return nil }
+        do {
+            let outcome = try dependencies.placement.startFromZero(preferences: preferences, now: now)
+            dependencies.savePreferences()
+            self.outcome = outcome
+            stage = .startedFromZero
+            return outcome
+        } catch {
+            errorMessage = error.localizedDescription
+            return nil
+        }
     }
 
     /// One of the four meanings.

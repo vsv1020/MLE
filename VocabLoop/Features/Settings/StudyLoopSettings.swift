@@ -10,6 +10,7 @@ struct StudyLoopSettingsSections: View {
     @State private var topics: [StudyTopic] = []
     @State private var hasPlacement = false
     @State private var isPlacing = false
+    @State private var isBeginner = false
 
     var body: some View {
         if let preferences = dependencies.preferences {
@@ -17,11 +18,15 @@ struct StudyLoopSettingsSections: View {
                 styleSection(preferences)
                 if preferences.studyStyle == .guided {
                     setSection(preferences)
+                    if preferences.activeLanguage.hasBeginnerTrack {
+                        beginnerSection(preferences)
+                    }
                 }
                 // The loading and the cover hang off one section: modifiers on a `Group` are
                 // applied to each of its children, which would present the cover three times.
                 placementSection
                     .onAppear { load() }
+                    .onChange(of: preferences.activeLanguageCode) { _, _ in load() }
                     .fullScreenCover(isPresented: $isPlacing, onDismiss: load) {
                         PlacementView { _ in isPlacing = false }
                     }
@@ -117,6 +122,22 @@ struct StudyLoopSettingsSections: View {
         }
     }
 
+    /// Under 每一组, for Thai and French only (docs/STUDY-LOOP-1.1.md §8).
+    private func beginnerSection(_ preferences: StudyPreferences) -> some View {
+        Section {
+            Toggle("入门模式", isOn: Binding<Bool>(
+                get: { isBeginner },
+                set: { newValue in
+                    try? dependencies.placement.setBeginner(newValue, languageCode: preferences.activeLanguageCode)
+                    isBeginner = newValue
+                }
+            ))
+            .accessibilityIdentifier("settings.beginner")
+        } footer: {
+            Text("新词先看读音和意思，再出题。学会 \(LanguageProfile.beginnerWordLimit) 个词后自动关闭。")
+        }
+    }
+
     @ViewBuilder
     private func topicRow(_ preferences: StudyPreferences) -> some View {
         if dependencies.entitlements.has(.topicStudy) {
@@ -171,6 +192,7 @@ struct StudyLoopSettingsSections: View {
         guard let account = dependencies.account, let preferences = account.preferences else { return }
         topics = (try? dependencies.dailyWords.topics(for: account, preferences: preferences)) ?? []
         hasPlacement = placementTaken(preferences: preferences)
+        isBeginner = dependencies.placement.isBeginner(languageCode: preferences.activeLanguageCode)
     }
 
     private func placementTaken(preferences: StudyPreferences) -> Bool {

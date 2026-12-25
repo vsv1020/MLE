@@ -263,7 +263,8 @@ public final class ProgressService {
         snapshot.learnedCount = estimate.learnedCount
         var answered = snapshot.formatAnswered
         var correct = snapshot.formatCorrect
-        for result in results {
+        // A 认识卡 asks nothing, so it is no part of any format's tally.
+        for result in results where result.kind != .introduce {
             answered[result.kind.rawValue, default: 0] += 1
             if result.isCorrect { correct[result.kind.rawValue, default: 0] += 1 }
         }

@@ -34,6 +34,15 @@ public final class LanguageProfile {
     /// The one-time "take the placement check" card was dismissed.
     public var placementInviteDismissed: Bool = false
 
+    // MARK: Beginner track (入门模式, docs/STUDY-LOOP-1.1.md §8)
+
+    /// What the learner chose, or what the automatic switch-off wrote. `nil` until either; read
+    /// through ``isBeginner``. Optional with a declaration default: a lightweight migration.
+    public var beginnerChoice: Bool? = nil
+    /// The language already had ``beginnerWordLimit`` learned words when ``beginnerChoice`` was
+    /// last written, so the automatic switch-off has had its turn and does not undo a choice.
+    public var beginnerPastLimit: Bool = false
+
     // MARK: Known words
 
     /// Words marked "我认识" one at a time, by ``Entry/stableID``.
@@ -63,6 +72,8 @@ public final class LanguageProfile {
         self.bandSharesRaw = [:]
         self.knownBelowBandRaw = nil
         self.placementInviteDismissed = false
+        self.beginnerChoice = nil
+        self.beginnerPastLimit = false
         self.knownEntryStableIDs = []
         self.speedBest = 0
         self.speedScoringVersion = 0
@@ -76,6 +87,22 @@ public final class LanguageProfile {
     }
 
     public var hasPlacement: Bool { placedAt != nil }
+
+    /// Learned words (past the learning steps) at which the beginner track switches itself off.
+    public static let beginnerWordLimit = 150
+
+    /// Whether the beginner track applies, before the automatic switch-off
+    /// (``PlacementService/isBeginner(languageCode:now:)`` applies that).
+    public var isBeginner: Bool {
+        LanguageProfile.isBeginner(languageCode: languageCode, choice: beginnerChoice, hasPlacement: hasPlacement)
+    }
+
+    /// The rule: never for a language without a beginner track (English); else the choice when
+    /// one was made; else yes until placement has been taken.
+    public static func isBeginner(languageCode: String, choice: Bool?, hasPlacement: Bool) -> Bool {
+        guard LearningLanguage(code: languageCode)?.hasBeginnerTrack == true else { return false }
+        return choice ?? !hasPlacement
+    }
 
     /// The best under today's scoring rule; `0` when the stored one is from an older rule.
     public var currentSpeedBest: Int {

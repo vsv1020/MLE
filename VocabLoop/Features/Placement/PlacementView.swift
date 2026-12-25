@@ -23,6 +23,11 @@ struct PlacementView: View {
             Group {
                 if let session {
                     switch session.stage {
+                    case .choosing:
+                        choosing(session: session)
+                    case .startedFromZero:
+                        // On its way out: `onFinish` has been called.
+                        ProgressView()
                     case .asking:
                         if let item = session.currentItem {
                             asking(session: session, item: item)
@@ -94,6 +99,42 @@ struct PlacementView: View {
         .padding(.horizontal, Spacing.sm)
     }
 
+    /// The two ways in for a language that can be started from nothing (Thai, French).
+    private func choosing(session: PlacementSession) -> some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: Spacing.md) {
+                Text("你学过这门语言吗")
+                    .font(Typography.screenTitle)
+                    .foregroundStyle(Palette.textPrimary)
+                    .padding(.top, Spacing.xl)
+                PrimaryButton("零基础，从头学") {
+                    if let outcome = session.startFromZero() { onFinish(outcome) }
+                }
+                .accessibilityIdentifier("placement.zero")
+                Text("不用测。从打招呼和数字开始，每个词先看读音和意思，再出题。")
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                PrimaryButton("学过一些，测一下", role: .secondary) { session.takeQuiz() }
+                    .accessibilityIdentifier("placement.quiz")
+                    .padding(.top, Spacing.sm)
+                Text("约 2 分钟，最多 24 个词。结果决定新词从哪个级别开始。")
+                    .font(Typography.caption)
+                    .foregroundStyle(Palette.textSecondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                if let message = session.errorMessage {
+                    Text(message)
+                        .font(Typography.caption)
+                        .foregroundStyle(Palette.danger)
+                }
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(Spacing.md)
+            .readableWidth()
+        }
+        .scrollBounceBehavior(.basedOnSize)
+    }
+
     private func asking(session: PlacementSession, item: PlacementItem) -> some View {
         ScrollView {
             VStack(alignment: .leading, spacing: Spacing.lg) {
@@ -103,6 +144,16 @@ struct PlacementView: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .padding(.top, Spacing.xl)
                     .accessibilityIdentifier("placement.headword")
+                if let language = LearningLanguage(code: item.languageCode), language == .thai {
+                    HStack(spacing: Spacing.xs) {
+                        if dependencies.preferences?.showPhonetics ?? true, let reading = item.reading {
+                            Text(reading)
+                                .font(Typography.phonetic)
+                                .foregroundStyle(Palette.textSecondary)
+                        }
+                        SpeakerButton(text: item.headword, language: language, size: .title3)
+                    }
+                }
                 Text("选出它的中文意思")
                     .font(Typography.caption)
                     .foregroundStyle(Palette.textTertiary)

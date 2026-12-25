@@ -41,6 +41,12 @@ public final class Entry {
     /// order word introduction so learners meet useful words first.
     public var frequencyRank: Int?
 
+    /// Curated order for the beginner track (入门模式): 1 is the first word a zero beginner
+    /// meets. `nil` for every word without one. See docs/STUDY-LOOP-1.1.md §8.
+    ///
+    /// Optional with a declaration default, so an older store migrates lightly.
+    public var introRank: Int? = nil
+
     /// Per-language grammar metadata — see ``GrammarField``. An open bag on purpose:
     /// French needs gender, Thai needs a classifier, and neither should cost a
     /// migration.
@@ -75,6 +81,7 @@ public final class Entry {
         partsOfSpeech: [PartOfSpeech] = [],
         cefr: CEFRLevel? = nil,
         frequencyRank: Int? = nil,
+        introRank: Int? = nil,
         grammarNotes: [String: String] = [:],
         tags: [String] = [],
         isUserCreated: Bool = false,
@@ -89,6 +96,7 @@ public final class Entry {
         self.partsOfSpeechRaw = partsOfSpeech.map(\.rawValue)
         self.cefrRaw = cefr?.rawValue
         self.frequencyRank = frequencyRank
+        self.introRank = introRank
         self.grammarNotes = grammarNotes
         self.tags = tags
         self.isUserCreated = isUserCreated
@@ -115,6 +123,17 @@ public final class Entry {
     public var partsOfSpeech: [PartOfSpeech] {
         get { partsOfSpeechRaw.map { PartOfSpeech(lenient: $0) } }
         set { partsOfSpeechRaw = newValue.map(\.rawValue) }
+    }
+
+    /// What is written under the word to say how it sounds: for Thai the romanization with its
+    /// tones (``GrammarField/toneMarks``, "mâi · 降") when the content has it, else
+    /// ``phonetic``. `nil` when there is neither.
+    public var reading: String? {
+        if language == .thai, let tone = grammarNotes[GrammarField.toneMarks.rawValue], !tone.isEmpty {
+            return tone
+        }
+        guard let phonetic, !phonetic.isEmpty else { return nil }
+        return phonetic
     }
 
     /// Senses in author-defined order. The relationship itself is unordered, so
