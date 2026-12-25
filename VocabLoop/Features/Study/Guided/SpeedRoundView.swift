@@ -143,6 +143,11 @@ struct SpeedRoundView: View {
                     .font(Typography.wordDisplay)
                     .foregroundStyle(Palette.textPrimary)
                     .multilineTextAlignment(.center)
+                if dependencies.preferences?.showPhonetics ?? true, let reading = item.reading {
+                    Text(reading)
+                        .font(Typography.phonetic)
+                        .foregroundStyle(Palette.textSecondary)
+                }
                 Text(item.shownMeaning)
                     .font(Typography.wordTitle)
                     .foregroundStyle(Palette.textSecondary)

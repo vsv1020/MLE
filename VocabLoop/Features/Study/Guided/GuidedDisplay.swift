@@ -32,12 +32,13 @@ enum GuidedDisplay {
         case .typed: return "拼写"
         case .contextGuess: return "语境猜义"
         case .sentenceBuild: return "组句"
+        case .introduce: return "认识卡"
         }
     }
 
     /// The formats in the order the report lists them: the order a word meets them.
     static let reportFormatOrder: [QuestionKind] = [
-        .contextGuess, .multipleChoice, .clozeChoose, .listenChoose, .typed, .sentenceBuild, .flip,
+        .introduce, .contextGuess, .multipleChoice, .clozeChoose, .listenChoose, .typed, .sentenceBuild, .flip,
     ]
 
     /// Chinese names for the content's topic tags. A tag not listed here is shown as the content
@@ -245,17 +246,26 @@ struct GuidedOptionButton: View {
     }
 
     let text: String
+    /// Under a Thai word: how it is read.
+    var reading: String? = nil
     let state: Appearance
     let action: () -> Void
 
     var body: some View {
         Button(action: action) {
             HStack(spacing: Spacing.xs) {
-                Text(text)
-                    .font(Typography.body)
-                    .multilineTextAlignment(.leading)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity, alignment: .leading)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(text)
+                        .font(Typography.body)
+                        .multilineTextAlignment(.leading)
+                        .fixedSize(horizontal: false, vertical: true)
+                    if let reading, !reading.isEmpty {
+                        Text(reading)
+                            .font(Typography.caption)
+                            .foregroundStyle(Palette.textSecondary)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
                 if let symbol {
                     Image(systemName: symbol)
                         .font(.body.weight(.semibold))

@@ -100,6 +100,8 @@ final class GuidedSetSession {
     private(set) var topic: String?
     /// The language the set was built for.
     private(set) var languageCode: String?
+    /// The set is studied in the beginner track (入门模式, docs/STUDY-LOOP-1.1.md §8).
+    private(set) var isBeginner = false
 
     /// A set is under way or finished and on its summary: reopening the screen (closing the
     /// library, returning from a sheet) must not throw it away. ``StudyViewModel`` keeps it.
@@ -228,6 +230,7 @@ final class GuidedSetSession {
         }
         self.topic = dependencies.entitlements.has(.topicStudy) ? topic : nil
         languageCode = preferences.activeLanguageCode
+        isBeginner = dependencies.placement.isBeginner(languageCode: preferences.activeLanguageCode, now: now)
         hasSpeech = dependencies.speech.isSupported(preferences.activeLanguage)
         do {
             _ = try dependencies.progress.beginDay(preferences: preferences, now: now)
@@ -337,11 +340,21 @@ final class GuidedSetSession {
             setSize: size, newPerSet: preferences.effectiveNewPerSet, dueCount: due.count
         )
         let waitingWords = Set(newCards.compactMap { $0.entry?.stableID }).count
-        if waitingWords < allowance {
+        // In the beginner track, words already waiting without an `introRank` (enrolled before
+        // the track, or by classic study) must not keep the curated first words out.
+        let waitingInOrder = isBeginner
+            ? Set(newCards.compactMap { $0.entry }.filter { $0.introRank != nil }.map(\.stableID)).count
+            : waitingWords
+        if waitingInOrder < allowance {
             let account = try context.activeAccount()
-            let entries = try dependencies.dailyWords.nextEntriesToIntroduce(
-                for: account, preferences: preferences, limit: allowance - waitingWords, topic: topic
+            let found = try dependencies.dailyWords.nextEntriesToIntroduce(
+                for: account, preferences: preferences, limit: allowance - waitingInOrder, topic: topic
             )
+            // Words outside the curated order only fill slots nothing waiting can fill.
+            let spareSlots = max(0, allowance - waitingWords)
+            let entries = isBeginner
+                ? found.enumerated().filter { $0.element.introRank != nil || $0.offset < spareSlots }.map(\.element)
+                : found
             for entry in entries {
                 let created = try dependencies.review.enroll(entry: entry, preferences: preferences, now: now)
                 newCards += created
@@ -349,9 +362,14 @@ final class GuidedSetSession {
             }
         }
         // Most useful first; a word's recognition card before its other directions.
+        let beginner = isBeginner
         newCards.sort { lhs, rhs in
-            let a = lhs.entry?.frequencyRank ?? Int.max
-            let b = rhs.entry?.frequencyRank ?? Int.max
+            let a = DailyWordService.introductionKey(
+                introRank: lhs.entry?.introRank, frequencyRank: lhs.entry?.frequencyRank, beginner: beginner
+            )
+            let b = DailyWordService.introductionKey(
+                introRank: rhs.entry?.introRank, frequencyRank: rhs.entry?.frequencyRank, beginner: beginner
+            )
             if a != b { return a < b }
             if (lhs.direction == .recognition) != (rhs.direction == .recognition) {
                 return lhs.direction == .recognition
@@ -392,7 +410,8 @@ final class GuidedSetSession {
                 currentItem = item
                 currentCard = card
                 currentQuestion = dependencies.questions.makeGuided(
-                    for: card, previous: previousKind, hasSpeech: hasSpeech && !isListeningOff
+                    for: card, previous: previousKind, hasSpeech: hasSpeech && !isListeningOff,
+                    isBeginner: isBeginner
                 )
                 questionShownAt = now
                 return
@@ -417,10 +436,11 @@ final class GuidedSetSession {
     /// A `typed` question's answer.
     func submitTyped(_ text: String, now: Date = Date()) {
         guard let question = currentQuestion, question.kind == .typed, feedback == nil else { return }
-        answer(
-            quality: TypedAnswerMatcher.match(typed: text, answer: question.answerText),
-            typedAnswer: text, now: now
-        )
+        let strictAccents = isBeginner && currentCard?.entry?.language == .french
+        let quality = strictAccents
+            ? TypedAnswerMatcher.beginnerFrenchMatch(typed: text, answer: question.answerText)
+            : TypedAnswerMatcher.match(typed: text, answer: question.answerText)
+        answer(quality: quality, typedAnswer: text, now: now)
     }
 
     /// The next hint for a `typed` question. Each one lowers the grade.
@@ -462,7 +482,8 @@ final class GuidedSetSession {
               let card = currentCard else { return }
         isListeningOff = true
         currentQuestion = dependencies.questions.makeGuided(
-            for: card, previous: previousKind, hasSpeech: false, forcing: .multipleChoice
+            for: card, previous: previousKind, hasSpeech: false, forcing: .multipleChoice,
+            isBeginner: isBeginner
         )
         questionShownAt = now
     }
@@ -472,6 +493,33 @@ final class GuidedSetSession {
     func selfGrade(remembered: Bool, now: Date = Date()) {
         guard currentQuestion?.kind == .flip, feedback == nil else { return }
         answer(quality: remembered ? .exact : .wrong, now: now)
+    }
+
+    /// "记住了" on a 认识卡: the word goes onto its first learning step, nothing is graded, and
+    /// the set moves on. Its second appearance is its first question.
+    func finishIntroduction(now: Date = Date()) {
+        guard stage == .item, feedback == nil, currentQuestion?.kind == .introduce,
+              let card = currentCard, let item = currentItem,
+              let preferences = dependencies.preferences else { return }
+        let readMS = questionShownAt.map { max(0, Int(now.timeIntervalSince($0) * 1000)) } ?? 0
+        if item.role.isGraded {
+            do {
+                try dependencies.review.introduce(
+                    card: card, preferences: preferences, durationMS: readMS, now: now
+                )
+            } catch {
+                errorMessage = error.localizedDescription
+            }
+        }
+        // Kept so the summary counts the new word; accuracy and the format tallies skip it.
+        results.append(SetItemResult(
+            cardID: card.cardID, role: item.role, kind: .introduce,
+            isCorrect: false, responseMS: readMS, rating: nil
+        ))
+        previousKind = .introduce
+        Haptics.tap()
+        index += 1
+        showCurrentItem(now: now)
     }
 
     private func answer(
@@ -643,7 +691,8 @@ final class GuidedSetSession {
             words.append(SpeedWord(
                 entryStableID: entry.stableID, headword: entry.headword,
                 meaning: QuestionGenerator.optionText(for: sense, nativeCodes: reading),
-                partOfSpeech: sense.partOfSpeech
+                partOfSpeech: sense.partOfSpeech,
+                reading: entry.language == .thai ? entry.reading : nil
             ))
         }
         guard Set(words.map(\.entryStableID)).count >= minimum else { return nil }

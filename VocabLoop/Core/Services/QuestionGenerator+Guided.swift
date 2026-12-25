@@ -22,6 +22,17 @@ extension QuestionGenerator {
     /// | review, interval < 21 d | those three + `typed` |
     /// | review, interval ≥ 21 d | `typed`, `sentenceBuild`, `clozeChoose`, `listenChoose` |
     ///
+    /// In the beginner track (`isBeginner`, docs/STUDY-LOOP-1.1.md §8) the table is instead:
+    ///
+    /// | phase | formats |
+    /// |---|---|
+    /// | new (first appearance) | `introduce` |
+    /// | learning / relearning | `listenChoose`, `multipleChoice` |
+    /// | review, interval < 21 d | those two + `clozeChoose` |
+    /// | review, interval ≥ 21 d | those three + `typed`, `sentenceBuild` |
+    ///
+    /// (Thai allows neither `typed` nor `sentenceBuild` — see `availability`.)
+    ///
     /// Of the row's formats that can be built, `previous` is dropped when another remains, and
     /// the seed picks one. When none can be built: `multipleChoice`, then `flip` (self-graded) as
     /// the last resort for a word with fewer than three distractors and nothing else.
@@ -30,9 +41,10 @@ extension QuestionGenerator {
         intervalDays: Double,
         seed: UInt64,
         previous: QuestionKind?,
-        availability: FormatAvailability
+        availability: FormatAvailability,
+        isBeginner: Bool = false
     ) -> QuestionKind {
-        let row: [QuestionKind]
+        var row: [QuestionKind]
         switch phase {
         case .new:
             row = [.contextGuess]
@@ -43,6 +55,17 @@ extension QuestionGenerator {
                 row = [.clozeChoose, .multipleChoice, .listenChoose, .typed]
             } else {
                 row = [.typed, .sentenceBuild, .clozeChoose, .listenChoose]
+            }
+        }
+        if isBeginner {
+            switch phase {
+            case .new:
+                row = [.introduce]
+            case .learning, .relearning:
+                row = [.listenChoose, .multipleChoice]
+            case .review:
+                row = [.listenChoose, .multipleChoice, .clozeChoose]
+                if intervalDays >= CardMaturity.matureThresholdDays { row += [.typed, .sentenceBuild] }
             }
         }
         let buildable = row.filter { availability.allows($0) }
@@ -65,8 +88,11 @@ extension QuestionGenerator {
     ///
     /// - Parameter forcing: A format to use instead of the card's own choice, when it can be
     ///   built.
+    /// - Parameter isBeginner: Ask by the beginner track's table; `listenChoose` then offers
+    ///   Chinese meanings and `clozeChoose` carries the sentence's translation.
     public func makeGuided(
-        for card: Card, previous: QuestionKind?, hasSpeech: Bool, forcing: QuestionKind? = nil
+        for card: Card, previous: QuestionKind?, hasSpeech: Bool, forcing: QuestionKind? = nil,
+        isBeginner: Bool = false
     ) -> Question {
         let seed = Self.seed(for: card)
         let headword = card.entry?.headword ?? ""
@@ -79,7 +105,17 @@ extension QuestionGenerator {
 
         let answer = byStableID[entry.stableID]
             ?? Self.candidate(from: entry, nativeCodes: nativeCodes, isEnrolled: true)
-        let distractors = answer.map { Self.pickDistractors(answer: $0, pool: pool, seed: seed) } ?? []
+        var distractors = answer.map { Self.pickDistractors(answer: $0, pool: pool, seed: seed) } ?? []
+        // A beginner's first words are greetings, of which there are too few to fill four
+        // options with one part of speech. Any word will do then: a flip card teaches nothing.
+        if isBeginner, distractors.count < 3, let answer {
+            let anyPartOfSpeech = pool.map { candidate -> DistractorCandidate in
+                var copy = candidate
+                copy.pos = answer.pos
+                return copy
+            }
+            distractors = Self.pickDistractors(answer: answer, pool: anyPartOfSpeech, seed: seed)
+        }
 
         let examples = Self.guidedExamples(for: entry)
         let rotation = card.reps
@@ -111,13 +147,19 @@ extension QuestionGenerator {
         #endif
         let kind = forced ?? Self.guidedKind(
             phase: card.phase, intervalDays: card.intervalDays, seed: seed,
-            previous: previous, availability: availability
+            previous: previous, availability: availability, isBeginner: isBeginner
         )
         let correctIndex = Int(seed % 4)
 
         switch kind {
         case .flip:
             return flip
+        case .introduce:
+            return Question(
+                kind: .introduce, cardID: card.cardID, options: [], correctIndex: 0,
+                answerText: entry.headword, clozePrompt: nil, seed: seed,
+                exampleIndex: Self.shortestExampleIndex(examples)
+            )
         case .multipleChoice, .contextGuess:
             guard let answer else { return flip }
             var options = distractors.map { QuestionOption(id: $0.stableID, text: $0.optionText) }
@@ -131,15 +173,28 @@ extension QuestionGenerator {
             )
         case .listenChoose, .clozeChoose:
             guard let answer else { return flip }
-            var options = distractors.map { QuestionOption(id: $0.stableID, text: $0.headword) }
+            let offersMeanings = isBeginner && kind == .listenChoose
+            func option(_ candidate: DistractorCandidate) -> QuestionOption {
+                offersMeanings
+                    ? QuestionOption(id: candidate.stableID, text: candidate.optionText)
+                    : QuestionOption(id: candidate.stableID, text: candidate.headword, reading: candidate.reading)
+            }
+            var options = distractors.map(option)
             let index = min(correctIndex, options.count)
-            options.insert(QuestionOption(id: answer.stableID, text: answer.headword), at: index)
-            return Question(
+            options.insert(option(answer), at: index)
+            var question = Question(
                 kind: kind, cardID: card.cardID, options: options, correctIndex: index,
+                // Still the word, also when the options are meanings: it is what is spoken.
                 answerText: answer.headword,
                 clozePrompt: kind == .clozeChoose ? located?.prompt : nil, seed: seed,
                 exampleIndex: kind == .clozeChoose ? located?.index : nil
             )
+            question.offersMeanings = offersMeanings
+            // No romanization exists for whole sentences; the translation makes one readable.
+            if isBeginner, kind == .clozeChoose, let located, examples.indices.contains(located.index) {
+                question.prompt = examples[located.index].translation(preferring: ["zh"])
+            }
+            return question
         case .typed:
             // A cloze card keeps its sentence and asks for the surface form, as in classic style.
             // Every other card asks for the headword from its Chinese meaning.
@@ -176,6 +231,15 @@ extension QuestionGenerator {
     static func guidedExamples(for entry: Entry) -> [ExampleSentence] {
         if let primary = entry.primarySense, !primary.examples.isEmpty { return primary.examples }
         return entry.orderedSenses.first { !$0.examples.isEmpty }?.examples ?? []
+    }
+
+    /// The example a 认识卡 shows: the shortest one with a Chinese translation, else the first.
+    static func shortestExampleIndex(_ examples: [ExampleSentence]) -> Int? {
+        let translated = examples.indices.filter {
+            !(examples[$0].translation(preferring: ["zh"]) ?? "").isEmpty
+        }
+        return translated.min { examples[$0].text.count < examples[$1].text.count }
+            ?? examples.indices.first
     }
 
     /// The order examples are tried in: starting at `rotation % count` and wrapping, so a sense

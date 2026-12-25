@@ -22,11 +22,14 @@ public enum QuestionKind: String, Codable, CaseIterable, Sendable {
     /// Guided only (1.1). The example's Chinese translation → rebuild the sentence from word
     /// tiles. English and French only.
     case sentenceBuild
+    /// Guided beginner track only (1.2). 认识卡: the word, its reading, meaning and an example.
+    /// Nothing is asked and nothing is graded; a new word's first appearance.
+    case introduce
 
     /// `true` when the app grades the answer instead of the learner — see ``AutoGrader``.
     public var isAutoGraded: Bool {
         switch self {
-        case .flip: return false
+        case .flip, .introduce: return false
         case .multipleChoice, .listenChoose, .clozeChoose, .typed, .contextGuess, .sentenceBuild: return true
         }
     }
@@ -35,7 +38,7 @@ public enum QuestionKind: String, Codable, CaseIterable, Sendable {
     public var isChoice: Bool {
         switch self {
         case .multipleChoice, .listenChoose, .clozeChoose, .contextGuess: return true
-        case .flip, .typed, .sentenceBuild: return false
+        case .flip, .typed, .sentenceBuild, .introduce: return false
         }
     }
 }
@@ -86,7 +89,7 @@ public struct FormatAvailability: Hashable, Sendable {
     public func allows(_ kind: QuestionKind) -> Bool {
         let hasDistractors = distractorCount >= 3
         switch kind {
-        case .flip: return true
+        case .flip, .introduce: return true
         case .multipleChoice: return hasDistractors
         case .listenChoose: return hasDistractors && hasSpeech
         case .clozeChoose, .contextGuess: return hasDistractors && hasLocatableExample
@@ -140,10 +143,13 @@ public struct QuestionOption: Identifiable, Hashable, Sendable {
     /// The option's ``Entry/stableID``.
     public let id: String
     public let text: String
+    /// Guided, Thai only: the romanization shown under an option that is a Thai word.
+    public let reading: String?
 
-    public init(id: String, text: String) {
+    public init(id: String, text: String, reading: String? = nil) {
         self.id = id
         self.text = text
+        self.reading = reading
     }
 }
 
@@ -176,6 +182,8 @@ public struct Question: Equatable, Sendable {
     /// Index into the sense's examples of the sentence this question used, so the feedback panel
     /// can show the same one. `nil` when no example was used.
     public var exampleIndex: Int?
+    /// Beginner `listenChoose`: the options are Chinese meanings, not words.
+    public var offersMeanings: Bool = false
 
     public init(
         kind: QuestionKind,
@@ -217,6 +225,8 @@ public struct DistractorCandidate: Hashable, Sendable {
     public var synonyms: [String]
     /// The learner has cards for this word.
     public var isEnrolled: Bool
+    /// Thai only: the romanization, for an option that shows the headword.
+    public var reading: String?
 
     public init(
         stableID: String,
@@ -225,7 +235,8 @@ public struct DistractorCandidate: Hashable, Sendable {
         cefr: CEFRLevel?,
         optionText: String,
         synonyms: [String],
-        isEnrolled: Bool
+        isEnrolled: Bool,
+        reading: String? = nil
     ) {
         self.stableID = stableID
         self.headword = headword
@@ -234,6 +245,7 @@ public struct DistractorCandidate: Hashable, Sendable {
         self.optionText = optionText
         self.synonyms = synonyms
         self.isEnrolled = isEnrolled
+        self.reading = reading
     }
 }
 
@@ -391,7 +403,7 @@ public final class QuestionGenerator {
                 answerText: isCloze ? (cloze?.answer ?? entry.headword) : entry.headword,
                 clozePrompt: isCloze ? cloze : nil, seed: seed
             )
-        case .contextGuess, .sentenceBuild:
+        case .contextGuess, .sentenceBuild, .introduce:
             // Guided-only kinds: `kind(for:...)` never picks them, so classic style is unchanged.
             return flip
         }
@@ -487,7 +499,8 @@ public final class QuestionGenerator {
             cefr: entry.cefr,
             optionText: text,
             synonyms: sense.synonyms,
-            isEnrolled: isEnrolled
+            isEnrolled: isEnrolled,
+            reading: entry.language == .thai ? entry.reading : nil
         )
     }
 
