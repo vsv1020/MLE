@@ -1,6 +1,6 @@
 {
  "packName": "th_starter",
- "version": 5,
+ "version": 6,
  "languageCode": "th",
  "deck": {
   "name": "泰语核心词 · A1–A2",
@@ -243,6 +243,7 @@
    "phonetic": "pai",
    "cefr": "A1",
    "frequencyRank": 5,
+   "introRank": 23,
    "tags": [
     "travel"
    ],
@@ -281,6 +282,7 @@
    "phonetic": "mi",
    "cefr": "A1",
    "frequencyRank": 6,
+   "introRank": 27,
    "tags": [
     "function-words"
    ],
@@ -336,6 +338,7 @@
    "phonetic": "ma",
    "cefr": "A1",
    "frequencyRank": 7,
+   "introRank": 24,
    "tags": [
     "travel"
    ],
@@ -602,6 +605,7 @@
    "phonetic": "khao",
    "cefr": "A1",
    "frequencyRank": 11,
+   "introRank": 8,
    "tags": [
     "function-words"
    ],
@@ -828,6 +832,7 @@
    "phonetic": "phom",
    "cefr": "A1",
    "frequencyRank": 15,
+   "introRank": 5,
    "tags": [
     "function-words"
    ],
@@ -943,6 +948,7 @@
    "phonetic": "khun",
    "cefr": "A1",
    "frequencyRank": 18,
+   "introRank": 7,
    "tags": [
     "function-words"
    ],
@@ -1060,6 +1066,7 @@
    "phonetic": "chan",
    "cefr": "A1",
    "frequencyRank": 20,
+   "introRank": 6,
    "tags": [
     "function-words"
    ],
@@ -1138,6 +1145,7 @@
    "phonetic": "arai",
    "cefr": "A1",
    "frequencyRank": 22,
+   "introRank": 48,
    "tags": [
     "function-words"
    ],
@@ -1177,6 +1185,7 @@
    "phonetic": "di",
    "cefr": "A1",
    "frequencyRank": 24,
+   "introRank": 71,
    "tags": [
     "ideas-communication"
    ],
@@ -1540,6 +1549,7 @@
    "phonetic": "wan",
    "cefr": "A1",
    "frequencyRank": 35,
+   "introRank": 113,
    "tags": [
     "time-quantity"
    ],
@@ -1617,6 +1627,7 @@
    "phonetic": "kin",
    "cefr": "A1",
    "frequencyRank": 40,
+   "introRank": 21,
    "tags": [
     "food-drink"
    ],
@@ -1771,6 +1782,7 @@
    "phonetic": "sawatdi",
    "cefr": "A1",
    "frequencyRank": 50,
+   "introRank": 1,
    "tags": [
     "people-relationships"
    ],
@@ -1810,6 +1822,7 @@
    "phonetic": "nueng",
    "cefr": "A1",
    "frequencyRank": 50,
+   "introRank": 11,
    "tags": [
     "time-quantity"
    ],
@@ -1904,6 +1917,7 @@
    "phonetic": "khon",
    "cefr": "A1",
    "frequencyRank": 60,
+   "introRank": 59,
    "tags": [
     "people-relationships"
    ],
@@ -1983,6 +1997,7 @@
    "phonetic": "ru",
    "cefr": "A1",
    "frequencyRank": 60,
+   "introRank": 118,
    "tags": [
     "ideas-communication"
    ],
@@ -2022,6 +2037,7 @@
    "phonetic": "song",
    "cefr": "A1",
    "frequencyRank": 60,
+   "introRank": 12,
    "tags": [
     "time-quantity"
    ],
@@ -2061,6 +2077,7 @@
    "phonetic": "ao",
    "cefr": "A1",
    "frequencyRank": 65,
+   "introRank": 26,
    "tags": [
     "shopping-style"
    ],
@@ -2099,6 +2116,7 @@
    "phonetic": "du",
    "cefr": "A1",
    "frequencyRank": 70,
+   "introRank": 81,
    "tags": [
     "sport-leisure"
    ],
@@ -2331,6 +2349,7 @@
    "phonetic": "khopkhun",
    "cefr": "A1",
    "frequencyRank": 90,
+   "introRank": 2,
    "tags": [
     "people-relationships"
    ],
@@ -2408,6 +2427,7 @@
    "phonetic": "pi",
    "cefr": "A1",
    "frequencyRank": 90,
+   "introRank": 115,
    "tags": [
     "time-quantity"
    ],
@@ -2446,6 +2466,7 @@
    "phonetic": "phut",
    "cefr": "A1",
    "frequencyRank": 90,
+   "introRank": 83,
    "tags": [
     "ideas-communication"
    ],
@@ -2522,6 +2543,7 @@
    "phonetic": "khao",
    "cefr": "A1",
    "frequencyRank": 100,
+   "introRank": 30,
    "tags": [
     "food-drink"
    ],
@@ -2656,6 +2678,7 @@
    "phonetic": "yak",
    "cefr": "A1",
    "frequencyRank": 110,
+   "introRank": 25,
    "tags": [
     "function-words"
    ],
@@ -2772,6 +2795,7 @@
    "phonetic": "ni",
    "cefr": "A1",
    "frequencyRank": 120,
+   "introRank": 46,
    "tags": [
     "function-words"
    ],
@@ -2811,6 +2835,7 @@
    "phonetic": "ban",
    "cefr": "A1",
    "frequencyRank": 120,
+   "introRank": 55,
    "tags": [
     "home"
    ],
@@ -2851,6 +2876,7 @@
    "phonetic": "sam",
    "cefr": "A1",
    "frequencyRank": 120,
+   "introRank": 13,
    "tags": [
     "time-quantity"
    ],
@@ -2966,6 +2992,7 @@
    "phonetic": "nam",
    "cefr": "A1",
    "frequencyRank": 130,
+   "introRank": 29,
    "tags": [
     "food-drink"
    ],
@@ -3138,6 +3165,7 @@
    "phonetic": "chop",
    "cefr": "A1",
    "frequencyRank": 150,
+   "introRank": 28,
    "tags": [
     "people-relationships"
    ],
@@ -3176,6 +3204,7 @@
    "phonetic": "tonni",
    "cefr": "A1",
    "frequencyRank": 150,
+   "introRank": 45,
    "tags": [
     "time-quantity"
    ],
@@ -3214,6 +3243,7 @@
    "phonetic": "thinai",
    "cefr": "A1",
    "frequencyRank": 150,
+   "introRank": 49,
    "tags": [
     "travel"
    ],
@@ -3252,6 +3282,7 @@
    "phonetic": "sip",
    "cefr": "A1",
    "frequencyRank": 150,
+   "introRank": 20,
    "tags": [
     "time-quantity"
    ],
@@ -3291,6 +3322,7 @@
    "phonetic": "mae",
    "cefr": "A1",
    "frequencyRank": 150,
+   "introRank": 56,
    "tags": [
     "people-relationships"
    ],
@@ -3330,6 +3362,7 @@
    "phonetic": "chai",
    "cefr": "A1",
    "frequencyRank": 150,
+   "introRank": 9,
    "tags": [
     "function-words"
    ],
@@ -3445,6 +3478,7 @@
    "phonetic": "pho",
    "cefr": "A1",
    "frequencyRank": 170,
+   "introRank": 57,
    "tags": [
     "people-relationships"
    ],
@@ -3484,6 +3518,7 @@
    "phonetic": "chue",
    "cefr": "A1",
    "frequencyRank": 180,
+   "introRank": 95,
    "tags": [
     "people-relationships"
    ],
@@ -3523,6 +3558,7 @@
    "phonetic": "thamngan",
    "cefr": "A1",
    "frequencyRank": 180,
+   "introRank": 90,
    "tags": [
     "business"
    ],
@@ -3561,6 +3597,7 @@
    "phonetic": "si",
    "cefr": "A1",
    "frequencyRank": 180,
+   "introRank": 14,
    "tags": [
     "time-quantity"
    ],
@@ -3599,6 +3636,7 @@
    "phonetic": "khrai",
    "cefr": "A1",
    "frequencyRank": 180,
+   "introRank": 50,
    "tags": [
     "function-words"
    ],
@@ -3637,6 +3675,7 @@
    "phonetic": "chuai",
    "cefr": "A1",
    "frequencyRank": 190,
+   "introRank": 119,
    "tags": [
     "people-relationships"
    ],
@@ -3754,6 +3793,7 @@
    "phonetic": "wanni",
    "cefr": "A1",
    "frequencyRank": 200,
+   "introRank": 42,
    "tags": [
     "time-quantity"
    ],
@@ -3792,6 +3832,7 @@
    "phonetic": "ha",
    "cefr": "A1",
    "frequencyRank": 200,
+   "introRank": 15,
    "tags": [
     "time-quantity"
    ],
@@ -3831,6 +3872,7 @@
    "phonetic": "yai",
    "cefr": "A1",
    "frequencyRank": 200,
+   "introRank": 74,
    "tags": [
     "function-words"
    ],
@@ -3869,6 +3911,7 @@
    "phonetic": "khaochai",
    "cefr": "A1",
    "frequencyRank": 210,
+   "introRank": 117,
    "tags": [
     "ideas-communication"
    ],
@@ -3945,6 +3988,7 @@
    "phonetic": "phuean",
    "cefr": "A1",
    "frequencyRank": 220,
+   "introRank": 58,
    "tags": [
     "people-relationships"
    ],
@@ -3984,6 +4028,7 @@
    "phonetic": "thammai",
    "cefr": "A1",
    "frequencyRank": 230,
+   "introRank": 52,
    "tags": [
     "function-words"
    ],
@@ -4023,6 +4068,7 @@
    "phonetic": "fang",
    "cefr": "A1",
    "frequencyRank": 230,
+   "introRank": 82,
    "tags": [
     "culture-arts"
    ],
@@ -4061,6 +4107,7 @@
    "phonetic": "rak",
    "cefr": "A1",
    "frequencyRank": 230,
+   "introRank": 94,
    "tags": [
     "people-relationships"
    ],
@@ -4177,6 +4224,7 @@
    "phonetic": "sue",
    "cefr": "A1",
    "frequencyRank": 250,
+   "introRank": 88,
    "tags": [
     "shopping-style"
    ],
@@ -4215,6 +4263,7 @@
    "phonetic": "thuk",
    "cefr": "A1",
    "frequencyRank": 250,
+   "introRank": 77,
    "tags": [
     "shopping-style"
    ],
@@ -4271,6 +4320,7 @@
    "phonetic": "luk",
    "cefr": "A1",
    "frequencyRank": 250,
+   "introRank": 102,
    "tags": [
     "people-relationships"
    ],
@@ -4311,6 +4361,7 @@
    "phonetic": "duean",
    "cefr": "A1",
    "frequencyRank": 250,
+   "introRank": 114,
    "tags": [
     "time-quantity"
    ],
@@ -4428,6 +4479,7 @@
    "phonetic": "ahan",
    "cefr": "A1",
    "frequencyRank": 260,
+   "introRank": 31,
    "tags": [
     "food-drink"
    ],
@@ -4467,6 +4519,7 @@
    "phonetic": "an",
    "cefr": "A1",
    "frequencyRank": 260,
+   "introRank": 84,
    "tags": [
     "culture-arts"
    ],
@@ -4582,6 +4635,7 @@
    "phonetic": "non",
    "cefr": "A1",
    "frequencyRank": 280,
+   "introRank": 86,
    "tags": [
     "home"
    ],
@@ -4970,6 +5024,7 @@
    "phonetic": "suai",
    "cefr": "A1",
    "frequencyRank": 300,
+   "introRank": 78,
    "tags": [
     "travel"
    ],
@@ -5047,6 +5102,7 @@
    "phonetic": "hok",
    "cefr": "A1",
    "frequencyRank": 300,
+   "introRank": 16,
    "tags": [
     "time-quantity"
    ],
@@ -5085,6 +5141,7 @@
    "phonetic": "khian",
    "cefr": "A1",
    "frequencyRank": 300,
+   "introRank": 85,
    "tags": [
     "ideas-communication"
    ],
@@ -5123,6 +5180,7 @@
    "phonetic": "ngoen",
    "cefr": "A1",
    "frequencyRank": 300,
+   "introRank": 69,
    "tags": [
     "finance"
    ],
@@ -5162,6 +5220,7 @@
    "phonetic": "rian",
    "cefr": "A1",
    "frequencyRank": 300,
+   "introRank": 91,
    "tags": [
     "education"
    ],
@@ -5200,6 +5259,7 @@
    "phonetic": "khai",
    "cefr": "A1",
    "frequencyRank": 330,
+   "introRank": 89,
    "tags": [
     "shopping-style"
    ],
@@ -5277,6 +5337,7 @@
    "phonetic": "doen",
    "cefr": "A1",
    "frequencyRank": 340,
+   "introRank": 92,
    "tags": [
     "travel"
    ],
@@ -5353,6 +5414,7 @@
    "phonetic": "ro",
    "cefr": "A1",
    "frequencyRank": 350,
+   "introRank": 120,
    "tags": [
     "travel"
    ],
@@ -5392,6 +5454,7 @@
    "phonetic": "yangrai",
    "cefr": "A1",
    "frequencyRank": 350,
+   "introRank": 54,
    "tags": [
     "function-words"
    ],
@@ -5469,6 +5532,7 @@
    "phonetic": "chet",
    "cefr": "A1",
    "frequencyRank": 350,
+   "introRank": 17,
    "tags": [
     "time-quantity"
    ],
@@ -5507,6 +5571,7 @@
    "phonetic": "dek",
    "cefr": "A1",
    "frequencyRank": 350,
+   "introRank": 63,
    "tags": [
     "people-relationships"
    ],
@@ -5546,6 +5611,7 @@
    "phonetic": "nang",
    "cefr": "A1",
    "frequencyRank": 380,
+   "introRank": 93,
    "tags": [
     "home"
    ],
@@ -5623,6 +5689,7 @@
    "phonetic": "paet",
    "cefr": "A1",
    "frequencyRank": 380,
+   "introRank": 18,
    "tags": [
     "time-quantity"
    ],
@@ -5661,6 +5728,7 @@
    "phonetic": "khothot",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 3,
    "tags": [
     "people-relationships"
    ],
@@ -5700,6 +5768,7 @@
    "phonetic": "duem",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 22,
    "tags": [
     "food-drink"
    ],
@@ -5739,6 +5808,7 @@
    "phonetic": "nan",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 47,
    "tags": [
     "function-words"
    ],
@@ -5777,6 +5847,7 @@
    "phonetic": "phuchai",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 60,
    "tags": [
     "people-relationships"
    ],
@@ -5895,6 +5966,7 @@
    "phonetic": "rot",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 70,
    "tags": [
     "travel"
    ],
@@ -5935,6 +6007,7 @@
    "phonetic": "ron",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 72,
    "tags": [
     "science-nature"
    ],
@@ -6049,6 +6122,7 @@
    "phonetic": "hong",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 105,
    "tags": [
     "home"
    ],
@@ -6088,6 +6162,7 @@
    "phonetic": "kao",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 19,
    "tags": [
     "time-quantity"
    ],
@@ -6127,6 +6202,7 @@
    "phonetic": "muearai",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 51,
    "tags": [
     "function-words"
    ],
@@ -6166,6 +6242,7 @@
    "phonetic": "yen",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 111,
    "tags": [
     "time-quantity"
    ],
@@ -6353,6 +6430,7 @@
    "phonetic": "mai chai",
    "cefr": "A1",
    "frequencyRank": 400,
+   "introRank": 10,
    "tags": [
     "function-words"
    ],
@@ -6430,6 +6508,7 @@
    "phonetic": "phuying",
    "cefr": "A1",
    "frequencyRank": 420,
+   "introRank": 61,
    "tags": [
     "people-relationships"
    ],
@@ -6469,6 +6548,7 @@
    "phonetic": "nangsue",
    "cefr": "A1",
    "frequencyRank": 420,
+   "introRank": 96,
    "tags": [
     "culture-arts"
    ],
@@ -6586,6 +6666,7 @@
    "phonetic": "khru",
    "cefr": "A1",
    "frequencyRank": 450,
+   "introRank": 62,
    "tags": [
     "education"
    ],
@@ -6780,6 +6861,7 @@
    "phonetic": "chao",
    "cefr": "A1",
    "frequencyRank": 450,
+   "introRank": 110,
    "tags": [
     "time-quantity"
    ],
@@ -6857,6 +6939,7 @@
    "phonetic": "thaorai",
    "cefr": "A1",
    "frequencyRank": 450,
+   "introRank": 53,
    "tags": [
     "shopping-style"
    ],
@@ -6896,6 +6979,7 @@
    "phonetic": "lek",
    "cefr": "A1",
    "frequencyRank": 450,
+   "introRank": 75,
    "tags": [
     "home"
    ],
@@ -7049,6 +7133,7 @@
    "phonetic": "phrungni",
    "cefr": "A1",
    "frequencyRank": 500,
+   "introRank": 43,
    "tags": [
     "time-quantity"
    ],
@@ -7356,6 +7441,7 @@
    "phonetic": "aroi",
    "cefr": "A1",
    "frequencyRank": 500,
+   "introRank": 41,
    "tags": [
     "food-drink"
    ],
@@ -7510,6 +7596,7 @@
    "phonetic": "rongrian",
    "cefr": "A1",
    "frequencyRank": 500,
+   "introRank": 68,
    "tags": [
     "education"
    ],
@@ -7549,6 +7636,7 @@
    "phonetic": "mai pen rai",
    "cefr": "A1",
    "frequencyRank": 500,
+   "introRank": 4,
    "tags": [
     "people-relationships"
    ],
@@ -8569,6 +8657,7 @@
    "phonetic": "khropkhrua",
    "cefr": "A1",
    "frequencyRank": 700,
+   "introRank": 101,
    "tags": [
     "people-relationships"
    ],
@@ -9164,6 +9253,7 @@
    "phonetic": "mueawan",
    "cefr": "A1",
    "frequencyRank": 700,
+   "introRank": 44,
    "tags": [
     "time-quantity"
    ],
@@ -9241,6 +9331,7 @@
    "phonetic": "phaeng",
    "cefr": "A1",
    "frequencyRank": 700,
+   "introRank": 76,
    "tags": [
     "shopping-style"
    ],
@@ -9779,6 +9870,7 @@
    "phonetic": "sappada",
    "cefr": "A1",
    "frequencyRank": 800,
+   "introRank": 116,
    "tags": [
     "time-quantity"
    ],
@@ -10183,6 +10275,7 @@
    "phonetic": "thorasap",
    "cefr": "A1",
    "frequencyRank": 800,
+   "introRank": 97,
    "tags": [
     "tech"
    ],
@@ -10454,6 +10547,7 @@
    "phonetic": "tuen",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 87,
    "tags": [
     "home"
    ],
@@ -10492,6 +10586,7 @@
    "phonetic": "thanon",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 107,
    "tags": [
     "travel"
    ],
@@ -10725,6 +10820,7 @@
    "phonetic": "pla",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 35,
    "tags": [
     "food-drink"
    ],
@@ -10803,6 +10899,7 @@
    "phonetic": "ya",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 100,
    "tags": [
     "health"
    ],
@@ -10957,6 +11054,7 @@
    "phonetic": "nao",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 73,
    "tags": [
     "science-nature"
    ],
@@ -10996,6 +11094,7 @@
    "phonetic": "mo",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 99,
    "tags": [
     "health"
    ],
@@ -11075,6 +11174,7 @@
    "phonetic": "hong nam",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 64,
    "tags": [
     "home"
    ],
@@ -11153,6 +11253,7 @@
    "phonetic": "nueai",
    "cefr": "A1",
    "frequencyRank": 900,
+   "introRank": 79,
    "tags": [
     "health"
    ],
@@ -11308,6 +11409,7 @@
    "phonetic": "klangkhuen",
    "cefr": "A1",
    "frequencyRank": 1000,
+   "introRank": 112,
    "tags": [
     "time-quantity"
    ],
@@ -11501,6 +11603,7 @@
    "phonetic": "talat",
    "cefr": "A1",
    "frequencyRank": 1000,
+   "introRank": 66,
    "tags": [
     "shopping-style"
    ],
@@ -11929,6 +12032,7 @@
    "phonetic": "hiu",
    "cefr": "A1",
    "frequencyRank": 1000,
+   "introRank": 80,
    "tags": [
     "food-drink"
    ],
@@ -12313,6 +12417,7 @@
    "phonetic": "rongphayaban",
    "cefr": "A1",
    "frequencyRank": 1000,
+   "introRank": 98,
    "tags": [
     "health"
    ],
@@ -12699,6 +12804,7 @@
    "phonetic": "mu",
    "cefr": "A1",
    "frequencyRank": 1100,
+   "introRank": 34,
    "tags": [
     "food-drink"
    ],
@@ -12854,6 +12960,7 @@
    "phonetic": "kai",
    "cefr": "A1",
    "frequencyRank": 1100,
+   "introRank": 33,
    "tags": [
     "food-drink"
    ],
@@ -12893,6 +13000,7 @@
    "phonetic": "kafae",
    "cefr": "A1",
    "frequencyRank": 1200,
+   "introRank": 32,
    "tags": [
     "food-drink"
    ],
@@ -13322,6 +13430,7 @@
    "phonetic": "thanakhan",
    "cefr": "A1",
    "frequencyRank": 1200,
+   "introRank": 104,
    "tags": [
     "finance"
    ],
@@ -13493,6 +13602,7 @@
    "phonetic": "fon",
    "cefr": "A1",
    "frequencyRank": 1200,
+   "introRank": 109,
    "tags": [
     "science-nature"
    ],
@@ -13609,6 +13719,7 @@
    "phonetic": "wat",
    "cefr": "A1",
    "frequencyRank": 1200,
+   "introRank": 103,
    "tags": [
     "culture-arts"
    ],
@@ -14302,6 +14413,7 @@
    "phonetic": "rongraem",
    "cefr": "A1",
    "frequencyRank": 1200,
+   "introRank": 67,
    "tags": [
     "travel"
    ],
@@ -14612,6 +14724,7 @@
    "phonetic": "phak",
    "cefr": "A1",
    "frequencyRank": 1300,
+   "introRank": 37,
    "tags": [
     "food-drink"
    ],
@@ -15037,6 +15150,7 @@
    "phonetic": "phonlamai",
    "cefr": "A1",
    "frequencyRank": 1400,
+   "introRank": 36,
    "tags": [
     "food-drink"
    ],
@@ -15693,6 +15807,7 @@
    "phonetic": "thale",
    "cefr": "A1",
    "frequencyRank": 1500,
+   "introRank": 108,
    "tags": [
     "travel"
    ],
@@ -15771,6 +15886,7 @@
    "phonetic": "nom",
    "cefr": "A1",
    "frequencyRank": 1500,
+   "introRank": 38,
    "tags": [
     "food-drink"
    ],
@@ -15926,6 +16042,7 @@
    "phonetic": "pratu",
    "cefr": "A1",
    "frequencyRank": 1500,
+   "introRank": 106,
    "tags": [
     "home",
     "travel"
@@ -16504,6 +16621,7 @@
    "phonetic": "ran ahan",
    "cefr": "A1",
    "frequencyRank": 1500,
+   "introRank": 65,
    "tags": [
     "food-drink"
    ],
@@ -17980,6 +18098,7 @@
    "phonetic": "khai",
    "cefr": "A1",
    "frequencyRank": 1500,
+   "introRank": 40,
    "tags": [
     "food-drink"
    ],
@@ -18255,6 +18374,7 @@
    "phonetic": "cha",
    "cefr": "A1",
    "frequencyRank": 1600,
+   "introRank": 39,
    "tags": [
     "food-drink"
    ],
